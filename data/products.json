@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T22:42:27Z",
+  "updated": "2026-11-28T23:41:44Z",
   "products": [
     {
       "id": "printify-6b06675510baa70da607308a",
@@ -432605,8 +432605,65 @@
       ],
       "draft": true,
       "shop_verified": true,
-      "size_guide": [],
-      "size_chart": null,
+      "size_guide": [
+        "assets/products/shop/25b698f4c806cdac6005.jpg",
+        "http://ipimg.interestprint.com/data/product/4824/info/image/20251014/6EE1666789553AA3D11AEED5E57F0678.jpg"
+      ],
+      "size_chart": {
+        "unit": "CM/IN",
+        "headers": [
+          "Size",
+          "Bust(CM/IN)",
+          "Length(CM/IN)",
+          "Hip(CM/IN)"
+        ],
+        "headers_es": [
+          "Talla",
+          "Busto(CM/IN)",
+          "Largo(CM/IN)",
+          "Cadera(CM/IN)"
+        ],
+        "rows": [
+          [
+            "S",
+            "96/37.8",
+            "136/53.54",
+            "106/41.73"
+          ],
+          [
+            "M",
+            "102/39.37",
+            "137/53.94",
+            "110/43.31"
+          ],
+          [
+            "L",
+            "106/41.73",
+            "138/54.33",
+            "116/45.67"
+          ],
+          [
+            "XL",
+            "112/44.09",
+            "139/54.72",
+            "122/48.03"
+          ],
+          [
+            "2XL",
+            "118/46.46",
+            "140/55.12",
+            "128/50.39"
+          ],
+          [
+            "3XL",
+            "124/48.82",
+            "141/55.51",
+            "134/52.76"
+          ]
+        ],
+        "notes_en": "Please refer to the measurement table to select your precise fit.",
+        "notes_es": "Consulte la tabla de medidas para seleccionar su ajuste preciso."
+      },
       "sku_map": {
         "S": "D3290824",
         "M": "D3290824",
@@ -432619,8 +432676,8 @@
       "source_text": "Design Women's Suspender Jumpsuit Jumpsuits, Rompers & Overalls white .title { font-size: 18px; }\n.title1 { font-size: 14px; }\n.list { background-position: left 10px; }\n InterestPrint®Women's Suspender Jumpsuit \r\n Type: 95% Polyester,5% Spandex ,for Women, All Over Printing \r\n Made from high-quality polyester fabric, slightly drapes, wrinkle-resistant, and comfortable to wear. \n Farbic weight: 200 g/m². \n Classic suspender jumpsuit design with adjustable straps to freely modify the length according to your height. Flattering for various body shapes and easy to move in. \n Two front buttons for easy wear and removal. Can be paired with short-sleeve or long-sleeve tops to effortlessly create a casual look. \n Two side pockets for convenient storage. \n Perfect for daily wear, lounging at home, or outdoor activities.\r\n Sizes: S, M, L, XL, 2XL, 3XL, 4XL. Please refer to the size chart below to choose the correct size.\r\n Care Instructions: Hand wash or machine wash. Do not soak for long periods. Do not bleach. Wash with water temperature not exceeding 45ºC (113ºF).\r\n Designer Tip: To ensure the highest quality print, \r\nplease note that this product's recommended upload image size in \r\npixels (W x H): \nPrint: 2467 x 5000 or Higher / 150 dpi.\n CUSTOMIZATION TIPS \n We can't guarantee exact placement. There might be slight discrepancies in print placement. Please keep the main elements of your art towards the center of the design area. Anything near the edge runs the risk of being cut off during the cutting and sewing process.\n We allow the color accuracy",
       "name_es": "Mono con Tirantes Caution · Blanco",
       "name_en": "Caution Suspender Jumpsuit · White",
-      "desc_es": "Elegancia americana sin concesiones. Cada unidad se produce solo cuando la pides, para que lo que vistas sea tan exclusivo como tú.",
-      "desc_en": "For those who don't follow trends — they set them. Made to order, with an impeccable finish and a silhouette that speaks for itself.",
+      "desc_es": "Una silueta audaz definida por un diseño contemporáneo. Confeccionado con precisión, este mono presenta tirantes ajustables y una caída sutil que aporta fluidez a la figura. Los bolsillos laterales funcionales aportan practicidad sin comprometer la línea limpia de la prenda. Una pieza versátil pensada para el día a día o momentos de descanso, disponible exclusivamente bajo pedido con envío mundial.",
+      "desc_en": "A bold silhouette defined by contemporary design. Crafted with precision, this jumpsuit features adjustable straps and a subtle drape that brings fluidity to the form. Functional side pockets offer practicality without compromising the clean lines of the garment. A versatile piece envisioned for daily wear or moments of leisure, available exclusively made-to-order with worldwide shipping.",
       "price_usd": 24.99,
       "margin_pct": 24.3,
       "images_original": [
@@ -432632,12 +432689,9 @@
       "images_model": [],
       "visual_verified": true,
       "display_images": [
-        "assets/products/shop/09aaa1e1ab1c422de222.jpg",
-        "assets/products/shop/36f1f5de96585fe6b552.jpg",
-        "assets/products/shop/25b698f4c806cdac6005.jpg",
-        "http://ipimg.interestprint.com/data/product/4824/info/image/20251014/6EE1666789553AA3D11AEED5E57F0678.jpg"
+        "assets/products/shop/09aaa1e1ab1c422de222.jpg"
       ],
-      "available": false,
+      "available": true,
       "price_history": {
         "2026-11-19": 28.99,
         "2026-11-20": 28.99,
@@ -432650,7 +432704,7 @@
         "2026-11-27": 24.99,
         "2026-11-28": 24.99
       },
-      "hidden": true,
+      "hidden": false,
       "score": 12.93,
       "rank": 2340,
       "badge": "new",
@@ -432660,7 +432714,7 @@
         "printful-379237645",
         "printful-337647274-dusty-rose"
       ],
-      "page": false,
+      "page": true,
       "shipping_usd": 8.0,
       "shipping_worst_usd": 12.8,
       "fam": "women-s-suspender",
@@ -432680,7 +432734,40 @@
       "cg": "t-design-women-s-suspender-jumpsuit",
       "shop_category": "",
       "img_checked": "2026-11-23",
-      "ai_fail": 1
+      "ai_fail": 1,
+      "art_score": 5,
+      "art_note": "The model shot is clean and acceptable, but the flat product shot and size charts look like standard marketplace assets rather than high luxury.",
+      "needs_studio": true,
+      "ai_ver": 2,
+      "ai_images": {
+        "keep": [
+          {
+            "u": "assets/products/shop/09aaa1e1ab1c422de222.jpg",
+            "k": "model",
+            "q": "ok"
+          },
+          {
+            "u": "assets/products/shop/36f1f5de96585fe6b552.jpg",
+            "k": "product",
+            "q": "cheap"
+          }
+        ],
+        "guides": [
+          "assets/products/shop/25b698f4c806cdac6005.jpg",
+          "http://ipimg.interestprint.com/data/product/4824/info/image/20251014/6EE1666789553AA3D11AEED5E57F0678.jpg"
+        ]
+      },
+      "ai_type": "Jumpsuit",
+      "ai_gender": "women",
+      "ai_color": "white",
+      "ai_material": "95% Polyester, 5% Spandex",
+      "ai_cats": [
+        "mujer/vestidos-monos-petos"
+      ],
+      "details_es": "· Composición: 95% poliéster, 5% elastano\n· Diseño clásico de mono con tirantes ajustables\n· Cierre de dos botones frontales\n· Dos bolsillos laterales\n· Fabricado bajo demanda con envío mundial",
+      "details_en": "· Composition: 95% polyester, 5% spandex\n· Classic suspender jumpsuit design with adjustable straps\n· Two front button closure\n· Two side pockets\n· Made-to-order with worldwide shipping",
+      "ai_copy": true,
+      "ai_done": true
     },
     {
       "id": "interestprint-design-womens-suspender-jumpsuit-14",
@@ -432711,8 +432798,65 @@
       ],
       "draft": true,
       "shop_verified": true,
-      "size_guide": [],
-      "size_chart": null,
+      "size_guide": [
+        "assets/products/shop/13d25681f45a4ae1a08e.jpg",
+        "http://ipimg.interestprint.com/data/product/4824/info/image/20251014/6EE1666789553AA3D11AEED5E57F0678.jpg"
+      ],
+      "size_chart": {
+        "unit": "CM/IN",
+        "headers": [
+          "SIZE",
+          "Bust(CM/IN)",
+          "Length(CM/IN)",
+          "Hip(CM/IN)"
+        ],
+        "headers_es": [
+          "TALLA",
+          "Busto(CM/IN)",
+          "Largo(CM/IN)",
+          "Cadera(CM/IN)"
+        ],
+        "rows": [
+          [
+            "S",
+            "96/37.8",
+            "136/53.54",
+            "106/41.73"
+          ],
+          [
+            "M",
+            "102/39.37",
+            "137/53.94",
+            "110/43.31"
+          ],
+          [
+            "L",
+            "106/41.73",
+            "138/54.33",
+            "116/45.67"
+          ],
+          [
+            "XL",
+            "112/44.09",
+            "139/54.72",
+            "122/48.03"
+          ],
+          [
+            "2XL",
+            "118/46.46",
+            "140/55.12",
+            "128/50.39"
+          ],
+          [
+            "3XL",
+            "124/48.82",
+            "141/55.51",
+            "134/52.76"
+          ]
+        ],
+        "notes_en": "Please refer to the measurement table to choose the correct size.",
+        "notes_es": "Consulte la tabla de medidas para elegir la talla correcta."
+      },
       "sku_map": {
         "S": "D3290822",
         "M": "D3290822",
@@ -432725,8 +432869,8 @@
       "source_text": "Design Women's Suspender Jumpsuit Jumpsuits, Rompers & Overalls white .title { font-size: 18px; }\n.title1 { font-size: 14px; }\n.list { background-position: left 10px; }\n InterestPrint®Women's Suspender Jumpsuit \r\n Type: 95% Polyester,5% Spandex ,for Women, All Over Printing \r\n Made from high-quality polyester fabric, slightly drapes, wrinkle-resistant, and comfortable to wear. \n Farbic weight: 200 g/m². \n Classic suspender jumpsuit design with adjustable straps to freely modify the length according to your height. Flattering for various body shapes and easy to move in. \n Two front buttons for easy wear and removal. Can be paired with short-sleeve or long-sleeve tops to effortlessly create a casual look. \n Two side pockets for convenient storage. \n Perfect for daily wear, lounging at home, or outdoor activities.\r\n Sizes: S, M, L, XL, 2XL, 3XL, 4XL. Please refer to the size chart below to choose the correct size.\r\n Care Instructions: Hand wash or machine wash. Do not soak for long periods. Do not bleach. Wash with water temperature not exceeding 45ºC (113ºF).\r\n Designer Tip: To ensure the highest quality print, \r\nplease note that this product's recommended upload image size in \r\npixels (W x H): \nPrint: 2467 x 5000 or Higher / 150 dpi.\n CUSTOMIZATION TIPS \n We can't guarantee exact placement. There might be slight discrepancies in print placement. Please keep the main elements of your art towards the center of the design area. Anything near the edge runs the risk of being cut off during the cutting and sewing process.\n We allow the color accuracy",
       "name_es": "Mono con Tirantes Caution · Blanco",
       "name_en": "Caution Suspender Jumpsuit · White",
-      "desc_es": "Elegancia americana sin concesiones. Cada unidad se produce solo cuando la pides, para que lo que vistas sea tan exclusivo como tú.",
-      "desc_en": "For those who don't follow trends — they set them. Made to order, with an impeccable finish and a silhouette that speaks for itself.",
+      "desc_es": "Una reinterpretación contemporánea de la silueta utilitaria. Este mono con tirantes combina una caída ligera con un diseño fluido que acompaña el movimiento natural del cuerpo. Confeccionado en un tejido resistente a las arrugas, presenta tirantes ajustables y bolsillos laterales funcionales. Los botones delanteros completan una estructura depurada. Una pieza versátil para la transición entre momentos de descanso y entornos urbanos. Disponible bajo pedido con envíos a todo el mundo.",
+      "desc_en": "A contemporary reinterpretation of the utilitarian silhouette. This suspender jumpsuit combines a lightweight drape with a fluid design that follows the natural movement of the body. Crafted from a wrinkle-resistant fabric, it features adjustable straps and functional side pockets. Front buttons complete a refined structure. A versatile piece for the transition between moments of leisure and urban environments. Made to order with worldwide shipping.",
       "price_usd": 24.99,
       "margin_pct": 24.3,
       "images_original": [
@@ -432739,11 +432883,9 @@
       "visual_verified": true,
       "display_images": [
         "assets/products/shop/9d2db2257f3a5b2deb83.jpg",
-        "assets/products/shop/d3fec0e12ed12f163f7d.jpg",
-        "assets/products/shop/13d25681f45a4ae1a08e.jpg",
-        "http://ipimg.interestprint.com/data/product/4824/info/image/20251014/6EE1666789553AA3D11AEED5E57F0678.jpg"
+        "assets/products/shop/d3fec0e12ed12f163f7d.jpg"
       ],
-      "available": false,
+      "available": true,
       "price_history": {
         "2026-11-19": 28.99,
         "2026-11-20": 28.99,
@@ -432756,7 +432898,7 @@
         "2026-11-27": 24.99,
         "2026-11-28": 24.99
       },
-      "hidden": true,
+      "hidden": false,
       "score": 12.93,
       "rank": 2341,
       "badge": "new",
@@ -432766,7 +432908,7 @@
         "printful-379237645",
         "printful-337647274-dusty-rose"
       ],
-      "page": false,
+      "page": true,
       "shipping_usd": 8.0,
       "shipping_worst_usd": 12.8,
       "fam": "women-s-suspender",
@@ -432785,7 +432927,40 @@
       "stripe_site": "https://dazmond.com",
       "cg": "t-design-women-s-suspender-jumpsuit",
       "shop_category": "",
-      "img_checked": "2026-11-23"
+      "img_checked": "2026-11-23",
+      "art_score": 3,
+      "art_note": "The images feature generic marketplace styling with flat-printed patterns and basic graphics, lacking a high-end luxury aesthetic.",
+      "needs_studio": true,
+      "ai_ver": 2,
+      "ai_images": {
+        "keep": [
+          {
+            "u": "assets/products/shop/9d2db2257f3a5b2deb83.jpg",
+            "k": "model",
+            "q": "cheap"
+          },
+          {
+            "u": "assets/products/shop/d3fec0e12ed12f163f7d.jpg",
+            "k": "product",
+            "q": "cheap"
+          }
+        ],
+        "guides": [
+          "assets/products/shop/13d25681f45a4ae1a08e.jpg",
+          "http://ipimg.interestprint.com/data/product/4824/info/image/20251014/6EE1666789553AA3D11AEED5E57F0678.jpg"
+        ]
+      },
+      "ai_type": "Jumpsuit",
+      "ai_gender": "women",
+      "ai_color": "white",
+      "ai_material": "95% Polyester, 5% Spandex",
+      "ai_cats": [
+        "mujer/vestidos-monos-petos"
+      ],
+      "details_es": "· 95% poliéster, 5% elastano\n· Diseño con tirantes ajustables\n· Cierre con dos botones delanteros\n· Dos bolsillos laterales\n· Lavado a mano o a máquina con temperatura inferior a 45 grados\n· Pieza confeccionada bajo pedido\n· Envío mundial disponible",
+      "details_en": "· 95% polyester, 5% spandex\n· Adjustable suspender straps design\n· Two front button closure\n· Two side pockets\n· Hand wash or machine wash below 45 degrees Celsius\n· Made-to-order piece\n· Worldwide shipping available",
+      "ai_copy": true,
+      "ai_done": true
     },
     {
       "id": "interestprint-design-womens-suspender-jumpsuit-15",

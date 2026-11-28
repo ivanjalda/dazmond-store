@@ -1,15 +1,15 @@
 {
   "key": "",
   "owner": "891c8a9d330d7ced174a2a53929b4b26e365eca63e3fd0649e6c10ab07123735",
-  "updated": "2026-11-28 22:42 UTC",
+  "updated": "2026-11-28 23:41 UTC",
   "totals": {
     "catalogo": 2534,
-    "a_la_vista": 2319,
+    "a_la_vista": 2321,
     "disenos_a_la_vista": 916,
-    "ocultos": 215,
-    "ia_revisados": 2360,
-    "ia_pendientes": 110,
-    "con_boton_de_pago": 2319,
+    "ocultos": 213,
+    "ia_revisados": 2362,
+    "ia_pendientes": 108,
+    "con_boton_de_pago": 2321,
     "sin_boton_de_pago": 0,
     "seccion_dudosa": 9,
     "ventas_30_dias": 0,
@@ -20,7 +20,7 @@
     "Vigilante": 4,
     "Ya no está en el proveedor": 100,
     "No es un producto (venía de Shopify)": 1,
-    "Borrador": 110
+    "Borrador": 108
   },
   "suppliers": {
     "Printify": {
@@ -36,8 +36,8 @@
       "ocultos": 8
     },
     "InterestPrint": {
-      "visibles": 350,
-      "ocultos": 107
+      "visibles": 352,
+      "ocultos": 105
     }
   },
   "guard": [
@@ -556,24 +556,6 @@
       "c": "hombre/camiseta",
       "pr": 16.99,
       "why": "No es un producto (venía de Shopify)"
-    },
-    {
-      "id": "interestprint-design-womens-suspender-jumpsuit-13",
-      "n": "Mono con Tirantes Caution · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/09aaa1e1ab1c422de222.jpg",
-      "c": "mujer/vestidos-monos-petos",
-      "pr": 24.99,
-      "why": "Borrador: esperando la revisión de la IA"
-    },
-    {
-      "id": "interestprint-design-womens-suspender-jumpsuit-14",
-      "n": "Mono con Tirantes Caution · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/9d2db2257f3a5b2deb83.jpg",
-      "c": "mujer/vestidos-monos-petos",
-      "pr": 24.99,
-      "why": "Borrador: esperando la revisión de la IA"
     },
     {
       "id": "interestprint-design-womens-suspender-jumpsuit-15",
@@ -2328,8 +2310,8 @@
     "⏱ ventas, visitas y cupones: 4 s",
     "Campaña activa: black-week · 0 ofertas · 0 regalos",
     "IA: límite gratuito agotado en todos los modelos; sigo en la próxima hora. (gemini-flash-latest: HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For )",
-    "IA: 0 productos revisados (fotos, guía de tallas y textos) · quedan 335",
-    "⏱ revisión con IA: 126 s",
+    "IA: 2 productos revisados (fotos, guía de tallas y textos) · quedan 333",
+    "⏱ revisión con IA: 144 s",
     "⏱ vigilante: 0 s",
     "⏱ estudio de fotos: 0 s",
     "⏱ enlaces de pago: 0 s",
