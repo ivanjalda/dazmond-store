@@ -68,6 +68,7 @@ RULES = [
     # mochilas, billeteras y tarjeteros: accesorio de HOMBRE; bolsos de mano, bandoleras y clutch: solo MUJER
     (r"wallet|billetera|cartera|tarjetero|card ?holder|backpack|mochila|passport|pasaporte|briefcase|malet[ií]n", "hombre/bolsos-carteras", None),
     (r"\bbag\b|bolso|handbag|crossbody|bandolera|tote|clutch|purse", None, "mujer/bolsos-carteras"),
+    (r"necktie|corbata|pajarita|bow ?tie", "hombre/gorro-bufanda", None),  # corbatas: complemento de HOMBRE
     (r"beanie|\bcap\b|gorra|\bhat\b|bucket|visor|scarf|bufanda|gorro", "hombre/gorro-bufanda", "mujer/gorros-bufandas"),
 ]
 RULES = [(re.compile(a, re.I), h, m) for a, h, m in RULES]
