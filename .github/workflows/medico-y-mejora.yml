@@ -32,6 +32,9 @@ jobs:
       - name: 1. Médico de la tienda (busca errores y los arregla solo)
         run: python scripts/doctor.py
 
+      - name: 1b. Curador (cada prenda en su sección, sin duplicados, sin collages, deporte a DAZ Premium Fit)
+        run: python scripts/curador.py
+
       - name: 2. Mejora diaria (fichas con IA, más vendidos arriba, informe con ideas)
         run: python scripts/mejora_diaria.py
 
@@ -40,6 +43,9 @@ jobs:
 
       - name: 2b. Reunión semanal de dirección (comité de IA, se compara con las marcas de referencia)
         run: python scripts/reunion.py
+
+      - name: 2c. Informe diario por Telegram (a partir de las 21:00)
+        run: python scripts/informe_diario.py
 
       - name: 3. Guardar cambios
         id: guardar
