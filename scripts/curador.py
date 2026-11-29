@@ -97,8 +97,120 @@ def gender_of(p, kind):
     return "women" if g.startswith(("wom", "fem", "muj")) else "men" if g.startswith(("men", "male", "hom")) else "unisex"
 
 
+DPF_GEAR = re.compile(r"esterilla|yoga ?mat|\bmat\b|botella|bottle|shaker|toalla|towel|bolsa|gym ?bag|duffel|mochila|backpack|"
+                      r"calcet|\bsocks?\b|banda el[aá]stica|resistance band|guantes|gloves|cintur[oó]n de levantamiento|"
+                      r"lifting belt|mu[ñn]equera|wrist|rodillera|knee|comba|jump rope|mancuerna|dumbbell|kettlebell", re.I)
+DPF_MAP = {"hombre/camisas": "hombre/camiseta", "hombre/polos": "hombre/camiseta", "hombre/abrigo-chaqueta-sueter": "hombre/chandal-sudaderas",
+           "hombre/conjuntos": "hombre/chandal-sudaderas", "hombre/americana-blazer": "hombre/chandal-sudaderas",
+           "hombre/banador": "hombre/pantalones-cortos", "hombre/albornoz-pijama": "hombre/chandal-sudaderas",
+           "mujer/camisas": "mujer/camisetas-blusas-tops", "mujer/polo": "mujer/camisetas-blusas-tops",
+           "mujer/bodies": "mujer/camisetas-blusas-tops", "mujer/trajes-bano": "mujer/camisetas-blusas-tops",
+           "mujer/batas-pijamas": "mujer/conjuntos", "hombre/gorro-bufanda": "hombre/gorro-bufanda"}
+_VALID = None
+DPF_MEN = {"chaqueta-sudadera-sueter": "hombre/chandal-sudaderas", "camisetas-deportivas": "hombre/camiseta", "camisetas-blusas-tops": "hombre/camiseta",
+           "leggings": "hombre/mallas-leggings", "pantalones": "hombre/pantalones", "pantalones-cortos": "hombre/pantalones-cortos", "gorros-bufandas": "hombre/gorro-bufanda"}
+DPF_WOMEN = {"chandal-sudaderas": "mujer/chaqueta-sudadera-sueter", "camiseta": "mujer/camisetas-deportivas", "mallas-leggings": "mujer/leggings",
+             "pantalones": "mujer/pantalones", "pantalones-cortos": "mujer/pantalones-cortos", "gorro-bufanda": "mujer/gorros-bufandas"}
+
+
+DPF_FOOT_MENU = {"id": "calzado", "es": "Calzado deportivo", "en": "Training Shoes", "groups": [
+    {"id": "calzado-hombre", "es": "Hombre", "en": "Men", "items": [{"id": "zapatillas-hombre", "es": "Zapatillas de entreno", "en": "Training Sneakers"}]},
+    {"id": "calzado-mujer", "es": "Mujer", "en": "Women", "items": [{"id": "zapatillas", "es": "Zapatillas de entreno", "en": "Training Sneakers"}]}]}
+
+
+def ensure_dpf_menu():
+    """DPF: Calzado deportivo y «Mallas y leggings» de hombre existen siempre (el médico oculta lo vacío)."""
+    cat = load_json("catalog.json", None)
+    if not cat:
+        return
+    changed = False
+    for m in cat.get("menus", []):
+        for g in m.get("groups") or []:
+            if g.get("id") == "hombre" and not any(i.get("id") == "mallas-leggings" for i in g.get("items", [])):
+                items = g.setdefault("items", [])
+                pos = next((k for k, i in enumerate(items) if i.get("id") == "pantalones"), len(items))
+                items.insert(pos, {"id": "mallas-leggings", "es": "Mallas y leggings", "en": "Compression & Leggings"})
+                changed = True
+            need = {"hombre": [("pantalones", "Joggers y pantalones", "Joggers & Pants"), ("camiseta", "Camisetas y tirantes", "T-Shirts & Tanks"),
+                               ("pantalones-cortos", "Shorts", "Shorts"), ("gorro-bufanda", "Gorras y gorros", "Caps & Beanies")],
+                    "mujer": [("pantalones", "Joggers", "Joggers"), ("leggings", "Leggings", "Leggings"),
+                              ("pantalones-cortos", "Shorts", "Shorts"), ("gorros-bufandas", "Gorras y gorros", "Caps & Beanies")]}
+            for sid, es, en in need.get(g.get("id"), []):
+                if not any(i.get("id") == sid for i in g.get("items", [])):
+                    g.setdefault("items", []).append({"id": sid, "es": es, "en": en})
+                    changed = True
+            if g.get("id") == "mujer" and not any(i.get("id") == "camisetas-deportivas" for i in g.get("items", [])):
+                g.setdefault("items", []).insert(0, {"id": "camisetas-deportivas", "es": "Camisetas deportivas", "en": "Training Tees"})
+                changed = True
+            if g.get("id") == "hombre":
+                for i in g.get("items", []):
+                    if i.get("id") == "pantalones" and i.get("es") != "Joggers y pantalones":
+                        i["es"], i["en"], changed = "Joggers y pantalones", "Joggers & Pants", True
+    if changed:
+        save_json("catalog.json", cat)
+    if any(m.get("id") == "calzado" for m in cat.get("menus", [])):
+        return
+    menus = cat.get("menus", [])
+    pos = next((i for i, m in enumerate(menus) if m.get("id") == "decor"), len(menus))
+    menus.insert(pos, DPF_FOOT_MENU)
+    save_json("catalog.json", cat)
+
+
+def valid_sections():
+    global _VALID
+    if _VALID is None:
+        if DPF:
+            ensure_dpf_menu()
+        _VALID = set()
+        for m in load_json("catalog.json", {"menus": []}).get("menus", []):
+            for g in m.get("groups") or []:
+                for i in g.get("items") or []:
+                    _VALID.add(f"{g.get('id')}/{i.get('id')}")
+    return _VALID
+
+
 def target_cats(p):
+    out = _target_cats(p)
+    if not DPF or not out or out == ["decor"]:
+        return out
+    ok = valid_sections()
+    nm = f"{base_name(p)} | {p.get('ai_type') or ''}"
+    if re.search(r"immortal|warrior|beast", nm, re.I) and not re.search(r"tough|bitch|girl|queen", nm, re.I):
+        out = [c for c in out if not c.startswith("mujer")] or [DPF_MEN.get(out[0].split("/")[-1], "hombre/chandal-sudaderas")]
+    elif re.search(r"tough|bitch|lift like a girl|queen", nm, re.I):
+        out = [c for c in out if not c.startswith("hombre")] or [DPF_WOMEN.get(out[0].split("/")[-1], "mujer/chaqueta-sudadera-sueter")]
+    fixed = []
+    for c in out:
+        c = c if c in ok else DPF_MAP.get(c, "")
+        if c in ok and c not in fixed:
+            fixed.append(c)
+    return fixed or None
+
+
+def _target_cats(p):
     cats = p.get("categories") or []
+    if DPF:
+        nmd = f"{base_name(p)} | {p.get('ai_type') or ''}"
+        if DPF_GEAR.search(nmd):
+            return ["decor"]  # accesorios de entreno: van a «Accesorios y suplementos»
+        if re.search(r"legging|mallas|tights", nmd, re.I):
+            gl = gender_of(p, nmd)
+            men = gl == "men" or (gl == "unisex" and any(c.startswith("hombre") for c in cats))
+            return ["hombre/mallas-leggings"] if men else ["mujer/leggings"]
+        if re.search(r"sneaker|zapatilla|\bshoes?\b|trainer|calzado", nmd, re.I):
+            return ["calzado-mujer/zapatillas"] if gender_of(p, nmd) == "women" else ["calzado-hombre/zapatillas-hombre"]
+        cats_w = any(c.startswith("mujer") for c in cats)
+        line_m = re.search(r"immortal|warrior|beast", nmd, re.I)
+        line_w = re.search(r"tough|bitch|lift like a girl|queen|girl", nmd, re.I)
+        if re.search(r"jogger|ch[aá]ndal|sweatpants|track ?pants", nmd, re.I):
+            return ["mujer/pantalones"] if (line_w or gender_of(p, nmd) == "women") else ["hombre/pantalones"]
+        if re.search(r"t-?shirt|\btee\b|camiseta|tank|tirantes|racerback", nmd, re.I) and not re.search(r"sports? bra|sujetador|crop", nmd, re.I):
+            if line_m and not line_w:
+                return ["hombre/camiseta"]  # línea Immortal Warrior = hombre
+            if line_w or gender_of(p, nmd) == "women" or (cats_w and not any(c.startswith("hombre") for c in cats)):
+                return ["mujer/camisetas-deportivas"]  # línea Tough Bitch = mujer
+        if re.search(r"sports? bra|sujetador deportivo|top deportivo|crop", nmd, re.I):
+            return ["mujer/camisetas-blusas-tops"]
     if re.search(r"\btaza|\bmug\b|coj[ií]n|cushion|journal|cuaderno|libreta|p[oó]ster|poster|\bvela\b|candle|blanket|manta|toalla|towel",
                  f"{base_name(p)} {p.get('ai_type') or ''}", re.I):
         return ["decor"]  # objetos de casa: siempre en Decor & Lifestyle
@@ -140,6 +252,8 @@ FOOT_MENU = {"calzado-mujer": [("pantuflas", "Pantuflas y zapatillas de casa", "
 
 
 def foot_cats(p):
+    if DPF:
+        return None  # en DPF el calzado deportivo lo decide target_cats
     cats = p.get("categories") or []
     if not any(c.startswith("calzado") for c in cats):
         return None
@@ -194,6 +308,24 @@ def ahash(path, cache):
         h = "".join("1" if v > avg else "0" for v in px)
     cache.setdefault("hash", {})[path] = h
     return h
+
+
+def is_flat(path, cache):
+    """Dibujo plano/digital (sin foto real): muy pocos tonos de gris y grandes zonas lisas."""
+    fc = cache.setdefault("plano", {})
+    if path in fc:
+        return fc[path]
+    im = _img(path)
+    res = False
+    if im is not None:
+        from PIL import Image
+        s = im.resize((160, 160), Image.NEAREST)
+        hist = s.histogram()
+        levels = sum(1 for v in hist if v > 3)
+        top2 = sum(sorted(hist, reverse=True)[:2]) / (160 * 160)
+        res = levels < 16 and top2 > 0.85
+    fc[path] = res
+    return res
 
 
 def is_collage(path, cache):
@@ -280,6 +412,35 @@ def design_gender(path, cache, budget):
         return None
 
 
+def has_print(path, cache, budget):
+    """¿La prenda lleva diseño, logo o texto visible? (IA con la foto, guardado). Prendas lisas sin marca no se venden."""
+    st = cache.setdefault("con_diseno", {})
+    if path in st:
+        return st[path]
+    if budget[0] <= 0:
+        return None
+    try:
+        import base64
+        import ai_vision
+        f = path if os.path.isabs(path) else os.path.join(ROOT, path.lstrip("/"))
+        if not os.path.exists(f):
+            return None
+        small = ai_vision._shrink(f) if hasattr(ai_vision, "_shrink") else f
+        with open(small, "rb") as fh:
+            data = base64.b64encode(fh.read()).decode()
+        budget[0] -= 1
+        out = ai_vision.generate_json({"contents": [{"role": "user", "parts": [
+            {"text": '¿Esta prenda/producto lleva un diseño, logo, texto o estampado visible? Responde SOLO JSON: {"diseno":true|false}'},
+            {"inline_data": {"mime_type": "image/jpeg", "data": data}}]}],
+            "generationConfig": {"responseMimeType": "application/json", "temperature": 0}})
+        v = (out or {}).get("diseno")
+        st[path] = bool(v) if isinstance(v, bool) else None
+        return st[path]
+    except Exception as e:
+        log(f"con diseño: {str(e)[:80]}")
+        return None
+
+
 def dist(a, b):
     return sum(x != y for x, y in zip(a, b)) if a and b else 999
 
@@ -302,6 +463,10 @@ def main():
         if p.get("hidden_reason") == "duplicado" and not p.get("owner_lock"):
             p["hidden"] = False
             p.pop("hidden_reason", None)
+    if DPF:  # en DAZ Premium Fit NUNCA ropa con marca DAZMOND: solo productos propios DPF
+        for p in products:
+            if (str(p.get("id", "")).startswith("dz-") or p.get("origen") == "dazmond") and not p.get("hidden"):
+                p["hidden"], p["hidden_reason"] = True, "marca DAZMOND (no es de DPF)"
     moved, n_sec, n_dup, n_col, n_name = [], 0, 0, 0, 0
     budget = [int(os.environ.get("CURADOR_FOTOS", "250"))]  # fotos revisadas con IA por pasada (se guardan)
     vis = [p for p in products if not p.get("hidden") and p.get("available") is not False and not p.get("owner_lock")]
@@ -377,12 +542,18 @@ def main():
                 n_name += 1
         # 5. collages al fondo
         imgs = p.get("display_images") or []
-        if imgs and is_collage(imgs[0], cache):
-            good = [i for i in imgs if not is_collage(i, cache)]
+        if DPF and imgs and not str(p.get("id", "")).startswith("productifi") and "decor" not in (p.get("categories") or []):
+            if all(has_print(i, cache, budget) is False for i in imgs[:3]):
+                p["hidden"], p["hidden_reason"] = True, "prenda lisa sin diseño DPF"
+                n_col += 1
+                continue
+        bad = lambda i: is_collage(i, cache) or is_flat(i, cache)  # collages y dibujos digitales: nunca de portada
+        if imgs and bad(imgs[0]):
+            good = [i for i in imgs if not bad(i)]
             if good:
                 p["display_images"] = good + [i for i in imgs if i not in good]
             else:
-                p["hidden"], p["hidden_reason"] = True, "solo fotos collage"
+                p["hidden"], p["hidden_reason"] = True, "solo fotos digitales o collage"
             n_col += 1
 
     # 4. duplicados por sección (misma foto principal o mismo nombre base)
@@ -427,9 +598,11 @@ def main():
     for i, p in enumerate(sorted(vis, key=quality, reverse=True)):
         p["rank"] = i + 1
 
-    # deporte para DAZ Premium Fit
-    if moved:
-        prev = load_json("para_dpf.json", {"products": []})
+    # DAZMOND ya no manda nada a DPF: la lista se vacía (cada marca vende solo lo suyo)
+    if not DPF:
+        save_json("para_dpf.json", {"products": []})
+    if False and moved:
+        prev = {"products": []}  # ya no se envía nada a DPF (cada marca con sus propios productos)
         ids = {x["id"] for x in prev["products"]}
         keep = ("id", "supplier", "supplier_id", "name_es", "name_en", "desc_es", "desc_en", "price_usd", "display_images",
                 "images", "sizes", "size_values", "variant_map", "sku_map", "color", "cg", "ai_type", "ai_gender", "categories")
@@ -444,7 +617,8 @@ def main():
     save_json("curador.json", st)
     save_json("curador_cache.json", cache)
     data["products"] = products
-    ensure_foot_menu()
+    if not DPF:
+        ensure_foot_menu()
     save_json("products.json", data)
     try:
         from autonomous_store_engine import write_web_files
