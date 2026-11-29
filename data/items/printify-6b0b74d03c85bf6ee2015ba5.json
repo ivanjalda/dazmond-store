@@ -1,5 +1,18 @@
 {
+ "ai_cats": [
+  "hombre/camiseta",
+  "mujer/camisetas-blusas-tops"
+ ],
+ "ai_color": "Black",
+ "ai_copy": true,
+ "ai_done": true,
+ "ai_gender": "unisex",
  "ai_priority": true,
+ "ai_type": "T-Shirt",
+ "ai_ver": 2,
+ "art_note": "Clean lifestyle and atmospheric shots elevate the minimalist branding.",
+ "art_score": 8,
+ "audited": "2026-11-29",
  "available": true,
  "badge": "new",
  "categories": [
@@ -9,16 +22,16 @@
  "cg": "printify-6b0b74d03c85bf6ee2015ba5",
  "color": "Black",
  "created": "2026-11-29",
- "desc_en": "Clean lines, commanding presence. A DAZMOND & Co. house creation, designed to take you from day to night.",
- "desc_es": "Elegancia americana sin concesiones. Cada unidad se produce solo cuando la pides, para que lo que vistas sea tan exclusivo como tú.",
+ "desc_en": "Elevate your daily wardrobe with this essential piece from Dazmond & Co. Crafted with precision, it features the distinctive house logo in contrast. The clean silhouette offers a modern and sophisticated presence. Designed for versatile wear, it transitions effortlessly between relaxed tailoring and casual elegance. Each piece is made to order to ensure ultimate exclusivity. Available with worldwide shipping.",
+ "desc_es": "Eleva tu guardarropa diario con esta pieza esencial de Dazmond & Co. Confeccionada con precisión, presenta el distintivo logotipo de la casa en contraste. Su silueta depurada ofrece una presencia moderna y sofisticada. Diseñada para un uso versátil, transita sin esfuerzo entre la sastrería relajada y la elegancia casual. Cada pieza se confecciona bajo pedido para garantizar la máxima exclusividad. Disponible con envío a todo el mundo.",
+ "details_en": "· Made to order",
+ "details_es": "· Hecho bajo pedido",
  "display_images": [
   "https://images-api.printify.com/mockup/6b0b74d03c85bf6ee2015ba5/12124/102005/bold-logo-tee.jpg?camera_label=front-2",
   "https://images-api.printify.com/mockup/6b0b74d03c85bf6ee2015ba5/12124/102006/bold-logo-tee.jpg?camera_label=back-2",
   "https://images-api.printify.com/mockup/6b0b74d03c85bf6ee2015ba5/12124/102001/bold-logo-tee.jpg?camera_label=folded",
-  "https://images-api.printify.com/mockup/6b0b74d03c85bf6ee2015ba5/12124/127735/bold-logo-tee.jpg?camera_label=folded-2",
   "https://images-api.printify.com/mockup/6b0b74d03c85bf6ee2015ba5/12124/102002/bold-logo-tee.jpg?camera_label=hanging-1",
-  "https://images-api.printify.com/mockup/6b0b74d03c85bf6ee2015ba5/12124/102003/bold-logo-tee.jpg?camera_label=hanging-2",
-  "https://images-api.printify.com/mockup/6b0b74d03c85bf6ee2015ba5/12124/102004/bold-logo-tee.jpg?camera_label=hanging-3"
+  "https://images-api.printify.com/mockup/6b0b74d03c85bf6ee2015ba5/12124/102003/bold-logo-tee.jpg?camera_label=hanging-2"
  ],
  "draft": false,
  "fam": "bold-logo-tee",
@@ -32,9 +45,10 @@
   "printify-6b0a236acefbb1b2e9077a38"
  ],
  "material": "",
- "name_en": "Bold Logo Tee · Black",
- "name_es": "Camiseta Bold Logo · Negro",
+ "name_en": "Bold Logo Black Tee",
+ "name_es": "Camiseta Bold Logo Negra",
  "needs_review": false,
+ "needs_studio": false,
  "page": true,
  "price_usd": 28.99,
  "rank": 9,

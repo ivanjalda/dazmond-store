@@ -1,5 +1,18 @@
 {
+ "ai_cats": [
+  "hombre/camiseta",
+  "mujer/camisetas-blusas-tops"
+ ],
+ "ai_color": "Black",
+ "ai_copy": true,
+ "ai_done": true,
+ "ai_gender": "unisex",
  "ai_priority": true,
+ "ai_type": "Tee",
+ "ai_ver": 2,
+ "art_note": "Clean studio presentation with consistent styling, though lacking high-fashion cinematic edge.",
+ "art_score": 6,
+ "audited": "2026-11-29",
  "available": true,
  "badge": "new",
  "categories": [
@@ -9,16 +22,16 @@
  "cg": "printify-6b0b74dec35b8711590f3b37",
  "color": "Black",
  "created": "2026-11-29",
- "desc_en": "Clean lines, commanding presence. A DAZMOND & Co. house creation, designed to take you from day to night.",
- "desc_es": "Una pieza pensada para quien no sigue tendencias: las crea. Confeccionada bajo demanda, con un acabado impecable y una silueta que habla por sí sola.",
+ "desc_en": "A statement of absolute presence. The Royal Emblem tee redefines dark minimalism with precise geometric gold contrast. Designed for an immaculate fit, this exclusive piece is made to order at our American house and shipped worldwide. Deep black frames the central emblem, bringing sober, timeless sophistication to the contemporary wardrobe. Quiet luxury for those who command without raising their voice.",
+ "desc_es": "Una declaración de presencia absoluta. La camiseta Royal Emblem redefine el minimalismo oscuro con un contraste dorado de precisión geométrica. Diseñada para un ajuste impecable, esta pieza exclusiva se confecciona bajo demanda en nuestra casa americana y se envía a todo el mundo. El negro profundo enmarca el emblema central, aportando una sofisticación sobria y atemporal al guardarropa contemporáneo. Lujo silencioso para quienes mandan sin alzar la voz.",
+ "details_en": "· Made to order\n· Worldwide shipping",
+ "details_es": "· Hecho a pedido\n· Envío a todo el mundo",
  "display_images": [
   "https://images-api.printify.com/mockup/6b0b74dec35b8711590f3b37/12124/102005/royal-emblem-tee.jpg?camera_label=front-2",
   "https://images-api.printify.com/mockup/6b0b74dec35b8711590f3b37/12124/102006/royal-emblem-tee.jpg?camera_label=back-2",
   "https://images-api.printify.com/mockup/6b0b74dec35b8711590f3b37/12124/102001/royal-emblem-tee.jpg?camera_label=folded",
-  "https://images-api.printify.com/mockup/6b0b74dec35b8711590f3b37/12124/127735/royal-emblem-tee.jpg?camera_label=folded-2",
   "https://images-api.printify.com/mockup/6b0b74dec35b8711590f3b37/12124/102002/royal-emblem-tee.jpg?camera_label=hanging-1",
-  "https://images-api.printify.com/mockup/6b0b74dec35b8711590f3b37/12124/102003/royal-emblem-tee.jpg?camera_label=hanging-2",
-  "https://images-api.printify.com/mockup/6b0b74dec35b8711590f3b37/12124/102004/royal-emblem-tee.jpg?camera_label=hanging-3"
+  "https://images-api.printify.com/mockup/6b0b74dec35b8711590f3b37/12124/102003/royal-emblem-tee.jpg?camera_label=hanging-2"
  ],
  "draft": false,
  "fam": "royal-emblem-tee",
@@ -32,9 +45,10 @@
   "printify-6b0a236acefbb1b2e9077a38"
  ],
  "material": "",
- "name_en": "Emblem Tee · Black",
- "name_es": "Camiseta Emblem · Negro",
+ "name_en": "Royal Emblem Tee",
+ "name_es": "Camiseta Royal Emblem",
  "needs_review": false,
+ "needs_studio": true,
  "page": true,
  "price_usd": 28.99,
  "rank": 10,

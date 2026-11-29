@@ -1,4 +1,16 @@
 {
+ "ai_cats": [
+  "decor"
+ ],
+ "ai_color": "white",
+ "ai_copy": true,
+ "ai_done": true,
+ "ai_gender": "unisex",
+ "ai_type": "mug",
+ "ai_ver": 2,
+ "art_note": "Clean studio product shots with consistent lighting, presenting a minimalist luxury aesthetic.",
+ "art_score": 6,
+ "audited": "2026-11-29",
  "available": true,
  "badge": "new",
  "categories": [
@@ -7,17 +19,17 @@
  "cg": "printify-6b0b74e603aa4f85b606b71e",
  "color": "",
  "created": "2026-11-29",
- "desc_en": "For those who don't follow trends — they set them. Made to order, with an impeccable finish and a silhouette that speaks for itself.",
- "desc_es": "Líneas limpias, presencia rotunda. Una creación de la casa DAZMOND & Co., diseñada para acompañarte del día a la noche.",
+ "desc_en": "Elevate your daily rituals with the Royal Emblem mug from DAZMOND & Co. Designed for those who appreciate sophistication in the most subtle details, this piece combines clean lines with a refined graphic motif. Each item is made to order, ensuring exclusivity and an impeccable standard upon delivery. Available with worldwide shipping.",
+ "desc_es": "Eleve sus rituales diarios con la taza Royal Emblem de DAZMOND & Co. Diseñada para quienes aprecian la sofisticación en los detalles más sutiles, esta pieza combina líneas limpias con un motivo gráfico refinado. Cada artículo es creado bajo demanda, garantizando exclusividad y un estándar impecable en cada entrega. Disponible para envíos a todo el mundo.",
+ "details_en": "· Made to order",
+ "details_es": "· Hecho a pedido",
  "display_images": [
   "https://images-api.printify.com/mockup/6b0b74e603aa4f85b606b71e/62327/3387/royal-emblem-mug.jpg?camera_label=front",
   "https://images-api.printify.com/mockup/6b0b74e603aa4f85b606b71e/62327/3389/royal-emblem-mug.jpg?camera_label=right",
   "https://images-api.printify.com/mockup/6b0b74e603aa4f85b606b71e/62327/3391/royal-emblem-mug.jpg?camera_label=left",
-  "https://images-api.printify.com/mockup/6b0b74e603aa4f85b606b71e/62327/6562/royal-emblem-mug.jpg?camera_label=context",
   "https://images-api.printify.com/mockup/6b0b74e603aa4f85b606b71e/62328/3388/royal-emblem-mug.jpg?camera_label=front",
   "https://images-api.printify.com/mockup/6b0b74e603aa4f85b606b71e/62328/3390/royal-emblem-mug.jpg?camera_label=right",
-  "https://images-api.printify.com/mockup/6b0b74e603aa4f85b606b71e/62328/3392/royal-emblem-mug.jpg?camera_label=left",
-  "https://images-api.printify.com/mockup/6b0b74e603aa4f85b606b71e/62328/6563/royal-emblem-mug.jpg?camera_label=context"
+  "https://images-api.printify.com/mockup/6b0b74e603aa4f85b606b71e/62328/3392/royal-emblem-mug.jpg?camera_label=left"
  ],
  "draft": false,
  "fam": "royal-emblem-mug",
@@ -28,9 +40,10 @@
   "printify-6b0b74f27ae538fa620761d3"
  ],
  "material": "",
- "name_en": "Emblem Mug",
- "name_es": "Taza Emblem",
+ "name_en": "Royal Emblem Mug",
+ "name_es": "Taza Royal Emblem",
  "needs_review": false,
+ "needs_studio": true,
  "page": true,
  "price_usd": 51.99,
  "rank": 4,

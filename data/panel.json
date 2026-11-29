@@ -1,15 +1,15 @@
 {
   "key": "",
   "owner": "891c8a9d330d7ced174a2a53929b4b26e365eca63e3fd0649e6c10ab07123735",
-  "updated": "2026-11-29 07:41 UTC",
+  "updated": "2026-11-29 08:41 UTC",
   "totals": {
     "catalogo": 2547,
-    "a_la_vista": 2334,
-    "disenos_a_la_vista": 928,
-    "ocultos": 213,
-    "ia_revisados": 2364,
-    "ia_pendientes": 119,
-    "con_boton_de_pago": 2334,
+    "a_la_vista": 2406,
+    "disenos_a_la_vista": 940,
+    "ocultos": 141,
+    "ia_revisados": 2446,
+    "ia_pendientes": 37,
+    "con_boton_de_pago": 2406,
     "sin_boton_de_pago": 0,
     "seccion_dudosa": 9,
     "ventas_30_dias": 0,
@@ -20,7 +20,7 @@
     "Vigilante": 4,
     "Ya no está en el proveedor": 100,
     "No es un producto (venía de Shopify)": 1,
-    "Borrador": 108
+    "Borrador": 36
   },
   "suppliers": {
     "Printify": {
@@ -32,12 +32,12 @@
       "ocultos": 0
     },
     "Shopify": {
-      "visibles": 1117,
-      "ocultos": 8
+      "visibles": 1118,
+      "ocultos": 7
     },
     "InterestPrint": {
-      "visibles": 352,
-      "ocultos": 105
+      "visibles": 423,
+      "ocultos": 34
     }
   },
   "guard": [
@@ -497,597 +497,12 @@
       "why": "No es un producto (venía de Shopify)"
     },
     {
-      "id": "interestprint-design-womens-suspender-jumpsuit-15",
-      "n": "Mono con Tirantes Caution · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/5e942143f7ca48aecbb3.jpg",
-      "c": "mujer/vestidos-monos-petos",
-      "pr": 24.99,
-      "why": "Borrador: esperando la revisión de la IA"
-    },
-    {
-      "id": "interestprint-design-womens-suspender-jumpsuit-16",
-      "n": "Mono con Tirantes Caution · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/936a6966578e9029afb3.jpg",
-      "c": "mujer/vestidos-monos-petos",
-      "pr": 24.99,
-      "why": "Borrador: esperando la revisión de la IA"
-    },
-    {
-      "id": "interestprint-design-womens-suspender-jumpsuit-17",
-      "n": "Mono con Tirantes Caution · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/fd41cbe942e4aa3aa66b.jpg",
-      "c": "mujer/vestidos-monos-petos",
-      "pr": 24.99,
-      "why": "Borrador: esperando la revisión de la IA"
-    },
-    {
-      "id": "interestprint-design-womens-suspender-jumpsuit-18",
-      "n": "Mono con Tirantes Caution · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/65e7f0189c1a38067a05.jpg",
-      "c": "mujer/vestidos-monos-petos",
-      "pr": 24.99,
-      "why": "Borrador: esperando la revisión de la IA"
-    },
-    {
-      "id": "interestprint-design-womens-suspender-jumpsuit-19",
-      "n": "Mono con Tirantes Caution · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/4c3ac091ffc627465f54.jpg",
-      "c": "mujer/vestidos-monos-petos",
-      "pr": 24.99,
-      "why": "Borrador: esperando la revisión de la IA"
-    },
-    {
-      "id": "interestprint-design-womens-suspender-jumpsuit-2",
-      "n": "Mono con Tirantes Caution · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/1eb975339d9ac511d076.jpg",
-      "c": "mujer/vestidos-monos-petos",
-      "pr": 24.99,
-      "why": "Borrador: esperando la revisión de la IA"
-    },
-    {
-      "id": "interestprint-design-womens-suspender-jumpsuit-3",
-      "n": "Mono con Tirantes Caution · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/17a141c67962f1aa3632.jpg",
-      "c": "mujer/vestidos-monos-petos",
-      "pr": 24.99,
-      "why": "Borrador: esperando la revisión de la IA"
-    },
-    {
-      "id": "interestprint-design-womens-suspender-jumpsuit-4",
-      "n": "Mono con Tirantes Caution · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/e143e10750e7a48673a7.jpg",
-      "c": "mujer/vestidos-monos-petos",
-      "pr": 24.99,
-      "why": "Borrador: esperando la revisión de la IA"
-    },
-    {
-      "id": "interestprint-design-womens-suspender-jumpsuit-5",
-      "n": "Mono con Tirantes Caution · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/f2103e676ba83cd0c8cd.jpg",
-      "c": "mujer/vestidos-monos-petos",
-      "pr": 24.99,
-      "why": "Borrador: esperando la revisión de la IA"
-    },
-    {
-      "id": "interestprint-design-womens-suspender-jumpsuit-6",
-      "n": "Mono con Tirantes Caution · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/320617d7d7e312e88488.jpg",
-      "c": "mujer/vestidos-monos-petos",
-      "pr": 24.99,
-      "why": "Borrador: esperando la revisión de la IA"
-    },
-    {
-      "id": "interestprint-design-womens-suspender-jumpsuit-7",
-      "n": "Mono con Tirantes Caution · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/8be9df7ad9e882b9edf8.jpg",
-      "c": "mujer/vestidos-monos-petos",
-      "pr": 24.99,
-      "why": "Borrador: esperando la revisión de la IA"
-    },
-    {
-      "id": "interestprint-design-womens-suspender-jumpsuit-8",
-      "n": "Mono con Tirantes Caution · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/2d35278768a9491fd804.jpg",
-      "c": "mujer/vestidos-monos-petos",
-      "pr": 24.99,
-      "why": "Borrador: esperando la revisión de la IA"
-    },
-    {
-      "id": "interestprint-design-womens-suspender-jumpsuit-9",
-      "n": "Mono con Tirantes Caution · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/911ad03dd582c58f49e1.jpg",
-      "c": "mujer/vestidos-monos-petos",
-      "pr": 24.99,
-      "why": "Borrador: esperando la revisión de la IA"
-    },
-    {
-      "id": "interestprint-design-womens-kaftan-midi-dress",
-      "n": "Vestido Kaftan · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/c8f8910b919109f2e0d2.jpg",
-      "c": "mujer/vestidos-monos-petos",
-      "pr": 26.99,
-      "why": "Borrador: esperando la revisión de la IA"
-    },
-    {
-      "id": "interestprint-design-womens-kaftan-midi-dress-1",
-      "n": "Vestido Kaftan · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/58180b96ff73cdd80e26.jpg",
-      "c": "mujer/vestidos-monos-petos",
-      "pr": 26.99,
-      "why": "Borrador: esperando la revisión de la IA"
-    },
-    {
-      "id": "shopify-design-womens-kaftan-midi-dress-2",
-      "n": "Vestido Kaftan · Blanco",
-      "s": "Shopify",
-      "img": "assets/products/shop/05380d3e8ceecd1d21ab.jpg",
-      "c": "mujer/vestidos-monos-petos",
-      "pr": 26.99,
-      "why": "Borrador: esperando la revisión de la IA"
-    },
-    {
-      "id": "interestprint-design-sleeveless-high-low-hem-dress",
-      "n": "Vestido Sleeveless High Low · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/1fa8d0067935ee4413ee.jpg",
-      "c": "mujer/vestidos-monos-petos",
-      "pr": 25.99,
-      "why": "Borrador: esperando la revisión de la IA"
-    },
-    {
-      "id": "interestprint-design-sleeveless-high-low-hem-dress-1",
-      "n": "Vestido Sleeveless High Low · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/b82cb666f7f2086b5a78.jpg",
-      "c": "mujer/vestidos-monos-petos",
-      "pr": 25.99,
-      "why": "Borrador: esperando la revisión de la IA"
-    },
-    {
-      "id": "interestprint-design-sleeveless-high-low-hem-dress-10",
-      "n": "Vestido Sleeveless High Low · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/76e44febcb8af7164faa.jpg",
-      "c": "mujer/vestidos-monos-petos",
-      "pr": 25.99,
-      "why": "Borrador: esperando la revisión de la IA"
-    },
-    {
-      "id": "interestprint-design-sleeveless-high-low-hem-dress-11",
-      "n": "Vestido Sleeveless High Low · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/b896d5549d76e0ee5af7.jpg",
-      "c": "mujer/vestidos-monos-petos",
-      "pr": 25.99,
-      "why": "Borrador: esperando la revisión de la IA"
-    },
-    {
-      "id": "interestprint-design-sleeveless-high-low-hem-dress-12",
-      "n": "Vestido Sleeveless High Low · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/51530f7e78f0950e0356.jpg",
-      "c": "mujer/vestidos-monos-petos",
-      "pr": 25.99,
-      "why": "Borrador: esperando la revisión de la IA"
-    },
-    {
-      "id": "interestprint-design-sleeveless-high-low-hem-dress-13",
-      "n": "Vestido Sleeveless High Low · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/9387c86e1db79d9a30f1.jpg",
-      "c": "mujer/vestidos-monos-petos",
-      "pr": 25.99,
-      "why": "Borrador: esperando la revisión de la IA"
-    },
-    {
-      "id": "interestprint-design-sleeveless-high-low-hem-dress-14",
-      "n": "Vestido Sleeveless High Low · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/9ef52a6ab59d99056717.jpg",
-      "c": "mujer/vestidos-monos-petos",
-      "pr": 25.99,
-      "why": "Borrador: esperando la revisión de la IA"
-    },
-    {
-      "id": "interestprint-design-sleeveless-high-low-hem-dress-2",
-      "n": "Vestido Sleeveless High Low · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/de066e75c78b297989b5.jpg",
-      "c": "mujer/vestidos-monos-petos",
-      "pr": 25.99,
-      "why": "Borrador: esperando la revisión de la IA"
-    },
-    {
-      "id": "interestprint-design-sleeveless-high-low-hem-dress-3",
-      "n": "Vestido Sleeveless High Low · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/c1d7f7ade4c835a27d87.jpg",
-      "c": "mujer/vestidos-monos-petos",
-      "pr": 25.99,
-      "why": "Borrador: esperando la revisión de la IA"
-    },
-    {
-      "id": "interestprint-design-sleeveless-high-low-hem-dress-4",
-      "n": "Vestido Sleeveless High Low · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/f97626b6389dbb46d3c8.jpg",
-      "c": "mujer/vestidos-monos-petos",
-      "pr": 25.99,
-      "why": "Borrador: esperando la revisión de la IA"
-    },
-    {
-      "id": "interestprint-design-sleeveless-high-low-hem-dress-5",
-      "n": "Vestido Sleeveless High Low · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/b4bcd85c7ecd312af123.jpg",
-      "c": "mujer/vestidos-monos-petos",
-      "pr": 25.99,
-      "why": "Borrador: esperando la revisión de la IA"
-    },
-    {
-      "id": "interestprint-design-sleeveless-high-low-hem-dress-6",
-      "n": "Vestido Sleeveless High Low · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/be66316261124ee4692c.jpg",
-      "c": "mujer/vestidos-monos-petos",
-      "pr": 25.99,
-      "why": "Borrador: esperando la revisión de la IA"
-    },
-    {
-      "id": "interestprint-design-sleeveless-high-low-hem-dress-7",
-      "n": "Vestido Sleeveless High Low · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/71ae029f93e595983898.jpg",
-      "c": "mujer/vestidos-monos-petos",
-      "pr": 25.99,
-      "why": "Borrador: esperando la revisión de la IA"
-    },
-    {
-      "id": "interestprint-design-sleeveless-high-low-hem-dress-8",
-      "n": "Vestido Sleeveless High Low · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/df98c304bb5fe07f90d3.jpg",
-      "c": "mujer/vestidos-monos-petos",
-      "pr": 25.99,
-      "why": "Borrador: esperando la revisión de la IA"
-    },
-    {
-      "id": "interestprint-design-sleeveless-high-low-hem-dress-9",
-      "n": "Vestido Sleeveless High Low · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/4f326b846f6778fbe13e.jpg",
-      "c": "mujer/vestidos-monos-petos",
-      "pr": 25.99,
-      "why": "Borrador: esperando la revisión de la IA"
-    },
-    {
-      "id": "interestprint-design-womens-long-sleeve-1-4-zip-quick-dry-shirt",
-      "n": "Sudadera Quick Dry · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/6fb4014b942602f5a106.jpg",
-      "c": "mujer/chaqueta-sudadera-sueter",
-      "pr": 25.99,
-      "why": "Borrador: esperando la revisión de la IA"
-    },
-    {
-      "id": "interestprint-design-womens-long-sleeve-1-4-zip-quick-dry-shirt-1",
-      "n": "Sudadera Quick Dry · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/aeb2e852068fb878dae8.jpg",
-      "c": "mujer/chaqueta-sudadera-sueter",
-      "pr": 25.99,
-      "why": "Borrador: esperando la revisión de la IA"
-    },
-    {
-      "id": "interestprint-design-womens-long-sleeve-1-4-zip-quick-dry-shirt-2",
-      "n": "Sudadera Quick Dry · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/1ed8171110d8bd5f2a7a.jpg",
-      "c": "mujer/chaqueta-sudadera-sueter",
-      "pr": 25.99,
-      "why": "Borrador: esperando la revisión de la IA"
-    },
-    {
-      "id": "interestprint-design-womens-long-sleeve-1-4-zip-quick-dry-shirt-3",
-      "n": "Sudadera Quick Dry · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/172abbbd74348d8211a7.jpg",
-      "c": "mujer/chaqueta-sudadera-sueter",
-      "pr": 25.99,
-      "why": "Borrador: esperando la revisión de la IA"
-    },
-    {
-      "id": "interestprint-design-womens-long-sleeve-1-4-zip-quick-dry-shirt-4",
-      "n": "Sudadera Quick Dry · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/c64e8034e05bfbfca657.jpg",
-      "c": "mujer/chaqueta-sudadera-sueter",
-      "pr": 25.99,
-      "why": "Borrador: esperando la revisión de la IA"
-    },
-    {
-      "id": "interestprint-design-womens-long-sleeve-1-4-zip-quick-dry-shirt-5",
-      "n": "Sudadera Quick Dry · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/dcf4cb0b3143449f2a2a.jpg",
-      "c": "mujer/chaqueta-sudadera-sueter",
-      "pr": 25.99,
-      "why": "Borrador: esperando la revisión de la IA"
-    },
-    {
-      "id": "interestprint-design-womens-long-sleeve-1-4-zip-quick-dry-shirt-6",
-      "n": "Sudadera Quick Dry · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/eec800b9c2582a1c7b3f.jpg",
-      "c": "mujer/chaqueta-sudadera-sueter",
-      "pr": 25.99,
-      "why": "Borrador: esperando la revisión de la IA"
-    },
-    {
-      "id": "interestprint-design-mens-sleeveless-suit-vest",
-      "n": "Chaleco Sleeveless Suit Vest · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/f5ce24041f1dfabc9583.jpg",
-      "c": "hombre/abrigo-chaqueta-sueter",
-      "pr": 28.99,
-      "why": "Borrador: esperando la revisión de la IA"
-    },
-    {
-      "id": "interestprint-design-mens-sleeveless-suit-vest-1",
-      "n": "Chaleco Sleeveless Suit Vest · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/33242a94d4bf949c1d69.jpg",
-      "c": "hombre/abrigo-chaqueta-sueter",
-      "pr": 28.99,
-      "why": "Borrador: esperando la revisión de la IA"
-    },
-    {
-      "id": "interestprint-design-mens-sleeveless-suit-vest-2",
-      "n": "Chaleco Sleeveless Suit Vest · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/129c54b9a14242592006.jpg",
-      "c": "hombre/abrigo-chaqueta-sueter",
-      "pr": 28.99,
-      "why": "Borrador: esperando la revisión de la IA"
-    },
-    {
-      "id": "interestprint-design-mens-sleeveless-suit-vest-3",
-      "n": "Chaleco Sleeveless Suit Vest · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/c420edda85ea327fbb41.jpg",
-      "c": "hombre/abrigo-chaqueta-sueter",
-      "pr": 28.99,
-      "why": "Borrador: esperando la revisión de la IA"
-    },
-    {
-      "id": "interestprint-design-mens-sleeveless-suit-vest-4",
-      "n": "Chaleco Sleeveless Suit Vest · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/368f2a70da1e17edd3c8.jpg",
-      "c": "hombre/abrigo-chaqueta-sueter",
-      "pr": 28.99,
-      "why": "Borrador: esperando la revisión de la IA"
-    },
-    {
-      "id": "interestprint-design-mens-sleeveless-suit-vest-5",
-      "n": "Chaleco Sleeveless Suit Vest · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/a6021038fc117f7596ef.jpg",
-      "c": "hombre/abrigo-chaqueta-sueter",
-      "pr": 28.99,
-      "why": "Borrador: esperando la revisión de la IA"
-    },
-    {
-      "id": "interestprint-design-mens-sleeveless-suit-vest-6",
-      "n": "Chaleco Sleeveless Suit Vest · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/531b466eb7cbdcc489f3.jpg",
-      "c": "hombre/abrigo-chaqueta-sueter",
-      "pr": 28.99,
-      "why": "Borrador: esperando la revisión de la IA"
-    },
-    {
-      "id": "interestprint-design-mens-sleeveless-suit-vest-7",
-      "n": "Chaleco Sleeveless Suit Vest · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/a74208141a654ddcd67d.jpg",
-      "c": "hombre/abrigo-chaqueta-sueter",
-      "pr": 28.99,
-      "why": "Borrador: esperando la revisión de la IA"
-    },
-    {
-      "id": "interestprint-design-mens-sleeveless-suit-vest-8",
-      "n": "Chaleco Sleeveless Suit Vest · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/65f3ea1255657d442a58.jpg",
-      "c": "hombre/abrigo-chaqueta-sueter",
-      "pr": 28.99,
-      "why": "Borrador: esperando la revisión de la IA"
-    },
-    {
-      "id": "interestprint-design-mens-sleeveless-suit-vest-9",
-      "n": "Chaleco Sleeveless Suit Vest · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/448177233c1b76d28fee.jpg",
-      "c": "hombre/abrigo-chaqueta-sueter",
-      "pr": 28.99,
-      "why": "Borrador: esperando la revisión de la IA"
-    },
-    {
-      "id": "interestprint-design-womens-casual-mid-sleeve-ruffle-dress",
-      "n": "Vestido Mid Ruffle · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/80efc054786bb158b855.jpg",
-      "c": "mujer/vestidos-monos-petos",
-      "pr": 28.99,
-      "why": "Borrador: esperando la revisión de la IA"
-    },
-    {
-      "id": "interestprint-design-womens-casual-mid-sleeve-ruffle-dress-1",
-      "n": "Vestido Mid Ruffle · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/a5e4b19cb766048bec81.jpg",
-      "c": "mujer/vestidos-monos-petos",
-      "pr": 28.99,
-      "why": "Borrador: esperando la revisión de la IA"
-    },
-    {
-      "id": "interestprint-design-womens-casual-mid-sleeve-ruffle-dress-2",
-      "n": "Vestido Mid Ruffle · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/41029366ebbf31b8bab6.jpg",
-      "c": "mujer/vestidos-monos-petos",
-      "pr": 28.99,
-      "why": "Borrador: esperando la revisión de la IA"
-    },
-    {
       "id": "interestprint-design-womens-casual-mid-sleeve-ruffle-dress-3",
-      "n": "Vestido Mid Ruffle · Blanco",
+      "n": "Vestido Midi de Volantes · Blanco",
       "s": "InterestPrint",
       "img": "assets/products/shop/b9293c523dff65a06f5d.jpg",
       "c": "mujer/vestidos-monos-petos",
       "pr": 28.99,
-      "why": "Borrador: esperando la revisión de la IA"
-    },
-    {
-      "id": "interestprint-design-womens-cropped-fleece-jacket",
-      "n": "Sudadera Cropped · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/d97484f3d45954bd4510.jpg",
-      "c": "mujer/chaqueta-sudadera-sueter",
-      "pr": 28.99,
-      "why": "Borrador: esperando la revisión de la IA"
-    },
-    {
-      "id": "interestprint-design-womens-cropped-fleece-jacket-1",
-      "n": "Sudadera Cropped · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/ae733082aaaa75125055.jpg",
-      "c": "mujer/chaqueta-sudadera-sueter",
-      "pr": 28.99,
-      "why": "Borrador: esperando la revisión de la IA"
-    },
-    {
-      "id": "interestprint-design-womens-sleeveless-v-neck-belted-dress",
-      "n": "Vestido Sleeveless Belted · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/e0021018fd3a0e4eba57.jpg",
-      "c": "mujer/vestidos-monos-petos",
-      "pr": 27.99,
-      "why": "Borrador: esperando la revisión de la IA"
-    },
-    {
-      "id": "interestprint-design-womens-sleeveless-v-neck-belted-dress-1",
-      "n": "Vestido Sleeveless Belted · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/e144ee6282a81ebb3abf.jpg",
-      "c": "mujer/vestidos-monos-petos",
-      "pr": 27.99,
-      "why": "Borrador: esperando la revisión de la IA"
-    },
-    {
-      "id": "interestprint-design-womens-sleeveless-v-neck-belted-dress-2",
-      "n": "Vestido Sleeveless Belted · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/64ea02fa899d0c79bf1f.jpg",
-      "c": "mujer/vestidos-monos-petos",
-      "pr": 27.99,
-      "why": "Borrador: esperando la revisión de la IA"
-    },
-    {
-      "id": "interestprint-design-womens-sleeveless-v-neck-belted-dress-3",
-      "n": "Vestido Sleeveless Belted · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/0dc721a859e2493caefa.jpg",
-      "c": "mujer/vestidos-monos-petos",
-      "pr": 27.99,
-      "why": "Borrador: esperando la revisión de la IA"
-    },
-    {
-      "id": "interestprint-design-womens-sleeveless-v-neck-belted-dress-4",
-      "n": "Vestido Sleeveless Belted · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/a5bc205a34b8c64f67f2.jpg",
-      "c": "mujer/vestidos-monos-petos",
-      "pr": 27.99,
-      "why": "Borrador: esperando la revisión de la IA"
-    },
-    {
-      "id": "interestprint-design-womens-sleeveless-v-neck-belted-dress-5",
-      "n": "Vestido Sleeveless Belted · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/2358c841fa56282e8fc9.jpg",
-      "c": "mujer/vestidos-monos-petos",
-      "pr": 27.99,
-      "why": "Borrador: esperando la revisión de la IA"
-    },
-    {
-      "id": "interestprint-design-womens-sleeveless-v-neck-belted-dress-6",
-      "n": "Vestido Sleeveless Belted · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/514e407181d1f9e7edf1.jpg",
-      "c": "mujer/vestidos-monos-petos",
-      "pr": 27.99,
-      "why": "Borrador: esperando la revisión de la IA"
-    },
-    {
-      "id": "interestprint-womens-vest-shorts-pajama-set-model-sets-33-ships-from-usa",
-      "n": "Pijama Vest Pajama Model",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/df4c5ea6f5b72d1e4603.jpg",
-      "c": "mujer/batas-pijamas",
-      "pr": 32.99,
-      "why": "Borrador: esperando la revisión de la IA"
-    },
-    {
-      "id": "interestprint-womens-vest-shorts-pajama-set-model-sets-33-ships-from-usa-1",
-      "n": "Pijama Vest Pajama Model",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/ff398b8678566c5709f3.jpg",
-      "c": "mujer/batas-pijamas",
-      "pr": 32.99,
-      "why": "Borrador: esperando la revisión de la IA"
-    },
-    {
-      "id": "interestprint-womens-vest-shorts-pajama-set-model-sets-33-ships-from-usa-2",
-      "n": "Pijama Vest Pajama Model",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/fd17af207fd1739ef64a.jpg",
-      "c": "mujer/batas-pijamas",
-      "pr": 32.99,
-      "why": "Borrador: esperando la revisión de la IA"
-    },
-    {
-      "id": "interestprint-mens-long-sleeve-pajama-set-model-sets-02",
-      "n": "Pijama Pajama Model Sets",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/8515b311fa1eeabb6acc.jpg",
-      "c": "hombre/albornoz-pijama",
-      "pr": 34.99,
-      "why": "Borrador: esperando la revisión de la IA"
-    },
-    {
-      "id": "interestprint-un-diamante-rojo-sobre-un-fondo-negro-arte-lujo-simbolo-dibujo-logo-alma-unico-4-removebg-p-womens-mary-jane-shoes-1",
-      "n": "Zapatillas Diamante Sobre Fondo",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/22ce77b85aa0d8b1b130.jpg",
-      "c": "calzado-mujer/zapatillas",
-      "pr": 33.99,
       "why": "Borrador: esperando la revisión de la IA"
     },
     {
@@ -1109,24 +524,6 @@
       "why": "Ya no está en el proveedor"
     },
     {
-      "id": "interestprint-un-logo-de-diamante-en-negro-y-dorado-lujo-arte-simple-removebg-preview-mens-cotton-padded-shoes-model-19291",
-      "n": "Zapatillas Logo Diamante Lujo",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/d4faf9049283521f7efc.jpg",
-      "c": "calzado-hombre/zapatillas-hombre",
-      "pr": 48.99,
-      "why": "Borrador: esperando la revisión de la IA"
-    },
-    {
-      "id": "interestprint-un-logo-de-diamante-en-negro-y-dorado-lujo-arte-simple-removebg-preview-mens-cotton-padded-shoes-model-19292",
-      "n": "Zapatillas Logo Diamante Lujo",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/341f02eaf92fe89bfe9b.jpg",
-      "c": "calzado-hombre/zapatillas-hombre",
-      "pr": 48.99,
-      "why": "Borrador: esperando la revisión de la IA"
-    },
-    {
       "id": "printify-66d98379266c81aff6086146",
       "n": "Pijama Conjunto Pijama Corto · Blanco",
       "s": "Printify",
@@ -1145,53 +542,8 @@
       "why": "Ya no está en el proveedor"
     },
     {
-      "id": "interestprint-design-womens-hooded-puffer-coat",
-      "n": "Chaqueta Puffer Coat · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/af9888868b136760ba33.jpg",
-      "c": "mujer/chaqueta-sudadera-sueter",
-      "pr": 58.99,
-      "why": "Borrador: esperando la revisión de la IA"
-    },
-    {
-      "id": "interestprint-design-womens-hooded-puffer-coat-1",
-      "n": "Chaqueta Puffer Coat · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/f68c38adfd79539dd6a4.jpg",
-      "c": "mujer/chaqueta-sudadera-sueter",
-      "pr": 58.99,
-      "why": "Borrador: esperando la revisión de la IA"
-    },
-    {
-      "id": "interestprint-design-womens-hooded-puffer-coat-2",
-      "n": "Chaqueta Puffer Coat · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/20f8c95ed75421a5c124.jpg",
-      "c": "mujer/chaqueta-sudadera-sueter",
-      "pr": 58.99,
-      "why": "Borrador: esperando la revisión de la IA"
-    },
-    {
-      "id": "interestprint-design-womens-hooded-puffer-coat-3",
-      "n": "Chaqueta Puffer Coat · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/3968fe1a6f5ea56955cf.jpg",
-      "c": "mujer/chaqueta-sudadera-sueter",
-      "pr": 58.99,
-      "why": "Borrador: esperando la revisión de la IA"
-    },
-    {
-      "id": "interestprint-design-womens-hooded-puffer-coat-4",
-      "n": "Chaqueta Puffer Coat · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/4cdbfeca612748590996.jpg",
-      "c": "mujer/chaqueta-sudadera-sueter",
-      "pr": 58.99,
-      "why": "Borrador: esperando la revisión de la IA"
-    },
-    {
       "id": "interestprint-design-womens-hooded-puffer-coat-5",
-      "n": "Chaqueta Puffer Coat · Blanco",
+      "n": "Abrigo Acolchado con Capucha · Blanco",
       "s": "InterestPrint",
       "img": "assets/products/shop/80183c71b55f47324366.jpg",
       "c": "mujer/chaqueta-sudadera-sueter",
@@ -1254,7 +606,7 @@
     },
     {
       "id": "interestprint-un-diamante-rojo-sobre-un-fondo-negro-arte-lujo-simbolo-dibujo-logo-alma-unico-4-removebg-p-womens-jeans-front-printing-ships-from-usa",
-      "n": "Zapatillas Diamante Sobre Fondo",
+      "n": "Zapatos Mary Jane de malla",
       "s": "InterestPrint",
       "img": "assets/products/shop/e7824d1b3a0b63fb5d71.jpg",
       "c": "mujer/pantalones",
@@ -2241,17 +1593,19 @@
     "CSV leído: telegram.csv",
     "Printify: 96 piezas leídas",
     "Printful: 769 piezas (0 actualizadas ahora)",
-    "⏱ lectura de proveedores: 13 s",
+    "⏱ lectura de proveedores: 16 s",
     "Productos en catálogo: 2547 · a la vista: 2338 · archivados: 101",
     "⏱ catálogo, precios y limpieza: 0 s",
     "Stripe: ventas leídas de 0 productos",
     "Firebase: visitas leídas de 2417 piezas",
-    "⏱ ventas, visitas y cupones: 3 s",
+    "⏱ ventas, visitas y cupones: 4 s",
     "Campaña activa: black-week · 0 ofertas · 0 regalos",
-    "IA: límite gratuito agotado en todos los modelos; sigo en la próxima hora. (gemini-flash-latest: HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For )",
-    "IA: 0 productos revisados (fotos, guía de tallas y textos) · quedan 344",
-    "⏱ revisión con IA: 220 s",
-    "⏱ vigilante: 0 s",
+    "IA: fallo con printify-6b0b74e47ae538fa620761bc: gemini-flash-latest: HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually te",
+    "IA: fallo con interestprint-design-womens-casual-mid-sleeve-ruffle-dress-3: ",
+    "IA: tiempo de esta hora agotado; sigo en la próxima.",
+    "IA: 82 productos revisados (fotos, guía de tallas y textos) · quedan 262",
+    "⏱ revisión con IA: 1203 s",
+    "⏱ vigilante: 120 s",
     "⏱ estudio de fotos: 0 s",
     "⏱ enlaces de pago: 0 s",
     "Cambio actualizado: 1 USD = 0.9127 EUR",

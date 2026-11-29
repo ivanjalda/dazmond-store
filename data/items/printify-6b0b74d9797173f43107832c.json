@@ -1,5 +1,18 @@
 {
+ "ai_cats": [
+  "hombre/chandal-sudaderas",
+  "mujer/chaqueta-sudadera-sueter"
+ ],
+ "ai_color": "Black",
+ "ai_copy": true,
+ "ai_done": true,
+ "ai_gender": "unisex",
  "ai_priority": true,
+ "ai_type": "Sweatshirt",
+ "ai_ver": 2,
+ "art_note": "Clean studio product shots with accurate color representation, though lifestyle compositions feel somewhat generic.",
+ "art_score": 6,
+ "audited": "2026-11-29",
  "available": true,
  "badge": "new",
  "categories": [
@@ -9,13 +22,14 @@
  "cg": "printify-6b0b74d9797173f43107832c",
  "color": "Black",
  "created": "2026-11-29",
- "desc_en": "Clean lines, commanding presence. A DAZMOND & Co. house creation, designed to take you from day to night.",
- "desc_es": "Elegancia americana sin concesiones. Cada unidad se produce solo cuando la pides, para que lo que vistas sea tan exclusivo como tú.",
+ "desc_en": "This silhouette redefines relaxed luxury with an imposing presence. The design features a deep black tone contrasting with the front logo in a gold finish. Crafted to order to ensure exclusivity in every piece. Available with worldwide shipping.",
+ "desc_es": "Esta silueta redefine el lujo relajado con una presencia imponente. El diseño presenta un tono negro profundo que contrasta con el logotipo frontal en acabado dorado. Confeccionada bajo pedido para garantizar exclusividad en cada pieza. Disponible con envío a todo el mundo.",
+ "details_en": "· Made to order\n· Worldwide shipping available",
+ "details_es": "· Hecho a pedido\n· Envío disponible a todo el mundo",
  "display_images": [
   "https://images-api.printify.com/mockup/6b0b74d9797173f43107832c/25459/98502/bold-logo-crewneck.jpg?camera_label=front",
   "https://images-api.printify.com/mockup/6b0b74d9797173f43107832c/25459/98503/bold-logo-crewneck.jpg?camera_label=back",
-  "https://images-api.printify.com/mockup/6b0b74d9797173f43107832c/25459/100648/bold-logo-crewneck.jpg?camera_label=folded",
-  "https://images-api.printify.com/mockup/6b0b74d9797173f43107832c/25459/128101/bold-logo-crewneck.jpg?camera_label=folded-2"
+  "https://images-api.printify.com/mockup/6b0b74d9797173f43107832c/25459/100648/bold-logo-crewneck.jpg?camera_label=folded"
  ],
  "draft": false,
  "fam": "bold-logo-crewneck",
@@ -29,9 +43,10 @@
   "printify-6b0a236acefbb1b2e9077a38"
  ],
  "material": "",
- "name_en": "Bold Logo Sweatshirt · Black",
- "name_es": "Sudadera Bold Logo · Negro",
+ "name_en": "Bold Logo Black Sweatshirt",
+ "name_es": "Sudadera Bold Logo Negra",
  "needs_review": false,
+ "needs_studio": true,
  "page": true,
  "price_usd": 45.99,
  "rank": 6,

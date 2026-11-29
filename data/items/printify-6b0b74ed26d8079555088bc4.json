@@ -1,4 +1,16 @@
 {
+ "ai_cats": [
+  "decor"
+ ],
+ "ai_color": "white",
+ "ai_copy": true,
+ "ai_done": true,
+ "ai_gender": "unisex",
+ "ai_type": "cushion",
+ "ai_ver": 2,
+ "art_note": "Clean studio product shots with accurate lighting, but lacks lifestyle context.",
+ "art_score": 6,
+ "audited": "2026-11-29",
  "available": true,
  "badge": "new",
  "categories": [
@@ -7,8 +19,10 @@
  "cg": "printify-6b0b74ed26d8079555088bc4",
  "color": "",
  "created": "2026-11-29",
- "desc_en": "Uncompromising American elegance. Each piece is produced only when you order it, so what you wear is as exclusive as you are.",
- "desc_es": "Una pieza pensada para quien no sigue tendencias: las crea. Confeccionada bajo demanda, con un acabado impecable y una silueta que habla por sí sola.",
+ "desc_en": "The Signature Monogram cushion defines contemporary elegance for the home. This piece blends sophisticated design with impeccable visual presence. The house signature branding brings an exclusive character to any space. Made to order. Available with worldwide shipping.",
+ "desc_es": "El cojín Signature Monogram define la elegancia contemporánea para el hogar. Esta pieza combina un diseño sofisticado con una presencia visual impecable. La firma distintiva de la casa aporta un carácter exclusivo a cualquier espacio. Fabricado bajo pedido. Disponible para envío a todo el mundo.",
+ "details_en": "· Made to order\n· Worldwide shipping",
+ "details_es": "· Hecho bajo pedido\n· Envío a todo el mundo",
  "display_images": [
   "https://images-api.printify.com/mockup/6b0b74ed26d8079555088bc4/41521/47613/signature-monogram-cushion.jpg?camera_label=front",
   "https://images-api.printify.com/mockup/6b0b74ed26d8079555088bc4/41521/47617/signature-monogram-cushion.jpg?camera_label=back",
@@ -28,9 +42,10 @@
   "printify-6b0b74e603aa4f85b606b71e"
  ],
  "material": "",
- "name_en": "Signature Monogram Cushion Cushion",
- "name_es": "Cojín Signature Monogram Cushion",
+ "name_en": "Signature Monogram Cushion",
+ "name_es": "Cojín Signature Monogram",
  "needs_review": false,
+ "needs_studio": true,
  "page": true,
  "price_usd": 82.99,
  "rank": 11,

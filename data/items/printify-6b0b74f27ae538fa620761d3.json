@@ -1,4 +1,16 @@
 {
+ "ai_cats": [
+  "decor"
+ ],
+ "ai_color": "white and gold",
+ "ai_copy": true,
+ "ai_done": true,
+ "ai_gender": "unisex",
+ "ai_type": "mug",
+ "ai_ver": 2,
+ "art_note": "Clean studio product shots showcasing the monogram pattern, though rendered against plain white backgrounds with repetitive mockups.",
+ "art_score": 6,
+ "audited": "2026-11-29",
  "available": true,
  "badge": "new",
  "categories": [
@@ -7,17 +19,17 @@
  "cg": "printify-6b0b74f27ae538fa620761d3",
  "color": "",
  "created": "2026-11-29",
- "desc_en": "Clean lines, commanding presence. A DAZMOND & Co. house creation, designed to take you from day to night.",
- "desc_es": "Elegancia americana sin concesiones. Cada unidad se produce solo cuando la pides, para que lo que vistas sea tan exclusivo como tú.",
+ "desc_en": "Elevate your daily rituals with the Signature Monogram mug by DAZMOND & Co. Designed with a refined aesthetic, this piece showcases the iconic house motif in elegant gold tones against an immaculate base. Each piece is meticulously crafted to order to ensure ultimate exclusivity. An essential accessory that brings distinction and sophistication to your workspace or home. Available exclusively through our online boutique with worldwide shipping services.",
+ "desc_es": "Eleve sus rituales diarios con la taza Signature Monogram de DAZMOND & Co. Diseñada con una estética depurada, esta pieza presenta el motivo icónico de la casa en elegantes tonos dorados sobre una base impecable. Cada pieza se elabora meticulosamente bajo pedido para garantizar la máxima exclusividad. Un accesorio esencial que aporta distinción y sofisticación a su espacio de trabajo o hogar. Disponible exclusivamente a través de nuestra tienda online con servicio de envíos a todo el mundo.",
+ "details_en": "· Made to order\n· Worldwide shipping",
+ "details_es": "· Hecho a pedido\n· Envíos a todo el mundo",
  "display_images": [
   "https://images-api.printify.com/mockup/6b0b74f27ae538fa620761d3/62327/3387/signature-monogram-mug.jpg?camera_label=front",
   "https://images-api.printify.com/mockup/6b0b74f27ae538fa620761d3/62327/3389/signature-monogram-mug.jpg?camera_label=right",
   "https://images-api.printify.com/mockup/6b0b74f27ae538fa620761d3/62327/3391/signature-monogram-mug.jpg?camera_label=left",
-  "https://images-api.printify.com/mockup/6b0b74f27ae538fa620761d3/62327/6562/signature-monogram-mug.jpg?camera_label=context",
   "https://images-api.printify.com/mockup/6b0b74f27ae538fa620761d3/62328/3388/signature-monogram-mug.jpg?camera_label=front",
   "https://images-api.printify.com/mockup/6b0b74f27ae538fa620761d3/62328/3390/signature-monogram-mug.jpg?camera_label=right",
-  "https://images-api.printify.com/mockup/6b0b74f27ae538fa620761d3/62328/3392/signature-monogram-mug.jpg?camera_label=left",
-  "https://images-api.printify.com/mockup/6b0b74f27ae538fa620761d3/62328/6563/signature-monogram-mug.jpg?camera_label=context"
+  "https://images-api.printify.com/mockup/6b0b74f27ae538fa620761d3/62328/3392/signature-monogram-mug.jpg?camera_label=left"
  ],
  "draft": false,
  "fam": "signature-monogram-mug",
@@ -29,8 +41,9 @@
  ],
  "material": "",
  "name_en": "Signature Monogram Mug",
- "name_es": "Taza Signature Monogram",
+ "name_es": "Taza Monogram Signature",
  "needs_review": false,
+ "needs_studio": true,
  "page": true,
  "price_usd": 51.99,
  "rank": 5,
