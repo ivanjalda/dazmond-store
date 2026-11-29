@@ -302,7 +302,7 @@ def main():
             elif files:
                 reply("No sé qué hacer con estas fotos. La primera línea del texto debe ser PRODUCTO o DISEÑO. Escribe /ayuda.")
             elif caption:
-                reply("Hola. Escribe /ayuda para ver cómo mandarme productos y diseños.")
+                reply(__import__("asistente").responder(caption))
         except Exception as e:
             reply(f"⚠️ No pude guardar lo que me mandaste: {str(e)[:200]}")
             log(f"Error: {str(e)[:160]}")
