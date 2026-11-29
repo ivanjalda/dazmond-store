@@ -891,3 +891,5 @@
 
   init();
 })();
+
+(function () { try { var s = document.createElement("script"); s.src = "/assets/mejora-web.js"; s.defer = true; document.head.appendChild(s); } catch (e) {} })();
