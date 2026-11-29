@@ -138,6 +138,7 @@ Secciones disponibles (id: nº de productos): {json.dumps(ok, ensure_ascii=False
 Lo más vendido / caliente: {json.dumps(sold, ensure_ascii=False)}
 Analítica (si hay): {json.dumps(stats, ensure_ascii=False)[:1500]}
 Decisiones de la última reunión semanal: {json.dumps(reunion.get('decisiones', []), ensure_ascii=False)[:1500]}
+Órdenes del dueño (MÁXIMA prioridad, cúmplelas): {json.dumps((load_json("ordenes_dueno.json", {}).get("ordenes") or [])[-8:], ensure_ascii=False)[:1500]}
 Cambios de los últimos días (no repitas lo mismo): {json.dumps((hist.get('days') or [])[-5:], ensure_ascii=False)[:2500]}
 Elige SOLO ids de la lista de secciones. Textos en tono de marca premium, cortos, sin prometer efectos de salud ni descuentos
 que no existan. Responde SOLO JSON:

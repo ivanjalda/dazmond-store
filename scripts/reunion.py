@@ -150,6 +150,7 @@ Asistentes: director creativo, director de marketing, director de ventas y respo
 Objetivo del dueño: crecer sin parar, vender mucho más y ser un referente del sector. Todo debe ser GRATIS.
 Marcas de referencia con las que os comparáis: {b['refs']}.
 Datos reales de esta semana: {json.dumps(data, ensure_ascii=False)[:6000]}
+Órdenes del dueño por Telegram (prioridad máxima, incluidlas en las decisiones): {json.dumps((load_json("ordenes_dueno.json", {}).get("ordenes") or [])[-10:], ensure_ascii=False)[:1500]}
 Acta de la reunión anterior (revisad si se cumplió): {json.dumps(prev.get('decisiones', []), ensure_ascii=False)[:2000]}
 Reglas: nada de gastar dinero; no cambiéis precios; no prometáis efectos de salud; español sencillo sin tecnicismos.
 Responde SOLO con JSON:

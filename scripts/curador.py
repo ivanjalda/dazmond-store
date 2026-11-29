@@ -212,12 +212,12 @@ def main():
         pass
 
     for p in products:  # los duplicados se recalculan en cada pasada (nada se pierde por un error anterior)
-        if p.get("hidden_reason") == "duplicado":
+        if p.get("hidden_reason") == "duplicado" and not p.get("owner_lock"):
             p["hidden"] = False
             p.pop("hidden_reason", None)
     moved, n_sec, n_dup, n_col, n_name = [], 0, 0, 0, 0
     budget = [int(os.environ.get("CURADOR_FOTOS", "250"))]  # fotos revisadas con IA por pasada (se guardan)
-    vis = [p for p in products if not p.get("hidden") and p.get("available") is not False]
+    vis = [p for p in products if not p.get("hidden") and p.get("available") is not False and not p.get("owner_lock")]
     for p in vis:
         typ = f"{p.get('ai_type') or ''} {base_name(p)}"
         # 3. deporte → DAZ Premium Fit (solo en DAZMOND)
