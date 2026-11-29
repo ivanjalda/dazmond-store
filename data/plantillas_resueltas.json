@@ -146,5 +146,173 @@
       403976
     ],
     "position": "left_chest_dtf"
+  },
+  "falda-lapiz": {
+    "blueprint_id": 285,
+    "blueprint": "Women's Pencil Skirt (AOP)",
+    "provider_id": 99,
+    "provider": "Printify Choice",
+    "variant_ids": [
+      43187,
+      43189,
+      43191,
+      43193,
+      43195,
+      43197
+    ],
+    "position": "front",
+    "ph_w": 3293,
+    "ph_h": 2993
+  },
+  "corbata": {
+    "blueprint_id": 453,
+    "blueprint": "Necktie",
+    "provider_id": 99,
+    "provider": "Printify Choice",
+    "variant_ids": [
+      63353
+    ],
+    "position": "front",
+    "ph_w": 608,
+    "ph_h": 8513
+  },
+  "bermuda-hombre": {
+    "blueprint_id": 856,
+    "blueprint": "Men's Board Shorts (AOP)",
+    "provider_id": 90,
+    "provider": "Smart Printee",
+    "variant_ids": [
+      76804,
+      76805,
+      76806,
+      76807,
+      76808
+    ],
+    "position": "front_right_leg",
+    "ph_w": 2174,
+    "ph_h": 4053
+  },
+  "banador-hombre": {
+    "blueprint_id": 589,
+    "blueprint": "Swim Trunks (AOP)",
+    "provider_id": 83,
+    "provider": "Subliminator",
+    "variant_ids": [
+      72768,
+      72769,
+      72770,
+      72771,
+      72772,
+      72773,
+      72774
+    ],
+    "position": "right_leg",
+    "ph_w": 6000,
+    "ph_h": 4500
+  },
+  "boxer-hombre": {
+    "blueprint_id": 406,
+    "blueprint": "Men's Boxer Briefs (AOP)",
+    "provider_id": 14,
+    "provider": "ArtsAdd",
+    "variant_ids": [
+      61879,
+      61880,
+      61881,
+      61882,
+      61883,
+      61884,
+      61885
+    ],
+    "position": "front",
+    "ph_w": 1453,
+    "ph_h": 2528
+  },
+  "falda-skater": {
+    "blueprint_id": 286,
+    "blueprint": "Women's Skater Skirt (AOP)",
+    "provider_id": 10,
+    "provider": "MWW On Demand",
+    "variant_ids": [
+      43199,
+      43201,
+      43203,
+      43205,
+      43207,
+      43209
+    ],
+    "position": "front",
+    "ph_w": 5804,
+    "ph_h": 2893
+  },
+  "bota-hombre": {
+    "blueprint_id": 2686,
+    "blueprint": "Men's Fur and Leather Boots",
+    "provider_id": 90,
+    "provider": "Smart Printee",
+    "variant_ids": [
+      148231,
+      148232,
+      148233,
+      148234,
+      148235,
+      148236,
+      148237,
+      148238,
+      148239
+    ],
+    "position": "body_inside_left",
+    "ph_w": 1156,
+    "ph_h": 1246
+  },
+  "bota-mujer": {
+    "blueprint_id": 2687,
+    "blueprint": "Women's Fur and Leather Boots",
+    "provider_id": 90,
+    "provider": "Smart Printee",
+    "variant_ids": [
+      148240,
+      148241,
+      148242,
+      148243,
+      148244,
+      148245,
+      148246,
+      148247,
+      148248,
+      148249
+    ],
+    "position": "body_inside_left",
+    "ph_w": 1156,
+    "ph_h": 1246
+  },
+  "pantufla-hombre": {
+    "blueprint_id": 869,
+    "blueprint": "Men's Indoor Slippers",
+    "provider_id": 90,
+    "provider": "Smart Printee",
+    "variant_ids": [
+      76881,
+      76882,
+      76883,
+      76884
+    ],
+    "position": "right_shoe",
+    "ph_w": 2555,
+    "ph_h": 2381
+  },
+  "pantufla-mujer": {
+    "blueprint_id": 1095,
+    "blueprint": "Women's Indoor Slippers",
+    "provider_id": 90,
+    "provider": "Smart Printee",
+    "variant_ids": [
+      81807,
+      81808,
+      81809
+    ],
+    "position": "right_shoe",
+    "ph_w": 2555,
+    "ph_h": 2381
   }
 }

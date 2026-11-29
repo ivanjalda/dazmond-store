@@ -180,13 +180,17 @@
     },
     "diamond-lattice-navy__corbata.png": {
       "status": "hecho",
-      "products": {},
+      "products": {
+        "corbata": "6b0ca403d27742f22901088f"
+      },
       "date": "2026-11-29",
       "fit": 2
     },
     "diamond-lattice-noir__corbata.png": {
       "status": "hecho",
-      "products": {},
+      "products": {
+        "corbata": "6b0ca407d27742f229010896"
+      },
       "date": "2026-11-29",
       "fit": 2
     },
@@ -213,6 +217,63 @@
       "products": {},
       "date": "2026-11-29",
       "fit": 2
+    },
+    "diamond-lattice-bordeaux-pattern__falda-lapiz-pantalon-mujer-body-mujer-vestido-pijama.png": {
+      "status": "error",
+      "products": {
+        "falda-lapiz": "6b0ca3fe00d0f80543061540"
+      },
+      "date": "2026-11-29",
+      "error": "no encuentro 'Wide Leg Pants (AOP)' en el catálogo de Printify"
+    },
+    "diamond-lattice-navy-pattern__pantalon-hombre-bermuda-hombre-camisa-hombre-pijama.png": {
+      "status": "error",
+      "products": {},
+      "date": "2026-11-29",
+      "error": "no encuentro 'Men's Joggers (AOP)' en el catálogo de Printify"
+    },
+    "gatsby-deco-pattern-emerald__bermuda-hombre-banador-hombre-boxer-hombre-pantalon-hombre.png": {
+      "status": "error",
+      "products": {
+        "bermuda-hombre": "6b0ca40cf353bdbec60e61a8",
+        "banador-hombre": "6b0ca41345fbfa32520910ac",
+        "boxer-hombre": "6b0ca41766c9fb5412022dc1"
+      },
+      "date": "2026-11-29",
+      "error": "no encuentro 'Men's Joggers (AOP)' en el catálogo de Printify"
+    },
+    "gatsby-deco-pattern-noir__falda-skater-body-mujer-banador-mujer-pantalon-mujer-camisa-hombre.png": {
+      "status": "error",
+      "products": {
+        "falda-skater": "6b0ca41dd27742f2290108b8"
+      },
+      "date": "2026-11-29",
+      "error": "no encuentro 'Bodysuit (AOP)' en el catálogo de Printify"
+    },
+    "maison-lattice-noir-boot__bota-hombre-bota-mujer.png": {
+      "status": "hecho",
+      "products": {
+        "bota-hombre": "6b0ca422b322007ecc01cb4f",
+        "bota-mujer": "6b0ca427d27742f2290108cb"
+      },
+      "date": "2026-11-29",
+      "fit": 2
+    },
+    "maison-lattice-noir-slipper__pantufla-hombre-pantufla-mujer.png": {
+      "status": "hecho",
+      "products": {
+        "pantufla-hombre": "6b0ca42cb322007ecc01cb67",
+        "pantufla-mujer": "6b0ca43078a4245a520e17d1"
+      },
+      "date": "2026-11-29",
+      "fit": 2
+    },
+    "maison-monogram-bordeaux-boot__bota-hombre-bota-mujer.png": {
+      "status": "pendiente",
+      "products": {
+        "bota-hombre": "6b0ca43445fbfa32520910f0"
+      },
+      "date": "2026-11-29"
     }
   }
 }
