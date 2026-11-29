@@ -465,6 +465,11 @@ def main():
         if p.get("hidden_reason") == "duplicado" and not p.get("owner_lock"):
             p["hidden"] = False
             p.pop("hidden_reason", None)
+    for p in products:  # reparación: «fixed_cats» siempre es la lista de secciones fijadas (el motor la usa así)
+        if not isinstance(p.get("categories"), list):
+            p["categories"] = list(p["fixed_cats"]) if isinstance(p.get("fixed_cats"), list) else []
+        if p.get("fixed_cats") is True or (p.get("fixed_cats") is not None and not isinstance(p.get("fixed_cats"), list)):
+            p["fixed_cats"] = list(p["categories"])
     if DPF:  # en DAZ Premium Fit NUNCA ropa con marca DAZMOND: solo productos propios DPF
         for p in products:
             if (str(p.get("id", "")).startswith("dz-") or p.get("origen") == "dazmond") and not p.get("hidden"):
@@ -504,7 +509,7 @@ def main():
                 ft = hombre or ft  # hombre en la foto, o botas unisex de corte masculino → HOMBRE
         if ft is not None:
             if sorted(ft) != sorted(p.get("categories") or []):
-                p["categories"], p["cats_curador"], p["fixed_cats"] = ft, TODAY, True
+                p["categories"], p["cats_curador"], p["fixed_cats"] = ft, TODAY, list(ft)
                 n_sec += 1
             nm = p.get("name_es") or ""
             if re.match(r"^Vaqueros\b", nm) and ft and "botas" in ft[0]:
@@ -526,7 +531,7 @@ def main():
         if t and sorted(t) != sorted(p.get("categories") or []):
             if len(today["ejemplos"]) < 8:
                 today["ejemplos"].append(f"{base_name(p)[:40]}: {', '.join(p.get('categories') or [])} → {', '.join(t)}")
-            p["categories"], p["cats_curador"], p["fixed_cats"] = t, TODAY, True
+            p["categories"], p["cats_curador"], p["fixed_cats"] = t, TODAY, list(t)
             n_sec += 1
         # 6. nombres (sin palabras repetidas: "Zapatos Zapatos Acuáticos" → "Zapatos Acuáticos")
         nm0 = p.get("name_es") or ""
@@ -534,7 +539,7 @@ def main():
             nm0 = re.sub(r"^conjunto( deportivo)? con vestido", "Vestido deportivo", nm0, flags=re.I)
             p["name_es"] = nm0
             if DPF:
-                p["categories"] = ["mujer/vestidos-monos-petos"]
+                p["categories"] = p["fixed_cats"] = ["mujer/vestidos-monos-petos"]
             n_name += 1
         ws = nm0.split()
         nm1 = " ".join([ws[0]] + ws[2:]) if len(ws) > 2 and ws[0].lower().rstrip("s") == ws[1].lower().rstrip("s") else nm0

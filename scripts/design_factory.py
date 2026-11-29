@@ -198,12 +198,12 @@ def main():
 
     def waiting(f):
         e = registry["files"].get(f, {})
-        if e.get("status") == "hecho":
+        if e.get("status") == "hecho" and e.get("products"):
             return False
         return not (e.get("status") == "error" and e.get("date") == TODAY)  # un error se reintenta al día siguiente
 
     pending = [f for f in files if waiting(f)]
-    to_repair = [f for f in files if registry["files"].get(f, {}).get("status") == "hecho"
+    to_repair = [f for f in files if registry["files"].get(f, {}).get("status") == "hecho" and registry["files"][f].get("products")
                  and registry["files"][f].get("fit") != FIT_VERSION]
     if not pending and not to_repair:
         log("No hay diseños nuevos ni productos que reparar.")
@@ -240,7 +240,8 @@ def main():
                 log(f"Producto creado: {body['title']}")
                 time.sleep(1.5)
             missing = [k for k in keys if k not in entry["products"]]
-            entry["status"] = "hecho" if not missing else "pendiente"
+            # sin plantillas válidas todavía (p. ej. se subió el diseño antes que la plantilla): se reintenta luego
+            entry["status"] = "hecho" if (keys and not missing) else "pendiente"
             entry["date"] = TODAY
             if entry["status"] == "hecho":
                 entry["fit"] = FIT_VERSION
