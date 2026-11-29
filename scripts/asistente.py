@@ -9,8 +9,12 @@ mejora de la web, reunión semanal, informe). Le escribes al bot de la tienda en
       "oculta <nombre del producto>"        → lo quita de la web
       "muestra <nombre del producto>"       → lo vuelve a poner
       "informe"                              → te manda el informe del día ahora
-      cualquier petición de mejora          → se apunta como ORDEN DEL DUEÑO y todos los motores
-                                              (mejora de la web, reunión, curador) la tienen en cuenta
+      cualquier petición en lenguaje normal → la IA la convierte en ACCIONES y las hace ella misma:
+          · ocultar / volver a mostrar productos
+          · mover productos a otra sección (solo secciones que existen)
+          · cambiar el nombre de un producto
+          · crear diseños nuevos (frase + color + línea) que la fábrica convierte en productos
+          · apuntar la petición como ORDEN DEL DUEÑO para mejora de la web, reunión y curador
 Nunca toca precios ni pagos.
 """
 
@@ -117,24 +121,127 @@ def responder(texto):
         except Exception as e:
             return f"No pude preparar el informe ahora: {str(e)[:120]}"
 
-    # cualquier otra cosa: el asistente contesta con los datos reales y apunta las peticiones
+    # cualquier otra cosa: la IA entiende la petición, HACE lo que se pueda hacer ya y contesta con datos reales
+    return director(t, data, products)
+
+
+def secciones_validas():
+    out = []
+    for m in load_json("catalog.json", {"menus": []}).get("menus", []):
+        for g in m.get("groups") or []:
+            for i in g.get("items") or []:
+                out.append(f"{g.get('id')}/{i.get('id')}")
+        if m.get("id") == "decor":
+            out.append("decor")
+    return out
+
+
+def crear_diseno(frase1, frase2, color, linea, plantillas):
+    """Diseño de texto grande y con fuerza (Pillow). La fábrica lo convierte en productos en la próxima hora."""
+    from PIL import Image, ImageDraw, ImageFont
+    cols = {"rojo": (214, 30, 40), "dorado": (212, 175, 90), "morado": (150, 70, 220), "rosa": (255, 70, 160),
+            "azul": (40, 120, 255), "verde": (60, 200, 90), "blanco": (245, 245, 245), "naranja": (255, 130, 30)}
+    acc = cols.get((color or "").lower(), (214, 30, 40) if "dpf" in brand().lower() or "premium" in brand().lower() else (212, 175, 90))
+    W, H = 4200, 3000
+    im = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    fonts = [os.path.join(ROOT, "assets", "fonts", f) for f in ("Anton-Regular.ttf", "Montserrat.ttf", "Cardo.ttf")] + \
+        ["/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"]
+    fp = next((f for f in fonts if os.path.exists(f)), None)
+
+    def fnt(sz):
+        return ImageFont.truetype(fp, sz) if fp else ImageFont.load_default()
+
+    def line(y, txt, size, fill):
+        f = fnt(size)
+        while d.textlength(txt, font=f) > W * 0.92 and size > 120:
+            size -= 40
+            f = fnt(size)
+        d.text(((W - d.textlength(txt, font=f)) / 2, y), txt, font=f, fill=fill)
+    line(200, (frase1 or "").upper()[:22], 900, (245, 245, 245))
+    line(1250, (frase2 or "").upper()[:22], 900, acc + (255,) if len(acc) == 3 else acc)
+    line(2450, brand().upper(), 220, (245, 245, 245))
+    b = im.getchannel("A").getbbox()
+    if b:
+        im = im.crop((max(0, b[0] - 60), max(0, b[1] - 60), min(W, b[2] + 60), min(H, b[3] + 60)))
+    known = load_json("plantillas.json", {}).get("plantillas", {})
+    keys = [k for k in (plantillas or []) if k in known]
+    if not keys:
+        keys = [k for k in (["camiseta-mujer", "tirantes-mujer", "sudadera-mujer"] if linea == "mujer"
+                            else ["camiseta", "sudadera-capucha", "sudadera"]) if k in known] or list(known)[:3]
+    slug = re.sub(r"[^a-z0-9]+", "-", f"{frase1} {frase2}".lower()).strip("-")[:40] or "diseno"
+    os.makedirs(os.path.join(ROOT, "disenos"), exist_ok=True)
+    name = f"{slug}-{datetime.now(timezone.utc).strftime('%H%M')}__{'-'.join(keys)}.png"
+    im.save(os.path.join(ROOT, "disenos", name), optimize=True)
+    return name, keys
+
+
+def director(t, data, products):
     ctx = contexto()
-    prompt = (f"Eres el asistente de la tienda online {brand()} y hablas con su dueño por Telegram. "
-              "Respondes en español sencillo, cercano y en positivo, sin tecnicismos, como máximo 12 líneas. "
-              "Usa SOLO estos datos reales (no inventes cifras):\n" + json.dumps(ctx, ensure_ascii=False)[:9000] +
+    secs = secciones_validas()
+    known = list(load_json("plantillas.json", {}).get("plantillas", {}).keys())
+    prompt = (f"Eres el director automático de la tienda online {brand()} y hablas con su dueño por Telegram. "
+              "Haces el trabajo tú: cuando pide algo, lo conviertes en ACCIONES concretas. "
+              "Datos reales de la tienda (no inventes cifras):\n" + json.dumps(ctx, ensure_ascii=False)[:7000] +
+              "\nSecciones válidas: " + ", ".join(secs) +
+              "\nPlantillas de producto para diseños nuevos: " + ", ".join(known) +
               f"\n\nMensaje del dueño: «{t}»\n\n"
-              "Si el mensaje pide un cambio o una mejora (en diseño, secciones, productos, fotos, redes...), "
-              "termina tu respuesta con una línea que empiece exactamente por 'ORDEN:' y resuma la petición en una frase, "
-              "para que los motores automáticos la cumplan. Si solo es una pregunta, no pongas esa línea.")
-    ans = gemini(prompt)
-    if not ans:
-        return ("Ahora mismo no puedo pensar la respuesta (la IA no contesta). Puedes escribirme: "
-                "«informe», «oculta <producto>» o «muestra <producto>».")
-    orden = re.search(r"^ORDEN:\s*(.+)$", ans, re.M)
-    if orden:
-        st = load_json("ordenes_dueno.json", {"ordenes": []})
-        st["ordenes"] = (st.get("ordenes") or [])[-50:] + [{"fecha": TODAY, "orden": orden.group(1).strip(), "texto": t}]
-        save_json("ordenes_dueno.json", st)
-        ans = re.sub(r"^ORDEN:.*$", "", ans, flags=re.M).strip() + \
-            "\n\n📝 Apuntado como orden tuya: los motores lo aplicarán en sus próximas pasadas y te lo contaré en el informe."
-    return ans[:3900]
+              "Responde SOLO con JSON así: {\"respuesta\": \"texto en español sencillo y positivo, máx 10 líneas, "
+              "contando lo que has hecho\", \"acciones\": [ ... ]}. Acciones posibles (usa solo las que hagan falta): "
+              "{\"tipo\":\"ocultar\",\"producto\":\"parte del nombre\"}, {\"tipo\":\"mostrar\",\"producto\":\"...\"}, "
+              "{\"tipo\":\"mover\",\"producto\":\"...\",\"seccion\":\"una sección válida\"}, "
+              "{\"tipo\":\"renombrar\",\"producto\":\"...\",\"nombre\":\"nombre nuevo\"}, "
+              "{\"tipo\":\"diseno\",\"frase1\":\"...\",\"frase2\":\"...\",\"color\":\"rojo|dorado|morado|rosa|azul|verde|naranja\","
+              "\"linea\":\"hombre|mujer\",\"plantillas\":[\"...\"]} (máximo 3 diseños), "
+              "{\"tipo\":\"orden\",\"texto\":\"resumen de lo que hay que mejorar\"} para todo lo que no se pueda hacer con las demás. "
+              "Nunca cambies precios ni pagos. Si solo es una pregunta, acciones vacío.")
+    raw = gemini(prompt)
+    if not raw:
+        return ("Ahora mismo la IA no contesta. Puedes escribirme: «informe», «oculta <producto>» o «muestra <producto>». "
+                "Lo vuelvo a intentar en la próxima pasada.")
+    try:
+        plan = json.loads(re.search(r"\{.*\}", raw, re.S).group(0))
+    except Exception:
+        return raw[:3900]
+    hechos, cambios = [], False
+    for a in (plan.get("acciones") or [])[:15]:
+        tipo = a.get("tipo")
+        try:
+            if tipo in ("ocultar", "mostrar", "mover", "renombrar"):
+                found = buscar(products, a.get("producto", ""))
+                if not found:
+                    hechos.append(f"• No encontré «{a.get('producto')}»")
+                    continue
+                for p in found:
+                    if tipo == "ocultar":
+                        p["hidden"], p["hidden_reason"] = True, "orden del dueño"
+                    elif tipo == "mostrar":
+                        p["hidden"], p["hidden_reason"] = False, None
+                    elif tipo == "mover" and a.get("seccion") in secs:
+                        p["categories"] = [a["seccion"]]
+                    elif tipo == "renombrar" and a.get("nombre"):
+                        p["name_es"] = a["nombre"][:80]
+                    p["owner_lock"] = TODAY  # los motores respetan tu decisión
+                cambios = True
+                hechos.append(f"• {tipo}: {len(found)} producto(s) «{a.get('producto')}»")
+            elif tipo == "diseno":
+                name, keys = crear_diseno(a.get("frase1"), a.get("frase2"), a.get("color"), a.get("linea"), a.get("plantillas"))
+                hechos.append(f"• Diseño nuevo «{a.get('frase1')} {a.get('frase2')}» → {', '.join(keys)} (sale a la venta en la próxima hora)")
+            elif tipo == "orden" and a.get("texto"):
+                st = load_json("ordenes_dueno.json", {"ordenes": []})
+                st["ordenes"] = (st.get("ordenes") or [])[-50:] + [{"fecha": TODAY, "orden": a["texto"], "texto": t}]
+                save_json("ordenes_dueno.json", st)
+                hechos.append(f"• Apuntado para los motores: {a['texto']}")
+        except Exception as e:
+            hechos.append(f"• No pude hacer «{tipo}»: {str(e)[:80]}")
+    if cambios:
+        save_json("products.json", data)
+        try:
+            from autonomous_store_engine import write_web_files
+            write_web_files(products)
+        except Exception:
+            pass
+    ans = (plan.get("respuesta") or "").strip()
+    if hechos:
+        ans += "\n\n✓ Hecho:\n" + "\n".join(hechos)
+    return ans[:3900] or "Listo."

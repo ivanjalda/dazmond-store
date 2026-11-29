@@ -125,6 +125,8 @@ def ensure_dpf_menu():
         return
     changed = False
     for m in cat.get("menus", []):
+        if m.get("id") == "identidad" and m.get("page") != "identidad":
+            m["page"], changed = "identidad", True  # «La marca DPF» abre su página
         for g in m.get("groups") or []:
             if g.get("id") == "hombre" and not any(i.get("id") == "mallas-leggings" for i in g.get("items", [])):
                 items = g.setdefault("items", [])
@@ -528,6 +530,12 @@ def main():
             n_sec += 1
         # 6. nombres (sin palabras repetidas: "Zapatos Zapatos Acuáticos" → "Zapatos Acuáticos")
         nm0 = p.get("name_es") or ""
+        if re.search(r"^conjunto deportivo con vestido|^conjunto.*\bvestido\b", nm0, re.I):  # un vestido no es un conjunto
+            nm0 = re.sub(r"^conjunto( deportivo)? con vestido", "Vestido deportivo", nm0, flags=re.I)
+            p["name_es"] = nm0
+            if DPF:
+                p["categories"] = ["mujer/vestidos-monos-petos"]
+            n_name += 1
         ws = nm0.split()
         nm1 = " ".join([ws[0]] + ws[2:]) if len(ws) > 2 and ws[0].lower().rstrip("s") == ws[1].lower().rstrip("s") else nm0
         if nm1 != nm0 and len(nm1) > 4:
