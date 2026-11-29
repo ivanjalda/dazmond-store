@@ -119,6 +119,51 @@ def target_cats(p):
     return None
 
 
+# ---------- calzado: cada par en su sección ----------
+FOOT = [  # (patrón, sección mujer, sección hombre)
+    (r"pantufla|slipper|zapatilla de casa|zapatillas de casa|house ?shoe|\bindoor\b|felpa|gamuza premium", "pantuflas", "pantuflas-hombre"),
+    (r"\bbota|\bboot|bot[ií]n|botines|vaquer|cowboy|nieve|snow", "botas-botines", "botas-botines-hombre"),
+    (r"zueco|\bclog", "zuecos", "zuecos-hombre"),
+    (r"sandalia|sandal|chancla|flip[- ]?flop|slide", "sandalias-chanclas", "sandalias-chanclas-hombre"),
+    (r"oxford|derby|zapato de vestir|zapatos elegantes|dress shoe|\bloafer|mocas[ií]n de piel", None, "zapatos-elegantes"),
+    (r"sneaker|zapatilla|trainer|deportiva|mocas|lona|canvas|plataforma", "zapatillas", "zapatillas-hombre"),
+]
+FOOT = [(re.compile(a, re.I), w, m) for a, w, m in FOOT]
+FOOT_MENU = {"calzado-mujer": [("pantuflas", "Pantuflas y zapatillas de casa", "Slippers")],
+             "calzado-hombre": [("pantuflas-hombre", "Pantuflas de hombre", "Men's Slippers")]}
+
+
+def foot_cats(p):
+    cats = p.get("categories") or []
+    if not any(c.startswith("calzado") for c in cats):
+        return None
+    text = f"{base_name(p)} | {p.get('ai_type') or ''} | {p.get('source_title') or ''}"
+    for rx, w, m in FOOT:
+        if rx.search(text):
+            out = []
+            if any(c.startswith("calzado-mujer") for c in cats) and w:
+                out.append(f"calzado-mujer/{w}")
+            if any(c.startswith("calzado-hombre") for c in cats) and m:
+                out.append(f"calzado-hombre/{m}")
+            return out or None
+    return None
+
+
+def ensure_foot_menu():
+    cat = load_json("catalog.json", None)
+    if not cat:
+        return
+    changed = False
+    for menu in cat.get("menus", []):
+        for g in menu.get("groups", []) or []:
+            for sid, es, en in FOOT_MENU.get(g.get("id"), []):
+                if not any(i.get("id") == sid for i in g.get("items", [])):
+                    g.setdefault("items", []).append({"id": sid, "es": es, "en": en})
+                    changed = True
+    if changed:
+        save_json("catalog.json", cat)
+
+
 # ---------- 4/5. huella de la foto y collages ----------
 def _img(path):
     try:
@@ -229,8 +274,33 @@ def main():
             p["hidden"], p["moved_to"] = True, "dpf"
             moved.append(p)
             continue
-        # 1/2. sección correcta
-        t = target_cats(p)
+        # 1/2. sección correcta (el calzado también: botas, pantuflas, zuecos, sandalias, zapatillas)
+        ft = foot_cats(p)
+        if ft:
+            # género del calzado: lo que dice el proveedor; si no lo dice, quién sale en la foto
+            g = gender_of(p, f"{p.get('ai_type') or ''} | {base_name(p)}")
+            mg = None
+            if g == "unisex" and p.get("display_images"):
+                mg = model_gender(p["display_images"][0], cache, budget)
+            sec = [r for r in FOOT if r[0].search(f"{base_name(p)} | {p.get('ai_type') or ''} | {p.get('source_title') or ''}")][0]
+            mujer = [f"calzado-mujer/{sec[1]}"] if sec[1] else []
+            hombre = [f"calzado-hombre/{sec[2]}"] if sec[2] else []
+            if g == "women" or mg == "mujer":
+                ft = mujer or ft
+            elif g == "men" or mg == "hombre" or (sec[1] == "botas-botines" and not re.search(r"tac[oó]n|heel|mujer|women", base_name(p), re.I)):
+                ft = hombre or ft  # hombre en la foto, o botas unisex de corte masculino → HOMBRE
+        if ft is not None:
+            if sorted(ft) != sorted(p.get("categories") or []):
+                p["categories"], p["cats_curador"], p["fixed_cats"] = ft, TODAY, True
+                n_sec += 1
+            nm = p.get("name_es") or ""
+            if re.match(r"^Vaqueros\b", nm) and ft and "botas" in ft[0]:
+                p["name_es"] = re.sub(r"^Vaqueros", "Botines", nm)
+                n_name += 1
+            continue_foot = True
+        else:
+            continue_foot = False
+        t = None if continue_foot else target_cats(p)
         if t and len(t) == 2 and p.get("display_images"):
             # prenda unisex: si en la foto sale una mujer, solo en mujer; si sale un hombre, solo en hombre
             mg = model_gender(p["display_images"][0], cache, budget)
@@ -243,7 +313,7 @@ def main():
         if t and sorted(t) != sorted(p.get("categories") or []):
             if len(today["ejemplos"]) < 8:
                 today["ejemplos"].append(f"{base_name(p)[:40]}: {', '.join(p.get('categories') or [])} → {', '.join(t)}")
-            p["categories"], p["cats_curador"] = t, TODAY
+            p["categories"], p["cats_curador"], p["fixed_cats"] = t, TODAY, True
             n_sec += 1
         # 6. nombres
         for k, new in (("name_es", "Camisa de béisbol"), ("name_en", "Baseball Shirt")):
@@ -322,6 +392,7 @@ def main():
     save_json("curador.json", st)
     save_json("curador_cache.json", cache)
     data["products"] = products
+    ensure_foot_menu()
     save_json("products.json", data)
     try:
         from autonomous_store_engine import write_web_files
