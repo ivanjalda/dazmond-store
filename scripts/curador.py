@@ -65,7 +65,9 @@ RULES = [
     (r"pants|trousers|chino|palazzo|wide[- ]leg|pantal[oó]n", "hombre/pantalones", "mujer/pantalones"),
     (r"underwear|briefs|boxer|thong|tanga|braguita|lingerie|\bbra\b", "hombre/ropa-interior", "mujer/ropa-interior"),
     (r"belt|cintur[oó]n", "hombre/cinturon", None),
-    (r"wallet|cartera|\bbag\b|bolso|backpack|mochila|tote|clutch", "hombre/bolsos-carteras", "mujer/bolsos-carteras"),
+    # mochilas, billeteras y tarjeteros: accesorio de HOMBRE; bolsos de mano, bandoleras y clutch: solo MUJER
+    (r"wallet|billetera|cartera|tarjetero|card ?holder|backpack|mochila|passport|pasaporte|briefcase|malet[ií]n", "hombre/bolsos-carteras", None),
+    (r"\bbag\b|bolso|handbag|crossbody|bandolera|tote|clutch|purse", None, "mujer/bolsos-carteras"),
     (r"beanie|\bcap\b|gorra|\bhat\b|bucket|visor|scarf|bufanda|gorro", "hombre/gorro-bufanda", "mujer/gorros-bufandas"),
 ]
 RULES = [(re.compile(a, re.I), h, m) for a, h, m in RULES]
@@ -103,8 +105,9 @@ def target_cats(p):
         return None  # calzado y decoración se quedan donde están
     kind = f"{p.get('ai_type') or ''} | {base_name(p)}"
     typ = str(p.get("ai_type") or "")
-    for rx, h, m in RULES:
-        if rx.search(typ) or (not typ and (rx.search(base_name(p)) or rx.search(source_text(p)))):
+    for i, (rx, h, m) in enumerate(RULES):
+        # pijamas, conjuntos y prendas de un solo género se reconocen también por el nombre ("Conjunto de top y falda" → Conjuntos; "Mochila" → Hombre)
+        if rx.search(typ) or ((i < 2 or h is None or m is None) and rx.search(base_name(p))) or (not typ and (rx.search(base_name(p)) or rx.search(source_text(p)))):
             g = gender_of(p, kind)
             out = []
             if g in ("men", "unisex") and h:
