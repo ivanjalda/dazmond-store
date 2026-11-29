@@ -863,8 +863,7 @@ def quality_guard(plist, cfg):
         if p.get("archived") or str(p.get("supplier_id", "")).upper().startswith("DEMO-"):
             continue
         title = ((p.get("source_title") or "") + " " + re.sub(r"[-_]+", " ", str(p.get("supplier_id", "")))).lower()
-        cats = [c for c in p.get("categories", []) if isinstance(c, str)]
-        groups = {_group_of(c) for c in cats}
+        groups = {_group_of(c) for c in p.get("categories", [])}
         # 1. el nombre dice "hombre" o "mujer" y la sección no cuadra → se recoloca UNA vez y se queda fijo
         if not p.get("locked_category") and not p.get("fixed_cats"):
             want = explicit_gender(title)
@@ -877,7 +876,7 @@ def quality_guard(plist, cfg):
                     fix(p, f"sección corregida a {', '.join(rule_cats)}")
                     p["categories"] = p["fixed_cats"] = rule_cats
             # 2. va a las dos secciones (público dudoso): revisión con IA primero
-            if {"hombre", "mujer"} <= {_group_of(c) for c in cats} and not p.get("ai_done"):
+            if {"hombre", "mujer"} <= {_group_of(c) for c in p["categories"]} and not p.get("ai_done"):
                 p["ai_priority"] = True
         # 3. fotos rotas (se comprueban unas cuantas cada hora)
         if checked < g.get("image_checks_per_run", 60) and p.get("img_checked", "") < (NOW - timedelta(days=7)).strftime("%Y-%m-%d"):
@@ -936,8 +935,8 @@ def quality_guard(plist, cfg):
                     path = os.path.join(ROOT, url)
             except Exception:
                 continue
-            claim = " and ".join([c for c in p.get("categories", []) if isinstance(c, str)])
-            out = ai_vision.audit(path, f"section {claim} (sex: {'both' if len({_group_of(c) for c in p.get('categories', []) if isinstance(c, str)}) > 1 else _group_of([c for c in p.get('categories', []) if isinstance(c, str)][0]) if [c for c in p.get('categories', []) if isinstance(c, str)] else 'unisex'})")
+            claim = " and ".join(p.get("categories", []))
+            out = ai_vision.audit(path, f"section {claim} (sex: {'both' if len({_group_of(c) for c in p['categories']}) > 1 else _group_of(p['categories'][0])})")
         if not out:
             if ai_vision.DAY_LIMIT_HIT:
                 break
@@ -946,7 +945,7 @@ def quality_guard(plist, cfg):
         if out.get("ok") is False:
             cats, _, _, review = classify({"type": out.get("type", ""), "title": out.get("type", ""),
                                            "gender": out.get("gender", "")})
-            if not review and set(cats) != set(p.get("categories", [])):
+            if not review and set(cats) != set(p["categories"]):
                 fix(p, f"inspección IA: era {out.get('type')} ({out.get('gender')}) → {', '.join(cats)}")
                 p["categories"] = p["ai_cats"] = cats
                 p["ai_type"], p["ai_gender"] = out.get("type", ""), out.get("gender", "")
@@ -1015,7 +1014,7 @@ def unify_names(plist):
 # ------------------------------------------------------- limpieza automática
 def cleanup(plist, cfg):
     """Archiva (oculta, sin borrar) lo que el proveedor ya no tiene, y lo recupera solo si vuelve.
-    - Printify / Printful: si el producto (o todas suas tallas) ya no aparece en su catálogo varios días seguidos.
+    - Printify / Printful: si el producto (o todas sus tallas) ya no aparece en su catálogo varios días seguidos.
     - Productos de la mudanza que eran de Printify/Printful y no existen ya en el proveedor.
     - Lo que tú marques por el bot con AGOTADO (POPCUSTOMS, Inkpod, InterestPrint no avisan solos)."""
     days = cfg.get("cleanup", {}).get("archive_after_days", 3)
@@ -1326,7 +1325,7 @@ SCENES = [
 
 
 def _studio_prompt(p):
-    cats = [c for c in p.get("categories", []) if isinstance(c, str)] or [""]
+    cats = p.get("categories") or [""]
     group = cats[0].split("/")[0]
     scene = pick(p["id"] + "scene", SCENES)
     keep = ("Keep the product EXACTLY as in the attached photo: same design, cut, colors, print, pattern and logo "
@@ -1337,8 +1336,7 @@ def _studio_prompt(p):
     if group.startswith("calzado"):
         who = "a woman" if group == "calzado-mujer" else "a man"
         return f"Create a real-looking campaign photo of {who} wearing these exact shoes in {scene}, the shoes clearly visible. {keep}"
-    cat_strs = [c for c in p.get("categories", []) if isinstance(c, str)]
-    both = {"hombre", "mujer"} <= {c.split("/")[0] for c in cat_strs}
+    both = {"hombre", "mujer"} <= {c.split("/")[0] for c in cats}
     if both:
         who = pick(p["id"] + "who", ["a real male fashion model", "a real female fashion model"])
     else:
@@ -1497,10 +1495,7 @@ LOOK_ORDER = {
 def complete_the_look(products):
     by_id = {p["id"]: p for p in products}
     for p in products:
-        cats = [c for c in p.get("categories", []) if isinstance(c, str)]
-        if not cats:
-            continue
-        main = cats[0]
+        main = p["categories"][0]
         group, _, sub = main.partition("/")
         gender = {"calzado-hombre": "hombre", "calzado-mujer": "mujer"}.get(group, group)
         shoes = "calzado-hombre" if gender == "hombre" else "calzado-mujer"
@@ -1508,16 +1503,12 @@ def complete_the_look(products):
         for q in products:  # ya vienen ordenados por puntuación
             if q["id"] == p["id"] or not q.get("available", True):
                 continue
-            qcates = [c for c in q.get("categories", []) if isinstance(c, str)]
-            if not qcates:
-                continue
-            qg, _, qs = qcates[0].partition("/")
+            qg, _, qs = q["categories"][0].partition("/")
             if gender in ("hombre", "mujer"):
                 ok = (qg == gender and qs != sub) or (qg == shoes and group != shoes)
             else:  # decor: sugiere otras piezas de decoración
                 ok = qg == "decor"
-            qcats_strs = [c for c in q.get("categories", []) if isinstance(c, str)]
-            if ok and all(by_id[x].get("categories") and isinstance(by_id[x]["categories"][0], str) and by_id[x]["categories"][0] != (qcats_strs[0] if qcats_strs else "") for x in picks):
+            if ok and all(by_id[x]["categories"][0] != q["categories"][0] for x in picks):
                 picks.append(q["id"])
             if len(picks) == 4:
                 break
@@ -1783,7 +1774,7 @@ def main():
         def varied(items, n):
             fams, subs, out = set(), {}, []
             for q in items:
-                fam, sub = family_of(q), ([c for c in q.get("categories", []) if isinstance(c, str)] or [""])[0]
+                fam, sub = family_of(q), q["categories"][0]
                 if fam in fams or subs.get(sub, 0) >= 2:
                     continue
                 fams.add(fam)
