@@ -120,6 +120,39 @@ def main():
             w = csv.DictWriter(f, fieldnames=fields, extrasaction="ignore")
             w.writeheader()
             w.writerows(rows)
+    # Las fichas ya creadas (products.json) también se pasan a las copias de la web:
+    # cualquier dirección de Shopify que quede en cualquier campo se cambia por su copia.
+    try:
+        import re
+        ppath = os.path.join(DATA, "products.json")
+        if os.path.exists(ppath):
+            txt = open(ppath, encoding="utf-8").read()
+            found = set(re.findall(r'https?://[^"\\\s]*(?:cdn\.shopify\.com|myshopify\.com)[^"\\\s]*', txt))
+            for u in sorted(found):
+                if u in mp or u in gone:
+                    continue
+                if done_now >= MAX_PER_RUN or time.time() - start > TIME_BUDGET:
+                    break
+                try:
+                    mp[u] = save_web_copy(u, download(u))
+                    done_now += 1
+                except urllib.error.HTTPError as e:
+                    if e.code in (403, 404, 410):
+                        gone.add(u)
+                except Exception as e:
+                    log(f"No se pudo copiar ahora: {str(e)[:80]}")
+            swapped = 0
+            for u in found:
+                if u in mp:
+                    txt = txt.replace('"' + u + '"', '"' + mp[u] + '"')
+                    swapped += 1
+            pending_total += len([u for u in found if u not in mp and u not in gone])
+            if swapped:
+                with open(ppath, "w", encoding="utf-8") as f:
+                    f.write(txt)
+                log(f"Fichas: {swapped} fotos de Shopify cambiadas por la copia de la web")
+    except Exception as e:
+        log(f"aviso fichas: {str(e)[:120]}")
     state["gone"] = sorted(gone)
     state["copied"] = len(mp)
     state["pending"] = pending_total
