@@ -259,7 +259,10 @@ def main():
     vis = [p for p in products if not p.get("hidden") and p.get("available") is not False]
     def quality(p):
         s = sales.get(p["id"], {})
-        return (5 * s.get("sales_30d", 0) + (3 if p.get("images_model") else 0) + len(p.get("display_images") or []) * 0.1
+        first = (p.get("display_images") or [""])[0]
+        persona = cache.get("modelo", {}).get(first) in ("hombre", "mujer")
+        return (5 * s.get("sales_30d", 0) + (3 if p.get("images_model") else 0) + (4 if persona else 0)
+                - (6 if cache.get("collage", {}).get(first) else 0) + len(p.get("display_images") or []) * 0.1
                 + float(p.get("art_score") or 0) * 0.5 + (1 if p.get("cg") else 0))
     by_sec = {}
     for p in vis:
