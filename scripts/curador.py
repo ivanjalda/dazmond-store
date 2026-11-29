@@ -102,6 +102,11 @@ def target_cats(p):
     if re.search(r"\btaza|\bmug\b|coj[ií]n|cushion|journal|cuaderno|libreta|p[oó]ster|poster|\bvela\b|candle|blanket|manta|toalla|towel",
                  f"{base_name(p)} {p.get('ai_type') or ''}", re.I):
         return ["decor"]  # objetos de casa: siempre en Decor & Lifestyle
+    nm = f"{base_name(p)} | {p.get('ai_type') or ''}"
+    if not any(c.startswith("calzado") for c in cats) and re.search(r"\bboots?\b|\bbotas?\b|slipper|pantufla", nm, re.I):
+        g = gender_of(p, nm)  # calzado que llegó fuera de Calzado (botas y pantuflas de Printify)
+        w, m = ("pantuflas", "pantuflas-hombre") if re.search(r"slipper|pantufla", nm, re.I) else ("botas-botines", "botas-botines-hombre")
+        return [f"calzado-mujer/{w}"] if g == "women" else [f"calzado-hombre/{m}"] if g == "men" else [f"calzado-mujer/{w}", f"calzado-hombre/{m}"]
     if any(c.startswith(("calzado", "decor")) for c in cats):
         return None  # calzado y decoración se quedan donde están
     kind = f"{p.get('ai_type') or ''} | {base_name(p)}"
@@ -125,8 +130,9 @@ FOOT = [  # (patrón, sección mujer, sección hombre)
     (r"\bbota|\bboot|bot[ií]n|botines|vaquer|cowboy|nieve|snow", "botas-botines", "botas-botines-hombre"),
     (r"zueco|\bclog", "zuecos", "zuecos-hombre"),
     (r"sandalia|sandal|chancla|flip[- ]?flop|slide", "sandalias-chanclas", "sandalias-chanclas-hombre"),
-    (r"oxford|derby|zapato de vestir|zapatos elegantes|dress shoe|\bloafer|mocas[ií]n de piel", None, "zapatos-elegantes"),
-    (r"sneaker|zapatilla|trainer|deportiva|mocas|lona|canvas|plataforma", "zapatillas", "zapatillas-hombre"),
+    (r"sneaker|zapatilla|trainer|deportiva|mocas|lona|canvas|plataforma|acu[aá]tic|water shoe|slip[- ]?on|sin cordones|espadrille|alpargata", "zapatillas", "zapatillas-hombre"),
+    (r"oxford|derby|brogue|monk|zapato de vestir|zapatos elegantes|dress shoe|\bloafer|\bzapatos? de (piel|cuero)|leather shoe", None, "zapatos-elegantes"),
+    (r".", "zapatillas", "zapatillas-hombre"),  # lo que no es claramente elegante va a zapatillas
 ]
 FOOT = [(re.compile(a, re.I), w, m) for a, w, m in FOOT]
 FOOT_MENU = {"calzado-mujer": [("pantuflas", "Pantuflas y zapatillas de casa", "Slippers")],
@@ -315,7 +321,13 @@ def main():
                 today["ejemplos"].append(f"{base_name(p)[:40]}: {', '.join(p.get('categories') or [])} → {', '.join(t)}")
             p["categories"], p["cats_curador"], p["fixed_cats"] = t, TODAY, True
             n_sec += 1
-        # 6. nombres
+        # 6. nombres (sin palabras repetidas: "Zapatos Zapatos Acuáticos" → "Zapatos Acuáticos")
+        nm0 = p.get("name_es") or ""
+        ws = nm0.split()
+        nm1 = " ".join([ws[0]] + ws[2:]) if len(ws) > 2 and ws[0].lower().rstrip("s") == ws[1].lower().rstrip("s") else nm0
+        if nm1 != nm0 and len(nm1) > 4:
+            p["name_es"] = nm1
+            n_name += 1
         for k, new in (("name_es", "Camisa de béisbol"), ("name_en", "Baseball Shirt")):
             v = p.get(k) or ""
             v2 = re.sub(r"^(camiseta|jersey|camisa) de (b[ée]isbol|hockey)", new, v, flags=re.I) if k == "name_es" else \
