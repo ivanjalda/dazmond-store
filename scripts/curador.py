@@ -248,6 +248,38 @@ def model_gender(path, cache, budget):
         return None
 
 
+def design_gender(path, cache, budget):
+    """Prenda/calzado sin modelo: ¿el diseño es de hombre, de mujer o de los dos? (IA, guardado)."""
+    st = cache.setdefault("estilo", {})
+    if path in st:
+        return st[path]
+    if budget[0] <= 0:
+        return None
+    try:
+        import base64
+        import ai_vision
+        f = path if os.path.isabs(path) else os.path.join(ROOT, path.lstrip("/"))
+        if not os.path.exists(f):
+            return None
+        small = ai_vision._shrink(f) if hasattr(ai_vision, "_shrink") else f
+        with open(small, "rb") as fh:
+            data = base64.b64encode(fh.read()).decode()
+        budget[0] -= 1
+        out = ai_vision.generate_json({"contents": [{"role": "user", "parts": [
+            {"text": 'Eres comprador de una casa de moda de lujo. Por su forma, colores y estampado, ¿este producto '
+                     'se vende en la sección de HOMBRE, de MUJER o en las dos? Rosa, flores, personajes femeninos, '
+                     'brillo o tacón = mujer. Calaveras, camuflaje, colores oscuros sobrios = hombre. '
+                     'Responde SOLO JSON: {"seccion":"hombre"|"mujer"|"ambos"}'},
+            {"inline_data": {"mime_type": "image/jpeg", "data": data}}]}],
+            "generationConfig": {"responseMimeType": "application/json", "temperature": 0}})
+        g = str((out or {}).get("seccion", "")).lower()
+        st[path] = g if g in ("hombre", "mujer", "ambos") else None
+        return st[path]
+    except Exception as e:
+        log(f"estilo: {str(e)[:80]}")
+        return None
+
+
 def dist(a, b):
     return sum(x != y for x, y in zip(a, b)) if a and b else 999
 
@@ -286,13 +318,21 @@ def main():
             # género del calzado: lo que dice el proveedor; si no lo dice, quién sale en la foto
             g = gender_of(p, f"{p.get('ai_type') or ''} | {base_name(p)}")
             mg = None
-            if g == "unisex" and p.get("display_images"):
+            if p.get("display_images"):
+                # quién sale en la foto manda; si no sale nadie, manda el diseño (rosa y flores = mujer)
                 mg = model_gender(p["display_images"][0], cache, budget)
+                if mg in ("ninguno", None):
+                    dg = design_gender(p["display_images"][0], cache, budget)
+                    mg = dg if dg in ("hombre", "mujer") else None
+                if mg in ("hombre", "mujer"):
+                    g = "unisex"  # la foto/diseño pesa más que el texto del proveedor
             sec = [r for r in FOOT if r[0].search(f"{base_name(p)} | {p.get('ai_type') or ''} | {p.get('source_title') or ''}")][0]
             mujer = [f"calzado-mujer/{sec[1]}"] if sec[1] else []
             hombre = [f"calzado-hombre/{sec[2]}"] if sec[2] else []
             if g == "women" or mg == "mujer":
                 ft = mujer or ft
+                if mujer:  # quita "para hombre" del nombre si va a mujer
+                    p["name_es"] = re.sub(r"\s+(para|de) hombre\b", "", p.get("name_es") or "", flags=re.I)
             elif g == "men" or mg == "hombre" or (sec[1] == "botas-botines" and not re.search(r"tac[oó]n|heel|mujer|women", base_name(p), re.I)):
                 ft = hombre or ft  # hombre en la foto, o botas unisex de corte masculino → HOMBRE
         if ft is not None:
