@@ -46,8 +46,8 @@ MEN_ONLY = re.compile(r"swim trunks|boxer|briefs|necktie|corbata|\btie\b", re.I)
 
 # (patrón del tipo, sección hombre, sección mujer)
 RULES = [
+    (r"pajama|pijama|bathrobe|albornoz|robe|kimono|nightgown|camis[oó]n|bata|sleep|lounge set", "hombre/albornoz-pijama", "mujer/batas-pijamas"),
     (r"\bset\b|conjunto|top & skirt|co-?ord", "hombre/conjuntos", "mujer/conjuntos"),
-    (r"pajama|pijama|bathrobe|albornoz|robe|kimono|nightgown|camis[oó]n|bata", "hombre/albornoz-pijama", "mujer/batas-pijamas"),
     (r"blazer|suit jacket|jackets & blazers|americana", "hombre/americana-blazer", "mujer/chaqueta-sudadera-sueter"),
     (r"hoodie|sweatshirt|quarter[- ]zip|crewneck|sudadera", "hombre/chandal-sudaderas", "mujer/chaqueta-sudadera-sueter"),
     (r"track ?suit|ch[aá]ndal|sweatpants|track pants|jogger", "hombre/chandal-sudaderas", "mujer/pantalones"),
@@ -211,6 +211,10 @@ def main():
     except Exception:
         pass
 
+    for p in products:  # los duplicados se recalculan en cada pasada (nada se pierde por un error anterior)
+        if p.get("hidden_reason") == "duplicado":
+            p["hidden"] = False
+            p.pop("hidden_reason", None)
     moved, n_sec, n_dup, n_col, n_name = [], 0, 0, 0, 0
     budget = [int(os.environ.get("CURADOR_FOTOS", "250"))]  # fotos revisadas con IA por pasada (se guardan)
     vis = [p for p in products if not p.get("hidden") and p.get("available") is not False]
@@ -278,8 +282,9 @@ def main():
             h = ahash((p.get("display_images") or [""])[0], cache) if p.get("display_images") else None
             same = False
             for k in kept:
-                if (h and dist(h, k[1]) <= 6) or (base_name(p).lower() == base_name(k[0]).lower()
-                                                   and (p.get("cg") is None or p.get("cg") != k[0].get("cg"))):
+                same_name = base_name(p).lower() == base_name(k[0]).lower()
+                # duplicado = misma foto exacta (huella idéntica) o mismo nombre con foto casi igual
+                if (h and dist(h, k[1]) == 0) or (same_name and h and dist(h, k[1]) <= 12):
                     same = True
                     break
             if same:
