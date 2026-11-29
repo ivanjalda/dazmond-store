@@ -1,15 +1,15 @@
 {
   "key": "",
   "owner": "891c8a9d330d7ced174a2a53929b4b26e365eca63e3fd0649e6c10ab07123735",
-  "updated": "2026-11-29 08:41 UTC",
+  "updated": "2026-11-29 09:41 UTC",
   "totals": {
     "catalogo": 2547,
-    "a_la_vista": 2406,
-    "disenos_a_la_vista": 940,
-    "ocultos": 141,
-    "ia_revisados": 2446,
-    "ia_pendientes": 37,
-    "con_boton_de_pago": 2406,
+    "a_la_vista": 2441,
+    "disenos_a_la_vista": 952,
+    "ocultos": 106,
+    "ia_revisados": 2482,
+    "ia_pendientes": 1,
+    "con_boton_de_pago": 2441,
     "sin_boton_de_pago": 0,
     "seccion_dudosa": 9,
     "ventas_30_dias": 0,
@@ -20,7 +20,7 @@
     "Vigilante": 4,
     "Ya no está en el proveedor": 100,
     "No es un producto (venía de Shopify)": 1,
-    "Borrador": 36
+    "Borrador": 1
   },
   "suppliers": {
     "Printify": {
@@ -32,12 +32,12 @@
       "ocultos": 0
     },
     "Shopify": {
-      "visibles": 1118,
-      "ocultos": 7
+      "visibles": 1120,
+      "ocultos": 5
     },
     "InterestPrint": {
-      "visibles": 423,
-      "ocultos": 34
+      "visibles": 456,
+      "ocultos": 1
     }
   },
   "guard": [
@@ -152,7 +152,7 @@
   "top_views": [
     {
       "id": "printful-365090873",
-      "n": "Chaqueta Softshell Negra DAZ",
+      "n": "Chaqueta Softshell Negra",
       "s": "Printful",
       "img": "https://files.cdn.printful.com/files/27c/27cf82d77530322eb7389306d9ffcb6f_preview.png",
       "c": "hombre/abrigo-chaqueta-sueter",
@@ -497,15 +497,6 @@
       "why": "No es un producto (venía de Shopify)"
     },
     {
-      "id": "interestprint-design-womens-casual-mid-sleeve-ruffle-dress-3",
-      "n": "Vestido Midi de Volantes · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/b9293c523dff65a06f5d.jpg",
-      "c": "mujer/vestidos-monos-petos",
-      "pr": 28.99,
-      "why": "Borrador: esperando la revisión de la IA"
-    },
-    {
       "id": "printify-66c7788478bf9b611c0137c9-black",
       "n": "Bata Kimono Art Negra · Negro",
       "s": "Printify",
@@ -542,102 +533,12 @@
       "why": "Ya no está en el proveedor"
     },
     {
-      "id": "interestprint-design-womens-hooded-puffer-coat-5",
-      "n": "Abrigo Acolchado con Capucha · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/80183c71b55f47324366.jpg",
-      "c": "mujer/chaqueta-sudadera-sueter",
-      "pr": 58.99,
-      "why": "Borrador: esperando la revisión de la IA"
-    },
-    {
-      "id": "interestprint-design-womens-pullover-windbreaker",
-      "n": "Chaqueta Windbreaker · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/69e922e0849436728eeb.jpg",
-      "c": "mujer/chaqueta-sudadera-sueter",
-      "pr": 32.99,
-      "why": "Borrador: esperando la revisión de la IA"
-    },
-    {
       "id": "interestprint-design-womens-pullover-windbreaker-1",
-      "n": "Chaqueta Windbreaker · Blanco",
+      "n": "Cortavientos con capucha y medio cierre · Blanco",
       "s": "InterestPrint",
       "img": "assets/products/shop/a0135e13475bf890bea5.jpg",
       "c": "mujer/chaqueta-sudadera-sueter",
       "pr": 32.99,
-      "why": "Borrador: esperando la revisión de la IA"
-    },
-    {
-      "id": "interestprint-design-womens-pullover-windbreaker-2",
-      "n": "Chaqueta Windbreaker · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/a2e3f60d6bf8378fd709.jpg",
-      "c": "mujer/chaqueta-sudadera-sueter",
-      "pr": 32.99,
-      "why": "Borrador: esperando la revisión de la IA"
-    },
-    {
-      "id": "interestprint-design-womens-pullover-windbreaker-3",
-      "n": "Chaqueta Windbreaker · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/fb033039fbfc73d26a5b.jpg",
-      "c": "mujer/chaqueta-sudadera-sueter",
-      "pr": 32.99,
-      "why": "Borrador: esperando la revisión de la IA"
-    },
-    {
-      "id": "interestprint-design-womens-pullover-windbreaker-4",
-      "n": "Chaqueta Windbreaker · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/60112ec67593c0ca88db.jpg",
-      "c": "mujer/chaqueta-sudadera-sueter",
-      "pr": 32.99,
-      "why": "Borrador: esperando la revisión de la IA"
-    },
-    {
-      "id": "interestprint-un-diamante-con-fondo-blanco-y-lineas-negras-arte-4-removebg-preview-womens-jeans-front-printing-ships-from-usa",
-      "n": "Pantalón Diamante Fondo Líneas",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/dae038887cd5803574e3.jpg",
-      "c": "mujer/pantalones",
-      "pr": 37.99,
-      "why": "Borrador: esperando la revisión de la IA"
-    },
-    {
-      "id": "interestprint-un-diamante-rojo-sobre-un-fondo-negro-arte-lujo-simbolo-dibujo-logo-alma-unico-4-removebg-p-womens-jeans-front-printing-ships-from-usa",
-      "n": "Zapatos Mary Jane de malla",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/e7824d1b3a0b63fb5d71.jpg",
-      "c": "mujer/pantalones",
-      "pr": 37.99,
-      "why": "Borrador: esperando la revisión de la IA"
-    },
-    {
-      "id": "interestprint-womens-jeans-back-printing-ships-from-usa",
-      "n": "Pantalón Jeans Back Printing",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/ccab3f8e30a5b261e63e.jpg",
-      "c": "mujer/pantalones",
-      "pr": 37.99,
-      "why": "Borrador: esperando la revisión de la IA"
-    },
-    {
-      "id": "interestprint-womens-jeans-back-printing-ships-from-usa-1",
-      "n": "Pantalón Jeans Back Printing",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/7bfd7ef1b2f7e02d1abd.jpg",
-      "c": "mujer/pantalones",
-      "pr": 37.99,
-      "why": "Borrador: esperando la revisión de la IA"
-    },
-    {
-      "id": "interestprint-womens-jeans-front-printing-ships-from-usa",
-      "n": "Pantalón Jeans Front Printing",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/53f422ed6ddc13c7b88a.jpg",
-      "c": "mujer/pantalones",
-      "pr": 37.99,
       "why": "Borrador: esperando la revisión de la IA"
     },
     {
@@ -659,51 +560,6 @@
       "why": "Ya no está en el proveedor"
     },
     {
-      "id": "interestprint-design-men-s-long-sleeve-rash-guard-ships-from-usa-black",
-      "n": "Bañador Rash Guard Ships · Negro",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/13df6d6d924118a2530e.jpg",
-      "c": "hombre/banador",
-      "pr": 37.99,
-      "why": "Borrador: esperando la revisión de la IA"
-    },
-    {
-      "id": "interestprint-design-men-s-long-sleeve-rash-guard-ships-from-usa-flower-grey",
-      "n": "Bañador Rash Guard Ships · Flower Grey",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/f99f82d95c578d891012.jpg",
-      "c": "hombre/banador",
-      "pr": 37.99,
-      "why": "Borrador: esperando la revisión de la IA"
-    },
-    {
-      "id": "interestprint-design-men-s-long-sleeve-rash-guard-ships-from-usa-sapphire-blue",
-      "n": "Bañador Rash Guard Ships · Sapphire Blue",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/075729014ce8ec846569.jpg",
-      "c": "hombre/banador",
-      "pr": 37.99,
-      "why": "Borrador: esperando la revisión de la IA"
-    },
-    {
-      "id": "interestprint-un-diamante-con-fondo-blanco-y-lineas-negras-arte-3-removebg-preview-womens-cotton-padded-shoes-model-19291",
-      "n": "Pantalón Diamante Fondo Líneas",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/9fb772588ffe058a5f11.jpg",
-      "c": "calzado-mujer/zapatillas",
-      "pr": 45.99,
-      "why": "Borrador: esperando la revisión de la IA"
-    },
-    {
-      "id": "interestprint-un-diamante-con-fondo-blanco-y-lineas-negras-arte-4-removebg-preview-womens-cotton-padded-shoes-model-19291",
-      "n": "Pantalón Diamante Fondo Líneas",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/0b0deb543d3e75afc6f3.jpg",
-      "c": "calzado-mujer/zapatillas",
-      "pr": 45.99,
-      "why": "Borrador: esperando la revisión de la IA"
-    },
-    {
       "id": "printify-66ce0992d02dceb72c028348",
       "n": "Pijama Pantalones Pijama Daz · Blanco",
       "s": "Printify",
@@ -722,114 +578,6 @@
       "why": "Ya no está en el proveedor"
     },
     {
-      "id": "interestprint-design-womens-patch-pocket-fleece-jacket",
-      "n": "Sudadera Patch Pocket · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/e3bc0061d81589ea7085.jpg",
-      "c": "mujer/chaqueta-sudadera-sueter",
-      "pr": 39.99,
-      "why": "Borrador: esperando la revisión de la IA"
-    },
-    {
-      "id": "interestprint-design-womens-patch-pocket-fleece-jacket-1",
-      "n": "Sudadera Patch Pocket · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/54191d61d9a7fb8f229e.jpg",
-      "c": "mujer/chaqueta-sudadera-sueter",
-      "pr": 39.99,
-      "why": "Borrador: esperando la revisión de la IA"
-    },
-    {
-      "id": "interestprint-design-womens-patch-pocket-fleece-jacket-2",
-      "n": "Sudadera Patch Pocket · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/3348b06a012850072b15.jpg",
-      "c": "mujer/chaqueta-sudadera-sueter",
-      "pr": 39.99,
-      "why": "Borrador: esperando la revisión de la IA"
-    },
-    {
-      "id": "interestprint-design-womens-patch-pocket-fleece-jacket-3",
-      "n": "Sudadera Patch Pocket · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/9b75b0cccb0e95f5207b.jpg",
-      "c": "mujer/chaqueta-sudadera-sueter",
-      "pr": 39.99,
-      "why": "Borrador: esperando la revisión de la IA"
-    },
-    {
-      "id": "interestprint-design-womens-stand-collar-fleece-jacket",
-      "n": "Sudadera Stand Collar · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/04e675e11db5f3bea40e.jpg",
-      "c": "mujer/chaqueta-sudadera-sueter",
-      "pr": 45.99,
-      "why": "Borrador: esperando la revisión de la IA"
-    },
-    {
-      "id": "interestprint-design-womens-stand-collar-fleece-jacket-1",
-      "n": "Sudadera Stand Collar · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/d99f87b8dc1bdb778f0b.jpg",
-      "c": "mujer/chaqueta-sudadera-sueter",
-      "pr": 45.99,
-      "why": "Borrador: esperando la revisión de la IA"
-    },
-    {
-      "id": "interestprint-design-womens-stand-collar-fleece-jacket-2",
-      "n": "Sudadera Stand Collar · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/8319fe02927aab5040a3.jpg",
-      "c": "mujer/chaqueta-sudadera-sueter",
-      "pr": 45.99,
-      "why": "Borrador: esperando la revisión de la IA"
-    },
-    {
-      "id": "interestprint-design-womens-stand-collar-fleece-jacket-3",
-      "n": "Sudadera Stand Collar · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/d1241edbb149bd79928a.jpg",
-      "c": "mujer/chaqueta-sudadera-sueter",
-      "pr": 45.99,
-      "why": "Borrador: esperando la revisión de la IA"
-    },
-    {
-      "id": "interestprint-design-womens-stand-collar-fleece-jacket-4",
-      "n": "Sudadera Stand Collar · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/8cc765a75b64c356a914.jpg",
-      "c": "mujer/chaqueta-sudadera-sueter",
-      "pr": 45.99,
-      "why": "Borrador: esperando la revisión de la IA"
-    },
-    {
-      "id": "interestprint-design-all-over-print-mens-blazer-11",
-      "n": "Blazer Blazer · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/cc7702c3a5ecedc5bb30.jpg",
-      "c": "hombre/americana-blazer",
-      "pr": 40.99,
-      "why": "Borrador: esperando la revisión de la IA"
-    },
-    {
-      "id": "interestprint-design-all-over-print-mens-blazer-12",
-      "n": "Blazer Blazer · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/cb967816a7f87bd61ace.jpg",
-      "c": "hombre/americana-blazer",
-      "pr": 40.99,
-      "why": "Borrador: esperando la revisión de la IA"
-    },
-    {
-      "id": "interestprint-design-all-over-print-mens-blazer-13",
-      "n": "Blazer Blazer · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/a41aa263c80da262df68.jpg",
-      "c": "hombre/americana-blazer",
-      "pr": 40.99,
-      "why": "Borrador: esperando la revisión de la IA"
-    },
-    {
       "id": "printify-66c77521952a7b43690bcfdd-black",
       "n": "Bata Kimono Minimalista · Negro",
       "s": "Printify",
@@ -846,69 +594,6 @@
       "c": "mujer/batas-pijamas",
       "pr": 54.99,
       "why": "Ya no está en el proveedor"
-    },
-    {
-      "id": "shopify-collar-de-corazon",
-      "n": "Joya Collar Corazón Daz",
-      "s": "Shopify",
-      "img": "assets/products/shop/f7e772031cad3e8de9c4.jpg",
-      "c": "decor",
-      "pr": 44.99,
-      "why": "Borrador: esperando la revisión de la IA"
-    },
-    {
-      "id": "interestprint-design-mens-double-breasted-coat-5",
-      "n": "Chaqueta Double Breasted Coat · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/8e75c4947a73214853c3.jpg",
-      "c": "hombre/abrigo-chaqueta-sueter",
-      "pr": 49.99,
-      "why": "Borrador: esperando la revisión de la IA"
-    },
-    {
-      "id": "interestprint-design-mens-double-breasted-coat-6",
-      "n": "Chaqueta Double Breasted Coat · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/6cea08c41ffe36aef85b.jpg",
-      "c": "hombre/abrigo-chaqueta-sueter",
-      "pr": 49.99,
-      "why": "Borrador: esperando la revisión de la IA"
-    },
-    {
-      "id": "interestprint-design-mens-double-breasted-coat-7",
-      "n": "Chaqueta Double Breasted Coat · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/371f6c8064ef1053e278.jpg",
-      "c": "hombre/abrigo-chaqueta-sueter",
-      "pr": 49.99,
-      "why": "Borrador: esperando la revisión de la IA"
-    },
-    {
-      "id": "interestprint-mens-belted-sleep-robe-model-sets-30",
-      "n": "Pijama Belted Sleep Robe",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/d36688b187423f32b88d.jpg",
-      "c": "hombre/albornoz-pijama",
-      "pr": 59.99,
-      "why": "Borrador: esperando la revisión de la IA"
-    },
-    {
-      "id": "interestprint-mens-belted-sleep-robe-model-sets-31",
-      "n": "Pijama Belted Sleep Robe",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/d5b98380ce66a9d7ce11.jpg",
-      "c": "hombre/albornoz-pijama",
-      "pr": 59.99,
-      "why": "Borrador: esperando la revisión de la IA"
-    },
-    {
-      "id": "shopify-reloj-calado-daz-luxury-para-hombre",
-      "n": "Reloj Reloj Calado Daz",
-      "s": "Shopify",
-      "img": "assets/products/shop/b7e92b25b483eb0ccda6.jpg",
-      "c": "decor",
-      "pr": 68.99,
-      "why": "Borrador: esperando la revisión de la IA"
     },
     {
       "id": "printify-6682f7eaabc218c5680b99db",
@@ -1593,19 +1278,19 @@
     "CSV leído: telegram.csv",
     "Printify: 96 piezas leídas",
     "Printful: 769 piezas (0 actualizadas ahora)",
-    "⏱ lectura de proveedores: 16 s",
-    "Productos en catálogo: 2547 · a la vista: 2338 · archivados: 101",
+    "⏱ lectura de proveedores: 13 s",
+    "Productos en catálogo: 2547 · a la vista: 2410 · archivados: 101",
     "⏱ catálogo, precios y limpieza: 0 s",
     "Stripe: ventas leídas de 0 productos",
     "Firebase: visitas leídas de 2417 piezas",
-    "⏱ ventas, visitas y cupones: 4 s",
+    "⏱ ventas, visitas y cupones: 2 s",
     "Campaña activa: black-week · 0 ofertas · 0 regalos",
-    "IA: fallo con printify-6b0b74e47ae538fa620761bc: gemini-flash-latest: HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually te",
-    "IA: fallo con interestprint-design-womens-casual-mid-sleeve-ruffle-dress-3: ",
+    "IA: fallo con interestprint-design-womens-pullover-windbreaker-1: gemini-flash-latest: The read operation timed out",
+    "IA: fallo con printful-357190967: gemini-flash-latest: HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually te",
     "IA: tiempo de esta hora agotado; sigo en la próxima.",
-    "IA: 82 productos revisados (fotos, guía de tallas y textos) · quedan 262",
-    "⏱ revisión con IA: 1203 s",
-    "⏱ vigilante: 120 s",
+    "IA: 40 productos revisados (fotos, guía de tallas y textos) · quedan 222",
+    "⏱ revisión con IA: 1325 s",
+    "⏱ vigilante: 133 s",
     "⏱ estudio de fotos: 0 s",
     "⏱ enlaces de pago: 0 s",
     "Cambio actualizado: 1 USD = 0.9127 EUR",

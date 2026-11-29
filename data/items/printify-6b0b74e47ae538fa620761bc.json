@@ -1,5 +1,14 @@
 {
+ "ai_color": "Black",
+ "ai_copy": true,
+ "ai_done": true,
+ "ai_gender": "unisex",
  "ai_priority": true,
+ "ai_type": "Crewneck",
+ "ai_ver": 2,
+ "art_note": "Styled still life captures an elevated lifestyle mood, aligning with high-end luxury e-commerce standards.",
+ "art_score": 8,
+ "audited": "2026-11-29",
  "available": true,
  "badge": "new",
  "categories": [
@@ -9,13 +18,14 @@
  "cg": "printify-6b0b74e47ae538fa620761bc",
  "color": "Black",
  "created": "2026-11-29",
- "desc_en": "Clean lines, commanding presence. A DAZMOND & Co. house creation, designed to take you from day to night.",
- "desc_es": "Elegancia americana sin concesiones. Cada unidad se produce solo cuando la pides, para que lo que vistas sea tan exclusivo como tú.",
+ "desc_en": "A statement of understated elegance. This refined silhouette redefines contemporary comfort with a clean design and a striking presence. Deep black contrasts with the signature house emblem. Made to order to ensure absolute exclusivity. Available with worldwide shipping.",
+ "desc_es": "Una declaración de elegancia discreta. Esta silueta depurada redefine el confort contemporáneo con un diseño depurado y una presencia imponente. El negro profundo contrasta con el emblema característico de la casa. Confeccionada bajo demanda para garantizar una exclusividad absoluta. Disponible con envío a todo el mundo.",
+ "details_en": "· Made to order",
+ "details_es": "· Hecho bajo demanda",
  "display_images": [
   "https://images-api.printify.com/mockup/6b0b74e47ae538fa620761bc/25459/98502/royal-emblem-crewneck.jpg?camera_label=front",
   "https://images-api.printify.com/mockup/6b0b74e47ae538fa620761bc/25459/98503/royal-emblem-crewneck.jpg?camera_label=back",
-  "https://images-api.printify.com/mockup/6b0b74e47ae538fa620761bc/25459/100648/royal-emblem-crewneck.jpg?camera_label=folded",
-  "https://images-api.printify.com/mockup/6b0b74e47ae538fa620761bc/25459/128101/royal-emblem-crewneck.jpg?camera_label=folded-2"
+  "https://images-api.printify.com/mockup/6b0b74e47ae538fa620761bc/25459/100648/royal-emblem-crewneck.jpg?camera_label=folded"
  ],
  "draft": false,
  "fam": "royal-emblem-crewneck",
@@ -29,9 +39,10 @@
   "printify-6b0a236acefbb1b2e9077a38"
  ],
  "material": "",
- "name_en": "Emblem Sweatshirt · Black",
- "name_es": "Sudadera Emblem · Negro",
+ "name_en": "Royal Emblem Crewneck",
+ "name_es": "Sudadera Royal Emblem",
  "needs_review": false,
+ "needs_studio": false,
  "page": true,
  "price_usd": 45.99,
  "rank": 7,
