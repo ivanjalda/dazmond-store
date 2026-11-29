@@ -1,0 +1,52 @@
+name: Médico (mantenimiento cada hora) y mejora diaria
+
+on:
+  schedule:
+    - cron: "56 * * * *"   # cada hora, en el minuto 56 (después de "Tienda cada hora")
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: tienda
+  cancel-in-progress: false
+
+jobs:
+  medico:
+    runs-on: ubuntu-latest
+    env:
+      STRIPE_SECRET_KEY: ${{ secrets.STRIPE_SECRET_KEY }}
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q pillow
+
+      - name: 1. Médico de la tienda (busca errores y los arregla solo)
+        run: python scripts/doctor.py
+
+      - name: 2. Mejora diaria (fichas con IA, más vendidos arriba, informe con ideas)
+        run: python scripts/mejora_diaria.py
+
+      - name: 3. Guardar cambios
+        id: guardar
+        run: |
+          git config user.name "dazmond-bot"
+          git config user.email "dazmond-bot@users.noreply.github.com"
+          git add -A data assets p feeds sitemap.xml robots.txt
+          if git diff --cached --quiet; then echo "cambios=no" >> $GITHUB_OUTPUT; exit 0; fi
+          git commit -m "Médico y mejora diaria: arreglos automáticos"
+          git pull --rebase -q || true
+          git push
+          echo "cambios=si" >> $GITHUB_OUTPUT
+
+  publicar:
+    needs: medico
+    uses: ./.github/workflows/publicar-web.yml
