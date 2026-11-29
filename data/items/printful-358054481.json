@@ -21,8 +21,7 @@
  "available": true,
  "badge": "new",
  "categories": [
-  "hombre/chandal-sudaderas",
-  "mujer/chaqueta-sudadera-sueter"
+  "hombre/chandal-sudaderas"
  ],
  "cg": "printful-358054481",
  "color": "White",
@@ -36,7 +35,10 @@
  ],
  "draft": false,
  "fam": "pantalones-chandal-hombre",
- "gender": "men",
+ "fixed_cats": [
+  "hombre/chandal-sudaderas"
+ ],
+ "gender": "unisex",
  "hidden": false,
  "id": "printful-358054481",
  "img_checked": "2026-11-23",

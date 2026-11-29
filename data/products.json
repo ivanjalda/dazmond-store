@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T13:41:55Z",
+  "updated": "2026-11-29T14:14:20Z",
   "products": [
     {
       "id": "printify-6b0b74d7c35b8711590f3b2c",
@@ -29584,7 +29584,7 @@
       "display_images": [
         "https://files.cdn.printful.com/files/489/489b19a33a5cf79419cbe29419df0c95_preview.png"
       ],
-      "available": false,
+      "available": true,
       "price_history": {
         "2026-11-22": 50.99,
         "2026-11-23": 50.99,
@@ -29595,7 +29595,7 @@
         "2026-11-28": 50.99,
         "2026-11-29": 50.99
       },
-      "hidden": true,
+      "hidden": false,
       "score": 15.69,
       "rank": 192,
       "badge": "new",
@@ -29620,7 +29620,7 @@
       "stripe_link_id": "plink_1UenFYLJVU4oTPuXToRGlPhT",
       "stripe_price_cents": 5099,
       "stripe_site": "https://dazmond.com",
-      "page": false,
+      "page": true,
       "ai_images": {
         "keep": [
           {
@@ -72424,8 +72424,7 @@
       "supplier_id": "358054481",
       "source_title": "Pantalones de chándal DAZ Para hombre",
       "categories": [
-        "hombre/chandal-sudaderas",
-        "mujer/chaqueta-sudadera-sueter"
+        "hombre/chandal-sudaderas"
       ],
       "cost_usd": 43.48,
       "sizes": [
@@ -72467,7 +72466,7 @@
       "shop_verified": true,
       "size_guide": [],
       "size_chart": null,
-      "source_text": "Pantalones de chándal DAZ Para hombre All-Over Print Men's Joggers (XS) joggers White",
+      "source_text": "Pantalones de chándal DAZ Para hombre All-Over Print Men's Joggers (XS) sweatpants White",
       "name_es": "Pantalones de chándal estampados",
       "name_en": "Printed joggers",
       "desc_es": "Silueta depurada y contemporánea. Confección bajo pedido que define nuevos estándares de elegancia urbana. Cada pieza se elabora de manera individual para asegurar exclusividad. Envío mundial disponible para clientes exigentes. Diseño versátil que equilibra comodidad y presencia sofisticada en cualquier entorno.",
@@ -72550,14 +72549,17 @@
       "details_en": "· Made to order\n· Worldwide shipping available",
       "ai_copy": true,
       "ai_done": true,
-      "gender": "men",
+      "gender": "unisex",
       "_shop_photos": [
         "assets/products/shop/8198a4280d00074c6025.jpg",
         "assets/products/shop/cb0f16de53e8b936f827.jpg",
         "assets/products/shop/440383721373cadb28f8.jpg",
         "assets/products/shop/341da0f73df9d85bb9f2.jpg"
       ],
-      "audited": "2026-11-29"
+      "audited": "2026-11-29",
+      "fixed_cats": [
+        "hombre/chandal-sudaderas"
+      ]
     },
     {
       "id": "printful-358054769",
@@ -73399,7 +73401,7 @@
       "supplier_id": "358056799",
       "source_title": "Pantalones de chándal DAZ para hombre",
       "categories": [
-        "mujer/chaqueta-sudadera-sueter"
+        "hombre/chandal-sudaderas"
       ],
       "cost_usd": 43.48,
       "sizes": [
@@ -73441,7 +73443,7 @@
       "shop_verified": true,
       "size_guide": [],
       "size_chart": null,
-      "source_text": "Pantalones de chándal DAZ para hombre All-Over Print Men's Joggers (XS) joggers White",
+      "source_text": "Pantalones de chándal DAZ para hombre All-Over Print Men's Joggers (XS) sweatpants White",
       "name_es": "Pantalón de chándal estampado DAZ",
       "name_en": "DAZ All-Over Print Joggers",
       "desc_es": "Pantalón de chándal para hombre de corte contemporáneo, definido por un diseño gráfico integral en blanco y negro. Una pieza concebida para la comodidad diaria sin renunciar a una estética rotunda. Cada prenda se confecciona bajo demanda para asegurar una exclusividad absoluta. Disponible con envío internacional.",
@@ -73476,10 +73478,10 @@
       "badge": "new",
       "fam": "pantalones-chandal-hombre",
       "look": [
-        "printify-6b06674fd3c2aadbe1007e0e",
-        "printful-383192424-black",
-        "printful-379237645",
-        "printful-338164153"
+        "printify-6b0b74d33c85bf6ee2015bab",
+        "printify-6b0b74f0797173f431078356-black",
+        "printify-6b06675510baa70da607308a",
+        "printify-6b0a236acefbb1b2e9077a38"
       ],
       "page": true,
       "stripe_product_id": "prod_Vg34QgU6HRNdJY",
@@ -73523,14 +73525,17 @@
       "details_en": "· Made-to-order piece\n· Worldwide shipping available",
       "ai_copy": true,
       "ai_done": true,
-      "gender": "men",
+      "gender": "women",
       "_shop_photos": [
         "assets/products/shop/c4a886c49494e97d376b.jpg",
         "assets/products/shop/31cdea69bcfa256b0145.jpg",
         "assets/products/shop/4d818490d5b7821eceec.jpg",
         "assets/products/shop/b3665d5183c8508fca2d.jpg"
       ],
-      "audited": "2026-11-29"
+      "audited": "2026-11-29",
+      "fixed_cats": [
+        "hombre/chandal-sudaderas"
+      ]
     },
     {
       "id": "printful-358058041",
@@ -73856,7 +73861,7 @@
       "shop_verified": true,
       "size_guide": [],
       "size_chart": null,
-      "source_text": "Pantalón DAZ de chándal para mujer All-Over Print Women's Joggers (XS) Joggers White",
+      "source_text": "Pantalón DAZ de chándal para mujer All-Over Print Women's Joggers (XS) pants White",
       "name_es": "Pantalón de Chándal All-Over Print",
       "name_en": "All-Over Print Joggers",
       "desc_es": "Una pieza esencial que redefine el confort contemporáneo con un enfoque audaz. Diseñado para la mujer que valora la distinción en cada detalle de su día a día. Las líneas depuradas y la silueta fluida se fusionan en una declaración de estilo inconfundible. Confeccionado bajo demanda para garantizar exclusividad absoluta y envíos a todo el mundo. Eleve su guardarropa informal con esta silueta sofisticada de DAZMOND & Co.",
@@ -73995,7 +74000,7 @@
       "shop_verified": true,
       "size_guide": [],
       "size_chart": null,
-      "source_text": "Pantalón DAZ de chándal para mujer All-Over Print Women's Joggers (XS) joggers White",
+      "source_text": "Pantalón DAZ de chándal para mujer All-Over Print Women's Joggers (XS) pants White",
       "name_es": "Pantalón de chándal All-Over Print",
       "name_en": "All-Over Print Joggers",
       "desc_es": "Una silueta contemporánea definida por un patrón gráfico audaz. Diseñado para ofrecer una presencia imponente y una comodidad absoluta en el día a día. Las líneas depuradas redefinen el lujo urbano con una actitud sin concesiones. Confección bajo demanda con envíos a todo el mundo.",
@@ -127509,7 +127514,7 @@
         "assets/products/shop/4dc7e9f5b86a6decbcf8.jpg",
         "assets/products/shop/cafa55659bf89e4a29ec.jpg"
       ],
-      "available": false,
+      "available": true,
       "price_history": {
         "2026-11-19": 21.99,
         "2026-11-20": 21.99,
@@ -127523,7 +127528,7 @@
         "2026-11-28": 19.99,
         "2026-11-29": 19.99
       },
-      "hidden": true,
+      "hidden": false,
       "score": 12.2,
       "rank": 872,
       "badge": "new",
@@ -127533,7 +127538,7 @@
         "printify-6b0b74f0797173f431078356-black",
         "printify-6b06675510baa70da607308a"
       ],
-      "page": false,
+      "page": true,
       "shipping_usd": 8.0,
       "shipping_worst_usd": 12.8,
       "img_checked": "2026-11-27",
@@ -127649,7 +127654,7 @@
         "assets/products/shop/798c357cdf1cb0229c2e.jpg",
         "assets/products/shop/9a3bf75ebe483ebaef5a.jpg"
       ],
-      "available": false,
+      "available": true,
       "price_history": {
         "2026-11-19": 21.99,
         "2026-11-20": 21.99,
@@ -127663,7 +127668,7 @@
         "2026-11-28": 19.99,
         "2026-11-29": 19.99
       },
-      "hidden": true,
+      "hidden": false,
       "score": 12.2,
       "rank": 873,
       "badge": "new",
@@ -127673,7 +127678,7 @@
         "printify-6b0b74f0797173f431078356-black",
         "printify-6b06675510baa70da607308a"
       ],
-      "page": false,
+      "page": true,
       "shipping_usd": 8.0,
       "shipping_worst_usd": 12.8,
       "img_checked": "2026-11-27",
