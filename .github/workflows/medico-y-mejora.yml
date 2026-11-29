@@ -35,6 +35,9 @@ jobs:
       - name: 2. Mejora diaria (fichas con IA, más vendidos arriba, informe con ideas)
         run: python scripts/mejora_diaria.py
 
+      - name: 2a. Mejora de la web (portada, secciones destacadas y "Completa tu conjunto", una vez al día)
+        run: python scripts/mejora_web.py
+
       - name: 2b. Reunión semanal de dirección (comité de IA, se compara con las marcas de referencia)
         run: python scripts/reunion.py
 
