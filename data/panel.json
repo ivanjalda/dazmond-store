@@ -1,15 +1,15 @@
 {
   "key": "",
   "owner": "891c8a9d330d7ced174a2a53929b4b26e365eca63e3fd0649e6c10ab07123735",
-  "updated": "2026-11-29 09:41 UTC",
+  "updated": "2026-11-29 10:55 UTC",
   "totals": {
     "catalogo": 2547,
-    "a_la_vista": 2441,
+    "a_la_vista": 2442,
     "disenos_a_la_vista": 952,
-    "ocultos": 106,
-    "ia_revisados": 2482,
-    "ia_pendientes": 1,
-    "con_boton_de_pago": 2441,
+    "ocultos": 105,
+    "ia_revisados": 2483,
+    "ia_pendientes": 0,
+    "con_boton_de_pago": 2442,
     "sin_boton_de_pago": 0,
     "seccion_dudosa": 9,
     "ventas_30_dias": 0,
@@ -19,8 +19,7 @@
   "reasons": {
     "Vigilante": 4,
     "Ya no está en el proveedor": 100,
-    "No es un producto (venía de Shopify)": 1,
-    "Borrador": 1
+    "No es un producto (venía de Shopify)": 1
   },
   "suppliers": {
     "Printify": {
@@ -36,8 +35,8 @@
       "ocultos": 5
     },
     "InterestPrint": {
-      "visibles": 456,
-      "ocultos": 1
+      "visibles": 457,
+      "ocultos": 0
     }
   },
   "guard": [
@@ -260,7 +259,7 @@
     },
     {
       "id": "printful-350684788",
-      "n": "Calcetines Polka Emerald Art",
+      "n": "Calcetines Polka Emerald",
       "s": "Printful",
       "img": "https://files.cdn.printful.com/files/3d1/3d1e8134dc422f1d400d759f77b66405_preview.png",
       "c": "hombre/camiseta",
@@ -276,7 +275,7 @@
     },
     {
       "id": "printful-350685519",
-      "n": "Calcetines Mosaic Masterpiece Black",
+      "n": "Calcetines Mosaic Masterpiece",
       "s": "Printful",
       "img": "https://files.cdn.printful.com/files/812/8127ee7fea625b99729954f6553540a6_preview.png",
       "c": "hombre/camiseta",
@@ -292,7 +291,7 @@
     },
     {
       "id": "printful-350685758",
-      "n": "Calcetines Zesty Lemon Art",
+      "n": "Calcetines Zesty Lemon Art Premium",
       "s": "Printful",
       "img": "https://files.cdn.printful.com/files/f75/f7569577f70ea702a8f783aba4573816_preview.png",
       "c": "hombre/camiseta",
@@ -300,7 +299,7 @@
     },
     {
       "id": "printful-350686245",
-      "n": "Calcetines Emerald Lights Art",
+      "n": "Calcetines Emerald Lights",
       "s": "Printful",
       "img": "https://files.cdn.printful.com/files/e0d/e0d4002d45bc5f832ca50c788e9383e9_preview.png",
       "c": "hombre/camiseta",
@@ -531,15 +530,6 @@
       "c": "mujer/batas-pijamas",
       "pr": 55.99,
       "why": "Ya no está en el proveedor"
-    },
-    {
-      "id": "interestprint-design-womens-pullover-windbreaker-1",
-      "n": "Cortavientos con capucha y medio cierre · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/a0135e13475bf890bea5.jpg",
-      "c": "mujer/chaqueta-sudadera-sueter",
-      "pr": 32.99,
-      "why": "Borrador: esperando la revisión de la IA"
     },
     {
       "id": "printify-6750352c74c95aa2af003f06-black-sole",
@@ -1278,19 +1268,18 @@
     "CSV leído: telegram.csv",
     "Printify: 96 piezas leídas",
     "Printful: 769 piezas (0 actualizadas ahora)",
-    "⏱ lectura de proveedores: 13 s",
-    "Productos en catálogo: 2547 · a la vista: 2410 · archivados: 101",
+    "⏱ lectura de proveedores: 16 s",
+    "Productos en catálogo: 2547 · a la vista: 2445 · archivados: 101",
     "⏱ catálogo, precios y limpieza: 0 s",
     "Stripe: ventas leídas de 0 productos",
     "Firebase: visitas leídas de 2417 piezas",
-    "⏱ ventas, visitas y cupones: 2 s",
+    "⏱ ventas, visitas y cupones: 4 s",
     "Campaña activa: black-week · 0 ofertas · 0 regalos",
-    "IA: fallo con interestprint-design-womens-pullover-windbreaker-1: gemini-flash-latest: The read operation timed out",
-    "IA: fallo con printful-357190967: gemini-flash-latest: HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually te",
+    "IA: fallo con printful-345652771-white: ",
     "IA: tiempo de esta hora agotado; sigo en la próxima.",
-    "IA: 40 productos revisados (fotos, guía de tallas y textos) · quedan 222",
-    "⏱ revisión con IA: 1325 s",
-    "⏱ vigilante: 133 s",
+    "IA: 133 productos revisados (fotos, guía de tallas y textos) · quedan 88",
+    "⏱ revisión con IA: 1202 s",
+    "⏱ vigilante: 103 s",
     "⏱ estudio de fotos: 0 s",
     "⏱ enlaces de pago: 0 s",
     "Cambio actualizado: 1 USD = 0.9127 EUR",

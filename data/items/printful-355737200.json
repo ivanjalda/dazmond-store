@@ -15,6 +15,9 @@
  "ai_gender": "unisex",
  "ai_priority": true,
  "ai_type": "Resort Shirt",
+ "ai_ver": 2,
+ "art_note": "Flat mannequin template rendering lacks the depth and sophistication expected of a luxury fashion house.",
+ "art_score": 3,
  "available": true,
  "badge": "new",
  "categories": [
@@ -24,10 +27,10 @@
  "cg": "printful-355737200",
  "color": "White",
  "created": "2026-11-22",
- "desc_en": "A statement of summer elegance. The Soleil d'Or resort shirt redefines relaxed sophistication. Its fluid design embraces the silhouette with magnetic presence. Crafted to order to ensure absolute exclusivity. The all-over print brings a subtle dynamism to the piece. Available with worldwide shipping. An essential garment for sunny days and endless sunsets. Mastery in every line defines the character of DAZMOND.",
- "desc_es": "Una declaración de elegancia estival. La camisa resort Soleil d'Or redefine la sofisticación relajada. Su diseño fluido envuelve la silueta con una presencia magnética. Confeccionada bajo demanda para garantizar una exclusividad absoluta. El estampado integral aporta un dinamismo sutil a la pieza. Disponible con envío a todo el mundo. Una prenda esencial para los días de sol y los atardeceres infinitos. La maestría en cada línea define el carácter de DAZMOND.",
- "details_en": "· Made to order\n· Worldwide shipping",
- "details_es": "· Hecho bajo demanda\n· Envío a todo el mundo",
+ "desc_en": "A sublime expression of summer elegance. This piece is defined by its geometric print in golden tones set against an immaculate white base. Crafted to order to ensure absolute exclusivity. Available for worldwide shipping.",
+ "desc_es": "Una expresion sublime de elegancia estival. Esta pieza destaca por su estampado geometrico en tonos dorados sobre una base blanca impoluta. Confeccionada bajo pedido para asegurar una exclusividad absoluta. Disponible para envio mundial.",
+ "details_en": "· Made to order\n· Available with worldwide shipping",
+ "details_es": "· Hecho bajo pedido\n· Disponible con envio mundial",
  "display_images": [
   "https://files.cdn.printful.com/files/53b/53bf85fd712f1b00c78b287920b939e4_preview.png"
  ],
@@ -47,6 +50,7 @@
  "name_en": "Soleil d'Or Resort Shirt",
  "name_es": "Camisa Resort Soleil d'Or",
  "needs_review": false,
+ "needs_studio": true,
  "page": true,
  "price_usd": 64.99,
  "rank": 441,

@@ -18,12 +18,15 @@
  "ai_cats": [
   "hombre/polos"
  ],
- "ai_color": "Black",
+ "ai_color": "black",
  "ai_copy": true,
  "ai_done": true,
  "ai_gender": "men",
  "ai_priority": true,
  "ai_type": "polo shirt",
+ "ai_ver": 2,
+ "art_note": "Clean studio model shot, but lacks the high-end dramatic lighting expected of a top luxury house.",
+ "art_score": 6,
  "available": true,
  "badge": "new",
  "categories": [
@@ -32,10 +35,10 @@
  "cg": "printful-345440561",
  "color": "Black",
  "created": "2026-11-22",
- "desc_en": "Sleek polo in deep black. Polished, contemporary silhouette defining modern elegance. Impeccable crafting for the discerning wardrobe. Each piece is crafted made-to-order. Available with worldwide shipping.",
- "desc_es": "Polo elegante en negro profundo. Silueta pulida y contemporánea que define la elegancia moderna. Confección impecable para el guardarropa exigente. Cada pieza es elaborada bajo pedido. Disponible con envío internacional.",
- "details_en": "· Made-to-order\n· Worldwide shipping available",
- "details_es": "· Hecho a pedido\n· Envío mundial disponible",
+ "desc_en": "A refined silhouette that redefines casual elegance. This piece delivers an impeccable presence with a structured and sophisticated design. Each garment is made to order to ensure ultimate exclusivity. Available with worldwide shipping.",
+ "desc_es": "Una silueta depurada que redefine la elegancia casual. Esta pieza ofrece una presencia impecable con un diseño estructurado y sofisticado. Cada prenda se elabora bajo pedido para garantizar la máxima exclusividad. Disponible con envío a todo el mundo.",
+ "details_en": "· Made to order\n· Worldwide shipping",
+ "details_es": "· Confección bajo pedido\n· Envío a todo el mundo",
  "display_images": [
   "https://files.cdn.printful.com/files/625/6253008ce59ec05b71998e67f886b8c2_preview.png"
  ],
@@ -55,6 +58,7 @@
  "name_en": "Kinetic Elite Polo · Black",
  "name_es": "Polo Kinetic Elite · Negro",
  "needs_review": false,
+ "needs_studio": true,
  "page": true,
  "price_usd": 81.99,
  "rank": 473,
