@@ -118,8 +118,8 @@ def fit_design(path, key, r, pattern):
         s = min(bw / img.width, bh / img.height)
         return img.resize((max(1, int(img.width * s)), max(1, int(img.height * s))), Image.LANCZOS)
 
-    if pattern:
-        # estampado: cubre toda la pieza (el patrón puede seguir por el borde, es su naturaleza)
+    if pattern or "corbata" in key:
+        # estampado (y corbatas, que siempre van estampadas de punta a punta): cubre toda la pieza (el patrón puede seguir por el borde, es su naturaleza)
         s = max(W / src.width, H / src.height)
         big = src.resize((int(src.width * s) + 1, int(src.height * s) + 1), Image.LANCZOS)
         x, y = (big.width - W) // 2, (big.height - H) // 2
