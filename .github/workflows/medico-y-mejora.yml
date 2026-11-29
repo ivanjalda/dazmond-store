@@ -35,6 +35,9 @@ jobs:
       - name: 2. Mejora diaria (fichas con IA, más vendidos arriba, informe con ideas)
         run: python scripts/mejora_diaria.py
 
+      - name: 2b. Reunión semanal de dirección (comité de IA, se compara con las marcas de referencia)
+        run: python scripts/reunion.py
+
       - name: 3. Guardar cambios
         id: guardar
         run: |
