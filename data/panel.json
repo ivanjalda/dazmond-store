@@ -1,7 +1,7 @@
 {
   "key": "",
   "owner": "891c8a9d330d7ced174a2a53929b4b26e365eca63e3fd0649e6c10ab07123735",
-  "updated": "2026-11-29 18:42 UTC",
+  "updated": "2026-11-29 19:42 UTC",
   "totals": {
     "catalogo": 2547,
     "a_la_vista": 2442,
@@ -13,7 +13,7 @@
     "sin_boton_de_pago": 0,
     "seccion_dudosa": 9,
     "ventas_30_dias": 0,
-    "visitas_30_dias": 2438,
+    "visitas_30_dias": 2442,
     "fotos_de_campana": 0
   },
   "reasons": {
@@ -231,30 +231,30 @@
       "v": 2
     },
     {
+      "id": "printful-374546510-athletic-grey-triblend",
+      "n": "Camiseta Triblend Gris Athletic · Athletic Grey Triblend",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/e7a/e7ac21af2bfee8928e4d01d16444e62f_preview.png",
+      "c": "hombre/camiseta",
+      "pr": 39.99,
+      "v": 2
+    },
+    {
+      "id": "printful-383320103",
+      "n": "Camisa All-Over Print DAZ",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/4bd/4bd06c7406c557b0deac431ff6f32fc0_preview.png",
+      "c": "hombre/camisas",
+      "pr": 64.99,
+      "v": 2
+    },
+    {
       "id": "printful-350464341",
       "n": "Toalla de Playa Primal Essence",
       "s": "Printful",
       "img": "https://files.cdn.printful.com/files/7ff/7ff014ceba4be5ed4abd9786b71399c6_preview.png",
       "c": "decor",
       "pr": 48.99,
-      "v": 2
-    },
-    {
-      "id": "shopify-design-all-over-print-womens-overall",
-      "n": "Mono Ancho Olive Velvet Kiss",
-      "s": "Shopify",
-      "img": "assets/products/shop/9f87137c2db994a17639.jpg",
-      "c": "mujer/vestidos-monos-petos",
-      "pr": 27.99,
-      "v": 2
-    },
-    {
-      "id": "interestprint-design-mens-all-over-print-jacket",
-      "n": "Chaqueta Golden Heritage · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/67b86f5e59b5bb200a76.jpg",
-      "c": "hombre/abrigo-chaqueta-sueter",
-      "pr": 35.99,
       "v": 2
     }
   ],
@@ -1286,15 +1286,15 @@
     "CSV leído: telegram.csv",
     "Printify: 96 piezas leídas",
     "Printful: 769 piezas (0 actualizadas ahora)",
-    "⏱ lectura de proveedores: 14 s",
+    "⏱ lectura de proveedores: 13 s",
     "Productos en catálogo: 2547 · a la vista: 2446 · archivados: 101",
     "⏱ catálogo, precios y limpieza: 0 s",
     "Stripe: ventas leídas de 0 productos",
     "Firebase: visitas leídas de 2417 piezas",
-    "⏱ ventas, visitas y cupones: 2 s",
+    "⏱ ventas, visitas y cupones: 3 s",
     "Campaña activa: black-week · 0 ofertas · 0 regalos",
     "⏱ revisión con IA: 0 s",
-    "⏱ vigilante: 655 s",
+    "⏱ vigilante: 189 s",
     "⏱ estudio de fotos: 0 s",
     "⏱ enlaces de pago: 0 s",
     "Cambio actualizado: 1 USD = 0.9127 EUR",
