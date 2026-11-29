@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T14:14:20Z",
+  "updated": "2026-11-29T14:41:59Z",
   "products": [
     {
       "id": "printify-6b0b74d7c35b8711590f3b2c",
@@ -29584,7 +29584,7 @@
       "display_images": [
         "https://files.cdn.printful.com/files/489/489b19a33a5cf79419cbe29419df0c95_preview.png"
       ],
-      "available": true,
+      "available": false,
       "price_history": {
         "2026-11-22": 50.99,
         "2026-11-23": 50.99,
@@ -29595,7 +29595,7 @@
         "2026-11-28": 50.99,
         "2026-11-29": 50.99
       },
-      "hidden": false,
+      "hidden": true,
       "score": 15.69,
       "rank": 192,
       "badge": "new",
@@ -29620,7 +29620,7 @@
       "stripe_link_id": "plink_1UenFYLJVU4oTPuXToRGlPhT",
       "stripe_price_cents": 5099,
       "stripe_site": "https://dazmond.com",
-      "page": true,
+      "page": false,
       "ai_images": {
         "keep": [
           {
@@ -74097,7 +74097,8 @@
       "supplier_id": "358793289",
       "source_title": "Pantalón DAZ de chándal para mujer",
       "categories": [
-        "mujer/chaqueta-sudadera-sueter"
+        "hombre/pantalones",
+        "mujer/pantalones"
       ],
       "cost_usd": 43.48,
       "sizes": [
@@ -74174,10 +74175,10 @@
       "badge": "new",
       "fam": "pantalon-chandal-mujer",
       "look": [
-        "printify-6b06674fd3c2aadbe1007e0e",
-        "printful-383192424-black",
-        "printful-379237645",
-        "printful-338164153"
+        "printify-6b0b74d7c35b8711590f3b2c",
+        "printify-6b0b74d33c85bf6ee2015bab",
+        "printify-6b0b74f0797173f431078356-black",
+        "printify-6b06675510baa70da607308a"
       ],
       "page": true,
       "stripe_product_id": "prod_Vg34adUEAUkH7I",
@@ -74211,11 +74212,12 @@
         ],
         "guides": []
       },
-      "ai_type": "Joggers",
-      "ai_gender": "women",
+      "ai_type": "pants",
+      "ai_gender": "unisex",
       "ai_color": "White",
       "ai_cats": [
-        "mujer/chaqueta-sudadera-sueter"
+        "hombre/pantalones",
+        "mujer/pantalones"
       ],
       "details_es": "· Confección bajo demanda\n· Envío a todo el mundo",
       "details_en": "· Made-to-order piece\n· Worldwide shipping",
@@ -74227,7 +74229,8 @@
         "assets/products/shop/6fe4fafeb473e07f322e.jpg",
         "assets/products/shop/099ea94639d1de07c74d.jpg",
         "assets/products/shop/f8162cc57c69257de0db.jpg"
-      ]
+      ],
+      "audited": "2026-11-29"
     },
     {
       "id": "printful-358793469",
@@ -127514,7 +127517,7 @@
         "assets/products/shop/4dc7e9f5b86a6decbcf8.jpg",
         "assets/products/shop/cafa55659bf89e4a29ec.jpg"
       ],
-      "available": true,
+      "available": false,
       "price_history": {
         "2026-11-19": 21.99,
         "2026-11-20": 21.99,
@@ -127528,7 +127531,7 @@
         "2026-11-28": 19.99,
         "2026-11-29": 19.99
       },
-      "hidden": false,
+      "hidden": true,
       "score": 12.2,
       "rank": 872,
       "badge": "new",
@@ -127538,7 +127541,7 @@
         "printify-6b0b74f0797173f431078356-black",
         "printify-6b06675510baa70da607308a"
       ],
-      "page": true,
+      "page": false,
       "shipping_usd": 8.0,
       "shipping_worst_usd": 12.8,
       "img_checked": "2026-11-27",
@@ -127654,7 +127657,7 @@
         "assets/products/shop/798c357cdf1cb0229c2e.jpg",
         "assets/products/shop/9a3bf75ebe483ebaef5a.jpg"
       ],
-      "available": true,
+      "available": false,
       "price_history": {
         "2026-11-19": 21.99,
         "2026-11-20": 21.99,
@@ -127668,7 +127671,7 @@
         "2026-11-28": 19.99,
         "2026-11-29": 19.99
       },
-      "hidden": false,
+      "hidden": true,
       "score": 12.2,
       "rank": 873,
       "badge": "new",
@@ -127678,7 +127681,7 @@
         "printify-6b0b74f0797173f431078356-black",
         "printify-6b06675510baa70da607308a"
       ],
-      "page": true,
+      "page": false,
       "shipping_usd": 8.0,
       "shipping_worst_usd": 12.8,
       "img_checked": "2026-11-27",
