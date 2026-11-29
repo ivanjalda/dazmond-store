@@ -106,13 +106,13 @@ def main():
     best = sorted([p for p in vis if s.get(p["id"], {}).get("sales_30d")],
                   key=lambda p: -s[p["id"]]["sales_30d"])[:8]
     for p in vis:
-        if p.get("badge") in ("Más vendido", "Nuevo"):
+        if p.get("badge") in ("bestseller", "new", "Más vendido", "Nuevo"):
             p.pop("badge", None)
     for i, p in enumerate(best):
-        p["badge"] = "Más vendido"
+        p["badge"] = "bestseller"
         p["rank"] = i + 1
     for p in new_week[:12]:
-        p.setdefault("badge", "Nuevo")
+        p.setdefault("badge", "new")
     data["products"] = products
     save_json("products.json", data)
     try:  # la web se actualiza ya con los textos y etiquetas nuevos

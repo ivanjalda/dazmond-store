@@ -91,7 +91,7 @@ def facts(k):
             secs[c] = secs.get(c, 0) + 1
         f["productos_visibles"] = len(vis)
         f["secciones"] = dict(sorted(secs.items(), key=lambda x: -x[1])[:30])
-        f["mas_vendidos"] = [p.get("name_es") for p in vis if p.get("badge") == "Más vendido"][:8]
+        f["mas_vendidos"] = [p.get("name_es") for p in vis if p.get("badge") in ("bestseller", "hot")][:8]
         f["mejora_diaria"] = (load_json("mejora.json", {}).get("history") or [])[-7:]
         f["medico"] = (load_json("medico.json", {}).get("history") or [])[-24:]
     try:
