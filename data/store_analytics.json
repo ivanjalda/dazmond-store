@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T00:42:28Z",
+  "updated": "2026-11-29T00:56:00Z",
   "note": "El motor diario rellena este archivo. Ventas: desde Stripe. Visitas y clics: desde Firebase cuando esté conectado.",
   "products": {
     "printful-demo-001": {
@@ -2543,9 +2543,9 @@
       "revenue_30d": 0.0
     },
     "interestprint-10oz-whiskey-glass-ships-from-usa": {
-      "views": 0,
+      "views": 1,
       "clicks": 0,
-      "views_today": 0,
+      "views_today": 1,
       "sales_30d": 0,
       "sales_today": 0,
       "visual_verified": true,
