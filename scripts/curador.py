@@ -39,7 +39,7 @@ def log(m):
 SPORT = re.compile(r"legging|capri|compres|sports? bra|sujetador deport|basketball|baloncesto|"
                    r"\bjersey\b(?!.*(baseball|b[ée]isbol|hockey))|yoga|\bgym\b|athletic short|bike short|biker|"
                    r"rash ?guard|\bsocks?\b|calcet|mallas", re.I)
-WOMEN_ONLY = re.compile(r"dress|vestido|skirt|falda|palazzo|wide[- ]leg|blouse|blusa|bikini|swimsuit|one[- ]piece|plunge|criss ?cross|"
+WOMEN_ONLY = re.compile(r"dress|vestido|skirt|falda|palazzo|wide[- ]leg|blouse|blusa|bikini|swimsuit|one[- ]piece|plunge|criss ?cross|handbag|crossbody|clutch|purse|shoulder bag|bolso de mano|bandolera|"
                         r"ba[ñn]ador de mujer|\bbra\b|thong|tanga|nightgown|camis[oó]n|bodysuit|\bbody\b|crop|"
                         r"jumpsuit|romper|\bmono\b|leggings", re.I)
 MEN_ONLY = re.compile(r"swim trunks|boxer|briefs|necktie|corbata|\btie\b", re.I)
@@ -199,7 +199,7 @@ def main():
         pass
 
     moved, n_sec, n_dup, n_col, n_name = [], 0, 0, 0, 0
-    budget = [int(os.environ.get("CURADOR_FOTOS", "120"))]  # fotos revisadas con IA por pasada (se guardan)
+    budget = [int(os.environ.get("CURADOR_FOTOS", "250"))]  # fotos revisadas con IA por pasada (se guardan)
     vis = [p for p in products if not p.get("hidden") and p.get("available") is not False]
     for p in vis:
         typ = f"{p.get('ai_type') or ''} {base_name(p)}"
