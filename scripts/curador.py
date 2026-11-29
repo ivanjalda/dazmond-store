@@ -1,0 +1,313 @@
+#!/usr/bin/env python3
+"""
+CURADOR de la tienda (cada hora, antes del médico). Es el "jefe de sala" que deja cada sección perfecta:
+
+ 1. Cada prenda en SU sección, según el TIPO real de prenda (lo que vio la IA en la foto), nunca por
+    palabras sueltas del nombre o del color (antes una sudadera color "Navy Blazer" acababa en Blazers
+    y una "Gorra de malla" en Mallas).
+ 2. Hombre / mujer bien separados: faldas, vestidos, palazzos, bikinis, tops… solo en mujer.
+ 3. Ropa deportiva (leggings, mallas, sujetadores deportivos, camisetas de baloncesto, calcetines…)
+    sale de DAZMOND y se pasa a DAZ Premium Fit (data/para_dpf.json).
+ 4. Duplicados fuera: misma foto o mismo diseño repetido en la misma sección → se queda el mejor.
+ 5. Fotos "collage" (cuadrícula 2×2 de detalles, que queda horrible) → al fondo; si el producto solo
+    tiene collages, se oculta.
+ 6. Nombres corregidos (p. ej. "Jersey/Camiseta de béisbol" → "Camisa de béisbol").
+ 7. Orden de cada sección por CALIDAD (modelo real, ventas, foto, variedad), no por antigüedad.
+Todo lo que hace queda en data/curador.json y sale en el informe diario de Telegram.
+"""
+
+import json
+import os
+import re
+import sys
+import traceback
+from datetime import datetime, timezone
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from dz_common import ROOT, load_json, notify, save_json  # noqa: E402
+
+NOW = datetime.now(timezone.utc)
+TODAY = NOW.strftime("%Y-%m-%d")
+DPF = os.path.exists(os.path.join(ROOT, "scripts", "dpf_settings.py"))
+
+
+def log(m):
+    print(f"[curador] {m}", flush=True)
+
+
+# ---------- 1. tipo de prenda → sección ----------
+SPORT = re.compile(r"legging|capri|compres|sports? bra|sujetador deport|basketball|baloncesto|"
+                   r"\bjersey\b(?!.*(baseball|b[ée]isbol|hockey))|yoga|\bgym\b|athletic short|bike short|biker|"
+                   r"rash ?guard|\bsocks?\b|calcet|mallas", re.I)
+WOMEN_ONLY = re.compile(r"dress|vestido|skirt|falda|palazzo|wide[- ]leg|blouse|blusa|bikini|swimsuit|one[- ]piece|plunge|criss ?cross|"
+                        r"ba[ñn]ador de mujer|\bbra\b|thong|tanga|nightgown|camis[oó]n|bodysuit|\bbody\b|crop|"
+                        r"jumpsuit|romper|\bmono\b|leggings", re.I)
+MEN_ONLY = re.compile(r"swim trunks|boxer|briefs|necktie|corbata|\btie\b", re.I)
+
+# (patrón del tipo, sección hombre, sección mujer)
+RULES = [
+    (r"\bset\b|conjunto|top & skirt|co-?ord", "hombre/conjuntos", "mujer/conjuntos"),
+    (r"pajama|pijama|bathrobe|albornoz|robe|kimono|nightgown|camis[oó]n|bata", "hombre/albornoz-pijama", "mujer/batas-pijamas"),
+    (r"blazer|suit jacket|jackets & blazers|americana", "hombre/americana-blazer", "mujer/chaqueta-sudadera-sueter"),
+    (r"hoodie|sweatshirt|quarter[- ]zip|crewneck|sudadera", "hombre/chandal-sudaderas", "mujer/chaqueta-sudadera-sueter"),
+    (r"track ?suit|ch[aá]ndal|sweatpants|track pants|jogger", "hombre/chandal-sudaderas", "mujer/pantalones"),
+    (r"sweater|cardigan|c[aá]rdigan|su[eé]ter|jersey de punto|knit", "hombre/abrigo-chaqueta-sueter", "mujer/chaqueta-sudadera-sueter"),
+    (r"jacket|coat|windbreaker|bomber|parka|puffer|cazadora|chaqueta|abrigo|cortavientos|\bvest\b|chaleco", "hombre/abrigo-chaqueta-sueter", "mujer/chaqueta-sudadera-sueter"),
+    (r"polo", "hombre/polos", "mujer/polo"),
+    (r"t-?shirt|\btee\b|tank|camiseta|\btop\b|blouse|blusa", "hombre/camiseta", "mujer/camisetas-blusas-tops"),
+    (r"baseball|b[ée]isbol|hockey|hawaiian|button|long sleeve shirt|\bshirt\b|camisa", "hombre/camisas", "mujer/camisas"),
+    (r"dress|vestido|jumpsuit|romper|\bmono\b", None, "mujer/vestidos-monos-petos"),
+    (r"skirt|falda", None, "mujer/falda"),
+    (r"bodysuit|\bbody\b", None, "mujer/bodies"),
+    (r"swim trunks", "hombre/banador", None),
+    (r"bikini|swimsuit|ba[ñn]ador|swim", "hombre/banador", "mujer/trajes-bano"),
+    (r"shorts|bermuda", "hombre/pantalones-cortos", "mujer/pantalones-cortos"),
+    (r"pants|trousers|chino|palazzo|wide[- ]leg|pantal[oó]n", "hombre/pantalones", "mujer/pantalones"),
+    (r"underwear|briefs|boxer|thong|tanga|braguita|lingerie|\bbra\b", "hombre/ropa-interior", "mujer/ropa-interior"),
+    (r"belt|cintur[oó]n", "hombre/cinturon", None),
+    (r"wallet|cartera|\bbag\b|bolso|backpack|mochila|tote|clutch", "hombre/bolsos-carteras", "mujer/bolsos-carteras"),
+    (r"beanie|\bcap\b|gorra|\bhat\b|bucket|visor|scarf|bufanda|gorro", "hombre/gorro-bufanda", "mujer/gorros-bufandas"),
+]
+RULES = [(re.compile(a, re.I), h, m) for a, h, m in RULES]
+
+
+def base_name(p):
+    return re.split(r"\s+·\s+", p.get("name_es") or "")[0]
+
+
+def gender_of(p, kind):
+    g = str(p.get("ai_gender") or p.get("gender") or "unisex").lower()
+    if WOMEN_ONLY.search(kind) or re.search(r"\bmujer|women|woman|lady|femenin", base_name(p), re.I):
+        return "women"
+    if MEN_ONLY.search(kind) or re.search(r"\bhombre\b|\bmen\b|masculin", base_name(p), re.I):
+        return "men"
+    return "women" if g.startswith(("wom", "fem", "muj")) else "men" if g.startswith(("men", "male", "hom")) else "unisex"
+
+
+def target_cats(p):
+    cats = p.get("categories") or []
+    if any(c.startswith(("calzado", "decor")) for c in cats):
+        return None  # calzado y decoración se quedan donde están
+    kind = f"{p.get('ai_type') or ''} | {base_name(p)}"
+    typ = str(p.get("ai_type") or "")
+    for rx, h, m in RULES:
+        if rx.search(typ) or (not typ and rx.search(base_name(p))):
+            g = gender_of(p, kind)
+            out = []
+            if g in ("men", "unisex") and h:
+                out.append(h)
+            if g in ("women", "unisex") and m:
+                out.append(m)
+            return out or [x for x in (h, m) if x][:1]
+    return None
+
+
+# ---------- 4/5. huella de la foto y collages ----------
+def _img(path):
+    try:
+        from PIL import Image
+        f = path if os.path.isabs(path) else os.path.join(ROOT, path.lstrip("/"))
+        if not os.path.exists(f):
+            return None
+        return Image.open(f).convert("L")
+    except Exception:
+        return None
+
+
+def ahash(path, cache):
+    if path in cache.get("hash", {}):
+        return cache["hash"][path]
+    im = _img(path)
+    h = None
+    if im is not None:
+        s = im.resize((16, 16))
+        px = list(s.getdata())
+        avg = sum(px) / len(px)
+        h = "".join("1" if v > avg else "0" for v in px)
+    cache.setdefault("hash", {})[path] = h
+    return h
+
+
+def is_collage(path, cache):
+    if path in cache.get("collage", {}):
+        return cache["collage"][path]
+    im = _img(path)
+    res = False
+    if im is not None:
+        s = im.resize((120, 120))
+        W = s.load()
+        def band(vertical):
+            best = 0
+            for k in range(54, 66):
+                vals = [W[k, i] if vertical else W[i, k] for i in range(4, 116)]
+                light = sum(1 for v in vals if v > 228) / len(vals)
+                best = max(best, light)
+            return best
+        # dos líneas blancas que cruzan el centro + mucho blanco/gris en total = cuadrícula de detalles
+        whites = sum(1 for v in s.getdata() if v > 200) / (120 * 120)
+        res = band(True) > 0.93 and band(False) > 0.93 and whites > 0.45
+    cache.setdefault("collage", {})[path] = res
+    return res
+
+
+def model_gender(path, cache, budget):
+    """Quién sale en la foto principal: 'hombre', 'mujer' o 'ninguno' (IA con foto, guardado para no repetir)."""
+    mg = cache.setdefault("modelo", {})
+    if path in mg:
+        return mg[path]
+    if budget[0] <= 0:
+        return None
+    try:
+        import base64
+        import ai_vision
+        f = path if os.path.isabs(path) else os.path.join(ROOT, path.lstrip("/"))
+        if not os.path.exists(f):
+            return None
+        small = ai_vision._shrink(f) if hasattr(ai_vision, "_shrink") else f
+        with open(small, "rb") as fh:
+            data = base64.b64encode(fh.read()).decode()
+        budget[0] -= 1
+        out = ai_vision.generate_json({"contents": [{"role": "user", "parts": [
+            {"text": 'Mira la foto de este producto de ropa. ¿Sale una persona llevándolo? Responde SOLO JSON: '
+                     '{"genero":"hombre"|"mujer"|"ninguno"}'},
+            {"inline_data": {"mime_type": "image/jpeg", "data": data}}]}],
+            "generationConfig": {"responseMimeType": "application/json", "temperature": 0}})
+        g = str((out or {}).get("genero", "")).lower()
+        mg[path] = g if g in ("hombre", "mujer", "ninguno") else None
+        return mg[path]
+    except Exception as e:
+        log(f"foto modelo: {str(e)[:80]}")
+        return None
+
+
+def dist(a, b):
+    return sum(x != y for x, y in zip(a, b)) if a and b else 999
+
+
+def main():
+    data = load_json("products.json", {"products": []})
+    products = data.get("products", [])
+    cache = load_json("curador_cache.json", {})
+    st = load_json("curador.json", {"days": {}})
+    today = st["days"].setdefault(TODAY, {"secciones": 0, "deporte_a_dpf": 0, "duplicados": 0, "collages": 0,
+                                          "nombres": 0, "ejemplos": []})
+    sales = {}
+    try:
+        from autonomous_store_engine import stripe_sales
+        sales = stripe_sales({}) or {}
+    except Exception:
+        pass
+
+    moved, n_sec, n_dup, n_col, n_name = [], 0, 0, 0, 0
+    budget = [int(os.environ.get("CURADOR_FOTOS", "120"))]  # fotos revisadas con IA por pasada (se guardan)
+    vis = [p for p in products if not p.get("hidden") and p.get("available") is not False]
+    for p in vis:
+        typ = f"{p.get('ai_type') or ''} {base_name(p)}"
+        # 3. deporte → DAZ Premium Fit (solo en DAZMOND)
+        if not DPF and SPORT.search(typ) and not re.search(r"baseball|b[ée]isbol|hockey", typ, re.I):
+            p["hidden"], p["moved_to"] = True, "dpf"
+            moved.append(p)
+            continue
+        # 1/2. sección correcta
+        t = target_cats(p)
+        if t and len(t) == 2 and p.get("display_images"):
+            # prenda unisex: si en la foto sale una mujer, solo en mujer; si sale un hombre, solo en hombre
+            mg = model_gender(p["display_images"][0], cache, budget)
+            if mg == "mujer":
+                t = [c for c in t if c.startswith("mujer/")] or t
+            elif mg == "hombre":
+                t = [c for c in t if c.startswith("hombre/")] or t
+        if t and sorted(t) != sorted(p.get("categories") or []):
+            if len(today["ejemplos"]) < 8:
+                today["ejemplos"].append(f"{base_name(p)[:40]}: {', '.join(p.get('categories') or [])} → {', '.join(t)}")
+            p["categories"], p["cats_curador"] = t, TODAY
+            n_sec += 1
+        # 6. nombres
+        for k, new in (("name_es", "Camisa de béisbol"), ("name_en", "Baseball Shirt")):
+            v = p.get(k) or ""
+            v2 = re.sub(r"^(camiseta|jersey|camisa) de (b[ée]isbol|hockey)", new, v, flags=re.I) if k == "name_es" else \
+                re.sub(r"^(baseball|hockey) (jersey|tee|t-shirt|shirt)", new, v, flags=re.I)
+            if v2 != v:
+                p[k] = v2
+                n_name += 1
+        # 5. collages al fondo
+        imgs = p.get("display_images") or []
+        if imgs and is_collage(imgs[0], cache):
+            good = [i for i in imgs if not is_collage(i, cache)]
+            if good:
+                p["display_images"] = good + [i for i in imgs if i not in good]
+            else:
+                p["hidden"], p["hidden_reason"] = True, "solo fotos collage"
+            n_col += 1
+
+    # 4. duplicados por sección (misma foto principal o mismo nombre base)
+    vis = [p for p in products if not p.get("hidden") and p.get("available") is not False]
+    def quality(p):
+        s = sales.get(p["id"], {})
+        return (5 * s.get("sales_30d", 0) + (3 if p.get("images_model") else 0) + len(p.get("display_images") or []) * 0.1
+                + float(p.get("art_score") or 0) * 0.5 + (1 if p.get("cg") else 0))
+    by_sec = {}
+    for p in vis:
+        for c in p.get("categories") or []:
+            by_sec.setdefault(c, []).append(p)
+    hidden_dup = set()
+    for c, items in by_sec.items():
+        items.sort(key=quality, reverse=True)
+        kept = []
+        for p in items:
+            if p["id"] in hidden_dup:
+                continue
+            h = ahash((p.get("display_images") or [""])[0], cache) if p.get("display_images") else None
+            same = False
+            for k in kept:
+                if (h and dist(h, k[1]) <= 6) or (base_name(p).lower() == base_name(k[0]).lower()
+                                                   and (p.get("cg") is None or p.get("cg") != k[0].get("cg"))):
+                    same = True
+                    break
+            if same:
+                hidden_dup.add(p["id"])
+            else:
+                kept.append((p, h))
+    for p in vis:
+        if p["id"] in hidden_dup:
+            p["hidden"], p["hidden_reason"] = True, "duplicado"
+            n_dup += 1
+
+    # 7. orden por calidad dentro de cada sección
+    vis = [p for p in products if not p.get("hidden") and p.get("available") is not False]
+    for i, p in enumerate(sorted(vis, key=quality, reverse=True)):
+        p["rank"] = i + 1
+
+    # deporte para DAZ Premium Fit
+    if moved:
+        prev = load_json("para_dpf.json", {"products": []})
+        ids = {x["id"] for x in prev["products"]}
+        keep = ("id", "supplier", "supplier_id", "name_es", "name_en", "desc_es", "desc_en", "price_usd", "display_images",
+                "images", "sizes", "size_values", "variant_map", "sku_map", "color", "cg", "ai_type", "ai_gender", "categories")
+        for p in moved:
+            if p["id"] not in ids:
+                prev["products"].append({k: p.get(k) for k in keep if p.get(k) is not None} | {"origen": "dazmond"})
+        save_json("para_dpf.json", prev)
+
+    for k, v in (("secciones", n_sec), ("deporte_a_dpf", len(moved)), ("duplicados", n_dup), ("collages", n_col), ("nombres", n_name)):
+        today[k] = today.get(k, 0) + v
+    st["days"] = dict(list(st["days"].items())[-30:])
+    save_json("curador.json", st)
+    save_json("curador_cache.json", cache)
+    data["products"] = products
+    save_json("products.json", data)
+    try:
+        from autonomous_store_engine import write_web_files
+        write_web_files(products)
+    except Exception as e:
+        log(f"no se pudo rehacer la web: {e}")
+    log(f"secciones corregidas {n_sec} · deporte→DPF {len(moved)} · duplicados {n_dup} · collages {n_col} · nombres {n_name}")
+    return 0
+
+
+if __name__ == "__main__":
+    try:
+        sys.exit(main())
+    except Exception:
+        notify("🧹 El curador de la tienda tuvo un fallo:\n" + traceback.format_exc()[-500:])
+        sys.exit(0)
