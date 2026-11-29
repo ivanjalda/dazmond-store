@@ -55,8 +55,11 @@ jobs:
           git add -A data assets p feeds sitemap.xml robots.txt
           if git diff --cached --quiet; then echo "cambios=no" >> $GITHUB_OUTPUT; exit 0; fi
           git commit -m "Médico y mejora diaria: arreglos automáticos"
-          git pull --rebase -q || true
-          git push
+          for i in 1 2 3 4; do
+            git pull --rebase -X theirs -q && git push && break
+            git rebase --abort 2>/dev/null || true
+            sleep 8
+          done
           echo "cambios=si" >> $GITHUB_OUTPUT
 
   publicar:
