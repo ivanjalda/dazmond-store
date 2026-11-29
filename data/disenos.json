@@ -196,25 +196,33 @@
     },
     "regimental-gold-navy__corbata.png": {
       "status": "hecho",
-      "products": {},
+      "products": {
+        "corbata": "6b0cb84d45fbfa3252092c21"
+      },
       "date": "2026-11-29",
       "fit": 2
     },
     "regimental-gold-noir__corbata.png": {
       "status": "hecho",
-      "products": {},
+      "products": {
+        "corbata": "6b0cb85100d0f80543063106"
+      },
       "date": "2026-11-29",
       "fit": 2
     },
     "signature-monogram-bordeaux__corbata.png": {
       "status": "hecho",
-      "products": {},
+      "products": {
+        "corbata": "6b0cb85566c9fb5412024a1c"
+      },
       "date": "2026-11-29",
       "fit": 2
     },
     "signature-monogram-noir__corbata.png": {
       "status": "hecho",
-      "products": {},
+      "products": {
+        "corbata": "6b0cb8593537f93c8006bfaa"
+      },
       "date": "2026-11-29",
       "fit": 2
     },
@@ -329,11 +337,13 @@
       "fit": 2
     },
     "maison-stripe-navy-slipper__pantufla-hombre-pantufla-mujer.png": {
-      "status": "pendiente",
+      "status": "hecho",
       "products": {
-        "pantufla-hombre": "6b0caa6c45fbfa32520918fc"
+        "pantufla-hombre": "6b0caa6c45fbfa32520918fc",
+        "pantufla-mujer": "6b0cb848b322007ecc01e867"
       },
-      "date": "2026-11-29"
+      "date": "2026-11-29",
+      "fit": 2
     }
   }
 }
