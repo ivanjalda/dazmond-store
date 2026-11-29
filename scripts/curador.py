@@ -75,8 +75,18 @@ def base_name(p):
     return re.split(r"\s+·\s+", p.get("name_es") or "")[0]
 
 
+def source_text(p):
+    """Lo que dice el PROVEEDOR del producto (categoría de origen, título y tipo original)."""
+    return " | ".join(str(p.get(k) or "") for k in ("shop_category", "source_title", "product_type", "ai_cats"))
+
+
 def gender_of(p, kind):
     g = str(p.get("ai_gender") or p.get("gender") or "unisex").lower()
+    src = source_text(p)
+    if re.search(r"mujer|women|woman|womens|ladies|chicas|girls|femenin", src, re.I) and not re.search(r"unisex|hombre|\bmen\b|mens", src, re.I):
+        return "women"
+    if re.search(r"hombre|\bmen\b|mens\b|caballero|chicos|boys|masculin", src, re.I) and not re.search(r"unisex|mujer|women", src, re.I):
+        return "men"
     if WOMEN_ONLY.search(kind) or re.search(r"\bmujer|women|woman|lady|femenin", base_name(p), re.I):
         return "women"
     if MEN_ONLY.search(kind) or re.search(r"\bhombre\b|\bmen\b|masculin", base_name(p), re.I):
@@ -91,7 +101,7 @@ def target_cats(p):
     kind = f"{p.get('ai_type') or ''} | {base_name(p)}"
     typ = str(p.get("ai_type") or "")
     for rx, h, m in RULES:
-        if rx.search(typ) or (not typ and rx.search(base_name(p))):
+        if rx.search(typ) or (not typ and (rx.search(base_name(p)) or rx.search(source_text(p)))):
             g = gender_of(p, kind)
             out = []
             if g in ("men", "unisex") and h:
@@ -215,7 +225,9 @@ def main():
             mg = model_gender(p["display_images"][0], cache, budget)
             if mg == "mujer":
                 t = [c for c in t if c.startswith("mujer/")] or t
-            elif mg == "hombre":
+            elif mg is not None:
+                # sale un hombre o no sale nadie: prenda unisex de corte masculino → solo en HOMBRE
+                # (en MUJER solo prendas de mujer o fotos con modelo mujer, como piden las marcas de lujo)
                 t = [c for c in t if c.startswith("hombre/")] or t
         if t and sorted(t) != sorted(p.get("categories") or []):
             if len(today["ejemplos"]) < 8:
