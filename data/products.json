@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T04:42:05Z",
+  "updated": "2026-11-29T05:41:51Z",
   "products": [
     {
       "id": "printify-6b0b74d7c35b8711590f3b2c",
@@ -245,10 +245,10 @@
       "size_guide": [],
       "size_chart": null,
       "source_text": "Royal Emblem Hoodie Black DAZMOND & Co. — Royal Emblem. Made to order.",
-      "name_es": "Sudadera Emblem · Negro",
-      "name_en": "Emblem Sweatshirt · Black",
-      "desc_es": "Una pieza pensada para quien no sigue tendencias: las crea. Confeccionada bajo demanda, con un acabado impecable y una silueta que habla por sí sola.",
-      "desc_en": "For those who don't follow trends — they set them. Made to order, with an impeccable finish and a silhouette that speaks for itself.",
+      "name_es": "Sudadera Royal Emblem",
+      "name_en": "Royal Emblem Hoodie",
+      "desc_es": "Eleve su guardarropa diario con esta sudadera de diseño impecable. Confeccionada en negro profundo, presenta el emblema real que aporta un toque de distinción sutil. Su silueta estructurada ofrece una comodidad inigualable sin comprometer la elegancia. Una prenda versátil diseñada para quienes aprecian el lujo discreto en cada detalle. Disponible bajo pedido con envío a todo el mundo.",
+      "desc_en": "Elevate your everyday wardrobe with this impeccably designed hoodie. Tailored in deep black, it features the signature royal emblem providing a subtle touch of distinction. The structured silhouette delivers unmatched comfort without compromising on elegance. A versatile piece crafted for those who appreciate understated luxury in every detail. Available made to order with worldwide shipping.",
       "price_usd": 46.99,
       "margin_pct": 21.4,
       "shipping_usd": 8.79,
@@ -271,8 +271,7 @@
         "https://images-api.printify.com/mockup/6b0b74e1dd73b80fc2039883/32920/98425/royal-emblem-hoodie.jpg?camera_label=back",
         "https://images-api.printify.com/mockup/6b0b74e1dd73b80fc2039883/32920/98426/royal-emblem-hoodie.jpg?camera_label=back-2",
         "https://images-api.printify.com/mockup/6b0b74e1dd73b80fc2039883/32920/98432/royal-emblem-hoodie.jpg?camera_label=folded",
-        "https://images-api.printify.com/mockup/6b0b74e1dd73b80fc2039883/32920/100685/royal-emblem-hoodie.jpg?camera_label=front-collar-closeup",
-        "https://images-api.printify.com/mockup/6b0b74e1dd73b80fc2039883/32920/127738/royal-emblem-hoodie.jpg?camera_label=front-2"
+        "https://images-api.printify.com/mockup/6b0b74e1dd73b80fc2039883/32920/100685/royal-emblem-hoodie.jpg?camera_label=front-collar-closeup"
       ],
       "available": true,
       "price_history": {
@@ -307,7 +306,67 @@
       "stripe_link_id": "plink_1UgwEtLJVU4oTPuXnLjAimPI",
       "stripe_price_cents": 4699,
       "stripe_site": "https://dazmond.com",
-      "page": true
+      "page": true,
+      "art_score": 8,
+      "art_note": "The flatlay lifestyle composition achieves a high-end editorial aesthetic.",
+      "needs_studio": false,
+      "ai_ver": 2,
+      "ai_images": {
+        "keep": [
+          {
+            "u": "https://images-api.printify.com/mockup/6b0b74e1dd73b80fc2039883/32920/98424/royal-emblem-hoodie.jpg?camera_label=front",
+            "k": "product",
+            "q": "ok"
+          },
+          {
+            "u": "https://images-api.printify.com/mockup/6b0b74e1dd73b80fc2039883/32920/98425/royal-emblem-hoodie.jpg?camera_label=back",
+            "k": "product",
+            "q": "ok"
+          },
+          {
+            "u": "https://images-api.printify.com/mockup/6b0b74e1dd73b80fc2039883/32920/98426/royal-emblem-hoodie.jpg?camera_label=back-2",
+            "k": "product",
+            "q": "ok"
+          },
+          {
+            "u": "https://images-api.printify.com/mockup/6b0b74e1dd73b80fc2039883/32920/98432/royal-emblem-hoodie.jpg?camera_label=folded",
+            "k": "product",
+            "q": "ok"
+          },
+          {
+            "u": "https://images-api.printify.com/mockup/6b0b74e1dd73b80fc2039883/32920/100685/royal-emblem-hoodie.jpg?camera_label=front-collar-closeup",
+            "k": "detail",
+            "q": "ok"
+          },
+          {
+            "u": "https://images-api.printify.com/mockup/6b0b74e1dd73b80fc2039883/32920/127738/royal-emblem-hoodie.jpg?camera_label=front-2",
+            "k": "model",
+            "q": "premium"
+          },
+          {
+            "u": "https://images-api.printify.com/mockup/6b0b74e1dd73b80fc2039883/32920/127688/royal-emblem-hoodie.jpg?camera_label=lifestyle-2",
+            "k": "model",
+            "q": "ok"
+          },
+          {
+            "u": "https://images-api.printify.com/mockup/6b0b74e1dd73b80fc2039883/32920/98427/royal-emblem-hoodie.jpg?camera_label=person-1",
+            "k": "model",
+            "q": "ok"
+          }
+        ],
+        "guides": []
+      },
+      "ai_type": "Hoodie",
+      "ai_gender": "unisex",
+      "ai_color": "Black",
+      "ai_cats": [
+        "hombre/chandal-sudaderas",
+        "mujer/chaqueta-sudadera-sueter"
+      ],
+      "details_es": "· Hecho a pedido",
+      "details_en": "· Made to order",
+      "ai_copy": true,
+      "ai_done": true
     },
     {
       "id": "printify-6b0b74eaf51c10d4b50c907e",
