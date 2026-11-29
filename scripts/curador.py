@@ -38,7 +38,7 @@ def log(m):
 # ---------- 1. tipo de prenda → sección ----------
 SPORT = re.compile(r"legging|capri|compres|sports? bra|sujetador deport|basketball|baloncesto|"
                    r"\bjersey\b(?!.*(baseball|b[ée]isbol|hockey))|yoga|\bgym\b|athletic short|bike short|biker|"
-                   r"rash ?guard|\bsocks?\b|calcet|mallas", re.I)
+                   r"rash ?guard|\bsocks?\b|calcet|mallas|deportiv|running|fitness", re.I)
 WOMEN_ONLY = re.compile(r"dress|vestido|skirt|falda|palazzo|wide[- ]leg|blouse|blusa|bikini|swimsuit|one[- ]piece|plunge|criss ?cross|handbag|crossbody|clutch|purse|shoulder bag|bolso de mano|bandolera|"
                         r"ba[ñn]ador de mujer|\bbra\b|thong|tanga|nightgown|camis[oó]n|bodysuit|\bbody\b|crop|"
                         r"jumpsuit|romper|\bmono\b|leggings", re.I)
@@ -96,6 +96,9 @@ def gender_of(p, kind):
 
 def target_cats(p):
     cats = p.get("categories") or []
+    if re.search(r"\btaza|\bmug\b|coj[ií]n|cushion|journal|cuaderno|libreta|p[oó]ster|poster|\bvela\b|candle|blanket|manta|toalla|towel",
+                 f"{base_name(p)} {p.get('ai_type') or ''}", re.I):
+        return ["decor"]  # objetos de casa: siempre en Decor & Lifestyle
     if any(c.startswith(("calzado", "decor")) for c in cats):
         return None  # calzado y decoración se quedan donde están
     kind = f"{p.get('ai_type') or ''} | {base_name(p)}"
