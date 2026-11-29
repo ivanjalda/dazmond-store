@@ -39,7 +39,10 @@
  ],
  "draft": false,
  "fam": "zapatos-acuaticos-premium",
- "fixed_cats": true,
+ "fixed_cats": [
+  "calzado-mujer/zapatillas",
+  "calzado-hombre/zapatillas-hombre"
+ ],
  "gender": "unisex",
  "hidden": false,
  "id": "shopify-zapatos-acuaticos-daz-premium-para-adultos-7",

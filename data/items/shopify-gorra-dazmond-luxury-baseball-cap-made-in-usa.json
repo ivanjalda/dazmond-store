@@ -34,7 +34,10 @@
  ],
  "draft": false,
  "fam": "gorra-luxury-beisbol",
- "fixed_cats": true,
+ "fixed_cats": [
+  "hombre/camisas",
+  "mujer/camisas"
+ ],
  "gender": "unisex",
  "hidden": false,
  "id": "shopify-gorra-dazmond-luxury-baseball-cap-made-in-usa",

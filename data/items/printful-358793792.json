@@ -37,7 +37,10 @@
  ],
  "draft": false,
  "fam": "pantalon-art-chandal",
- "fixed_cats": true,
+ "fixed_cats": [
+  "hombre/chandal-sudaderas",
+  "mujer/pantalones"
+ ],
  "gender": "unisex",
  "hidden": false,
  "id": "printful-358793792",

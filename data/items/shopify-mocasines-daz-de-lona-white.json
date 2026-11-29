@@ -32,7 +32,10 @@
  ],
  "draft": false,
  "fam": "mocasines-luxury-lona",
- "fixed_cats": true,
+ "fixed_cats": [
+  "calzado-mujer/zapatillas",
+  "calzado-hombre/zapatillas-hombre"
+ ],
  "fixed_price": true,
  "gender": "unisex",
  "hidden": false,

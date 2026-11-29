@@ -40,7 +40,10 @@
  ],
  "draft": false,
  "fam": "chaqueta-chandal-luxury",
- "fixed_cats": true,
+ "fixed_cats": [
+  "hombre/abrigo-chaqueta-sueter",
+  "mujer/chaqueta-sudadera-sueter"
+ ],
  "gender": "unisex",
  "hidden": false,
  "id": "printful-366732740",

@@ -39,7 +39,9 @@
  ],
  "draft": false,
  "fam": "botas-piel-sintetica",
- "fixed_cats": true,
+ "fixed_cats": [
+  "calzado-hombre/botas-botines-hombre"
+ ],
  "fixed_price": true,
  "gender": "unisex",
  "hidden": false,

@@ -48,7 +48,10 @@
  ],
  "draft": false,
  "fam": "urban-prestige-luxury",
- "fixed_cats": true,
+ "fixed_cats": [
+  "hombre/chandal-sudaderas",
+  "mujer/chaqueta-sudadera-sueter"
+ ],
  "gender": "unisex",
  "hidden": false,
  "id": "printful-345638355-navy-blazer",

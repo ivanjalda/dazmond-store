@@ -32,7 +32,10 @@
  ],
  "draft": false,
  "fam": "zapatillas-luxury",
- "fixed_cats": true,
+ "fixed_cats": [
+  "calzado-mujer/pantuflas",
+  "calzado-hombre/pantuflas-hombre"
+ ],
  "fixed_price": true,
  "gender": "unisex",
  "hidden": false,

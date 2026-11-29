@@ -48,7 +48,10 @@
  ],
  "draft": false,
  "fam": "camiseta-manga-larga",
- "fixed_cats": true,
+ "fixed_cats": [
+  "hombre/camisas",
+  "mujer/camisas"
+ ],
  "gender": "unisex",
  "hidden": false,
  "id": "printful-374479157-white",

@@ -37,7 +37,9 @@
  ],
  "draft": false,
  "fam": "mocasines-lona-sin",
- "fixed_cats": true,
+ "fixed_cats": [
+  "calzado-hombre/zapatillas-hombre"
+ ],
  "fixed_price": true,
  "gender": "men",
  "hidden": false,

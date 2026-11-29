@@ -39,7 +39,10 @@
  ],
  "draft": false,
  "fam": "zapatos-sin-cordones",
- "fixed_cats": true,
+ "fixed_cats": [
+  "calzado-mujer/zapatillas",
+  "calzado-hombre/zapatillas-hombre"
+ ],
  "fixed_price": true,
  "gender": "unisex",
  "hidden": false,

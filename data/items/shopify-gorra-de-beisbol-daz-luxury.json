@@ -40,7 +40,10 @@
  ],
  "draft": false,
  "fam": "gorra-beisbol-luxury",
- "fixed_cats": true,
+ "fixed_cats": [
+  "hombre/camisas",
+  "mujer/camisas"
+ ],
  "gender": "unisex",
  "hidden": false,
  "id": "shopify-gorra-de-beisbol-daz-luxury",

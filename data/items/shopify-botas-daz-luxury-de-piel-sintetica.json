@@ -36,7 +36,9 @@
  ],
  "draft": false,
  "fam": "botas-luxury-piel",
- "fixed_cats": true,
+ "fixed_cats": [
+  "calzado-hombre/botas-botines-hombre"
+ ],
  "fixed_price": true,
  "gender": "unisex",
  "hidden": false,

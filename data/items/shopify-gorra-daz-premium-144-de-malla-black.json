@@ -38,7 +38,10 @@
  ],
  "draft": false,
  "fam": "gorra-premium-malla",
- "fixed_cats": true,
+ "fixed_cats": [
+  "hombre/gorro-bufanda",
+  "mujer/gorros-bufandas"
+ ],
  "gender": "unisex",
  "hidden": false,
  "id": "shopify-gorra-daz-premium-144-de-malla-black",

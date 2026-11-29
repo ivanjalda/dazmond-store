@@ -35,7 +35,10 @@
  ],
  "draft": false,
  "fam": "zapatos-skate-premium",
- "fixed_cats": true,
+ "fixed_cats": [
+  "calzado-mujer/zapatillas",
+  "calzado-hombre/zapatillas-hombre"
+ ],
  "gender": "unisex",
  "hidden": false,
  "id": "shopify-zapatos-de-skate-daz-premium-de-cuero-de-cana-baja-ligeros-para-adultos-1-white",
