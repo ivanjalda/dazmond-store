@@ -9,6 +9,9 @@
  "ai_material": "Straw and Polyester",
  "ai_priority": true,
  "ai_type": "Tote Bag",
+ "ai_ver": 2,
+ "art_note": "Clean studio isolation shots elevate the product presentation, though lifestyle images feel slightly commercial.",
+ "art_score": 8,
  "available": true,
  "badge": "new",
  "categories": [
@@ -17,10 +20,10 @@
  "cg": "t-bolso-daz-con-bandolera",
  "color": "White",
  "created": "2026-11-19",
- "desc_en": "Elevate your daily collection with this woven tote bag by DAZMOND & Co. Crafted with attention to detail, it features a structured body with a polyester interior lining and durable handles designed for comfortable carrying. Its refined silhouette offers ample capacity for daily essentials, combining practicality with a sophisticated aesthetic. Each piece is made to order with worldwide shipping available.",
- "desc_es": "Eleva tu colección diaria con este bolso tote trenzado de DAZMOND & Co. Confeccionado con atención al detalle, presenta un cuerpo estructurado con forro interior de poliéster y asas duraderas diseñadas para un uso cómodo. Su silueta refinada ofrece una amplia capacidad para tus esenciales diarios, combinando practicidad con una estética sofisticada. Cada pieza se elabora bajo pedido con envíos a todo el mundo.",
- "details_en": "· Woven body with polyester lining\n· Top handles with 14.5 cm drop\n· Dimensions: 30 x 21 cm\n· Clean the interior with a damp cloth and air dry\n· Made-to-order piece with worldwide shipping",
- "details_es": "· Cuerpo trenzado con forro de poliéster\n· Asas superiores con caída de 14.5 cm\n· Dimensiones: 30 x 21 cm\n· Limpiar el interior con un paño húmedo y secar al aire\n· Pieza bajo pedido con envío mundial",
+ "desc_en": "Elevate your accessory collection with this refined piece crafted from straw and polyester. Its structured design offers generous interior capacity, seamlessly combining everyday utility with a natural, sophisticated aesthetic. Ideal for daily wear or distinguished occasions, this tote embodies timeless elegance. Each piece is made to order with worldwide shipping available.",
+ "desc_es": "Eleve su colección de accesorios con esta refinada pieza elaborada en paja y poliéster. Su diseño estructurado ofrece una amplia capacidad interior, combinando funcionalidad con una estética natural y sofisticada. Ideal para el uso diario o para ocasiones distinguidas, este bolso refleja una elegancia atemporal. Cada pieza se elabora bajo pedido y cuenta con envío a todo el mundo.",
+ "details_en": "· Composition: Straw and polyester\n· Clean the interior with a damp cloth and air dry\n· Made to order\n· Worldwide shipping available",
+ "details_es": "· Composición: Paja y poliéster\n· Limpiar el interior con un paño húmedo y secar al aire\n· Fabricado bajo pedido\n· Envío mundial disponible",
  "display_images": [
   "assets/products/shop/05e6d5812885ec141cd9.jpg",
   "assets/products/shop/438524c7b38e3b6d7e6b.jpg",
@@ -45,9 +48,10 @@
   "printful-338164153"
  ],
  "material": "Straw and Polyester",
- "name_en": "Daz Woven Straw Tote Bag · White",
- "name_es": "Bolso de Paja Tejida Daz · Blanco",
+ "name_en": "Woven Straw Tote Bag · White",
+ "name_es": "Bolso de paja tejido · Blanco",
  "needs_review": false,
+ "needs_studio": false,
  "page": true,
  "price_usd": 23.99,
  "rank": 1276,
@@ -57,25 +61,26 @@
  "shop_verified": true,
  "size_chart": {
   "headers": [
-   "Width",
-   "Height",
-   "Strap Drop"
+   "Dimension",
+   "Size"
   ],
   "headers_es": [
-   "Ancho",
-   "Alto",
-   "Caída de correa"
+   "Dimensión",
+   "Medida"
   ],
-  "notes_en": "Measurements are provided in centimeters. Made to order with worldwide shipping available.",
-  "notes_es": "Las medidas se proporcionan en centímetros. Piezas bajo pedido con envío mundial disponible.",
+  "notes_en": "Measurements are provided as a guide. Made to order worldwide.",
+  "notes_es": "Las medidas se proporcionan como guía. Fabricado bajo pedido con envío mundial.",
   "rows": [
    [
-    "30",
-    "21",
-    "14.5"
+    "Length x Width",
+    "30 x 21 cm / 12 x 8 in"
+   ],
+   [
+    "Strap Drop",
+    "14.5 cm / 5.7 in"
    ]
   ],
-  "unit": "cm"
+  "unit": "cm / inches"
  },
  "size_guide": [
   "assets/products/shop/2f25826985008d7b197d.jpg"

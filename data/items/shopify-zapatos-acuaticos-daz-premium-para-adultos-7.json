@@ -1,24 +1,31 @@
 {
+ "ai_cats": [
+  "calzado-hombre/zapatos-elegantes",
+  "calzado-mujer/zapatillas"
+ ],
  "ai_color": "Multicolor",
  "ai_copy": true,
  "ai_done": true,
  "ai_gender": "unisex",
  "ai_material": "Scuba knit upper, TPR rubber sole",
  "ai_priority": true,
- "ai_type": "shoes",
+ "ai_type": "Aquatic Shoes",
+ "ai_ver": 2,
+ "art_note": "Clean studio product shots, but lifestyle and feature composition lean towards standard marketplace presentation.",
+ "art_score": 5,
  "available": true,
  "badge": "new",
  "categories": [
-  "calzado-hombre/zapatillas-hombre",
+  "calzado-hombre/zapatos-elegantes",
   "calzado-mujer/zapatillas"
  ],
  "cg": "t-zapatos-acuaticos-daz-premium-para-adultos",
  "color": "Multicolor",
  "created": "2026-11-19",
- "desc_en": "Engineered for coastal exploration and effortless transition between land and water. These water shoes feature a flexible scuba knit upper enriched with a striking graphic motif in vibrant gradient tones. The streamlined slip-on construction contours precisely to the foot, delivering a soft lining and an ultra-lightweight, packable design. Underfoot, a breathable, non-slip TPR sole paired with a thickened insole shields against hot sand, rough gravel, and sharp coastal surfaces. Pure modern functionality crafted for refined leisure. Made to order with worldwide shipping.",
- "desc_es": "Diseñadas para la libertad costera y un movimiento fluido. Estas zapatillas acuáticas combinan una parte superior de punto scuba elástico con un cautivador estampado gráfico en degradados vibrantes. Su silueta slip-on se ajusta con total precisión al pie, ofreciendo un forro suave y una ligereza plegable pensada para viajar con sobria practicidad. La suela de TPR antideslizante y transpirable, complementada con una plantilla de amortiguación gruesa, protege frente a rocas afiladas y arena caliente. Pieza confeccionada por encargo con envío a todo el mundo.",
- "details_en": "· Scuba knit upper\n· Breathable, non-slip TPR rubber outsole\n· Thickened protective insole for rough terrain\n· Foldable, lightweight slip-on design with heel pull tab\n· Soft quick-drying lining\n· Hand wash cold, air dry\n· Made to order\n· Worldwide shipping",
- "details_es": "· Parte superior en tejido de punto scuba\n· Suela exterior de goma TPR antideslizante y transpirable\n· Plantilla reforzada de mayor grosor para protección en terrenos irregulares\n· Silueta slip-on flexible y plegable con tirador en el talón\n· Forro interior suave de secado rápido\n· Lavar a mano con agua fría y secar al aire\n· Confección por encargo\n· Envío a todo el mundo",
+ "desc_en": "DAZMOND & Co. presents refined footwear designed for aquatic pursuits and seaside leisure. Crafted with a soft scuba knit upper and a durable TPR rubber sole, these lightweight shoes offer effortless slip-on styling. The flexible silhouette adapts seamlessly to coastal environments, combining practicality with contemporary aesthetics. Each pair is made to order and shipped worldwide.",
+ "desc_es": "DAZMOND & Co. presents refined footwear designed for aquatic pursuits and seaside leisure. Crafted with a soft scuba knit upper and a durable TPR rubber sole, these lightweight shoes offer effortless slip-on styling. The flexible silhouette adapts seamlessly to coastal environments, combining practicality with contemporary aesthetics. Each pair is made to order and shipped worldwide.",
+ "details_en": "· Scuba knit upper\n· Anti-slip TPR rubber sole\n· Slip-on style\n· Soft lining\n· Hand wash cold and air dry\n· Made to order\n· Worldwide shipping available",
+ "details_es": "· Parte superior de punto Scuba\n· Suela de goma TPR antideslizante\n· Estilo sin cordones\n· Forro suave\n· Lavar a mano con agua fría y secar al aire\n· Hecho especialmente para usted tan pronto como realiza un pedido\n· Envío mundial disponible",
  "display_images": [
   "assets/products/shop/3938c85e8929ccd4856e.jpg",
   "assets/products/shop/2b24aa19a3887c56ee8b.jpg",
@@ -27,9 +34,7 @@
   "assets/products/shop/0a947b18eda4bd3d2cf8.jpg",
   "assets/products/shop/3824dcc76dc7ec5352d6.jpg",
   "assets/products/shop/92c35106675792987d40.jpg",
-  "assets/products/shop/a56a1ee5bab7b7d0690b.jpg",
-  "assets/products/shop/323d0a481fe93bd9a155.jpg",
-  "assets/products/shop/2ffc1cc5a92b8a76df3a.jpg"
+  "assets/products/shop/a56a1ee5bab7b7d0690b.jpg"
  ],
  "draft": false,
  "fam": "zapatos-acuaticos-premium",
@@ -47,6 +52,7 @@
  "name_en": "Zapatos Acuáticos Daz Dress Shoes · Multicolor",
  "name_es": "Zapatos Zapatos Acuáticos Daz · Multicolor",
  "needs_review": false,
+ "needs_studio": true,
  "page": true,
  "price_usd": 20.99,
  "rank": 1100,

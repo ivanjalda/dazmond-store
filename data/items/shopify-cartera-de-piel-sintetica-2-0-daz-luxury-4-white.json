@@ -3,13 +3,16 @@
   "hombre/bolsos-carteras",
   "mujer/bolsos-carteras"
  ],
- "ai_color": "Multi",
+ "ai_color": "White / Black",
  "ai_copy": true,
  "ai_done": true,
  "ai_gender": "unisex",
  "ai_material": "Synthetic leather",
  "ai_priority": true,
  "ai_type": "Wallet",
+ "ai_ver": 2,
+ "art_note": "Standard e-commerce mockups with basic studio lighting and composited hands, lacking true editorial luxury atmosphere.",
+ "art_score": 4,
  "available": true,
  "badge": "new",
  "categories": [
@@ -19,20 +22,15 @@
  "cg": "t-cartera-de-piel-sintetica-daz-luxury",
  "color": "White",
  "created": "2026-11-19",
- "desc_en": "Exquisitely crafted for modern sophistication. Impeccably designed with premium synthetic leather, it features ample space for your phone, cash, and cards. The lightweight and comfortable silhouette combines utility with style, ensuring effortless elegance for any occasion. Made-to-order piece with worldwide shipping.",
- "desc_es": "Exquisitamente elaborada para la sofisticación moderna. Impecablemente diseñada con cuero sintético de primera calidad, cuenta con un amplio espacio para su teléfono, efectivo y tarjetas. La silueta ligera y cómoda combina funcionalidad con estilo, asegurando una elegancia sin esfuerzo para cualquier ocasión. Pieza confeccionada bajo demanda con envíos a todo el mundo.",
- "details_en": "· High-grade synthetic leather\n· Ample storage for phone, cash, and cards\n· Convenient carry strap\n· Zipper closure\n· Clean regularly with a dry cloth and air dry\n· Made-to-order piece\n· Worldwide shipping",
- "details_es": "· Cuero sintético de alta calidad\n· Espacio amplio para teléfono, efectivo y tarjetas\n· Correa de transporte práctica\n· Cierre de cremallera\n· Limpiar regularmente con un paño seco y secar al aire\n· Pieza confeccionada bajo demanda\n· Envíos a todo el mundo",
+ "desc_en": "Exquisitely crafted for modern sophistication. Impeccably designed with premium synthetic leather, featuring ample space for your phone, cash, and cards. Available in elegant black and sophisticated white interiors with a practical carrying strap. Lightweight and comfortable, this wallet blends convenience with style, ensuring effortless elegance for any occasion. Made to order with worldwide shipping.",
+ "desc_es": "Exquisitamente elaborada para la sofisticación moderna. Impecablemente diseñada con cuero sintético de primera calidad, cuenta con un amplio espacio para su teléfono, efectivo y tarjetas. Disponible en elegantes interiores en negro y blanco sofisticado con una práctica correa de transporte. Ligera y cómoda, esta billetera combina comodidad con estilo, asegurando una elegancia sin esfuerzo para cualquier ocasión. Disponible bajo pedido con envíos a todo el mundo.",
+ "details_en": "· High-quality synthetic leather\n· Ample interior storage\n· Practical carrying strap\n· Zipper closure\n· Clean regularly with a dry cloth and air dry\n· Made to order\n· Worldwide shipping",
+ "details_es": "· Cuero sintético de alta calidad\n· Amplio almacenamiento interior\n· Práctica correa de transporte\n· Cierre con cremallera\n· Limpiar regularmente con un paño seco y secar al aire\n· Hecho bajo pedido\n· Envíos a todo el mundo",
  "display_images": [
   "assets/products/shop/f3acfa54a0e7182f8fe4.jpg",
-  "assets/products/shop/718d3657cfe4c332058a.jpg",
   "assets/products/shop/5b59355d9cab8532a95b.jpg",
-  "assets/products/shop/fbe9c456afefd1e57fec.jpg",
-  "assets/products/shop/419cf435b072e23d4599.jpg",
   "assets/products/shop/f9048fd2ec38e8bbe9f4.jpg",
-  "assets/products/shop/91abc860deed6a7e104d.jpg",
-  "assets/products/shop/5a3827d00732461e4d44.jpg",
-  "assets/products/shop/c1dc94927faf706dbf0b.jpg"
+  "assets/products/shop/91abc860deed6a7e104d.jpg"
  ],
  "draft": false,
  "fam": "cartera-piel-sintetica",
@@ -47,9 +45,10 @@
   "printify-6b0a236acefbb1b2e9077a38"
  ],
  "material": "Synthetic leather",
- "name_en": "DAZ Printed Strap Wallet · White",
- "name_es": "Billetera Estampada con Correa DAZ · Blanco",
+ "name_en": "Synthetic Leather Printed Wallet · White",
+ "name_es": "Billetera de Piel Sintética con Estampado · Blanco",
  "needs_review": false,
+ "needs_studio": true,
  "page": true,
  "price_usd": 22.99,
  "rank": 966,
@@ -64,20 +63,20 @@
    "Thickness"
   ],
   "headers_es": [
-   "Longitud",
+   "Largo",
    "Ancho",
    "Grosor"
   ],
-  "notes_en": "Dimensions are measured manually. Please allow slight variations.",
-  "notes_es": "Las dimensiones se miden manualmente. Permita ligeras variaciones.",
+  "notes_en": "Dimensions are measured manually. A variance of up to 1-2 cm may occur.",
+  "notes_es": "Las dimensiones se miden manualmente. Puede haber una variación de hasta 1-2 cm.",
   "rows": [
    [
-    "19.2 cm / 7.6 in",
-    "10.3 cm / 4.1 in",
-    "2.5 cm / 1.0 in"
+    "19.2",
+    "10.3",
+    "2.5"
    ]
   ],
-  "unit": "cm / in"
+  "unit": "cm"
  },
  "size_guide": [
   "assets/products/shop/5be8ec29fe285dcb29a7.jpg"

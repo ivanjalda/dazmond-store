@@ -3,13 +3,16 @@
   "hombre/bolsos-carteras",
   "mujer/bolsos-carteras"
  ],
- "ai_color": "Multi",
+ "ai_color": "Black / Multi",
  "ai_copy": true,
  "ai_done": true,
  "ai_gender": "unisex",
  "ai_material": "Synthetic leather",
  "ai_priority": true,
  "ai_type": "Wallet",
+ "ai_ver": 2,
+ "art_note": "Standard e-commerce product photography with some low-quality composited shots.",
+ "art_score": 5,
  "available": true,
  "badge": "new",
  "categories": [
@@ -19,19 +22,14 @@
  "cg": "t-cartera-de-piel-sintetica-daz-luxury",
  "color": "Black",
  "created": "2026-11-19",
- "desc_en": "This refined wallet combines avant-garde design with impeccable functionality. Expertly crafted, it features generous interior space for your daily essentials while maintaining a sleek, lightweight silhouette. Refined details and a practical carrying strap ensure effortless versatility for any occasion. Each piece is made to order and available with worldwide shipping.",
- "desc_es": "Esta refinada billetera combina un diseño vanguardista con una funcionalidad impecable. Confeccionada con esmero, presenta un amplio espacio interior para sus esenciales cotidianos, manteniendo una silueta elegante y ligera. Los detalles depurados y la práctica correa de transporte aseguran una versatilidad sin esfuerzo para cualquier ocasión. Cada pieza se elabora bajo pedido y cuenta con envío a todo el mundo.",
- "details_en": "· Composition: Synthetic leather\n· Closure: Metal zipper\n· Includes removable hand strap\n· Regular cleaning with a dry cloth\n· Made to order",
- "details_es": "· Composición: Cuero sintético\n· Cierre: Cremallera metálica\n· Incluye correa de mano extraíble\n· Limpieza regular con un paño seco\n· Hecho bajo pedido",
+ "desc_en": "This synthetic leather wallet is exquisitely crafted for modern sophistication. Impeccably designed, it features ample space for your phone, cash, and cards. Complete with a practical carrying strap, it combines comfort with functionality. The modern aesthetic makes it suitable for both formal and informal occasions. Available made-to-order with worldwide shipping.",
+ "desc_es": "Esta billetera de cuero sintético está exquisitamente elaborada para la sofisticación moderna. Impecablemente diseñada, cuenta con un amplio espacio para su teléfono, efectivo y tarjetas. Disponible con una práctica correa de transporte, combina comodidad con funcionalidad. La estética moderna la hace adecuada tanto para eventos formales como informales. Disponible para pedido anticipado con envío a todo el mundo.",
+ "details_en": "· High-quality synthetic leather\n· Storage for phone, cash, and cards\n· Carrying strap included\n· Zip closure\n· Clean regularly with a dry cloth and air dry\n· Made to order with worldwide shipping",
+ "details_es": "· Cuero sintético de alta calidad\n· Espacio para teléfono, efectivo y tarjetas\n· Correa de transporte incluida\n· Cierre de cremallera\n· Limpiar regularmente con un paño seco y secar al aire\n· Hecho bajo pedido con envío mundial",
  "display_images": [
   "assets/products/shop/c2e1d432e8d266f99156.jpg",
-  "assets/products/shop/ae342a3d7783ed310b42.jpg",
-  "assets/products/shop/7ab0197ff31e6328d772.jpg",
-  "assets/products/shop/9c9bd8909130c5fb3ae7.jpg",
   "assets/products/shop/32380fa0a2d60138e455.jpg",
   "assets/products/shop/b88edc1e86176fb1dd92.jpg",
-  "assets/products/shop/1b2094a8558cc2700202.jpg",
-  "assets/products/shop/2e8278a6b73c937f017a.jpg",
   "assets/products/shop/6a804e361e686bf39e25.jpg"
  ],
  "draft": false,
@@ -47,9 +45,10 @@
   "printify-6b0a236acefbb1b2e9077a38"
  ],
  "material": "Synthetic leather",
- "name_en": "DAZ Printed Strap Wallet · Black",
- "name_es": "Billetera Estampada con Correa DAZ · Negro",
+ "name_en": "Synthetic Leather Printed Wallet · Black",
+ "name_es": "Billetera de Piel Sintética con Estampado · Negro",
  "needs_review": false,
+ "needs_studio": true,
  "page": true,
  "price_usd": 22.99,
  "rank": 959,
@@ -59,21 +58,21 @@
  "shop_verified": true,
  "size_chart": {
   "headers": [
+   "Length",
    "Width",
-   "Height",
-   "Depth"
+   "Height"
   ],
   "headers_es": [
-   "Ancho",
-   "Alto",
-   "Profundidad"
+   "Longitud",
+   "Anchura",
+   "Altura"
   ],
-  "notes_en": "Measurements are provided in centimeters.",
-  "notes_es": "Las medidas se proporcionan en centímetros.",
+  "notes_en": "Measurements provided in centimeters.",
+  "notes_es": "Medidas proporcionadas en centímetros.",
   "rows": [
    [
-    "10.3",
     "19.2",
+    "10.3",
     "2.5"
    ]
   ],

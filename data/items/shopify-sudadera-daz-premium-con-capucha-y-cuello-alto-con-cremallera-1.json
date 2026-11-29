@@ -1,26 +1,31 @@
 {
  "ai_cats": [
-  "hombre/chandal-sudaderas"
+  "hombre/chandal-sudaderas",
+  "mujer/chaqueta-sudadera-sueter"
  ],
  "ai_color": "red",
  "ai_copy": true,
  "ai_done": true,
- "ai_gender": "men",
+ "ai_gender": "unisex",
  "ai_material": "polyester, spandex, cotton",
  "ai_priority": true,
  "ai_type": "hoodie",
+ "ai_ver": 2,
+ "art_note": "The imagery relies on flat digital mockups and generic template compositions that lack true luxury lighting and depth.",
+ "art_score": 3,
  "available": true,
  "badge": "new",
  "categories": [
-  "hombre/chandal-sudaderas"
+  "hombre/chandal-sudaderas",
+  "mujer/chaqueta-sudadera-sueter"
  ],
  "cg": "t-sudadera-daz-premium-con-capucha-y-cuello-alto-con-cremallera",
  "color": "red",
  "created": "2026-11-19",
- "desc_en": "A refined silhouette redefining casual elegance. This piece combines a soft touch cotton, polyester and spandex blend. The design features a high collar with full zip and an adjustable drawstring hood. Tailored to provide versatility in every movement. Made-to-order pieces with worldwide shipping to ensure exclusivity and sustainability.",
- "desc_es": "Una silueta refinada que redefine la elegancia casual. Esta prenda combina una mezcla de algodón, poliéster y elastano de tacto suave. Su diseño presenta un cuello alto con cremallera completa y capucha con cordón ajustable. Pensada para ofrecer versatilidad en cada movimiento. Piezas elaboradas bajo demanda con envíos a todo el mundo para garantizar exclusividad y sostenibilidad.",
- "details_en": "· Polyester, spandex and cotton blend\n· High collar with full zipper\n· Hood with drawstring\n· Hand wash with cold water\n· Made to order with worldwide shipping",
- "details_es": "· Mezcla de poliéster, elastano y algodón\n· Cuello alto con cremallera completa\n· Capucha con cordón\n· Lavar a mano con agua fría\n· Hecho bajo pedido con envíos a todo el mundo",
+ "desc_en": "This hoodie merges functional design with contemporary elegance. Crafted from a selected fabric blend, it offers a soft texture and a comfortable feel. The structure features a high collar and a full zip closure for enhanced versatility. Clean lines adapt naturally to both moments of leisure and an active lifestyle. Each piece is made to order to ensure exclusivity. Available with worldwide shipping.",
+ "desc_es": "Esta sudadera combina diseño funcional y elegancia contemporánea. Confeccionada con una mezcla de materiales seleccionados, ofrece una textura suave y un tacto cómodo. Su estructura incluye un cuello alto y una cremallera completa para una mayor versatilidad. Las líneas depuradas se adaptan con naturalidad tanto a momentos de descanso como a un estilo activo. Cada pieza se elabora bajo demanda para garantizar exclusividad. Disponible con envío a todo el mundo.",
+ "details_en": "· Composition: polyester, spandex, and cotton\n· High collar with full zipper\n· Care instructions: hand wash with cold water, do not bleach, do not dry iron\n· This product is made to order",
+ "details_es": "· Composición: poliéster, elastano y algodón\n· Cuello alto con cremallera completa\n· Instrucciones de cuidado: lavar a mano con agua fría, no usar lejía, no planchar en seco\n· Este producto se fabrica bajo demanda",
  "display_images": [
   "assets/products/shop/cc51eb462103419852b7.jpg",
   "assets/products/shop/896483a9675ee108dca8.jpg",
@@ -41,9 +46,10 @@
   "printify-6b0a236acefbb1b2e9077a38"
  ],
  "material": "polyester, spandex, cotton",
- "name_en": "Keep Alive Zip Hoodie · Red",
- "name_es": "Sudadera con cremallera Keep Alive · Rojo",
+ "name_en": "Keep Alive Hooded Sweatshirt · Red",
+ "name_es": "Sudadera con Capucha Keep Alive · Rojo",
  "needs_review": false,
+ "needs_studio": true,
  "page": true,
  "price_usd": 22.99,
  "rank": 1281,
@@ -60,9 +66,9 @@
   ],
   "headers_es": [
    "Talla",
-   "Longitud",
-   "Pecho",
-   "Longitud de Manga"
+   "Largo",
+   "Busto",
+   "Largo de Manga"
   ],
   "notes_en": "Please allow 1-3cm difference due to manual measurement.",
   "notes_es": "Permita una diferencia de 1-3 cm debido a la medición manual.",
@@ -116,7 +122,7 @@
     "68cm(26.8\")"
    ]
   ],
-  "unit": "cm / inches"
+  "unit": "cm / in"
  },
  "size_guide": [
   "assets/products/shop/6825f2ea49cd8c7cac01.jpg"

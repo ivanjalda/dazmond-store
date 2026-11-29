@@ -1,11 +1,18 @@
 {
- "ai_color": "Sky Blue",
+ "ai_cats": [
+  "hombre/gorro-bufanda",
+  "mujer/gorros-bufandas"
+ ],
+ "ai_color": "Assorted",
  "ai_copy": true,
  "ai_done": true,
  "ai_gender": "unisex",
  "ai_material": "Cotton",
  "ai_priority": true,
- "ai_type": "visor",
+ "ai_type": "Visor",
+ "ai_ver": 2,
+ "art_note": "Clean studio product shots, but lifestyle and detail images rely on digital composites.",
+ "art_score": 6,
  "available": true,
  "badge": "new",
  "categories": [
@@ -15,20 +22,15 @@
  "cg": "t-gorra-daz-premium",
  "color": "Sky",
  "created": "2026-11-19",
- "desc_en": "An elevated athletic essential tailored for discerning outdoor pursuits. Crafted from premium soft cotton, this open-crown visor features bold DAZ cursive embroidery across the front panel. An extended brim delivers refined sun coverage, while the interior cotton sweatband provides continuous comfort. Finished with a clean Velcro closure for an effortless, personalized fit on the court, fairway, or coastal promenades. Discreet luxury engineered for modern sporting leisure.",
- "desc_es": "Una silueta deportiva refinada concebida para la intemperie sofisticada. Confeccionada en suave algodón de textura impecable, esta visera abierta incorpora el distintivo bordado DAZ sobre un frontal estructurado. Su ala alargada ofrece una protección solar precisa sin comprometer la ligereza. La banda interior de algodón asegura una absorción impecable, complementada con un cierre posterior ajustable de velcro que garantiza una adaptación anatómica perfecta para tenis, golf o el descanso estival. Una pieza técnica que proyecta serenidad y aplomo contemporáneo.",
- "details_en": "· Pure soft cotton construction\n· Integrated cotton interior sweatband\n· DAZ cursive script embroidery on front\n· Adjustable Velcro back fastening\n· Dimensions: 15 cm (5.9 in) brim; 55-60 cm (22-24 in) circumference\n· Hand wash cold recommended; do not bleach; line dry or iron\n· Made to order\n· Worldwide shipping",
- "details_es": "· Tejido principal en suave algodón\n· Banda interior de sudor en algodón\n· Bordado frontal DAZ\n· Cierre ajustable mediante velcro\n· Medidas: visera de 15 cm; circunferencia de 55 a 60 cm\n· Lavado a mano con agua fría; no usar blanqueador; secar al aire o planchar\n· Confección bajo pedido\n· Envío a todo el mundo",
+ "desc_en": "Elevate your everyday style with this soft, high-quality cotton visor. Designed with an extra-large headband that comfortably adapts to most head circumferences. Its simple yet elegant silhouette offers essential protection against UV rays during outdoor activities. A versatile piece for any season, made to order with worldwide shipping.",
+ "desc_es": "Eleve su estilo diario con esta visera de algodón suave y de alta calidad. Diseñada con una diadema extra grande que se adapta con precisión a la mayoría de las circunferencias de la cabeza. Su estructura sencilla y elegante ofrece protección esencial contra los rayos UV durante las actividades al aire libre. Una pieza versátil para cualquier temporada, creada bajo pedido y con envíos a todo el mundo.",
+ "details_en": "· Soft, high-quality cotton\n· Adaptable extra-large headband\n· UV ray protection\n· Adjustable velcro closure\n· Breathable cotton sweatband\n· Regular wash, dry only to remove odor, hand wash with cold water recommended, do not bleach, air dry or iron\n· Made-to-order piece with worldwide shipping",
+ "details_es": "· Algodón suave de alta calidad\n· Diadema extra grande adaptable\n· Protección contra rayos UV\n· Cierre ajustable con velcro\n· Algodón transpirable en la frente\n· Lavado regular, solo séquelo para eliminar el olor, se recomienda lavar a mano con agua fría, no usar blanqueador, secar al aire o planchar\n· Pieza hecha a pedido con envíos a todo el mundo",
  "display_images": [
   "assets/products/shop/bb8f51ae26f454a53082.jpg",
   "assets/products/shop/e82027a49ba411a14035.jpg",
   "assets/products/shop/3994228b176b84b1eb0d.jpg",
-  "assets/products/shop/5362b0b78e5bb47c6fe8.jpg",
-  "assets/products/shop/faaf36905021003af76f.jpg",
-  "assets/products/shop/e2b8df4575f31e86274e.jpg",
-  "assets/products/shop/a3ae103c06b4a21f7637.jpg",
-  "assets/products/shop/4148f0da75fe959f6405.jpg",
-  "assets/products/shop/60f6441636aafcd3432e.jpg"
+  "assets/products/shop/a3ae103c06b4a21f7637.jpg"
  ],
  "draft": false,
  "fam": "gorra-premium",
@@ -43,9 +45,10 @@
   "printify-6b06675510baa70da607308a"
  ],
  "material": "Cotton",
- "name_en": "Embroidered Cotton Sports Visor · Sky",
- "name_es": "Visera Deportiva en Algodón Bordado · Sky",
+ "name_en": "DAZ Cotton Visor · Sky",
+ "name_es": "Visera de algodón DAZ · Sky",
  "needs_review": false,
+ "needs_studio": true,
  "page": true,
  "price_usd": 21.99,
  "rank": 1059,
@@ -63,11 +66,11 @@
    "Visera"
   ],
   "notes_en": "Please allow 1-3cm difference due to manual measurement.",
-  "notes_es": "Permita una diferencia de 1 a 3 cm debido a la medición manual.",
+  "notes_es": "Por favor permita una diferencia de 1-3cm debido a la medición manual.",
   "rows": [
    [
-    "55-60 cm (22.0-24 in)",
-    "15 cm (5.9 in)"
+    "55cm (22.0\") - 60cm (24\")",
+    "15cm (5.9\")"
    ]
   ],
   "unit": "cm / in"

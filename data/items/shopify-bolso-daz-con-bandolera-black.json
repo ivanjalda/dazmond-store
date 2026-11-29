@@ -6,9 +6,12 @@
  "ai_copy": true,
  "ai_done": true,
  "ai_gender": "women",
- "ai_material": "Paja tejida",
+ "ai_material": "Straw and polyester",
  "ai_priority": true,
- "ai_type": "Bolso",
+ "ai_type": "Tote Bag",
+ "ai_ver": 2,
+ "art_note": "Clean studio product shots with consistent lighting, though some lifestyle and size guide images look like marketplace content.",
+ "art_score": 6,
  "available": true,
  "badge": "new",
  "categories": [
@@ -17,20 +20,16 @@
  "cg": "t-bolso-daz-con-bandolera",
  "color": "Black",
  "created": "2026-11-19",
- "desc_en": "Elevate your accessory collection with this refined hand-woven straw tote. Designed with a structured silhouette, it features sturdy handles and a spacious lined interior for effortless daily wear. Subtle weaving details and contrasting materials bring a touch of natural elegance to the season. Each piece is made to order and available with worldwide shipping.",
- "desc_es": "Eleva tu colección de accesorios con este refinado bolso de paja tejido a mano. Diseñado con una silueta estructurada, presenta asas resistentes y un espacioso interior forrado para un uso diario sin esfuerzo. Los detalles sutiles de tejido y los materiales contrastantes aportan un toque de elegancia natural a la temporada. Cada pieza está hecha a pedido y disponible con envío a todo el mundo.",
- "details_en": "· Woven straw exterior composition\n· Polyester lining\n· Made to order in the US\n· Worldwide shipping available",
- "details_es": "· Composición exterior de paja tejida\n· Forro de poliéster\n· Hecho a pedido en EE. UU.\n· Envío mundial disponible",
+ "desc_en": "This hand-woven straw tote bag brings a natural elegance to the collection. Its structured design features a durable polyester lining and sturdy handles. The spacious interior allows for effortless daily organization. Subtle weaving details reflect a refined and modern aesthetic. An essential piece for the season.",
+ "desc_es": "Este bolso de paja tejido a mano aporta una elegancia natural a la colección. Su diseño estructurado incluye un forro de poliéster y asas resistentes. Cuenta con una gran capacidad interior que facilita la organización diaria. Los detalles sutiles en el trenzado reflejan un diseño depurado y actual. Una pieza esencial para la temporada.",
+ "details_en": "· Made-to-order\n· Worldwide shipping available\n· Material: Woven straw with polyester lining\n· Clean interior with a damp cloth and air dry",
+ "details_es": "· Hecho a pedido\n· Envío mundial disponible\n· Material: Paja tejida con forro de poliéster\n· Limpiar el interior con un paño húmedo y secar al aire",
  "display_images": [
   "assets/products/shop/00073fd4e33edc9bc09f.jpg",
   "assets/products/shop/05e6d5812885ec141cd9.jpg",
   "assets/products/shop/438524c7b38e3b6d7e6b.jpg",
-  "assets/products/shop/57ee1441ab53e9f39c65.jpg",
-  "assets/products/shop/dd07971e33dbd06544f1.jpg",
-  "assets/products/shop/18aae0f21084ae853861.jpg",
   "assets/products/shop/0cda7bfa7a80e942de20.jpg",
-  "assets/products/shop/efebd84ff9ea203c104e.jpg",
-  "assets/products/shop/1e2c7493bce25ba31190.jpg"
+  "assets/products/shop/efebd84ff9ea203c104e.jpg"
  ],
  "draft": false,
  "fam": "bolso-bandolera",
@@ -45,9 +44,10 @@
   "printful-338164153"
  ],
  "material": "Paja tejida",
- "name_en": "Daz Woven Straw Tote Bag · Black",
- "name_es": "Bolso de Paja Tejida Daz · Negro",
+ "name_en": "Woven Straw Tote Bag · Black",
+ "name_es": "Bolso de paja tejido · Negro",
  "needs_review": false,
+ "needs_studio": true,
  "page": true,
  "price_usd": 23.99,
  "rank": 1273,
@@ -57,25 +57,26 @@
  "shop_verified": true,
  "size_chart": {
   "headers": [
-   "Length",
-   "Width",
-   "Strap Drop"
+   "Dimension",
+   "Size"
   ],
   "headers_es": [
-   "Largo",
-   "Ancho",
-   "Caída de correa"
+   "Dimensión",
+   "Talla"
   ],
-  "notes_en": "Measurements are provided in centimeters. Worldwide shipping available.",
-  "notes_es": "Las medidas se indican en centímetros. Envío a todo el mundo disponible.",
+  "notes_en": "Measurements are approximate.",
+  "notes_es": "Las medidas son aproximadas.",
   "rows": [
    [
-    "30",
-    "21",
-    "14.5"
+    "Length x Width",
+    "30 x 21 cm / 12 x 8 in"
+   ],
+   [
+    "Strap Drop",
+    "14.5 cm / 5.7 in"
    ]
   ],
-  "unit": "cm"
+  "unit": "cm / inches"
  },
  "size_guide": [
   "assets/products/shop/2f25826985008d7b197d.jpg"

@@ -3,13 +3,16 @@
   "hombre/bolsos-carteras",
   "mujer/bolsos-carteras"
  ],
- "ai_color": "White / Blue",
+ "ai_color": "White and Blue",
  "ai_copy": true,
  "ai_done": true,
  "ai_gender": "unisex",
  "ai_material": "Synthetic leather",
  "ai_priority": true,
  "ai_type": "Wallet",
+ "ai_ver": 2,
+ "art_note": "Standard e-commerce presentation with composite lifestyle elements.",
+ "art_score": 5,
  "available": true,
  "badge": "new",
  "categories": [
@@ -19,20 +22,13 @@
  "cg": "t-cartera-de-piel-sintetica-daz-luxury",
  "color": "White",
  "created": "2026-11-19",
- "desc_en": "Exquisitely crafted for modern sophistication, this wallet combines flawless design with exceptional functionality. Fashioned from premium synthetic leather, its elongated structure offers ample space to effortlessly organize your phone, cash, and cards. The practical carrying strap introduces versatility and security, while the lightweight silhouette ensures effortless elegance for any occasion.",
- "desc_es": "Exquisitamente elaborada para la sofisticación moderna, esta billetera combina un diseño impecable con una funcionalidad excepcional. Confeccionada en piel sintética de primera calidad, su estructura alargada ofrece un amplio espacio para organizar con facilidad su teléfono, efectivo y tarjetas. La práctica correa de transporte aporta versatilidad y seguridad, mientras que la silueta ligera asegura una elegancia sin esfuerzo para cualquier ocasión.",
- "details_en": "· High-grade synthetic leather\n· Generous interior space for phone, cash, and cards\n· Metal zipper closure\n· Includes removable carrying strap\n· Regular cleaning with a dry cloth and air dry recommended\n· Made to order with worldwide shipping",
- "details_es": "· Piel sintética de alta calidad\n· Amplio espacio interior para teléfono, efectivo y tarjetas\n· Cierre de cremallera metálica\n· Incluye correa de transporte extraíble\n· Limpiar regularmente con un paño seco y secar al aire\n· Hecho bajo pedido con envíos a todo el mundo",
+ "desc_en": "Exquisitely crafted for modern sophistication. Tailored from premium synthetic leather, this wallet combines practicality with refined design. It features ample interior space for cards, cash, and mobile devices. Complete with a practical detachable wrist strap, it delivers effortless elegance for any occasion. Each piece is made to order with worldwide shipping.",
+ "desc_es": "Exquisitamente elaborada para la sofisticación moderna. Confeccionada en cuero sintético de primera calidad, esta billetera combina funcionalidad con un diseño depurado. Dispone de un amplio espacio interior para tarjetas, efectivo y dispositivos móviles. Equipada con una práctica correa de mano desmontable, ofrece versatilidad y elegancia sin esfuerzo para cualquier ocasión. Cada pieza se elabora bajo demanda con envíos a todo el mundo.",
+ "details_en": "· Premium synthetic leather composition\n· Secure metal zipper closure\n· Removable wrist strap\n· Regular cleaning with a dry cloth recommended",
+ "details_es": "· Cuero sintético de alta calidad\n· Cierre de cremallera metálica\n· Correa de mano extraíble\n· Limpiar regularmente con un paño seco",
  "display_images": [
-  "assets/products/shop/52c40afc71904f2b9ddf.jpg",
-  "assets/products/shop/59257ec3892cde5e9784.jpg",
-  "assets/products/shop/d597657f741621167b48.jpg",
-  "assets/products/shop/f19dfe88336b3d0a109f.jpg",
   "assets/products/shop/9f9e8adfff870d06eb79.jpg",
-  "assets/products/shop/f4e57a614ec86d507c50.jpg",
-  "assets/products/shop/e0818cd4c7cf6032a7f7.jpg",
-  "assets/products/shop/34869960d135c94ad8be.jpg",
-  "assets/products/shop/69fb5c59a1366b9d651c.jpg"
+  "assets/products/shop/f4e57a614ec86d507c50.jpg"
  ],
  "draft": false,
  "fam": "cartera-piel-sintetica",
@@ -47,9 +43,10 @@
   "printify-6b0a236acefbb1b2e9077a38"
  ],
  "material": "Synthetic leather",
- "name_en": "DAZ Printed Strap Wallet · White",
- "name_es": "Billetera Estampada con Correa DAZ · Blanco",
+ "name_en": "Synthetic Leather Printed Wallet · White",
+ "name_es": "Billetera de Piel Sintética con Estampado · Blanco",
  "needs_review": false,
+ "needs_studio": true,
  "page": true,
  "price_usd": 22.99,
  "rank": 962,
@@ -61,15 +58,15 @@
   "headers": [
    "Length",
    "Width",
-   "Thickness"
+   "Height"
   ],
   "headers_es": [
-   "Largo",
+   "Longitud",
    "Ancho",
-   "Grosor"
+   "Altura"
   ],
-  "notes_en": "Measurements are taken manually. Please allow minor tolerance.",
-  "notes_es": "Las medidas se toman de forma manual. Por favor permita una pequeña tolerancia.",
+  "notes_en": "Made to order. Worldwide shipping available.",
+  "notes_es": "Hecho a medida. Envío a todo el mundo disponible.",
   "rows": [
    [
     "19.2 cm",

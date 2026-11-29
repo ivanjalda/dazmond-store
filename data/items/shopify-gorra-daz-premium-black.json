@@ -1,11 +1,18 @@
 {
- "ai_color": "Black, Yellow, Light Blue",
+ "ai_cats": [
+  "hombre/gorro-bufanda",
+  "mujer/gorros-bufandas"
+ ],
+ "ai_color": "Multicolor",
  "ai_copy": true,
  "ai_done": true,
  "ai_gender": "unisex",
  "ai_material": "Cotton",
  "ai_priority": true,
- "ai_type": "visor",
+ "ai_type": "Visor",
+ "ai_ver": 2,
+ "art_note": "Clean studio product shots, but the model and detail shots look heavily composited and marketplace-oriented.",
+ "art_score": 5,
  "available": true,
  "badge": "new",
  "categories": [
@@ -15,20 +22,16 @@
  "cg": "t-gorra-daz-premium",
  "color": "Black",
  "created": "2026-11-19",
- "desc_en": "Engineered for effortless composure in open air, this visor merges athletic utility with understated refinement. Crafted from soft, premium cotton, it features a contoured brim designed to shield against harsh rays, finished with signature front embroidery. An integrated cotton sweatband ensures lasting breathability, complemented by an adjustable rear strap for an exact fit. A tailored essential for court, course, and sunlit days.",
- "desc_es": "Diseñada para un rendimiento impecable bajo el sol, esta visera redefine la elegancia funcional en la pista y al aire libre. Su estructura está confeccionada en algodón puro de textura suave, combinada con una visera de protección solar y bordado distintivo frontal. La banda interior absorbe el sudor con delicadeza, mientras que el ajuste posterior asegura una sujeción precisa y cómoda en todo momento. Sofisticación deportiva para cualquier temporada.",
- "details_en": "· Soft cotton construction\n· Interior cotton sweatband\n· Adjustable hook-and-loop closure\n· Dimensions: 15 cm brim; 55–60 cm circumference\n· Hand wash cold recommended; do not bleach; air dry\n· Made to order with worldwide shipping",
- "details_es": "· Confección en algodón suave\n· Banda interior de sudor en algodón\n· Cierre ajustable de velcro\n· Medidas: visera de 15 cm; circunferencia de 55 a 60 cm\n· Lavar a mano con agua fría; no usar blanqueador; secar al aire\n· Confección bajo pedido con envío a todo el mundo",
+ "desc_en": "Designed for outdoor pursuits, this visor merges refined aesthetics with essential functionality. Crafted from soft cotton fabric, it presents a structured silhouette featuring a protective brim and an interior sweatband engineered for daily comfort. The versatile design adapts seamlessly across seasons, offering a polished accessory for leisure time. Available made to order with worldwide shipping.",
+ "desc_es": "Diseñada para las jornadas al aire libre, esta visera combina una estética depurada con una funcionalidad esencial. Confeccionada en suave tejido de algodón, presenta una silueta estructurada con una visera protectora y una banda interior diseñada para el confort diario. Su diseño versátil se adapta con elegancia a cualquier temporada, ofreciendo un accesorio depurado para el tiempo de ocio. Disponible bajo pedido con envío a todo el mundo.",
+ "details_en": "· Soft, high-quality cotton\n· Adjustable velcro closure\n· Cotton sweatband\n· Made to order\n· Worldwide shipping available",
+ "details_es": "· Algodón suave de alta calidad\n· Cierre ajustable con velcro\n· Banda interior de algodón\n· Hecho a pedido\n· Envío mundial disponible",
  "display_images": [
   "assets/products/shop/ecc14b6fecb7817b55eb.jpg",
   "assets/products/shop/e82027a49ba411a14035.jpg",
   "assets/products/shop/3994228b176b84b1eb0d.jpg",
-  "assets/products/shop/5362b0b78e5bb47c6fe8.jpg",
-  "assets/products/shop/faaf36905021003af76f.jpg",
-  "assets/products/shop/e2b8df4575f31e86274e.jpg",
   "assets/products/shop/bb8f51ae26f454a53082.jpg",
-  "assets/products/shop/a3ae103c06b4a21f7637.jpg",
-  "assets/products/shop/4148f0da75fe959f6405.jpg"
+  "assets/products/shop/a3ae103c06b4a21f7637.jpg"
  ],
  "draft": false,
  "fam": "gorra-premium",
@@ -43,9 +46,10 @@
   "printify-6b06675510baa70da607308a"
  ],
  "material": "Cotton",
- "name_en": "Embroidered Cotton Sports Visor · Black",
- "name_es": "Visera Deportiva en Algodón Bordado · Negro",
+ "name_en": "DAZ Cotton Visor · Black",
+ "name_es": "Visera de algodón DAZ · Negro",
  "needs_review": false,
+ "needs_studio": true,
  "page": true,
  "price_usd": 21.99,
  "rank": 1056,
@@ -66,8 +70,8 @@
   "notes_es": "Permita una diferencia de 1-3 cm debido a la medición manual.",
   "rows": [
    [
-    "55cm(22.0\")-60cm(24\")",
-    "15cm(5.9\")"
+    "55cm (22.0\") - 60cm (24\")",
+    "15cm (5.9\")"
    ]
   ],
   "unit": "cm / in"

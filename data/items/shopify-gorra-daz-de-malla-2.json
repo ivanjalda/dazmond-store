@@ -10,7 +10,10 @@
  "ai_material": "Polyester",
  "ai_priority": true,
  "ai_sizes": "One Size",
- "ai_type": "cap",
+ "ai_type": "Cap",
+ "ai_ver": 2,
+ "art_note": "Clean studio product photography with sharp details and professional lighting, though lifestyle shots feel slightly commercial.",
+ "art_score": 8,
  "audited": "2026-11-22",
  "available": true,
  "badge": "new",
@@ -21,10 +24,10 @@
  "cg": "t-gorra-daz-de-malla",
  "color": "Black",
  "created": "2026-11-19",
- "desc_en": "A sharp, contemporary silhouette defined by visual precision. This seven-panel cap pairs a high-grade polyester front panel with breathable mesh backing for sustained comfort. Designed with a structured mid-profile crown, it frames the face with disciplined proportions. An adjustable snapback closure delivers a secure, adaptable fit. Engineered for everyday durability across varied environments. Produced exclusively made to order. Worldwide shipping available.",
- "desc_es": "Una silueta contemporánea definida por la precisión visual. Esta gorra de siete paneles combina un frontal de poliéster de alta calidad con paneles posteriores de malla transpirable para una comodidad constante. Su perfil medio estiliza las facciones con sobriedad y equilibrio. El sistema posterior ajustable a presión permite una adaptación personalizada y limpia. Diseñada para un uso diario versátil con acabados rigurosos. Elaborada cuidadosamente bajo pedido. Envío a nivel mundial.",
- "details_en": "· High-grade polyester fabric with breathable mesh back panels\n· 7-panel mid-profile construction\n· Adjustable plastic snapback closure\n· Dimensions: circumference 57-60 cm (22.4\"-23.6\"), brim 7 cm (2.8\"), crown 13 cm (5\"), hat width 18 cm (7\")\n· Hand wash cold recommended; air dry; do not bleach; iron permitted\n· Exclusive piece made to order",
- "details_es": "· Tejido de poliéster de alta calidad con parte posterior de malla transpirable\n· Estructura de 7 paneles y perfil medio\n· Cierre ajustable de presión en plástico\n· Dimensiones: circunferencia 57-60 cm, visera 7 cm, altura 13 cm, ancho 18 cm\n· Lavado a mano con agua fría recomendado; no usar blanqueador; secar al aire; admite planchado\n· Pieza exclusiva hecha bajo pedido",
+ "desc_en": "A bold expression of contemporary design. This cap combines classic panel structure with a breathable mesh back for superior comfort. The front panel features a sophisticated artistic print, while the adjustable snapback closure ensures a tailored fit. Made to order. Available with worldwide shipping.",
+ "desc_es": "Una expresión audaz de diseño contemporáneo. Esta gorra combina la estructura clásica de paneles con una parte trasera de malla transpirable para una comodidad superior. El panel frontal destaca por un estampado artístico sofisticado, mientras que el cierre ajustable posterior garantiza un ajuste personalizado. Hecho a pedido. Disponible con envío mundial.",
+ "details_en": "· High quality polyester fabric\n· Breathable mesh back\n· Adjustable snapback closure\n· Mid profile\n· Hand wash recommended with cold water, do not bleach, air dry or iron\n· Made-to-order piece with worldwide shipping available",
+ "details_es": "· Tejido de poliéster de alta calidad\n· Respaldo de malla transpirable\n· Cierre ajustable a presión\n· Perfil medio\n· Se recomienda lavar a mano con agua fría, no usar blanqueador, secar al aire o planchar\n· Pieza hecha a pedido con envío mundial disponible",
  "display_images": [
   "assets/products/shop/996beb12870ccd16c2b8.jpg",
   "assets/products/shop/e66b531a34b6c6f48433.jpg",
@@ -51,6 +54,7 @@
  "name_en": "Gorra Daz Malla Hat · Black",
  "name_es": "Gorro Gorra Daz Malla · Negro",
  "needs_review": false,
+ "needs_studio": false,
  "page": true,
  "price_usd": 20.99,
  "rank": 896,
@@ -67,18 +71,18 @@
   ],
   "headers_es": [
    "Circunferencia",
-   "Visera",
+   "Ala",
    "Corona",
-   "Ancho"
+   "Ancho de sombrero"
   ],
   "notes_en": "Please allow 1-3cm difference due to manual measurement.",
-  "notes_es": "Permita una diferencia de 1 a 3 cm debido a la medición manual.",
+  "notes_es": "Permita una diferencia de 1-3 cm debido a la medición manual.",
   "rows": [
    [
-    "57-60cm (22.4\"-23.6\")",
-    "7cm (2.8\")",
-    "13cm (5\")",
-    "18cm (7\")"
+    "57cm(22.4\")-60cm(23.6\")",
+    "7cm(2.8\")",
+    "13cm(5\")",
+    "18cm(7\")"
    ]
   ],
   "unit": "cm / in"

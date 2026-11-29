@@ -1,7 +1,7 @@
 {
  "ai_cats": [
-  "hombre/abrigo-chaqueta-sueter",
-  "mujer/chaqueta-sudadera-sueter"
+  "hombre/gorro-bufanda",
+  "mujer/gorros-bufandas"
  ],
  "ai_color": "Assorted",
  "ai_copy": true,
@@ -10,26 +10,27 @@
  "ai_material": "Acrylic",
  "ai_priority": true,
  "ai_type": "Beanie",
+ "ai_ver": 2,
+ "art_note": "Flat studio product photography with generic supplier graphics and measurements layout.",
+ "art_score": 4,
  "available": true,
  "badge": "new",
  "categories": [
-  "hombre/abrigo-chaqueta-sueter",
-  "mujer/chaqueta-sudadera-sueter"
+  "hombre/gorro-bufanda",
+  "mujer/gorros-bufandas"
  ],
  "cg": "t-gorro-de-punto-daz-premium",
  "color": "Blue",
  "created": "2026-11-19",
- "desc_en": "Elevate your winter wardrobe with this knit beanie crafted from stretch acrylic fabric. Its urban gradient design brings a contemporary character to cold days. The foldable and lightweight structure offers versatility and superior comfort for daily wear or mountain getaways. Each piece is made to order and available with worldwide shipping.",
- "desc_es": "Eleva tu guardarropa de invierno con este gorro de punto confeccionado en tejido acrílico elástico. Su diseño urbano con efecto degradado aporta un carácter contemporáneo a los días fríos. La estructura plegable y ligera ofrece versatilidad y confort superior para el uso diario o escapadas a la nieve. Cada pieza se elabora bajo pedido y cuenta con envío mundial.",
- "details_en": "· Stretch acrylic fabric\n· Delicate, lightweight, and breathable touch\n· Foldable design\n· Hand or machine wash cold, do not bleach, line dry\n· Made to order\n· Worldwide shipping available",
- "details_es": "· Tejido acrílico elástico\n· Tacto delicado, ligero y transpirable\n· Diseño plegable\n· Lavar a mano o a máquina con agua fría, no usar blanqueador, secar al aire\n· Hecho a pedido\n· Envío mundial disponible",
+ "desc_en": "Elevate your winter wardrobe with this knit beanie crafted from soft, high-stretch acrylic fabric. Its urban gradient design brings texture and sophistication to cold days. A lightweight, packable piece designed to deliver warmth and comfort in any outdoor environment. Made to order with worldwide shipping.",
+ "desc_es": "Eleva tu guardarropa de invierno con este gorro de punto confeccionado en suave tejido acrílico elástico. Su diseño urbano con degradado aporta textura y sofisticación a los días fríos. Una pieza ligera, plegable y diseñada para ofrecer calidez y confort en cualquier entorno exterior. Disponible bajo pedido con envíos a todo el mundo.",
+ "details_en": "· Stretch acrylic fabric\n· Foldable and packable design\n· Hand or machine wash cold\n· Made to order with worldwide shipping",
+ "details_es": "· Tejido acrílico elástico\n· Diseño plegable y empacable\n· Lavado a mano o a máquina con agua fría\n· Hecho bajo pedido con envíos a todo el mundo",
  "display_images": [
   "assets/products/shop/93c92589c94101da9fdb.jpg",
   "assets/products/shop/f6b113c7de97be8c078b.jpg",
   "assets/products/shop/7ccd77e75ba4ee8a13a9.jpg",
-  "assets/products/shop/53b0b273124cd3402b8f.jpg",
   "assets/products/shop/585fba2dba94237a3bae.jpg",
-  "assets/products/shop/78df46044bd291b55814.jpg",
   "assets/products/shop/f57c848677adeff0814d.jpg",
   "assets/products/shop/1736ff77918e8ee34145.jpg"
  ],
@@ -46,9 +47,10 @@
   "printify-6b06675510baa70da607308a"
  ],
  "material": "Acrylic",
- "name_en": "DAZ Tie-Dye Knit Beanie · Blue",
- "name_es": "Gorro de Punto Tie-Dye DAZ · Azul",
+ "name_en": "Tie-Dye Knit Beanie · Blue",
+ "name_es": "Gorro de Punto Tie-Dye · Azul",
  "needs_review": false,
+ "needs_studio": true,
  "page": true,
  "price_usd": 22.99,
  "rank": 972,
@@ -69,11 +71,11 @@
   "notes_es": "Las medidas se toman en plano.",
   "rows": [
    [
-    "24",
-    "20"
+    "24cm / 9.4in",
+    "20cm / 7.9in"
    ]
   ],
-  "unit": "cm"
+  "unit": "cm / in"
  },
  "size_guide": [
   "assets/products/shop/52bb85feea16899ab4fc.jpg",

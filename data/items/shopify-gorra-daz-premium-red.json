@@ -1,11 +1,18 @@
 {
- "ai_color": "Red, Yellow, Light Blue",
+ "ai_cats": [
+  "hombre/gorro-bufanda",
+  "mujer/gorros-bufandas"
+ ],
+ "ai_color": "Assorted",
  "ai_copy": true,
  "ai_done": true,
  "ai_gender": "unisex",
  "ai_material": "Cotton",
  "ai_priority": true,
- "ai_type": "visor",
+ "ai_type": "Visor",
+ "ai_ver": 2,
+ "art_note": "Clean studio product shots with accurate color representation, though lifestyle and detail composites feel generic.",
+ "art_score": 6,
  "available": true,
  "badge": "new",
  "categories": [
@@ -15,20 +22,16 @@
  "cg": "t-gorra-daz-premium",
  "color": "Red",
  "created": "2026-11-19",
- "desc_en": "Engineered to balance athletic precision with understated refinement, this sun visor is crafted from soft, premium cotton. The lightweight architecture integrates an interior cotton sweatband and an adjustable velcro strap, securing an adaptable, comfortable contour. Its extended 15-centimeter curved brim provides generous protection against harmful UV exposure during tennis, golf, or open-air pursuits. Finished with distinctive front embroidery. Each piece is made to order and accompanied by worldwide shipping.",
- "desc_es": "Diseñada para equilibrar funcionalidad atlética y sofisticación sobria, esta visera deportiva está confeccionada en algodón suave de primera calidad. Su estructura ligera incorpora una banda interior de algodón absorbente y un cierre posterior de velcro ajustable, garantizando un ajuste impecable para diversas circunferencias. La visera curvada de quince centímetros ofrece una protección eficaz contra los rayos ultravioleta durante jornadas de golf, tenis o actividades al aire libre. Confección exclusiva por encargo con envío internacional disponible.",
- "details_en": "· Soft cotton construction\n· Interior cotton sweatband\n· 15 cm brim for enhanced UV protection\n· Adjustable velcro strap closure\n· Fits head circumferences from 55 to 60 cm\n· Hand wash cold recommended; air dry\n· Do not bleach\n· Made to order",
- "details_es": "· Confección en algodón suave\n· Banda interior de algodón para el sudor\n· Visera curva de 15 cm de largo para protección solar\n· Cierre posterior ajustable con cinta de velcro\n· Circunferencia adaptable de 55 a 60 cm\n· Lavar a mano con agua fría; secar al aire libre\n· No usar lejía\n· Fabricado por encargo",
+ "desc_en": "This visor combines refined functionality with a classic summer silhouette. Crafted from soft, high-quality cotton, it offers essential protection against sunlight during outdoor days. It features an extra-large headband designed to comfortably adapt to various circumferences. Clean lines and a polished finish reflect a timeless aesthetic approach. Made to order with worldwide shipping.",
+ "desc_es": "Esta visera combina funcionalidad depurada con una silueta clásica de verano. Confeccionada en algodón suave de alta calidad, ofrece protección esencial contra la luz solar en los días al aire libre. Incorpora una diadema extra grande diseñada para adaptarse con comodidad a diversas circunferencias. Las líneas limpias y el acabado depurado reflejan un enfoque estético atemporal. Disponible bajo pedido con envío a todo el mundo.",
+ "details_en": "· Soft, high-quality cotton\n· Adaptable extra-large headband\n· Adjustable velcro closure\n· Integrated cotton sweatband\n· Regular hand wash with cold water",
+ "details_es": "· Algodón suave y de alta calidad\n· Diadema extra grande adaptable\n· Cierre ajustable de velcro\n· Banda de sudor de algodón integrada\n· Lavado regular a mano con agua fría",
  "display_images": [
   "assets/products/shop/873f19e7082758f0c547.jpg",
   "assets/products/shop/e82027a49ba411a14035.jpg",
   "assets/products/shop/3994228b176b84b1eb0d.jpg",
-  "assets/products/shop/5362b0b78e5bb47c6fe8.jpg",
-  "assets/products/shop/faaf36905021003af76f.jpg",
-  "assets/products/shop/e2b8df4575f31e86274e.jpg",
   "assets/products/shop/bb8f51ae26f454a53082.jpg",
-  "assets/products/shop/a3ae103c06b4a21f7637.jpg",
-  "assets/products/shop/4148f0da75fe959f6405.jpg"
+  "assets/products/shop/a3ae103c06b4a21f7637.jpg"
  ],
  "draft": false,
  "fam": "gorra-premium",
@@ -43,9 +46,10 @@
   "printify-6b06675510baa70da607308a"
  ],
  "material": "Cotton",
- "name_en": "Embroidered Cotton Sports Visor · Red",
- "name_es": "Visera Deportiva en Algodón Bordado · Rojo",
+ "name_en": "DAZ Cotton Visor · Red",
+ "name_es": "Visera de algodón DAZ · Rojo",
  "needs_review": false,
+ "needs_studio": true,
  "page": true,
  "price_usd": 21.99,
  "rank": 1058,
@@ -63,11 +67,11 @@
    "Visera"
   ],
   "notes_en": "Please allow 1-3cm difference due to manual measurement.",
-  "notes_es": "Permita una diferencia de 1 a 3 cm debido a la medición manual.",
+  "notes_es": "Por favor permita una diferencia de 1-3cm debido a la medición manual.",
   "rows": [
    [
-    "55-60 cm (22.0\"-24\")",
-    "15 cm (5.9\")"
+    "55cm (22.0\") - 60cm (24\")",
+    "15cm (5.9\")"
    ]
   ],
   "unit": "cm / in"

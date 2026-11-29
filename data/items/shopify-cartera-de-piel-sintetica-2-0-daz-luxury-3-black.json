@@ -3,13 +3,16 @@
   "hombre/bolsos-carteras",
   "mujer/bolsos-carteras"
  ],
- "ai_color": "Black and Turquoise",
+ "ai_color": "Black and Green",
  "ai_copy": true,
  "ai_done": true,
  "ai_gender": "unisex",
  "ai_material": "Synthetic leather",
  "ai_priority": true,
  "ai_type": "Wallet",
+ "ai_ver": 2,
+ "art_note": "Clean studio presentation hampered by marketplace-style graphic overlays and uneven lifestyle shots.",
+ "art_score": 5,
  "available": true,
  "badge": "new",
  "categories": [
@@ -19,19 +22,14 @@
  "cg": "t-cartera-de-piel-sintetica-daz-luxury",
  "color": "Black",
  "created": "2026-11-19",
- "desc_en": "Defined by effortless elegance, this synthetic leather wallet combines practicality with a modern design. The piece features ample interior space tailored to accommodate your phone, cash, and cards with absolute ease. Equipped with a practical carry strap, it offers versatility for both formal and casual occasions. Each piece is made-to-order with worldwide shipping available.",
- "desc_es": "Definida por una elegancia sin esfuerzo, esta billetera de cuero sintético combina funcionalidad con un diseño moderno. La pieza presenta un amplio espacio interior diseñado para acomodar su teléfono, efectivo y tarjetas con absoluta facilidad. Equipada con una práctica correa de transporte, ofrece versatilidad para ocasiones formales e informales. Cada pieza está hecha a medida y disponible con envío a todo el mundo.",
- "details_en": "· Crafted from high-grade synthetic leather\n· Ample interior storage for phone, cash, and cards\n· Practical removable carry strap\n· Secure metal zipper closure\n· Clean regularly with a dry cloth",
- "details_es": "· Confeccionada en cuero sintético de alta calidad\n· Amplio almacenamiento interior para teléfono, efectivo y tarjetas\n· Práctica correa de transporte extraíble\n· Cierre de cremallera metálica segura\n· Limpiar regularmente con un paño seco",
+ "desc_en": "This synthetic leather wallet combines modern sophistication with functional design. Impeccably crafted, it offers generous interior space to organize your phone, cash, and essential cards. Equipped with a practical removable carry strap, its contemporary aesthetic transitions effortlessly between formal and informal occasions. A refined piece designed for everyday elegance.",
+ "desc_es": "Esta billetera de cuero sintético combina sofisticación moderna con diseño funcional. Impecablemente confeccionada, ofrece un amplio espacio interior para organizar su teléfono, efectivo y tarjetas esenciales. Equipada con una práctica correa de transporte desprendible, su estética contemporánea se adapta con naturalidad tanto a ocasiones formales como informales. Una pieza refinada diseñada para la elegancia cotidiana.",
+ "details_en": "· Premium synthetic leather\n· Generous interior storage for phone, cash, and cards\n· Removable carry strap\n· Metal zip closure\n· Made-to-order\n· Worldwide shipping available",
+ "details_es": "· Cuero sintético de alta calidad\n· Amplio almacenamiento interior para teléfono, efectivo y tarjetas\n· Correa de transporte desprendible\n· Cierre de cremallera metálica\n· Hecho a pedido\n· Envío mundial disponible",
  "display_images": [
   "assets/products/shop/09fd4c2954a4c406622f.jpg",
-  "assets/products/shop/75a152b4cb2f5d722301.jpg",
-  "assets/products/shop/2c41905b5ede4b469baf.jpg",
-  "assets/products/shop/902630cf8e301f1232f9.jpg",
   "assets/products/shop/e641a320cf962a14bf2c.jpg",
   "assets/products/shop/3275dd405ec1e62f4190.jpg",
-  "assets/products/shop/0f4ac34e784a7aef574c.jpg",
-  "assets/products/shop/92c9f65e9caf24b9c62d.jpg",
   "assets/products/shop/43fbc01c6e8e516fdba5.jpg"
  ],
  "draft": false,
@@ -47,9 +45,10 @@
   "printify-6b0a236acefbb1b2e9077a38"
  ],
  "material": "Synthetic leather",
- "name_en": "DAZ Printed Strap Wallet · Black",
- "name_es": "Billetera Estampada con Correa DAZ · Negro",
+ "name_en": "Synthetic Leather Printed Wallet · Black",
+ "name_es": "Billetera de Piel Sintética con Estampado · Negro",
  "needs_review": false,
+ "needs_studio": true,
  "page": true,
  "price_usd": 22.99,
  "rank": 963,
@@ -68,16 +67,21 @@
    "Ancho",
    "Grosor"
   ],
-  "notes_en": "Dimensions are measured manually. Made-to-order worldwide shipping.",
-  "notes_es": "Las dimensiones se miden manualmente. Piezas hechas a medida con envío a todo el mundo.",
+  "notes_en": "Dimensions are measured manually. Allow minor variations.",
+  "notes_es": "Las dimensiones se miden manualmente. Se permiten variaciones menores.",
   "rows": [
    [
-    "19.2",
-    "10.3",
-    "2.5"
+    "19.2 cm",
+    "10.3 cm",
+    "2.5 cm"
+   ],
+   [
+    "7.6 in",
+    "4.1 in",
+    "1.0 in"
    ]
   ],
-  "unit": "cm"
+  "unit": "cm / in"
  },
  "size_guide": [
   "assets/products/shop/80cb9d356282fc6bbb77.jpg"

@@ -1,7 +1,7 @@
 {
  "ai_cats": [
-  "hombre/abrigo-chaqueta-sueter",
-  "mujer/chaqueta-sudadera-sueter"
+  "hombre/gorro-bufanda",
+  "mujer/gorros-bufandas"
  ],
  "ai_color": "Black / Blue / Green",
  "ai_copy": true,
@@ -10,19 +10,22 @@
  "ai_material": "Acrylic",
  "ai_priority": true,
  "ai_type": "Beanie",
+ "ai_ver": 2,
+ "art_note": "Clean studio product shots with accurate details, though layout graphics on size charts lean slightly commercial.",
+ "art_score": 6,
  "available": true,
  "badge": "new",
  "categories": [
-  "hombre/abrigo-chaqueta-sueter",
-  "mujer/chaqueta-sudadera-sueter"
+  "hombre/gorro-bufanda",
+  "mujer/gorros-bufandas"
  ],
  "cg": "t-gorro-de-punto-daz-premium",
  "color": "Black",
  "created": "2026-11-19",
- "desc_en": "Elevate your cold-weather wardrobe with this knitted beanie. Crafted from high-quality stretch acrylic yarn, it delivers exceptional softness and superior comfort for daily wear or outdoor pursuits. The foldable and packable design blends effortless functionality with a modern urban aesthetic.",
- "desc_es": "Eleva tu guardarropa de clima frío con este gorro tejido de punto. Confeccionado con un tejido acrílico elástico de alta calidad, ofrece una suavidad excepcional y una comodidad superior para el uso diario o actividades al aire libre. Su diseño plegable y empacable combina funcionalidad con una estética urbana y moderna.",
- "details_en": "· Made to order\n· Worldwide shipping available\n· Composition: 100% acrylic\n· Stretch acrylic knit\n· Foldable and packable design\n· Care: Hand or machine wash cold, do not bleach, line dry",
- "details_es": "· Hecho a pedido\n· Envío mundial disponible\n· Composición: 100% acrílico\n· Tejido acrílico elástico\n· Diseño plegable y empacable\n· Cuidado: Lavar a mano o a máquina con agua fría, no usar blanqueador, secar al aire",
+ "desc_en": "This winter knit beanie blends an urban aesthetic with an exceptionally soft and lightweight feel. Crafted from high-quality stretchy acrylic fabric, it offers superior comfort and optimal thermal insulation for colder days. Its foldable and packable design makes daily wear effortless, adapting with elegance to both city environments and outdoor getaways. A versatile piece that redefines seasonal essentials with sophistication.",
+ "desc_es": "Este gorro de punto de invierno combina una estética urbana con un tacto excepcionalmente suave y ligero. Confeccionado con un tejido acrílico elástico de alta calidad, ofrece una comodidad superior y un aislamiento térmico óptimo para los días más fríos. Su diseño plegable y empacable facilita su uso diario, adaptándose con elegancia tanto a entornos urbanos como a escapadas al aire libre. Una pieza versátil que redefine los esenciales de temporada con sofisticación.",
+ "details_en": "· 100% acrylic\n· Stretchy and breathable knit\n· Foldable design\n· Made to order\n· Worldwide shipping",
+ "details_es": "· 100% acrílico\n· Tejido elástico y transpirable\n· Diseño plegable\n· Hecho a pedido\n· Envío a todo el mundo",
  "display_images": [
   "assets/products/shop/f6b113c7de97be8c078b.jpg",
   "assets/products/shop/7ccd77e75ba4ee8a13a9.jpg",
@@ -46,9 +49,10 @@
   "printify-6b06675510baa70da607308a"
  ],
  "material": "Acrylic",
- "name_en": "DAZ Tie-Dye Knit Beanie · Black",
- "name_es": "Gorro de Punto Tie-Dye DAZ · Negro",
+ "name_en": "Tie-Dye Knit Beanie · Black",
+ "name_es": "Gorro de Punto Tie-Dye · Negro",
  "needs_review": false,
+ "needs_studio": true,
  "page": true,
  "price_usd": 22.99,
  "rank": 971,
@@ -58,22 +62,22 @@
  "shop_verified": true,
  "size_chart": {
   "headers": [
-   "Width",
-   "Height"
+   "Height",
+   "Width"
   ],
   "headers_es": [
-   "Ancho",
-   "Alto"
+   "Altura",
+   "Ancho"
   ],
-  "notes_en": "Measurements are taken flat.",
-  "notes_es": "Las medidas se toman en plano.",
+  "notes_en": "Measurements taken flat. High elasticity allows comfortable adjustment.",
+  "notes_es": "Medidas tomadas en plano. La alta elasticidad permite un ajuste cómodo.",
   "rows": [
    [
-    "20",
-    "24"
+    "24cm / 9.4in",
+    "20cm / 7.9in"
    ]
   ],
-  "unit": "cm"
+  "unit": "cm / in"
  },
  "size_guide": [
   "assets/products/shop/52bb85feea16899ab4fc.jpg",

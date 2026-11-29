@@ -3,13 +3,16 @@
   "hombre/bolsos-carteras",
   "mujer/bolsos-carteras"
  ],
- "ai_color": "Pink",
+ "ai_color": "White and Pink",
  "ai_copy": true,
  "ai_done": true,
  "ai_gender": "unisex",
- "ai_material": "Synthetic leather",
+ "ai_material": "Synthetic Leather",
  "ai_priority": true,
  "ai_type": "Wallet",
+ "ai_ver": 2,
+ "art_note": "Standard e-commerce mockups lack true luxury editorial atmosphere, relying on basic composites.",
+ "art_score": 5,
  "available": true,
  "badge": "new",
  "categories": [
@@ -19,19 +22,15 @@
  "cg": "t-cartera-de-piel-sintetica-daz-luxury",
  "color": "Black",
  "created": "2026-11-19",
- "desc_en": "This synthetic leather wallet is exquisitely crafted for modern sophistication. Impeccably designed with premium materials, it features ample space for your phone, cash, and cards. Complete with a practical carrying strap for everyday convenience. The modern aesthetic combines functionality with elegance, ensuring effortless style for any occasion. Each piece is made to order with worldwide shipping available.",
- "desc_es": "Esta billetera de cuero sintético ha sido exquisitamente elaborada para la sofisticación moderna. Impecablemente diseñada con materiales de primera calidad, cuenta con un amplio espacio para su teléfono, efectivo y tarjetas. Disponible con una práctica correa de transporte para mayor comodidad. Su estética moderna combina funcionalidad con elegancia, asegurando un estilo sin esfuerzo para cualquier ocasión. Cada pieza es confeccionada bajo pedido y cuenta con envío mundial.",
- "details_en": "· High quality synthetic leather\n· Ample storage for phone, cash, and cards\n· Includes carrying strap\n· Suitable for formal and casual occasions\n· Clean regularly with a dry cloth and air dry\n· Made-to-order piece",
- "details_es": "· Cuero sintético de alta calidad\n· Espacio amplio para teléfono, efectivo y tarjetas\n· Incluye correa de transporte\n· Diseño adecuado para ocasiones formales e informales\n· Limpiar regularmente con un paño seco y secar al aire\n· Pieza confeccionada bajo pedido",
+ "desc_en": "Exquisitely crafted for modern sophistication. This impeccable silhouette combines refined aesthetics with exceptional functionality. Featuring ample interior space designed to accommodate your phone, cash, and cards with absolute precision. Completed with a practical carry strap for effortless versatility. A made-to-order essential designed for the contemporary wardrobe.",
+ "desc_es": "Exquisitamente elaborada para la sofisticación moderna. Esta silueta impecable combina una estética depurada con una funcionalidad excepcional. Cuenta con un amplio espacio interior diseñado para albergar su teléfono, efectivo y tarjetas con absoluta precisión. Equipada con una práctica correa de transporte para una versatilidad sin esfuerzo. Una pieza esencial confeccionada bajo demanda para el guardarropa contemporáneo.",
+ "details_en": "· Crafted from high-quality synthetic leather\n· Ample interior space for phone, cash, and cards\n· Includes removable carry strap\n· Metal zipper closure\n· Regular cleaning with a dry cloth recommended\n· Made-to-order piece with worldwide shipping",
+ "details_es": "· Confeccionado en cuero sintético de alta calidad\n· Amplio espacio interior para teléfono, efectivo y tarjetas\n· Incluye correa de transporte extraíble\n· Cierre de cremallera metálica\n· Se recomienda limpiar regularmente con un paño seco\n· Pieza elaborada bajo demanda con envíos a todo el mundo",
  "display_images": [
   "assets/products/shop/bb0323192bb8759b5694.jpg",
-  "assets/products/shop/f7d5964b315bb8d1ecdb.jpg",
-  "assets/products/shop/334b0672230f89edf52c.jpg",
-  "assets/products/shop/a05812c9086255a2ad74.jpg",
   "assets/products/shop/073500c236eca66298dc.jpg",
   "assets/products/shop/67b08044da36d48b38c1.jpg",
   "assets/products/shop/94d9249e29841da0c0b0.jpg",
-  "assets/products/shop/79ef4388365dc8bb6c02.jpg",
   "assets/products/shop/adceaf058432438c372f.jpg"
  ],
  "draft": false,
@@ -47,9 +46,10 @@
   "printify-6b0a236acefbb1b2e9077a38"
  ],
  "material": "Synthetic leather",
- "name_en": "DAZ Printed Strap Wallet · Black",
- "name_es": "Billetera Estampada con Correa DAZ · Negro",
+ "name_en": "Synthetic Leather Printed Wallet · Black",
+ "name_es": "Billetera de Piel Sintética con Estampado · Negro",
  "needs_review": false,
+ "needs_studio": true,
  "page": true,
  "price_usd": 22.99,
  "rank": 967,
@@ -60,16 +60,16 @@
  "size_chart": {
   "headers": [
    "Length",
-   "Width",
-   "Thickness"
+   "Height",
+   "Width"
   ],
   "headers_es": [
    "Largo",
-   "Ancho",
-   "Grosor"
+   "Alto",
+   "Ancho"
   ],
-  "notes_en": "Dimensions are measured manually. Made-to-order pieces with worldwide shipping.",
-  "notes_es": "Las dimensiones se miden manualmente. Piezas confeccionadas bajo pedido con envío mundial.",
+  "notes_en": "Measurements are provided in centimeters. Made to order with worldwide shipping available.",
+  "notes_es": "Las medidas se indican en centímetros. Piezas bajo demanda con envíos a todo el mundo.",
   "rows": [
    [
     "19.2",
