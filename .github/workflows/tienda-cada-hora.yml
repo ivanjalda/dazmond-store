@@ -85,7 +85,7 @@ jobs:
 
       - name: 3c. Publicar en Instagram y Facebook (2 veces al día)
         continue-on-error: true
-        run: python scripts/meta_publisher.py
+        run: python scripts/publicar_redes.py
 
       - name: 4. Enviar los pedidos nuevos a los talleres
         run: python scripts/order_router.py
