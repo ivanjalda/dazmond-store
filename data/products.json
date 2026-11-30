@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T02:58:29Z",
+  "updated": "2026-11-30T03:42:54Z",
   "products": [
     {
       "id": "printify-6b0c821c60a1a77fdc0553b8",
@@ -773,7 +773,7 @@
       "shop_verified": false,
       "size_guide": [],
       "size_chart": null,
-      "source_text": "Art Meets Fashion Hoodie Black DAZMOND & Co. — Art Meets Fashion. Made to order.",
+      "source_text": "Art Meets Fashion Hoodie Hoodie Black DAZMOND & Co. — Art Meets Fashion. Made to order.",
       "name_es": "Sudadera Art Meets Fashion",
       "name_en": "Art Meets Fashion Hoodie",
       "desc_es": "Una expresión depurada de diseño contemporáneo. Esta silueta combina una estética minimalista con un enfoque versátil para el día a día. Confeccionada con atención al detalle, ofrece una presencia sobria y sofisticada. Cada pieza se elabora bajo pedido para garantizar una exclusividad absoluta. Disponible con envío a todo el mundo.",
@@ -788,7 +788,9 @@
         "https://images-api.printify.com/mockup/6b0cc66ff353bdbec60e9118/32920/98426/art-meets-fashion-hoodie.jpg?camera_label=back-2",
         "https://images-api.printify.com/mockup/6b0cc66ff353bdbec60e9118/32920/98432/art-meets-fashion-hoodie.jpg?camera_label=folded",
         "https://images-api.printify.com/mockup/6b0cc66ff353bdbec60e9118/32920/100685/art-meets-fashion-hoodie.jpg?camera_label=front-collar-closeup",
-        "https://images-api.printify.com/mockup/6b0cc66ff353bdbec60e9118/32920/127738/art-meets-fashion-hoodie.jpg?camera_label=front-2"
+        "https://images-api.printify.com/mockup/6b0cc66ff353bdbec60e9118/32920/127738/art-meets-fashion-hoodie.jpg?camera_label=front-2",
+        "https://images-api.printify.com/mockup/6b0cc66ff353bdbec60e9118/32920/127688/art-meets-fashion-hoodie.jpg?camera_label=lifestyle-2",
+        "https://images-api.printify.com/mockup/6b0cc66ff353bdbec60e9118/32920/98427/art-meets-fashion-hoodie.jpg?camera_label=person-1"
       ],
       "images_model": [
         "https://images-api.printify.com/mockup/6b0cc66ff353bdbec60e9118/32920/127688/art-meets-fashion-hoodie.jpg?camera_label=lifestyle-2",
@@ -895,7 +897,8 @@
       "details_es": "· Hecho a pedido\n· Envío a todo el mundo",
       "details_en": "· Made to order\n· Worldwide shipping",
       "ai_copy": true,
-      "ai_done": true
+      "ai_done": true,
+      "gender": "unisex"
     },
     {
       "id": "printify-6b0cc682a1a9e69c9409c564",
@@ -958,10 +961,10 @@
       "size_guide": [],
       "size_chart": null,
       "source_text": "Diamond Plaque Ii Hoodie Black DAZMOND & Co. — Diamond Plaque Ii. Made to order.",
-      "name_es": "Sudadera Diamond Plaque · Negro",
-      "name_en": "Diamond Plaque Sweatshirt · Black",
-      "desc_es": "Líneas limpias, presencia rotunda. Una creación de la casa DAZMOND & Co., diseñada para acompañarte del día a la noche.",
-      "desc_en": "Clean lines, commanding presence. A DAZMOND & Co. house creation, designed to take you from day to night.",
+      "name_es": "Sudadera Diamond Plaque II",
+      "name_en": "Diamond Plaque II Hoodie",
+      "desc_es": "Una silueta depurada que redefine el lujo cotidiano. Confeccionada con precisión en un tono negro absoluto, esta prenda incorpora el emblema distintivo de la casa con una sutil elegancia geométrica. Su estructura envolvente ofrece una presencia imponente y sofisticada. Diseñada para quienes valoran la discreción y el carácter en su vestuario diario. Pieza elaborada bajo pedido con envíos a todo el mundo.",
+      "desc_en": "A refined silhouette that redefines everyday luxury. Meticulously crafted in absolute black, this garment features the house signature emblem with subtle geometric elegance. Its enveloping structure delivers an imposing and sophisticated presence. Designed for those who value discretion and character in their daily wardrobe. Made-to-order piece with worldwide shipping.",
       "price_usd": 46.99,
       "margin_pct": 21.4,
       "shipping_usd": 8.79,
@@ -984,8 +987,7 @@
         "https://images-api.printify.com/mockup/6b0cc682a1a9e69c9409c564/32920/98425/diamond-plaque-ii-hoodie.jpg?camera_label=back",
         "https://images-api.printify.com/mockup/6b0cc682a1a9e69c9409c564/32920/98426/diamond-plaque-ii-hoodie.jpg?camera_label=back-2",
         "https://images-api.printify.com/mockup/6b0cc682a1a9e69c9409c564/32920/98432/diamond-plaque-ii-hoodie.jpg?camera_label=folded",
-        "https://images-api.printify.com/mockup/6b0cc682a1a9e69c9409c564/32920/100685/diamond-plaque-ii-hoodie.jpg?camera_label=front-collar-closeup",
-        "https://images-api.printify.com/mockup/6b0cc682a1a9e69c9409c564/32920/127738/diamond-plaque-ii-hoodie.jpg?camera_label=front-2"
+        "https://images-api.printify.com/mockup/6b0cc682a1a9e69c9409c564/32920/100685/diamond-plaque-ii-hoodie.jpg?camera_label=front-collar-closeup"
       ],
       "available": true,
       "price_history": {
@@ -1020,7 +1022,67 @@
       "stripe_price_cents": 4699,
       "stripe_site": "https://dazmond.com",
       "page": true,
-      "badge": "new"
+      "badge": "new",
+      "art_score": 6,
+      "art_note": "Clean studio and lifestyle styling, but composition remains standard and lacks high editorial edge.",
+      "needs_studio": true,
+      "ai_ver": 2,
+      "ai_images": {
+        "keep": [
+          {
+            "u": "https://images-api.printify.com/mockup/6b0cc682a1a9e69c9409c564/32920/98424/diamond-plaque-ii-hoodie.jpg?camera_label=front",
+            "k": "product",
+            "q": "ok"
+          },
+          {
+            "u": "https://images-api.printify.com/mockup/6b0cc682a1a9e69c9409c564/32920/98425/diamond-plaque-ii-hoodie.jpg?camera_label=back",
+            "k": "product",
+            "q": "ok"
+          },
+          {
+            "u": "https://images-api.printify.com/mockup/6b0cc682a1a9e69c9409c564/32920/98426/diamond-plaque-ii-hoodie.jpg?camera_label=back-2",
+            "k": "product",
+            "q": "ok"
+          },
+          {
+            "u": "https://images-api.printify.com/mockup/6b0cc682a1a9e69c9409c564/32920/98432/diamond-plaque-ii-hoodie.jpg?camera_label=folded",
+            "k": "product",
+            "q": "ok"
+          },
+          {
+            "u": "https://images-api.printify.com/mockup/6b0cc682a1a9e69c9409c564/32920/100685/diamond-plaque-ii-hoodie.jpg?camera_label=front-collar-closeup",
+            "k": "detail",
+            "q": "ok"
+          },
+          {
+            "u": "https://images-api.printify.com/mockup/6b0cc682a1a9e69c9409c564/32920/127738/diamond-plaque-ii-hoodie.jpg?camera_label=front-2",
+            "k": "model",
+            "q": "ok"
+          },
+          {
+            "u": "https://images-api.printify.com/mockup/6b0cc682a1a9e69c9409c564/32920/127688/diamond-plaque-ii-hoodie.jpg?camera_label=lifestyle-2",
+            "k": "model",
+            "q": "ok"
+          },
+          {
+            "u": "https://images-api.printify.com/mockup/6b0cc682a1a9e69c9409c564/32920/98427/diamond-plaque-ii-hoodie.jpg?camera_label=person-1",
+            "k": "model",
+            "q": "ok"
+          }
+        ],
+        "guides": []
+      },
+      "ai_type": "Hoodie",
+      "ai_gender": "unisex",
+      "ai_color": "Black",
+      "ai_cats": [
+        "hombre/chandal-sudaderas",
+        "mujer/chaqueta-sudadera-sueter"
+      ],
+      "details_es": "· Hecho bajo pedido\n· Envíos a todo el mundo",
+      "details_en": "· Made to order\n· Worldwide shipping",
+      "ai_copy": true,
+      "ai_done": true
     },
     {
       "id": "printify-6b0cc69c1f8ab9ae6d07fde9",
@@ -62545,7 +62607,7 @@
         "assets/products/shop/2e79e182c48c30b67e8b.jpg"
       ],
       "shop_category": "Ropa y accesorios > Prendas de vestir > Trajes de baño > Trajes de baño de una pieza",
-      "img_checked": "2026-11-22",
+      "img_checked": "2026-11-30",
       "audited": "2026-11-24",
       "art_score": 3,
       "art_note": "Flat, template-style product render with a generic mockup look that lacks luxury atmosphere.",
@@ -62685,7 +62747,7 @@
         "assets/products/shop/6cb52f9c12263ca73039.jpg"
       ],
       "shop_category": "Ropa y accesorios > Prendas de vestir > Trajes de baño > Trajes de baño de una pieza",
-      "img_checked": "2026-11-22",
+      "img_checked": "2026-11-30",
       "audited": "2026-11-24",
       "art_score": 3,
       "art_note": "Flat, template-style product render typical of print-on-demand marketplaces, lacking luxury e-commerce atmosphere.",
@@ -62829,7 +62891,7 @@
         "assets/products/shop/fc3232dae45a512e7aa7.jpg"
       ],
       "shop_category": "Ropa y accesorios > Prendas de vestir > Trajes de baño > Trajes de baño de una pieza",
-      "img_checked": "2026-11-22",
+      "img_checked": "2026-11-30",
       "audited": "2026-11-24",
       "art_score": 3,
       "art_note": "Flat, composited mockup on a transparent or isolated background with a generic template look, lacking real luxury campaign atmosphere.",
@@ -62971,7 +63033,7 @@
         "assets/products/shop/23d6530aea6a0d4dcc74.jpg"
       ],
       "shop_category": "Ropa y accesorios > Prendas de vestir > Trajes de baño > Trajes de baño de una pieza",
-      "img_checked": "2026-11-22",
+      "img_checked": "2026-11-30",
       "audited": "2026-11-24",
       "art_score": 5,
       "art_note": "Clean ghost mannequin product shot against a neutral background, but lacks high-end editorial lighting and styling.",
@@ -63112,7 +63174,7 @@
         "assets/products/shop/c40243a65da87efd5109.jpg"
       ],
       "shop_category": "Ropa y accesorios > Prendas de vestir > Trajes de baño > Trajes de baño de una pieza",
-      "img_checked": "2026-11-22",
+      "img_checked": "2026-11-30",
       "audited": "2026-11-24",
       "art_score": 3,
       "art_note": "Flat mockup style typical of print-on-demand suppliers, lacking luxury editorial staging.",
@@ -63256,7 +63318,7 @@
         "assets/products/shop/0ebf08093e4eeb1714ff.jpg"
       ],
       "shop_category": "Ropa y accesorios > Prendas de vestir > Trajes de baño > Trajes de baño de una pieza",
-      "img_checked": "2026-11-22",
+      "img_checked": "2026-11-30",
       "audited": "2026-11-24",
       "art_score": 6,
       "art_note": "Clean flat lay composition with summer accessories, though styled like marketplace presentation rather than haute couture.",
@@ -63401,7 +63463,7 @@
         "assets/products/shop/a20663a9a518b443d94e.jpg"
       ],
       "shop_category": "Ropa y accesorios > Prendas de vestir > Trajes de baño > Trajes de baño de una pieza",
-      "img_checked": "2026-11-22",
+      "img_checked": "2026-11-30",
       "audited": "2026-11-24",
       "art_score": 3,
       "art_note": "The image is a flat, generic supplier mockup with an artificial look, lacking the sophistication of a high-end luxury campaign.",
@@ -63543,7 +63605,7 @@
         "assets/products/shop/dc425cebb7091f8aa1d3.jpg"
       ],
       "shop_category": "Ropa y accesorios > Prendas de vestir > Trajes de baño > Trajes de baño de una pieza",
-      "img_checked": "2026-11-22",
+      "img_checked": "2026-11-30",
       "audited": "2026-11-24",
       "art_score": 3,
       "art_note": "Generic supplier mockup style with flat print application, lacking true luxury campaign lighting and atmosphere.",
@@ -63682,7 +63744,7 @@
         "assets/products/shop/9c8df9673404d035eab2.jpg"
       ],
       "shop_category": "Ropa y accesorios > Prendas de vestir > Trajes de baño > Trajes de baño de una pieza",
-      "img_checked": "2026-11-22",
+      "img_checked": "2026-11-30",
       "audited": "2026-11-24",
       "art_score": 6,
       "art_note": "Lifestyle shot provides a pleasant aesthetic, but lacks high-end editorial precision.",
@@ -63824,7 +63886,7 @@
         "assets/products/shop/5d7f3a038e3f8737f8a4.jpg"
       ],
       "shop_category": "Ropa y accesorios > Prendas de vestir > Trajes de baño > Trajes de baño de una pieza",
-      "img_checked": "2026-11-22",
+      "img_checked": "2026-11-30",
       "audited": "2026-11-24",
       "art_score": 6,
       "art_note": "Clean flat lay with resort styling, yet lacks a professional live model to achieve true luxury campaign standards.",
@@ -63970,7 +64032,7 @@
         "assets/products/shop/69088e5251b479e41455.jpg"
       ],
       "shop_category": "Ropa y accesorios > Prendas de vestir > Trajes de baño > Trajes de baño de una pieza",
-      "img_checked": "2026-11-22",
+      "img_checked": "2026-11-30",
       "audited": "2026-11-24",
       "art_score": 3,
       "art_note": "Flat mockup style lacking luxury studio lighting and styling.",
@@ -64114,7 +64176,7 @@
         "assets/products/shop/eb71b61c413bdb591185.jpg"
       ],
       "shop_category": "Ropa y accesorios > Prendas de vestir > Trajes de baño > Trajes de baño de una pieza",
-      "img_checked": "2026-11-22",
+      "img_checked": "2026-11-30",
       "audited": "2026-11-24",
       "art_score": 6,
       "art_note": "Clean flat lay with luxury styling props, though standard mockup presentation.",
@@ -64228,7 +64290,7 @@
       "cg": "printful-351058417",
       "shop_category": "Ropa y accesorios > Prendas de vestir > Trajes de baño > Trajes de baño de una pieza",
       "ai_priority": true,
-      "img_checked": "2026-11-22",
+      "img_checked": "2026-11-30",
       "art_score": 6,
       "art_note": "Clean styled flat lay with luxury accessories, though it retains a standard mockup presentation.",
       "needs_studio": true,
@@ -64402,7 +64464,7 @@
         "assets/products/shop/2c2053477775aec4e89d.jpg"
       ],
       "shop_category": "Ropa y accesorios > Prendas de vestir > Trajes de baño > Trajes de baño de una pieza",
-      "img_checked": "2026-11-22",
+      "img_checked": "2026-11-30",
       "audited": "2026-11-24",
       "art_score": 6,
       "art_note": "Clean flat lay with resort styling, yet lacks a true editorial luxury campaign depth.",
@@ -64515,7 +64577,7 @@
       "stripe_site": "https://dazmond.com",
       "cg": "printful-351065170",
       "shop_category": "Ropa y accesorios > Prendas de vestir > Trajes de baño > Bikinis clásicos",
-      "img_checked": "2026-11-22",
+      "img_checked": "2026-11-30",
       "art_score": 3,
       "art_note": "The image features flat print application and standard mock-up aesthetics failing luxury standards.",
       "needs_studio": true,
@@ -64656,7 +64718,7 @@
       "stripe_site": "https://dazmond.com",
       "cg": "printful-351065513",
       "shop_category": "Ropa y accesorios > Prendas de vestir > Trajes de baño > Bikinis clásicos",
-      "img_checked": "2026-11-22",
+      "img_checked": "2026-11-30",
       "art_score": 6,
       "art_note": "Clean studio lighting and clear garment visibility, though standard e-commerce presentation lacks high editorial atmosphere.",
       "needs_studio": true,
@@ -64800,7 +64862,7 @@
       "stripe_site": "https://dazmond.com",
       "cg": "printful-351065912",
       "shop_category": "Ropa y accesorios > Prendas de vestir > Trajes de baño > Bikinis clásicos",
-      "img_checked": "2026-11-22",
+      "img_checked": "2026-11-30",
       "art_score": 3,
       "art_note": "Flat supplier mockup lacking luxury atmosphere and professional styling.",
       "needs_studio": true,
@@ -64946,7 +65008,7 @@
       "stripe_site": "https://dazmond.com",
       "cg": "printful-351066528",
       "shop_category": "Ropa y accesorios > Prendas de vestir > Trajes de baño > Bikinis clásicos",
-      "img_checked": "2026-11-22",
+      "img_checked": "2026-11-30",
       "art_score": 2,
       "art_note": "Flat template mockup typical of print-on-demand suppliers, failing to meet luxury e-commerce standards.",
       "needs_studio": true,
@@ -65093,7 +65155,7 @@
       "stripe_site": "https://dazmond.com",
       "cg": "printful-351066933",
       "shop_category": "Ropa y accesorios > Prendas de vestir > Trajes de baño > Bikinis clásicos",
-      "img_checked": "2026-11-22",
+      "img_checked": "2026-11-30",
       "art_score": 6,
       "art_note": "Clean flat-lay product presentation against a neutral background, though lacking editorial depth.",
       "needs_studio": true,
@@ -65240,7 +65302,7 @@
       "stripe_site": "https://dazmond.com",
       "cg": "printful-351068704",
       "shop_category": "Ropa y accesorios > Prendas de vestir > Trajes de baño > Bikinis clásicos",
-      "img_checked": "2026-11-22",
+      "img_checked": "2026-11-30",
       "art_score": 3,
       "art_note": "Flat mockup style against a plain background, lacking luxury editorial depth.",
       "needs_studio": true,
@@ -65385,7 +65447,7 @@
       "stripe_site": "https://dazmond.com",
       "cg": "printful-351069243",
       "shop_category": "Ropa y accesorios > Prendas de vestir > Trajes de baño > Bikinis clásicos",
-      "img_checked": "2026-11-22",
+      "img_checked": "2026-11-30",
       "art_score": 5,
       "art_note": "Flat studio product presentation lacks atmospheric lighting and model context required for top-tier luxury positioning.",
       "needs_studio": true,
@@ -65530,7 +65592,7 @@
       "stripe_site": "https://dazmond.com",
       "cg": "printful-351069976",
       "shop_category": "Ropa y accesorios > Prendas de vestir > Trajes de baño > Bikinis clásicos",
-      "img_checked": "2026-11-22",
+      "img_checked": "2026-11-30",
       "art_score": 3,
       "art_note": "Flat lay mockup style typical of print-on-demand suppliers, lacking luxury campaign ambiance.",
       "needs_studio": true,
@@ -65675,7 +65737,7 @@
       "stripe_site": "https://dazmond.com",
       "cg": "printful-351071058",
       "shop_category": "Ropa y accesorios > Prendas de vestir > Trajes de baño > Bikinis clásicos",
-      "img_checked": "2026-11-22",
+      "img_checked": "2026-11-30",
       "art_score": 3,
       "art_note": "Flat, template-style product render with an obvious digital print application lacking luxury depth and presentation.",
       "needs_studio": true,
@@ -65819,7 +65881,7 @@
       "stripe_site": "https://dazmond.com",
       "cg": "printful-351071663",
       "shop_category": "Ropa y accesorios > Prendas de vestir > Trajes de baño > Bikinis clásicos",
-      "img_checked": "2026-11-22",
+      "img_checked": "2026-11-30",
       "art_score": 3,
       "art_note": "Flat, generic supplier mockup style lacking high-end editorial atmosphere.",
       "needs_studio": true,
@@ -65963,7 +66025,7 @@
       "stripe_site": "https://dazmond.com",
       "cg": "printful-351073439",
       "shop_category": "Ropa y accesorios > Prendas de vestir > Trajes de baño > Bikinis clásicos",
-      "img_checked": "2026-11-22",
+      "img_checked": "2026-11-30",
       "art_score": 6,
       "art_note": "Clean flat lay with complementary luxury styling props, though standard supplier mockup quality.",
       "needs_studio": true,
@@ -66108,7 +66170,7 @@
       "stripe_site": "https://dazmond.com",
       "cg": "printful-351077618",
       "shop_category": "Ropa y accesorios > Prendas de vestir > Trajes de baño > Bikinis clásicos",
-      "img_checked": "2026-11-22",
+      "img_checked": "2026-11-30",
       "art_score": 3,
       "art_note": "Flat lay mockup style typical of marketplace suppliers lacking luxury campaign lighting or styling.",
       "needs_studio": true,
@@ -66253,7 +66315,7 @@
       "stripe_site": "https://dazmond.com",
       "cg": "printful-351993139",
       "shop_category": "Ropa y accesorios > Prendas de vestir > Ropa para dormir y para estar en casa > Ropa cómoda > Pantalones de estar por casa > Leggings",
-      "img_checked": "2026-11-22",
+      "img_checked": "2026-11-30",
       "art_score": 2,
       "art_note": "The image features a flat digital mockup on a headless model with unnatural lighting, characteristic of marketplace print-on-demand rather than a luxury fashion",
       "needs_studio": true,
@@ -66392,7 +66454,7 @@
       "stripe_site": "https://dazmond.com",
       "cg": "printful-351993507",
       "shop_category": "Ropa y accesorios > Prendas de vestir > Ropa deportiva > Pantalones deportivos > Leggings",
-      "img_checked": "2026-11-22",
+      "img_checked": "2026-11-30",
       "art_score": 2,
       "art_note": "The image features a flatly composited print on a headless mannequin-like body, lacking the refinement expected of a luxury house.",
       "needs_studio": true,
@@ -66534,7 +66596,7 @@
       "stripe_site": "https://dazmond.com",
       "cg": "printful-351994215",
       "shop_category": "Ropa y accesorios > Prendas de vestir > Pantalones > Leggings",
-      "img_checked": "2026-11-22",
+      "img_checked": "2026-11-30",
       "art_score": 2,
       "art_note": "Faceless mannequin template with flat print overlay lacks luxury campaign aesthetics.",
       "needs_studio": true,
@@ -66674,7 +66736,7 @@
       "stripe_site": "https://dazmond.com",
       "cg": "printful-351994757",
       "shop_category": "Ropa y accesorios > Prendas de vestir > Ropa deportiva > Pantalones deportivos > Leggings",
-      "img_checked": "2026-11-22",
+      "img_checked": "2026-11-30",
       "art_score": 2,
       "art_note": "The image features a standard template composite with headless framing and a flat print texture, failing to meet luxury visual standards.",
       "needs_studio": true,
@@ -66814,7 +66876,7 @@
       "stripe_site": "https://dazmond.com",
       "cg": "printful-351995957",
       "shop_category": "Ropa y accesorios > Prendas de vestir > Pantalones > Leggings",
-      "img_checked": "2026-11-22",
+      "img_checked": "2026-11-30",
       "art_score": 2,
       "art_note": "The image features a generic mockup style with an awkward headless crop and flat print application, failing to meet luxury e-commerce standards.",
       "needs_studio": true,
@@ -66954,7 +67016,7 @@
       "stripe_site": "https://dazmond.com",
       "cg": "printful-351997422",
       "shop_category": "Ropa y accesorios > Prendas de vestir > Ropa deportiva > Pantalones deportivos > Mallas",
-      "img_checked": "2026-11-22",
+      "img_checked": "2026-11-30",
       "art_score": 2,
       "art_note": "The image shows a headless model with flat-looking graphics typical of generic print-on-demand marketplaces, failing to meet luxury e-commerce standards.",
       "needs_studio": true,
@@ -67093,7 +67155,7 @@
       "stripe_site": "https://dazmond.com",
       "cg": "printful-351997890",
       "shop_category": "Ropa y accesorios > Prendas de vestir > Ropa deportiva > Pantalones deportivos > Mallas",
-      "img_checked": "2026-11-22",
+      "img_checked": "2026-11-30",
       "art_score": 2,
       "art_note": "Faceless mannequin-style cutout with a flat-looking print, undermining luxury positioning.",
       "needs_studio": true,
@@ -67234,7 +67296,7 @@
       "stripe_site": "https://dazmond.com",
       "cg": "printful-351998454",
       "shop_category": "Ropa y accesorios > Prendas de vestir > Ropa deportiva > Pantalones deportivos > Mallas",
-      "img_checked": "2026-11-22",
+      "img_checked": "2026-11-30",
       "art_score": 2,
       "art_note": "Flat mockup style with headless model, lacks luxury campaign lighting and styling.",
       "needs_studio": true,
@@ -67376,7 +67438,7 @@
       "stripe_site": "https://dazmond.com",
       "cg": "printful-352000081",
       "shop_category": "Ropa y accesorios > Prendas de vestir > Ropa deportiva > Pantalones deportivos > Mallas",
-      "img_checked": "2026-11-22",
+      "img_checked": "2026-11-30",
       "art_score": 2,
       "art_note": "Generic supplier mockup with headless torso, characteristic of low-end print-on-demand rather than luxury e-commerce.",
       "needs_studio": true,
@@ -67515,7 +67577,7 @@
       "stripe_site": "https://dazmond.com",
       "cg": "printful-352001765",
       "shop_category": "Ropa y accesorios > Prendas de vestir > Ropa deportiva > Pantalones deportivos > Mallas",
-      "img_checked": "2026-11-22",
+      "img_checked": "2026-11-30",
       "art_score": 2,
       "art_note": "The image features a headless model with a flat, digitally composited print typical of marketplace dropshipping, failing to meet luxury house standards.",
       "needs_studio": true,
@@ -67658,7 +67720,7 @@
         "assets/products/shop/886f2a3b3105c47bcfe0.jpg"
       ],
       "shop_category": "Ropa y accesorios > Bolsos, billeteras y estuches > Bolsos > Bolsos bandolera",
-      "img_checked": "2026-11-22",
+      "img_checked": "2026-11-30",
       "audited": "2026-11-24",
       "art_score": 6,
       "art_note": "Clean studio product shot on white background, though composition is standard and lacks atmospheric luxury lighting.",
@@ -67780,7 +67842,7 @@
         "assets/products/shop/d3a3caa639c658480d9a.jpg"
       ],
       "shop_category": "Ropa y accesorios > Bolsos, billeteras y estuches > Bolsos > Bolsos bandolera",
-      "img_checked": "2026-11-22",
+      "img_checked": "2026-11-30",
       "audited": "2026-11-24",
       "art_score": 4,
       "art_note": "Clean studio isolation, but the flat print-on-demand mockup aesthetic lacks the tactile richness and prestige expected of a luxury fashion house.",
@@ -67902,7 +67964,7 @@
         "assets/products/shop/acae01067623370691e5.jpg"
       ],
       "shop_category": "Ropa y accesorios > Bolsos, billeteras y estuches > Bolsos > Bolsos bandolera",
-      "img_checked": "2026-11-22",
+      "img_checked": "2026-11-30",
       "audited": "2026-11-24",
       "art_score": 6,
       "art_note": "Clean studio product shot on a plain background, lacking higher campaign styling or editorial lighting.",
@@ -68024,7 +68086,7 @@
         "assets/products/shop/3b07797e8560e04dd081.jpg"
       ],
       "shop_category": "Ropa y accesorios > Bolsos, billeteras y estuches > Bolsos > Bolsos bandolera",
-      "img_checked": "2026-11-22",
+      "img_checked": "2026-11-30",
       "audited": "2026-11-24",
       "art_score": 6,
       "art_note": "Clean studio product shot with neutral background, yet exhibits a standard digital mockup presentation.",
@@ -68146,7 +68208,7 @@
         "assets/products/shop/777f0bfc6524472e47e3.jpg"
       ],
       "shop_category": "Ropa y accesorios > Bolsos, billeteras y estuches > Bolsos > Bolsos bandolera",
-      "img_checked": "2026-11-22",
+      "img_checked": "2026-11-30",
       "audited": "2026-11-24",
       "art_score": 6,
       "art_note": "Clean studio product shot with neutral background, elevated presentation.",
@@ -68268,7 +68330,7 @@
         "assets/products/shop/a403d9d07e7d9c415cab.jpg"
       ],
       "shop_category": "Ropa y accesorios > Bolsos, billeteras y estuches > Bolsos > Bolsos bandolera",
-      "img_checked": "2026-11-22",
+      "img_checked": "2026-11-30",
       "audited": "2026-11-24",
       "art_score": 6,
       "art_note": "Clean studio product shot on a plain background, meeting baseline e-commerce standards.",
@@ -68390,7 +68452,7 @@
         "assets/products/shop/baecd2cfcc8815f65db0.jpg"
       ],
       "shop_category": "Ropa y accesorios > Bolsos, billeteras y estuches > Bolsos > Bolsos de fiesta",
-      "img_checked": "2026-11-22",
+      "img_checked": "2026-11-30",
       "audited": "2026-11-24",
       "art_score": 6,
       "art_note": "Clean studio product shot on white background, yet lacks the atmospheric depth of a high-end luxury campaign.",
@@ -68512,7 +68574,7 @@
         "assets/products/shop/ead209e0f6ffa67c7f16.jpg"
       ],
       "shop_category": "Ropa y accesorios > Complementos",
-      "img_checked": "2026-11-22",
+      "img_checked": "2026-11-30",
       "audited": "2026-11-24",
       "art_score": 6,
       "art_note": "Clean studio product shot on a plain background, lacking environmental luxury context.",
@@ -68632,7 +68694,7 @@
         "assets/products/shop/1affdc2680ea1c453566.jpg"
       ],
       "shop_category": "Ropa y accesorios > Bolsos, billeteras y estuches > Bolsos > Bolsas de hombro",
-      "img_checked": "2026-11-22",
+      "img_checked": "2026-11-30",
       "audited": "2026-11-24",
       "art_score": 6,
       "art_note": "Clean lifestyle setting on neutral furniture, though slightly staged with a draped jacket.",
@@ -68741,7 +68803,7 @@
       "stripe_site": "https://dazmond.com",
       "cg": "printful-353529998",
       "shop_category": "Ropa y accesorios > Prendas de vestir > Pantalones cortos > Pantalones cortos para correr",
-      "img_checked": "2026-11-22",
+      "img_checked": "2026-11-30",
       "art_score": 5,
       "art_note": "Flat studio product shot against a plain background, lacking high-end lighting and editorial styling.",
       "needs_studio": true,
@@ -68880,7 +68942,7 @@
       "stripe_site": "https://dazmond.com",
       "cg": "printful-353529998",
       "shop_category": "Ropa y accesorios > Prendas de vestir > Pantalones cortos > Pantalones cortos para correr",
-      "img_checked": "2026-11-22",
+      "img_checked": "2026-11-30",
       "art_score": 6,
       "art_note": "Clean studio product shot on plain background, standard e-commerce presentation.",
       "needs_studio": true,
@@ -69018,7 +69080,7 @@
       "stripe_site": "https://dazmond.com",
       "cg": "printful-353529998",
       "shop_category": "Ropa y accesorios > Prendas de vestir > Pantalones cortos > Pantalones cortos para correr",
-      "img_checked": "2026-11-22",
+      "img_checked": "2026-11-30",
       "art_score": 6,
       "art_note": "Clean studio product shot on a plain background, standard e-commerce presentation lacking high-end mood lighting.",
       "needs_studio": true,
@@ -69190,7 +69252,7 @@
         "assets/products/shop/291680968ac3ae384475.jpg"
       ],
       "shop_category": "Ropa y accesorios > Prendas de vestir > Prendas de ropa superiores > Camisetas de manga corta",
-      "img_checked": "2026-11-22",
+      "img_checked": "2026-11-30",
       "audited": "2026-11-24",
       "art_score": 3,
       "art_note": "Flat lay mockup style lacks the sophistication and depth expected of a luxury house presentation.",
@@ -69328,7 +69390,7 @@
         "assets/products/shop/6433c3af03aa0bde14c7.jpg",
         "assets/products/shop/291680968ac3ae384475.jpg"
       ],
-      "img_checked": "2026-11-22",
+      "img_checked": "2026-11-30",
       "audited": "2026-11-24",
       "badge": "new"
     },
@@ -69462,7 +69524,7 @@
         "assets/products/shop/6f18f89b1af34c68b351.jpg"
       ],
       "shop_category": "Ropa y accesorios > Prendas de vestir > Prendas de ropa superiores > Camisetas de manga corta",
-      "img_checked": "2026-11-22",
+      "img_checked": "2026-11-30",
       "audited": "2026-11-24",
       "art_score": 3,
       "art_note": "Flat lay product shot with a digital render appearance, lacking high-end studio lighting and depth.",
@@ -69600,7 +69662,7 @@
         "assets/products/shop/6f18f89b1af34c68b351.jpg",
         "assets/products/shop/291680968ac3ae384475.jpg"
       ],
-      "img_checked": "2026-11-22",
+      "img_checked": "2026-11-30",
       "audited": "2026-11-24",
       "badge": "new"
     },
@@ -69725,7 +69787,7 @@
         "assets/products/shop/ccbd297ca337b9bab04e.jpg"
       ],
       "shop_category": "Ropa y accesorios > Complementos > Sombreros > Gorros de camionero",
-      "img_checked": "2026-11-22",
+      "img_checked": "2026-11-30",
       "audited": "2026-11-24",
       "art_score": 6,
       "art_note": "Clean studio product shot on plain background, standard e-commerce presentation.",
@@ -69854,7 +69916,7 @@
         "assets/products/shop/dfe8f2333c5b1020cedd.jpg"
       ],
       "shop_category": "Ropa y accesorios > Complementos > Sombreros > Gorros de camionero",
-      "img_checked": "2026-11-22",
+      "img_checked": "2026-11-30",
       "audited": "2026-11-24",
       "art_score": 4,
       "art_note": "Generic supplier style product shot lacking luxury atmosphere and studio depth.",
@@ -69983,7 +70045,7 @@
         "assets/products/shop/dfe8f2333c5b1020cedd.jpg"
       ],
       "shop_category": "Ropa y accesorios > Complementos > Sombreros > Gorros de camionero",
-      "img_checked": "2026-11-22",
+      "img_checked": "2026-11-30",
       "audited": "2026-11-24",
       "art_score": 6,
       "art_note": "Clean studio product shot on plain background, straightforward commercial presentation.",
@@ -70112,7 +70174,7 @@
         "assets/products/shop/dfe8f2333c5b1020cedd.jpg"
       ],
       "shop_category": "Ropa y accesorios > Complementos > Sombreros > Gorros de camionero",
-      "img_checked": "2026-11-22",
+      "img_checked": "2026-11-30",
       "audited": "2026-11-24",
       "art_score": 6,
       "art_note": "Clean studio product shot on a neutral background, standard e-commerce presentation.",
@@ -70241,7 +70303,7 @@
         "assets/products/shop/ccbd297ca337b9bab04e.jpg"
       ],
       "shop_category": "Ropa y accesorios > Complementos > Sombreros > Gorros de camionero",
-      "img_checked": "2026-11-22",
+      "img_checked": "2026-11-30",
       "audited": "2026-11-24",
       "art_score": 6,
       "art_note": "Clean studio product shot on a neutral background, but standard e-commerce presentation lacks high-end editorial atmosphere.",
@@ -70370,7 +70432,7 @@
         "assets/products/shop/dfe8f2333c5b1020cedd.jpg"
       ],
       "shop_category": "Ropa y accesorios > Complementos > Sombreros > Gorros de camionero",
-      "img_checked": "2026-11-22",
+      "img_checked": "2026-11-30",
       "audited": "2026-11-24",
       "art_score": 6,
       "art_note": "Clean product studio shot, but generic lighting and presentation limit luxury appeal.",
@@ -70499,7 +70561,7 @@
         "assets/products/shop/96f184f03fb280bd56ea.jpg",
         "assets/products/shop/dfe8f2333c5b1020cedd.jpg"
       ],
-      "img_checked": "2026-11-22",
+      "img_checked": "2026-11-30",
       "audited": "2026-11-24",
       "art_score": 6,
       "art_note": "Clean product shot against a neutral background, standard e-commerce presentation.",
@@ -70648,7 +70710,7 @@
         "assets/products/shop/580bfb091da422f753a5.jpg",
         "assets/products/shop/905bcae7fec1c6b3f87b.jpg"
       ],
-      "img_checked": "2026-11-22",
+      "img_checked": "2026-11-30",
       "audited": "2026-11-24",
       "art_score": 6,
       "art_note": "Clean studio product shot on plain background, adequate lighting but lacks editorial luxury depth.",
