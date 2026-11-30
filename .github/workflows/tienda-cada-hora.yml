@@ -62,6 +62,10 @@ jobs:
         continue-on-error: true
         run: python scripts/printify_migrate.py
 
+      - name: 1f. Colección diaria (estampados nuevos para ropa, calzado y accesorios)
+        continue-on-error: true
+        run: python scripts/coleccion_diaria.py
+
       - name: 2. Convertir diseños nuevos en productos de Printify
         run: python scripts/design_factory.py
 
