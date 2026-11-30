@@ -18,6 +18,7 @@ Solo usa Python estándar (gratis).
 
 import json
 import os
+import re
 import sys
 import traceback
 import urllib.request
@@ -168,15 +169,82 @@ def check_live(cfg, products):
             PROBLEMS.append(f"Fotos que no cargan en la web: {len(broken)} de 12 revisadas (el vigilante las sustituye o las oculta).")
 
 
+def html_sano(html):
+    """Lo que nunca puede tener la página principal: scripts metidos a mano que pisan el menú,
+    estilos fijos en el menú o el menú relleno a mano (lo construye app.js)."""
+    fallos = []
+    for m in re.finditer(r"<script(?![^>]*\bsrc=)(?![^>]*application/ld\+json)[^>]*>", html, re.I):
+        fallos.append("script metido dentro de la página")
+        break
+    if re.search(r"touchstart", html, re.I):
+        fallos.append("doble toque en el menú (touchstart)")
+    if re.search(r'id="(mainNav|megaMenu)"[^>]*style=', html) or re.search(r'<body[^>]*style=', html):
+        fallos.append("estilos fijos en el menú o en la página")
+    if re.search(r'id="mainNav"[^>]*>\s*<(button|a)\b', html):
+        fallos.append("menú escrito a mano (lo tiene que montar la tienda)")
+    if not re.search(r'id="megaMenu"[^>]*\bhidden\b', html):
+        fallos.append("el desplegable sale abierto de inicio")
+    if 'src="assets/app.js"' not in html:
+        fallos.append("falta el programa de la tienda (app.js)")
+    return fallos
+
+
+def check_html_guard():
+    """Guardia de la portada: si alguien (otro motor, una IA o una subida a mano) estropea index.html,
+    el médico lo detecta y vuelve a poner la última versión buena al momento."""
+    path = os.path.join(ROOT, "index.html")
+    guard = os.path.join(ROOT, "data", "guardia", "index.html")
+    if not os.path.exists(path):
+        return
+    html = open(path, encoding="utf-8").read()
+    fallos = html_sano(html)
+    if not fallos:
+        os.makedirs(os.path.dirname(guard), exist_ok=True)
+        if not os.path.exists(guard) or open(guard, encoding="utf-8").read() != html:
+            open(guard, "w", encoding="utf-8").write(html)
+        return
+    if os.path.exists(guard) and not html_sano(open(guard, encoding="utf-8").read()):
+        open(path, "w", encoding="utf-8").write(open(guard, encoding="utf-8").read())
+        FIXES.append("Portada estropeada por un cambio de fuera (" + "; ".join(fallos) +
+                     "). He vuelto a poner la última versión buena: el menú del móvil funciona.")
+    else:
+        PROBLEMS.append("La portada tiene fallos (" + "; ".join(fallos) + ") y no hay copia buena guardada.")
+
+
+def check_redes():
+    """Comprueba que las publicaciones diarias en Instagram/Facebook salen. Si Meta bloquea la cuenta de
+    desarrollador («API access blocked»), avisa con el paso exacto (una vez al día) en vez de fallar en silencio."""
+    st = load_json("meta_publisher.json", {})
+    log_ = st.get("log") or []
+    if not log_:
+        return
+    ult = log_[-3:]
+    ok = [x for x in ult if x.get("instagram") or x.get("facebook") or x.get("reel")]
+    if ok:
+        return
+    err = " ".join(str(v) for x in ult for k, v in x.items() if k.endswith("error"))
+    if "5258005" in err or "API access blocked" in err:
+        PROBLEMS.append("Instagram y Facebook: Meta ha bloqueado por seguridad la cuenta de desarrollador desde la que "
+                        "publica la tienda. El token sigue valiendo. Arreglo (2 minutos, solo tú): entra en "
+                        "developers.facebook.com con tu Facebook, verifica la cuenta con el código que te llega por SMS "
+                        "y las publicaciones vuelven solas en la siguiente hora.")
+    elif "expired" in err.lower() or "Session has expired" in err or "190" in err:
+        PROBLEMS.append("Instagram y Facebook: la llave de Meta ha caducado. Hay que generar una nueva de página (no caduca).")
+    elif err:
+        PROBLEMS.append("Instagram y Facebook no publican: " + err[:160])
+
+
 def main():
     cfg = load_json("config.json", {})
     kind = store_kind(cfg)
     check_vigilante()
+    check_html_guard()
     products = check_index(kind)
     check_menus(products)
     check_payments(products, kind)
     check_feeds()
     check_live(cfg, products)
+    check_redes()
 
     st = load_json("medico.json", {"last_ok": "", "history": []})
     name = "DAZ Premium Fit" if kind == "dpf" else "DAZMOND"

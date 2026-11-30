@@ -80,8 +80,118 @@ def contexto():
 
 
 def buscar(products, nombre):
+    """Busca por nombre; si no, por todas las palabras; si no, por sección (los nombres son inventados)."""
     n = nombre.lower().strip()
-    return [p for p in products if n and n in (p.get("name_es") or "").lower()][:10]
+    if not n:
+        return []
+    found = [p for p in products if n in (p.get("name_es") or "").lower()]
+    if not found:
+        words = [w for w in re.findall(r"[a-záéíóúñü0-9]+", n) if len(w) > 2]
+        found = [p for p in products if words and all(w in (p.get("name_es") or "").lower() for w in words)]
+    return found[:10]
+
+
+# Qué plantillas de la fábrica sirven para cada tipo de sección (para «más productos de …»)
+SECCION_PLANTILLAS = [
+    (r"corbat|gorro|bufanda", ["corbata"]),
+    (r"bota", ["bota-hombre", "bota-mujer"]),
+    (r"pantufl|casa", ["pantufla-hombre", "pantufla-mujer"]),
+    (r"falda", ["falda-lapiz", "falda-skater"]),
+    (r"vestid", ["vestido"]),
+    (r"body|bodies", ["body-mujer"]),
+    (r"short|bermuda", ["bermuda-hombre"]),
+    (r"bañador|banador|baño|bano", ["banador-hombre", "banador-mujer"]),
+    (r"interior|boxer", ["boxer-hombre"]),
+    (r"pijam", ["pijama"]),
+    (r"conjunto", ["pijama", "pantalon-hombre", "camisa-hombre"]),
+    (r"pantal|jogger", ["pantalon-hombre", "pantalon-mujer"]),
+    (r"camisa", ["camisa-hombre"]),
+    (r"polo", ["polo"]),
+    (r"sudadera", ["sudadera-capucha", "sudadera"]),
+    (r"camiset", ["camiseta", "camiseta-premium"]),
+    (r"bolso|bolsa", ["bolso"]),
+    (r"cojin|cojín|taza|lamina|lámina|hogar|decor", ["cojin", "taza", "lamina"]),
+]
+
+
+def plantillas_de_seccion(seccion):
+    known = load_json("plantillas.json", {}).get("plantillas", {})
+    s = (seccion or "").lower()
+    for rx, keys in SECCION_PLANTILLAS:
+        if re.search(rx, s):
+            keys = [k for k in keys if k in known]
+            if "mujer" in s:
+                keys = [k for k in keys if not k.endswith("-hombre")] or keys
+            elif "hombre" in s:
+                keys = [k for k in keys if not k.endswith("-mujer")] or keys
+            if keys:
+                return keys
+    return []
+
+
+def nuevo_estampado(n):
+    """Estampado nuevo de la casa (monograma DAZMOND en mosaico) con una paleta distinta cada vez."""
+    from PIL import Image, ImageDraw, ImageFont
+    import random
+    pals = [((14, 14, 16), (212, 175, 90)), ((18, 28, 54), (205, 170, 100)), ((92, 18, 34), (226, 196, 140)),
+            ((10, 48, 38), (214, 182, 110)), ((240, 234, 222), (30, 30, 30)), ((40, 40, 44), (190, 190, 196)),
+            ((60, 22, 70), (220, 185, 120)), ((122, 92, 60), (245, 232, 205))]
+    rnd = random.Random(f"{TODAY}-{n}-{datetime.now(timezone.utc).timestamp()}")
+    bg, fg = rnd.choice(pals)
+    W = 3600
+    im = Image.new("RGB", (W, W), bg)
+    d = ImageDraw.Draw(im)
+    fp = next((f for f in [os.path.join(ROOT, "assets", "fonts", x) for x in ("Cardo.ttf", "Montserrat.ttf")] +
+               ["/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf"] if os.path.exists(f)), None)
+    f = ImageFont.truetype(fp, 150) if fp else ImageFont.load_default()
+    step = rnd.choice([300, 360, 420])
+    motif = rnd.choice(["D&Co", "DAZMOND", "D", "◆ D ◆"])
+    for row, y in enumerate(range(0, W + step, step)):
+        off = step // 2 if row % 2 else 0
+        for x in range(-step, W + step, step):
+            d.text((x + off, y), motif, font=f, fill=fg, anchor="mm")
+            if rnd.random() < 0.5:
+                d.regular_polygon((x + off + step // 2, y + step // 2, 14), 4, fill=fg)
+    return im
+
+
+def ampliar_seccion(seccion, cantidad):
+    """«Más productos / más stock de X» = más artículos NUEVOS de esa categoría (los nombres de los productos son
+    inventados, así que nunca se busca por nombre). Usa los estampados de la casa que todavía NO se han puesto en
+    esas plantillas (para no repetir productos) y, si faltan, crea estampados nuevos. La fábrica los publica."""
+    import shutil
+    keys = plantillas_de_seccion(seccion)
+    if not keys:
+        return None, []
+    ddir = os.path.join(ROOT, "disenos")
+    os.makedirs(ddir, exist_ok=True)
+    files = [f for f in os.listdir(ddir) if f.endswith(".png")]
+    usado = set()
+    for f in files:
+        base, _, kp = f[:-4].partition("__")
+        for k in keys:
+            if k in kp:
+                usado.add((re.sub(r"-\d{8,12}$", "", base), k))
+    pats = sorted({f.split("__")[0] for f in files if re.search(r"pattern|monogram|lattice|deco|estampado", f.lower())})
+    n = max(1, min(int(cantidad or 4), 8))
+    stamp = datetime.now(timezone.utc).strftime("%m%d%H%M%S")
+    hechos = []
+    for i, base in enumerate(pats):
+        if len(hechos) >= n:
+            break
+        root = re.sub(r"-\d{8,12}$", "", base)
+        faltan = [k for k in keys if (root, k) not in usado]
+        if not faltan:
+            continue
+        src = next(f for f in files if f.startswith(base + "__") or f[:-4] == base)
+        shutil.copyfile(os.path.join(ddir, src), os.path.join(ddir, f"{root}-{stamp}{i}__{'-'.join(faltan)}.png"))
+        hechos.append(root)
+    while len(hechos) < n:
+        j = len(hechos)
+        name = f"estampado-{stamp}{j}-casa"
+        nuevo_estampado(j).save(os.path.join(ddir, f"{name}__{'-'.join(keys)}.png"), optimize=True)
+        hechos.append(name)
+    return keys, hechos
 
 
 def responder(texto):
@@ -90,11 +200,10 @@ def responder(texto):
     data = load_json("products.json", {"products": []})
     products = data.get("products", [])
 
-    m = re.match(r"^(oculta|quita|esconde|muestra|pon|activa)\s+(.+)$", low)
-    if m:
-        found = buscar(products, m.group(2))
-        if not found:
-            return f"No encuentro ningún producto que se llame «{m.group(2)}». Escríbeme una parte del nombre tal como sale en la web."
+    pide_mas = re.search(r"\bm[aá]s\b|stock|productos|art[ií]culos|secci[oó]n|cre[ae]|añade|a[nñ]ad", low)
+    m = None if pide_mas else re.match(r"^(oculta|quita|esconde|muestra|pon|activa)\s+(.+)$", low)
+    found = buscar(products, m.group(2)) if m else []
+    if m and found:
         hide = m.group(1) in ("oculta", "quita", "esconde")
         for p in found:
             p["hidden"] = hide
@@ -193,9 +302,20 @@ def director(t, data, products):
               "{\"tipo\":\"renombrar\",\"producto\":\"...\",\"nombre\":\"nombre nuevo\"}, "
               "{\"tipo\":\"diseno\",\"frase1\":\"...\",\"frase2\":\"...\",\"color\":\"rojo|dorado|morado|rosa|azul|verde|naranja\","
               "\"linea\":\"hombre|mujer\",\"plantillas\":[\"...\"]} (máximo 3 diseños), "
+              "{\"tipo\":\"ampliar\",\"seccion\":\"una sección válida\",\"cantidad\":4} para crear artículos NUEVOS en una sección, "
               "{\"tipo\":\"orden\",\"texto\":\"resumen de lo que hay que mejorar\"} para todo lo que no se pueda hacer con las demás. "
+              "MUY IMPORTANTE: los nombres de los productos son inventados por la marca, así que el dueño casi nunca dice el "
+              "nombre exacto. Cuando pide «más productos», «más stock», «más artículos» o «añade más» de algo (faldas, botas, "
+              "pantalones de hombre, bodies...), significa MÁS PRODUCTOS NUEVOS DE ESA CATEGORÍA: usa «ampliar» con la sección "
+              "válida que mejor encaje (una acción por sección) y nunca busques un producto con ese nombre. "
+              "Para ocultar, mostrar, mover o renombrar usa solo una o dos palabras clave del tipo de producto o del diseño. "
               "Nunca cambies precios ni pagos. Si solo es una pregunta, acciones vacío.")
     raw = gemini(prompt)
+    if not raw and re.search(r"\bm[aá]s\b|stock|art[ií]culos|añade|a[nñ]ad", t.lower()):
+        keys, nuevos = ampliar_seccion(t, 4)  # sin IA: entiende la categoría por las palabras del mensaje
+        if keys:
+            return (f"✓ Hecho: {len(nuevos)} artículos nuevos ({', '.join(keys)}). "
+                    "Salen a la venta en la próxima hora.")
     if not raw:
         return ("Ahora mismo la IA no contesta. Puedes escribirme: «informe», «oculta <producto>» o «muestra <producto>». "
                 "Lo vuelvo a intentar en la próxima pasada.")
@@ -210,7 +330,7 @@ def director(t, data, products):
             if tipo in ("ocultar", "mostrar", "mover", "renombrar"):
                 found = buscar(products, a.get("producto", ""))
                 if not found:
-                    hechos.append(f"• No encontré «{a.get('producto')}»")
+                    hechos.append(f"• Sin coincidencias para «{a.get('producto')}»: dime una palabra del producto o la sección")
                     continue
                 for p in found:
                     if tipo == "ocultar":
@@ -227,6 +347,15 @@ def director(t, data, products):
             elif tipo == "diseno":
                 name, keys = crear_diseno(a.get("frase1"), a.get("frase2"), a.get("color"), a.get("linea"), a.get("plantillas"))
                 hechos.append(f"• Diseño nuevo «{a.get('frase1')} {a.get('frase2')}» → {', '.join(keys)} (sale a la venta en la próxima hora)")
+            elif tipo == "ampliar" and a.get("seccion"):
+                keys, nuevos = ampliar_seccion(a["seccion"], a.get("cantidad"))
+                if keys:
+                    hechos.append(f"• {len(nuevos)} artículo(s) nuevo(s) para «{a['seccion']}» ({', '.join(keys)}): salen a la venta en la próxima hora")
+                else:
+                    st = load_json("ordenes_dueno.json", {"ordenes": []})
+                    st["ordenes"] = (st.get("ordenes") or [])[-50:] + [{"fecha": TODAY, "orden": f"Más productos en {a['seccion']}", "texto": t}]
+                    save_json("ordenes_dueno.json", st)
+                    hechos.append(f"• Apuntado: más productos en «{a['seccion']}» (los motores de importación lo llenan)")
             elif tipo == "orden" and a.get("texto"):
                 st = load_json("ordenes_dueno.json", {"ordenes": []})
                 st["ordenes"] = (st.get("ordenes") or [])[-50:] + [{"fecha": TODAY, "orden": a["texto"], "texto": t}]
