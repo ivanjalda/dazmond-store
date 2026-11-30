@@ -1,6 +1,6 @@
 {
-  "meta_publisher": {"slots_utc": [13, 16, 19, 22, 1], "products_per_post": 3, "max_per_day": 5, "min_gap_hours": 2.5},
-  "coleccion_diaria": {"estampados_por_dia": 4},
+  "meta_publisher": {"enabled": false, "slots_utc": [13, 16, 19, 22, 1], "products_per_post": 3, "max_per_day": 5, "min_gap_hours": 2.5},
+  "coleccion_diaria": {"enabled": false, "estampados_por_dia": 4},
   "store_name": "DAZMOND & Co.",
   "domain": "dazmond.com",
   "site_url": "https://dazmond.com",
@@ -246,7 +246,7 @@
     "check_every_hours": 1
   },
   "design_factory": {
-    "enabled": true,
+    "enabled": false,
     "max_new_products_per_run": 12
   },
   "pages_url": "https://ivanjalda.github.io/dazmond-store",
