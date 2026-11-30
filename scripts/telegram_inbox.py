@@ -160,13 +160,19 @@ def main():
     me = str(env("TELEGRAM_CHAT_ID"))
     state = load_json("telegram_state.json", {"offset": 0})
     updates = telegram("getUpdates", {"offset": state.get("offset", 0), "timeout": 0,
-                                      "allowed_updates": '["message"]'}).get("result", [])
+                                      "allowed_updates": '["message", "callback_query"]'}).get("result", [])
     if not updates:
         log("No hay mensajes nuevos.")
         return 0
     groups, singles = {}, []
     for u in updates:
         state["offset"] = u["update_id"] + 1
+        if u.get("callback_query"):  # botones ✅ / ❌ de aprobación
+            try:
+                __import__("aprobaciones").callback(u["callback_query"], me)
+            except Exception as e:
+                log(f"aprobación: {e}")
+            continue
         m = u.get("message") or {}
         if str((m.get("chat") or {}).get("id")) != me:
             continue  # solo te obedece a ti
