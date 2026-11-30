@@ -157,6 +157,25 @@ def main():
             p["hidden"], p["hidden_reason"], p["archived"], p["available"] = True, "calidad: " + motivo, "calidad", False
             p["owner_lock"] = "2099-12-31"
             rechazados.append(f"{nombre[:40]} — {motivo}")
+        elif cfg.get("calidad", {}).get("aprobacion_dueno", True):
+            # pasa la calidad: ahora decide el dueño por Telegram (✅ / ❌)
+            p["hidden"], p["hidden_reason"], p["archived"], p["available"] = True, "esperando tu sí en Telegram", "aprobacion", False
+            url = foto(p) or ""
+            url = url if url.startswith("http") else f"{site}/{url.lstrip('/')}"
+            precio = p.get("price_usd")
+            texto = (f"🆕 Nuevo producto listo para la tienda\n\n{nombre}\n"
+                     f"Sección: {(p.get('categories') or ['—'])[0]}\n"
+                     + (f"Precio: ${precio}\n" if precio else "") +
+                     "\nHa pasado el control de calidad. ¿Lo publico?")
+            try:
+                from aprobaciones import pedir
+                if pedir("prod", p["id"], url, texto):
+                    aprobados.append(nombre + " (esperando tu sí)")
+            except Exception as e:
+                log(f"No pude pedir aprobación: {e}")
+                continue
+            nombres.add(re.sub(r"\W+", " ", nombre.lower()).strip())
+            fotos.add(foto(p))
         else:
             p["hidden"], p["hidden_reason"], p["available"] = False, None, True
             p.pop("archived", None)
@@ -179,7 +198,7 @@ def main():
     if aprobados or rechazados:
         msg = "🔎 Control de calidad DAZMOND\n"
         if aprobados:
-            msg += f"\n✅ Aprobados y a la venta ({len(aprobados)}):\n" + "\n".join("• " + a for a in aprobados[:15])
+            msg += f"\n✅ Han pasado la calidad ({len(aprobados)}):\n" + "\n".join("• " + a for a in aprobados[:15])
         if rechazados:
             msg += f"\n\n⛔ Rechazados, se quedan ocultos ({len(rechazados)}):\n" + "\n".join("• " + r for r in rechazados[:15])
         notify(msg)
