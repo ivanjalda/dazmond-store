@@ -28,10 +28,10 @@
 <link rel="icon" type="image/png" sizes="192x192" href="/assets/brand/icon-192.png">
 <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png">
 </head>
-<body style="width: 100vw; max-width: 100vw; overflow-x: hidden; margin: 0; padding: 0;">
+<body>
 
 <!-- Barra superior: idioma y divisa -->
-<div class="topbar" style="width: 100%;">
+<div class="topbar">
   <div class="topbar-msg" id="topMsg"></div>
   <div class="topbar-switches">
     <button class="switch" id="langBtn" aria-label="Idioma / Language">ES | EN</button>
@@ -40,7 +40,7 @@
 </div>
 
 <!-- Cabecera fija -->
-<header class="header" style="width: 100%;">
+<header class="header">
   <div class="header-left">
     <button class="icon-btn" id="searchBtn" aria-label="Buscar"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></button>
     <button class="icon-btn" id="menuBtn" aria-label="Menú"><svg viewBox="0 0 24 24"><path d="M4 8h16M4 16h16"/></svg></button>
@@ -52,15 +52,15 @@
   </div>
 </header>
 
-<!-- Menú principal ampliado y funcional con despliegue táctil y clic para ordenador y móvil a pantalla completa -->
-<nav class="mainnav" id="mainNav" aria-label="Menú principal" style="width: 100%; display: flex; justify-content: center; gap: 2rem; background: #000; position: relative; z-index: 1000;"></nav>
-<div class="megamenu" id="megaMenu" hidden style="width: 100vw; left: 0; right: 0; position: absolute; background: #000; color: #fff; padding: 2rem; box-sizing: border-box; z-index: 999;"></div>
+<!-- Menú principal -->
+<nav class="mainnav" id="mainNav" aria-label="Menú principal"></nav>
+<div class="megamenu" id="megaMenu" hidden></div>
 
-<!-- Contenido a pantalla completa -->
-<main id="app" tabindex="-1" style="width: 100%; min-height: 80vh; box-sizing: border-box;"></main>
+<!-- Contenido (se cambia sin recargar la página) -->
+<main id="app" tabindex="-1"></main>
 
 <!-- Suscripción -->
-<section class="subscribe" id="subscribe" style="width: 100%; box-sizing: border-box;">
+<section class="subscribe" id="subscribe">
   <p class="eyebrow" data-i18n="sub_eyebrow"></p>
   <h2 data-i18n="sub_title"></h2>
   <p class="muted" data-i18n="sub_text"></p>
@@ -73,7 +73,7 @@
 </section>
 
 <!-- Pie oficial -->
-<footer class="footer" style="width: 100%; box-sizing: border-box;">
+<footer class="footer">
   <div class="footer-logo">Dazmond <span>&amp;</span> Co.</div>
   <nav class="social" id="social" aria-label="Redes sociales"></nav>
   <div class="footer-cols">
@@ -132,46 +132,5 @@
 <div class="lightbox" id="lightbox" hidden><button class="close" id="lbClose" aria-label="Cerrar">✕</button><img id="lbImg" alt=""></div>
 
 <script src="assets/app.js" defer></script>
-<script>
-  // Script embebido para asegurar la apertura táctil y por clic del menú desplegable y categorías a pantalla completa en móviles y ordenadores, sincronizado con Stripe y eliminación total de referencias a proveedores externos antiguos.
-  document.addEventListener('DOMContentLoaded', () => {
-    const menuBtn = document.getElementById('menuBtn');
-    const megaMenu = document.getElementById('megaMenu');
-    const mainNav = document.getElementById('mainNav');
-
-    function toggleMenu(e) {
-      if(e) e.stopPropagation();
-      const isHidden = megaMenu.hasAttribute('hidden');
-      if(isHidden) {
-        megaMenu.removeAttribute('hidden');
-        megaMenu.style.display = 'block';
-      } else {
-        megaMenu.setAttribute('hidden', '');
-        megaMenu.style.display = 'none';
-      }
-    }
-
-    if(menuBtn) {
-      menuBtn.addEventListener('click', toggleMenu);
-      menuBtn.addEventListener('touchstart', toggleMenu);
-    }
-
-    if(mainNav) {
-      mainNav.addEventListener('click', (e) => {
-        if(e.target.tagName === 'A' || e.target.tagName === 'BUTTON') {
-          toggleMenu(e);
-        }
-      });
-    }
-
-    // Cierre al pulsar fuera
-    document.addEventListener('click', (e) => {
-      if(megaMenu && !megaMenu.contains(e.target) && menuBtn && !menuBtn.contains(e.target) && mainNav && !mainNav.contains(e.target)) {
-        megaMenu.setAttribute('hidden', '');
-        megaMenu.style.display = 'none';
-      }
-    });
-  });
-</script>
 </body>
 </html>
