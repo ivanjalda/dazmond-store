@@ -52,7 +52,7 @@ jobs:
         run: |
           git config user.name "dazmond-bot"
           git config user.email "dazmond-bot@users.noreply.github.com"
-          git add -A data assets p feeds sitemap.xml robots.txt
+          git add -A data assets p feeds sitemap.xml robots.txt index.html
           if git diff --cached --quiet; then echo "cambios=no" >> $GITHUB_OUTPUT; exit 0; fi
           git commit -m "Médico y mejora diaria: arreglos automáticos"
           for i in 1 2 3 4; do
