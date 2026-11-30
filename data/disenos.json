@@ -376,6 +376,52 @@
       },
       "date": "2026-11-30",
       "fit": 2
+    },
+    "crest-medallion-202611300-pattern__body-mujer-banador-mujer-banador-hombre.png": {
+      "status": "error",
+      "products": {},
+      "omitidas": {
+        "banador-hombre": "regla de calidad"
+      },
+      "date": "2026-11-30",
+      "error": "no encuentro 'Bodysuit (AOP)' en el catálogo de Printify"
+    },
+    "riviera-deco-202611302-pattern__corbata-bolso-cojin.png": {
+      "status": "hecho",
+      "products": {
+        "corbata": "6b0dcd48dbdcca7fb1076298",
+        "bolso": "6b0dcd559376fbc4db097067",
+        "cojin": "6b0dcd5b5271e393210dbed2"
+      },
+      "omitidas": {},
+      "fechas": {
+        "corbata": "2026-11-30",
+        "bolso": "2026-11-30",
+        "cojin": "2026-11-30"
+      },
+      "date": "2026-11-30",
+      "fit": 2
+    },
+    "royal-check-202611303-pattern__camisa-hombre.png": {
+      "status": "hecho",
+      "products": {
+        "camisa-hombre": "6b0dcd6ecc3e868dfb081ee9"
+      },
+      "omitidas": {},
+      "fechas": {
+        "camisa-hombre": "2026-11-30"
+      },
+      "date": "2026-11-30",
+      "fit": 2
+    },
+    "signature-monogram-202611301-pattern__pantalon-hombre-pantalon-mujer-bermuda-hombre.png": {
+      "status": "error",
+      "products": {},
+      "omitidas": {
+        "pantalon-mujer": "regla de calidad"
+      },
+      "date": "2026-11-30",
+      "error": "no encuentro 'Men's Joggers (AOP)' en el catálogo de Printify"
     }
   }
 }

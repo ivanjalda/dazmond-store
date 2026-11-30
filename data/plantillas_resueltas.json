@@ -51,7 +51,16 @@
       244993,
       244994
     ],
-    "position": "front"
+    "position": "front",
+    "ph_w": 4650,
+    "ph_h": 2325,
+    "areas": [
+      {
+        "position": "front",
+        "w": 4650,
+        "h": 2325
+      }
+    ]
   },
   "bolso": {
     "blueprint_id": 1920,
@@ -64,7 +73,19 @@
     ],
     "position": "front",
     "ph_w": 2850,
-    "ph_h": 2850
+    "ph_h": 2850,
+    "areas": [
+      {
+        "position": "front",
+        "w": 2850,
+        "h": 2850
+      },
+      {
+        "position": "back",
+        "w": 2850,
+        "h": 2850
+      }
+    ]
   },
   "lamina": {
     "blueprint_id": 282,
@@ -182,7 +203,14 @@
     ],
     "position": "front",
     "ph_w": 608,
-    "ph_h": 8513
+    "ph_h": 8513,
+    "areas": [
+      {
+        "position": "front",
+        "w": 608,
+        "h": 8513
+      }
+    ]
   },
   "bermuda-hombre": {
     "blueprint_id": 856,
@@ -322,5 +350,69 @@
     "position": "right_shoe",
     "ph_w": 2555,
     "ph_h": 2381
+  },
+  "camisa-hombre": {
+    "blueprint_id": 924,
+    "blueprint": "Men's Hawaiian Shirt (AOP)",
+    "provider_id": 14,
+    "provider": "ArtsAdd",
+    "variant_ids": [
+      77587,
+      77588,
+      77589,
+      77590,
+      77591,
+      77592,
+      77593,
+      77594,
+      77595,
+      77596,
+      77597,
+      77598,
+      77599,
+      77600,
+      77601,
+      77602
+    ],
+    "position": "front_right",
+    "ph_w": 2200,
+    "ph_h": 4416,
+    "areas": [
+      {
+        "position": "front_right",
+        "w": 2200,
+        "h": 4416
+      },
+      {
+        "position": "front_left",
+        "w": 2200,
+        "h": 4416
+      },
+      {
+        "position": "right_sleeve",
+        "w": 2601,
+        "h": 1680
+      },
+      {
+        "position": "left_sleeve",
+        "w": 2601,
+        "h": 1680
+      },
+      {
+        "position": "back_top",
+        "w": 3505,
+        "h": 1035
+      },
+      {
+        "position": "back_bottom",
+        "w": 4399,
+        "h": 3920
+      },
+      {
+        "position": "Collar",
+        "w": 3390,
+        "h": 562
+      }
+    ]
   }
 }
