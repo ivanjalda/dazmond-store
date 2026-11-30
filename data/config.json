@@ -13,7 +13,7 @@
     "min_gap_hours": 2.5
   },
   "coleccion_diaria": {
-    "enabled": false,
+    "enabled": true,
     "estampados_por_dia": 4
   },
   "store_name": "DAZMOND & Co.",
@@ -261,7 +261,7 @@
     "check_every_hours": 1
   },
   "design_factory": {
-    "enabled": false,
+    "enabled": true,
     "max_new_products_per_run": 12
   },
   "pages_url": "https://ivanjalda.github.io/dazmond-store",
