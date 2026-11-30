@@ -43,7 +43,7 @@ def log(msg):
 
 def resolve_template(key, tpl, cache, catalog):
     """Producto base de Printify, taller, variantes y TAMAÑO REAL de la zona de impresión."""
-    if key in cache and cache[key].get("ph_w"):
+    if key in cache and cache[key].get("areas"):
         return cache[key]
     want = tpl["buscar"].lower()
     matches = [b for b in catalog if want in b.get("title", "").lower()]
@@ -69,9 +69,13 @@ def resolve_template(key, tpl, cache, catalog):
                 positions.append(ph.get("position"))
     position = "front" if "front" in positions else (positions[0] if positions else "front")
     ph = next((p for v in chosen for p in v.get("placeholders", []) if p.get("position") == position), {})
+    areas = []
+    for pos in positions:
+        p2 = next((p for v in chosen for p in v.get("placeholders", []) if p.get("position") == pos), {})
+        areas.append({"position": pos, "w": int(p2.get("width") or 4000), "h": int(p2.get("height") or 4000)})
     cache[key] = {"blueprint_id": bp["id"], "blueprint": bp["title"], "provider_id": prov["id"],
                   "provider": prov.get("title", ""), "variant_ids": [v["id"] for v in chosen], "position": position,
-                  "ph_w": int(ph.get("width") or 4000), "ph_h": int(ph.get("height") or 4000)}
+                  "ph_w": int(ph.get("width") or 4000), "ph_h": int(ph.get("height") or 4000), "areas": areas}
     log(f"Plantilla '{key}' → {bp['title']} · {prov.get('title', '')} · {len(chosen)} variantes · "
         f"zona {cache[key]['ph_w']}x{cache[key]['ph_h']}")
     return cache[key]
@@ -161,9 +165,40 @@ def upload_fitted(f, key, r, pattern):
     return up["id"]
 
 
-def print_areas(r, image_id):
+def print_areas(r, imgs):
+    """imgs: {posición: id de imagen}. Estampados: todas las zonas pintadas (sin partes blancas). Logos: solo la principal."""
+    if not isinstance(imgs, dict):
+        imgs = {r["position"]: imgs}
     return [{"variant_ids": r["variant_ids"], "placeholders": [
-        {"position": r["position"], "images": [{"id": image_id, "x": 0.5, "y": 0.5, "scale": 1, "angle": 0}]}]}]
+        {"position": pos, "images": [{"id": iid, "x": 0.5, "y": 0.5, "scale": 1, "angle": 0}]} for pos, iid in imgs.items()]}]
+
+
+# Prendas y calzado estampados de punta a punta: solo admiten estampados (un logo suelto dejaría zonas en blanco)
+TODO_ESTAMPADO = re.compile(r"falda|vestido|pantalon|bermuda|banador|body|boxer|pijama|camisa-hombre|corbata|bota|pantufla", re.I)
+
+
+def upload_all(f, key, r, pattern):
+    """Sube el diseño ajustado a CADA zona que haga falta. Devuelve {posición: id}."""
+    full = pattern or TODO_ESTAMPADO.search(key)
+    areas = r.get("areas") or [{"position": r["position"], "w": r.get("ph_w"), "h": r.get("ph_h")}]
+    if not full:
+        areas = [a for a in areas if a["position"] == r["position"]] or areas[:1]
+    out = {}
+    for a in areas:
+        rr = dict(r, ph_w=a["w"], ph_h=a["h"])
+        out[a["position"]] = upload_fitted(f, key + "-" + a["position"], rr, bool(full))
+    return out
+
+
+def gender_pair(key):
+    return re.sub(r"-(hombre|mujer)$", "", key)
+
+
+def recent_count(registry, key, days=7):
+    """Cuántos diseños distintos se han hecho para esta prenda en los últimos días (máximo 2 para no parecer un mercadillo)."""
+    from datetime import datetime, timedelta
+    lim = (datetime.strptime(TODAY, "%Y-%m-%d") - timedelta(days=days)).strftime("%Y-%m-%d")
+    return sum(1 for e in registry.get("files", {}).values() if (e.get("fechas") or {}).get(key, "") >= lim)
 
 
 def shop_products(shop):
@@ -187,7 +222,7 @@ def main():
     if not cfg.get("design_factory", {}).get("enabled", True):
         return 0
     limit = cfg.get("design_factory", {}).get("max_new_products_per_run", 12)
-    repair_limit = cfg.get("design_factory", {}).get("max_repairs_per_run", 20)
+    repair_limit = cfg.get("design_factory", {}).get("max_repairs_per_run", 0)
     tpls = load_json("plantillas.json", {})
     known = tpls.get("plantillas", {})
     registry = load_json("disenos.json", {"files": {}})
@@ -218,13 +253,30 @@ def main():
         keys = split_template_keys(raw_keys, known) if raw_keys else tpls.get("por_defecto", [])
         keys = [k for k in keys if k in known]
         pattern = is_pattern(f, styles)
+        # reglas de lujo: estampados de punta a punta solo en prendas de estampado; un mismo diseño no se repite
+        # en la versión hombre y mujer de la misma prenda; como mucho 2 diseños nuevos por prenda a la semana
+        keep, seen = [], set()
+        for k in keys:
+            if TODO_ESTAMPADO.search(k) and not pattern:
+                continue
+            g = gender_pair(k)
+            if g in seen:
+                continue
+            seen.add(g)
+            keep.append(k)
+        skipped = [k for k in keys if k not in keep]
+        keys = keep
+        entry.setdefault("omitidas", {}).update({k: "regla de calidad" for k in skipped})
         try:
             for key in keys:
                 if key in entry["products"] or created_total >= limit:
                     continue
+                if recent_count(registry, key) >= 2:
+                    entry["omitidas"][key] = "ya hay 2 diseños nuevos de esta prenda esta semana"
+                    continue
                 t = known[key]
                 r = resolve_template(key, t, cache, catalog)
-                img_id = upload_fitted(f, key, r, pattern)
+                img_id = upload_all(f, key, r, pattern)
                 body = {
                     "title": f"{title} {t.get('nombre_en', key.title())}",
                     "description": f"DAZMOND & Co. — {title}. Made to order.",
@@ -236,12 +288,13 @@ def main():
                 }
                 prod = printify(f"/shops/{shop}/products.json", body)
                 entry["products"][key] = prod.get("id")
+                entry.setdefault("fechas", {})[key] = TODAY
                 created_total += 1
                 log(f"Producto creado: {body['title']}")
                 time.sleep(1.5)
-            missing = [k for k in keys if k not in entry["products"]]
+            missing = [k for k in keys if k not in entry["products"] and k not in entry.get("omitidas", {})]
             # sin plantillas válidas todavía (p. ej. se subió el diseño antes que la plantilla): se reintenta luego
-            entry["status"] = "hecho" if (keys and not missing) else "pendiente"
+            entry["status"] = "hecho" if (not missing and (keys or skipped)) else "pendiente"
             entry["date"] = TODAY
             if entry["status"] == "hecho":
                 entry["fit"] = FIT_VERSION
@@ -273,7 +326,7 @@ def main():
                 if by_title is None:
                     by_title = shop_products(shop)
                 pid = by_title.get(f"{title} {t.get('nombre_en', key.title())}".strip().lower()) or entry["products"][key]
-                img_id = upload_fitted(f, key, r, pattern)
+                img_id = upload_all(f, key, r, pattern)
                 printify(f"/shops/{shop}/products/{pid}.json", {"print_areas": print_areas(r, img_id)}, method="PUT")
                 done[key] = FIT_VERSION
                 repaired += 1
