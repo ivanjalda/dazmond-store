@@ -248,8 +248,9 @@ def retirar_lotes():
             c = str(p.get("created", ""))[:10]
             if str(p.get("id", "")).startswith(r["origen"]) and r["desde"] <= c <= r.get("hasta", "9999"):
                 ids.append(p["id"])
-                if not p.get("hidden") or p.get("hidden_reason") != r["motivo"]:
+                if not p.get("hidden") or p.get("archived") != "retirado":
                     p["hidden"], p["hidden_reason"], p["owner_lock"] = True, r["motivo"], "2099-12-31"
+                    p["archived"], p["available"] = "retirado", False  # el motor de la tienda respeta «archived»
                     n += 1
     if n:
         save_json("products.json", data)

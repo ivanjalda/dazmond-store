@@ -1,0 +1,187 @@
+#!/usr/bin/env python3
+"""
+CONTROL DE CALIDAD DAZMOND — ningún producto nuevo sale a la venta sin pasar por aquí.
+
+Cada producto nuevo (creado por la fábrica en Printify o importado) entra OCULTO «en revisión» y solo se
+publica si aprueba TODO:
+  1. Nombre limpio: solo letras normales, sin palabras repetidas, sin cosas raras (p. ej. «M○इन», «MSlippers»).
+  2. Descripción de verdad (no vacía, no en blanco, sin texto de plantilla).
+  3. Sin duplicados: ni el mismo nombre ni la misma foto que otro producto a la venta.
+  4. Máximo 2 productos de la misma prenda con el mismo diseño a la venta (nada de mercadillo).
+  5. Revisión de la foto con IA (gratis, Gemini): el diseño centrado y entero, sin salirse, y si es estampado
+     tiene que cubrir TODA la pieza (las dos zapatillas, toda la falda...) sin zonas blancas; aspecto de lujo.
+     Si la IA no contesta, el producto ESPERA oculto (nunca se publica sin revisar).
+Lo rechazado se queda oculto con el motivo y te lo cuenta por Telegram.
+"""
+
+import base64
+import json
+import os
+import re
+import sys
+import urllib.request
+from datetime import datetime, timedelta, timezone
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from dz_common import load_json, notify, save_json  # noqa: E402
+
+NOW = datetime.now(timezone.utc)
+TODAY = NOW.strftime("%Y-%m-%d")
+EN_REVISION = "en revisión de calidad"
+NOMBRE_OK = re.compile(r"^[A-Za-zÁÉÍÓÚÜÑáéíóúüñ0-9][A-Za-zÁÉÍÓÚÜÑáéíóúüñ0-9 '&·.,\-]{5,70}$")
+MAX_POR_RUN = 25
+
+
+def log(m):
+    print(f"[calidad] {m}", flush=True)
+
+
+def gemini_vision(img_bytes, prompt):
+    keys = [os.environ.get(k) for k in ("GEMINI_API_KEY", "GEMINI_API_KEY_2") if os.environ.get(k)]
+    body = json.dumps({"contents": [{"role": "user", "parts": [
+        {"inline_data": {"mime_type": "image/jpeg", "data": base64.b64encode(img_bytes).decode()}},
+        {"text": prompt}]}], "generationConfig": {"temperature": 0, "response_mime_type": "application/json"}}).encode()
+    for key in keys:
+        for model in ("gemini-2.5-flash", "gemini-2.5-flash-lite", "gemini-2.0-flash"):
+            try:
+                req = urllib.request.Request(
+                    f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={key}",
+                    data=body, headers={"Content-Type": "application/json"})
+                with urllib.request.urlopen(req, timeout=90) as r:
+                    txt = json.loads(r.read())["candidates"][0]["content"]["parts"][0]["text"]
+                return json.loads(re.search(r"\{.*\}", txt, re.S).group(0))
+            except Exception:
+                continue
+    return None
+
+
+def bajar(url, site):
+    if not url:
+        return None
+    u = url if url.startswith("http") else f"{site}/{url.lstrip('/')}"
+    try:
+        with urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": "Mozilla/5.0"}), timeout=40) as r:
+            data = r.read()
+        from PIL import Image
+        import io
+        im = Image.open(io.BytesIO(data)).convert("RGB")
+        im.thumbnail((900, 900))
+        buf = io.BytesIO()
+        im.save(buf, "JPEG", quality=85)
+        return buf.getvalue()
+    except Exception:
+        return None
+
+
+PROMPT = ("Eres el director de calidad de una casa de moda de LUJO (referentes: Louis Vuitton, Prada, Gucci). "
+          "Mira esta foto de producto y responde SOLO JSON: "
+          '{"ok": true/false, "motivo": "frase corta en español"}. '
+          "Rechaza (ok=false) si: alguna parte de la pieza que debería llevar el estampado está blanca o vacía "
+          "(por ejemplo una zapatilla estampada y la otra blanca, un panel de falda o pantalón en blanco); "
+          "el logo o diseño está descentrado, cortado o se sale de la pieza; el diseño se ve pixelado o borroso; "
+          "la foto es un collage, un dibujo plano o no se ve el producto; o el resultado parece barato, de mercadillo. "
+          "Aprueba solo si parece un producto de lujo terminado y perfecto.")
+
+
+def foto(p):
+    for k in ("display_images", "images_model", "ai_images", "raw_images", "images_original"):
+        v = p.get(k)
+        if isinstance(v, list) and v:
+            x = v[0]
+            return x.get("src") or x.get("url") if isinstance(x, dict) else x
+        if isinstance(v, str) and v:
+            return v
+    return p.get("img")
+
+
+def main():
+    cfg = load_json("config.json", {})
+    if cfg.get("calidad", {}).get("enabled", True) is False:
+        return 0
+    site = (cfg.get("site_url") or "https://dazmond.com").rstrip("/")
+    data = load_json("products.json", {"products": []})
+    ps = data.get("products", [])
+    st = load_json("calidad.json", {"revisados": {}, "log": []})
+    rev = st.setdefault("revisados", {})
+    desde = (NOW - timedelta(days=int(cfg.get("calidad", {}).get("dias", 3)))).strftime("%Y-%m-%d")
+
+    # 1) todo producto nuevo sin revisar entra oculto
+    nuevos = [p for p in ps if p.get("id") not in rev and str(p.get("created", ""))[:10] >= desde
+              and p.get("archived") in (None, "", "revision")]
+    for p in nuevos:
+        if not p.get("archived"):
+            p["hidden"], p["hidden_reason"], p["archived"], p["available"] = True, EN_REVISION, "revision", False
+
+    visibles = [p for p in ps if not p.get("hidden")]
+    nombres = {re.sub(r"\W+", " ", (p.get("name_es") or "").lower()).strip() for p in visibles}
+    fotos = {foto(p) for p in visibles}
+
+    aprobados, rechazados, hechos = [], [], 0
+    for p in nuevos:
+        if hechos >= MAX_POR_RUN:
+            break
+        nombre = (p.get("name_es") or p.get("name") or "").strip()
+        desc = (p.get("desc_es") or p.get("description_es") or p.get("description") or "").strip()
+        motivo = None
+        palabras = nombre.lower().split()
+        if (not NOMBRE_OK.match(nombre) or any(a == b for a, b in zip(palabras, palabras[1:]))
+                or re.search(r"\b[A-Z]{2}[a-z]", nombre)):
+            motivo = "nombre raro o mal escrito"
+        elif len(re.sub(r"<[^>]+>", "", desc)) < 40:
+            motivo = "descripción vacía o demasiado corta"
+        elif re.sub(r"\W+", " ", nombre.lower()).strip() in nombres:
+            motivo = "repetido: ya hay otro producto con el mismo nombre"
+        elif foto(p) in fotos:
+            motivo = "repetido: la misma foto que otro producto"
+        else:
+            tipo = (p.get("categories") or [""])[0]
+            diseno = re.sub(r"\b(slipper|boots?|skirt|dress|pants?|joggers|tie|shirt|tee|hoodie|zapatilla|pantufla|bota|falda|vestido|pantal\w*|corbata|camis\w*)\b", "", nombre.lower()).strip()
+            iguales = [x for x in visibles if (x.get("categories") or [""])[0] == tipo and diseno and diseno in (x.get("name_es") or "").lower()]
+            if len(iguales) >= 2:
+                motivo = "ya hay 2 piezas iguales con este diseño a la venta"
+        if not motivo:
+            img = bajar(foto(p), site)
+            if not img:
+                continue  # sin foto todavía: espera a la próxima vuelta
+            res = gemini_vision(img, PROMPT + f" El nombre del producto es «{nombre}»: rechaza también si el nombre "
+                                "está mal escrito, mezcla palabras sin sentido o no corresponde a lo que se ve en la foto.")
+            hechos += 1
+            if res is None:
+                continue  # la IA no contesta: sigue oculto y se revisa luego
+            if not res.get("ok"):
+                motivo = str(res.get("motivo") or "no pasa la revisión de la foto")[:120]
+        if motivo:
+            p["hidden"], p["hidden_reason"], p["archived"], p["available"] = True, "calidad: " + motivo, "calidad", False
+            p["owner_lock"] = "2099-12-31"
+            rechazados.append(f"{nombre[:40]} — {motivo}")
+        else:
+            p["hidden"], p["hidden_reason"], p["available"] = False, None, True
+            p.pop("archived", None)
+            aprobados.append(nombre)
+            nombres.add(re.sub(r"\W+", " ", nombre.lower()).strip())
+            fotos.add(foto(p))
+            visibles.append(p)
+        rev[p["id"]] = {"fecha": TODAY, "ok": not motivo, "motivo": motivo}
+
+    if nuevos:
+        save_json("products.json", data)
+        try:
+            from autonomous_store_engine import write_web_files
+            write_web_files(ps)
+        except Exception as e:
+            log(f"La web se rehace en la próxima vuelta: {e}")
+    st["log"] = (st.get("log") or [])[-200:] + [{"t": NOW.strftime("%Y-%m-%d %H:%M"), "ok": len(aprobados), "no": len(rechazados)}]
+    save_json("calidad.json", st)
+    log(f"{len(nuevos)} nuevos en revisión · {len(aprobados)} aprobados · {len(rechazados)} rechazados")
+    if aprobados or rechazados:
+        msg = "🔎 Control de calidad DAZMOND\n"
+        if aprobados:
+            msg += f"\n✅ Aprobados y a la venta ({len(aprobados)}):\n" + "\n".join("• " + a for a in aprobados[:15])
+        if rechazados:
+            msg += f"\n\n⛔ Rechazados, se quedan ocultos ({len(rechazados)}):\n" + "\n".join("• " + r for r in rechazados[:15])
+        notify(msg)
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
