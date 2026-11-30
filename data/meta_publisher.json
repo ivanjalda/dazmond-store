@@ -16,7 +16,8 @@
     "2026-11-28-1",
     "2026-11-28-17",
     "2026-11-29-1",
-    "2026-11-29-17"
+    "2026-11-29-17",
+    "2026-11-30-1"
   ],
   "used": [
     "printful-345759651",
@@ -69,7 +70,10 @@
     "printful-365090873",
     "printful-361906822",
     "printify-6b0b74eaf51c10d4b50c907e",
-    "printify-6b0667586db425f6b50b968e"
+    "printify-6b0667586db425f6b50b968e",
+    "printify-6b0c823945fbfa325208e308",
+    "printify-6b0cc697b322007ecc01fbbc",
+    "printify-6b0cb84d45fbfa3252092c21"
   ],
   "log": [
     {
@@ -245,8 +249,19 @@
       ],
       "instagram_error": "{\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"AMByHCuXk6XFM8jErzqEWyK\"}}",
       "facebook_error": "{\"error\":{\"message\":\"API access blocked.\",\"type\":\"OAuthException\",\"code\":200,\"error_subcode\":5258005,\"fbtrace_id\":\"AZuxWtGcOcCH4B8caBeuVzp\"}}"
+    },
+    {
+      "slot": "2026-11-30-1",
+      "ids": [
+        "printify-6b0c823945fbfa325208e308",
+        "printify-6b0cc697b322007ecc01fbbc",
+        "printify-6b0cb84d45fbfa3252092c21"
+      ],
+      "reel_error": "{\"error\":{\"message\":\"API access blocked.\",\"type\":\"OAuthException\",\"code\":200,\"error_subcode\":5258005,\"fbtrace_id\":\"Avbqgae4oVMCZ1omd_lSy78\"}}",
+      "instagram_error": "{\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"A9dFbuQr2ZdHnU3Arvm9ycK\"}}",
+      "facebook_error": "{\"error\":{\"message\":\"API access blocked.\",\"type\":\"OAuthException\",\"code\":200,\"error_subcode\":5258005,\"fbtrace_id\":\"AMSJXkBvC3UfRidA00IIeKO\"}}"
     }
   ],
-  "last_ts": 1795974402.6259348,
-  "last_err": "instagram_error: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"AMByHCuXk6XFM8jErzqEWyK\"}}; facebook_error: {\"error\":{\"message\":\"API access blocked.\",\"type\":\"OAuthException\",\"code\":200,\"error_subcode\":5258005,\"fbtrace_id\":\"AZuxWtGcOcCH4B8caBeuVzp\"}}"
+  "last_ts": 1796003245.8576484,
+  "last_err": "reel_error: {\"error\":{\"message\":\"API access blocked.\",\"type\":\"OAuthException\",\"code\":200,\"error_subcode\":5258005,\"fbtrace_id\":\"Avbqgae4oVMCZ1omd_lSy78\"}}; instagram_error: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"A9dFbuQr2ZdHnU3Arvm9ycK\"}}; facebook_error: {\"error\":{\"message\":\"API access blocked.\",\"type\":\"OAuthException\",\"code\":200,\"error_subcode\":5258005,\"fbtrace_id\":\"AMSJXkBvC3UfRidA00IIeKO\"}}"
 }
