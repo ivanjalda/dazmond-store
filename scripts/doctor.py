@@ -234,9 +234,41 @@ def check_redes():
         PROBLEMS.append("Instagram y Facebook no publican: " + err[:160])
 
 
+# Lotes retirados por el dueño (calidad mala): se ocultan de la web y quedan apuntados para borrarlos del proveedor.
+RETIRAR = [{"origen": "printify", "desde": "2026-11-29", "hasta": "2026-11-30", "motivo": "retirado por el dueño: diseños incompletos y repetidos"}]
+
+
+def retirar_lotes():
+    reglas = load_json("config.json", {}).get("retirar") or RETIRAR
+    data = load_json("products.json", {"products": []})
+    ps = data.get("products", [])
+    n, ids = 0, []
+    for p in ps:
+        for r in reglas:
+            c = str(p.get("created", ""))[:10]
+            if str(p.get("id", "")).startswith(r["origen"]) and r["desde"] <= c <= r.get("hasta", "9999"):
+                ids.append(p["id"])
+                if not p.get("hidden") or p.get("hidden_reason") != r["motivo"]:
+                    p["hidden"], p["hidden_reason"], p["owner_lock"] = True, r["motivo"], "2099-12-31"
+                    n += 1
+    if n:
+        save_json("products.json", data)
+        try:
+            sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+            from autonomous_store_engine import write_web_files
+            write_web_files(ps)
+        except Exception as e:
+            PROBLEMS.append(f"Retirada hecha, pero la web se rehace en la próxima vuelta ({str(e)[:60]})")
+        st = load_json("retirados.json", {"ids": []})
+        st["ids"] = sorted(set(st.get("ids", []) + ids))
+        save_json("retirados.json", st)
+        FIXES.append(f"Retirados de la web {n} productos del lote malo (quedan apuntados para borrarlos también del proveedor).")
+
+
 def main():
     cfg = load_json("config.json", {})
     kind = store_kind(cfg)
+    retirar_lotes()
     check_vigilante()
     check_html_guard()
     products = check_index(kind)
