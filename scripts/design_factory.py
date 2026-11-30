@@ -214,11 +214,44 @@ def shop_products(shop):
     return out
 
 
+def borrar_retirados(shop):
+    """Borra de Printify los productos que el dueño mandó retirar (data/retirados.json). Lo hace una sola vez."""
+    st = load_json("retirados.json", {"ids": []})
+    hechos = set(st.get("borrados", []))
+    pids = []
+    for i in st.get("ids", []):
+        m = re.match(r"printify-([0-9a-f]{24})", i)
+        if m and m.group(1) not in hechos and m.group(1) not in pids:
+            pids.append(m.group(1))
+    if not pids:
+        return
+    n = 0
+    for pid in pids[:80]:
+        try:
+            printify(f"/shops/{shop}/products/{pid}.json", method="DELETE")
+            n += 1
+        except Exception as e:
+            if "404" not in str(e) and "not found" not in str(e).lower():
+                log(f"No pude borrar {pid}: {str(e)[:120]}")
+                continue
+        hechos.add(pid)
+        time.sleep(0.5)
+    st["borrados"] = sorted(hechos)
+    save_json("retirados.json", st)
+    log(f"Borrados de Printify: {n}")
+    if n:
+        notify(f"🗑 Borrados de Printify {n} productos del lote retirado (quedan {max(0, len(pids) - 80)}).")
+
+
 def main():
     if not env("PRINTIFY_TOKEN") or not printify_shop_id():
         log("Sin PRINTIFY_TOKEN: no se crean productos todavía.")
         return 0
     cfg = load_json("config.json", {})
+    try:
+        borrar_retirados(printify_shop_id())
+    except Exception as e:
+        log(f"Borrado de retirados pendiente: {e}")
     if not cfg.get("design_factory", {}).get("enabled", True):
         return 0
     limit = cfg.get("design_factory", {}).get("max_new_products_per_run", 12)
