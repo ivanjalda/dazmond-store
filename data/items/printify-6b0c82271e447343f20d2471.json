@@ -1,16 +1,31 @@
 {
+ "ai_cats": [
+  "calzado-hombre/botas-botines-hombre",
+  "calzado-mujer/botas-botines"
+ ],
+ "ai_color": "Black and White",
+ "ai_copy": true,
+ "ai_done": true,
+ "ai_gender": "unisex",
  "ai_priority": true,
+ "ai_type": "Boots",
+ "ai_ver": 2,
+ "art_note": "Clean studio product photography against a plain background, lacking environmental context.",
+ "art_score": 6,
  "available": true,
  "badge": "new",
  "categories": [
-  "calzado-hombre/botas-botines-hombre"
+  "calzado-hombre/botas-botines-hombre",
+  "calzado-mujer/botas-botines"
  ],
  "cats_curador": "2026-11-30",
  "cg": "printify-6b0c82271e447343f20d2471",
  "color": "Black sole",
  "created": "2026-11-29",
- "desc_en": "For those who don't follow trends — they set them. Made to order, with an impeccable finish and a silhouette that speaks for itself.",
- "desc_es": "Líneas limpias, presencia rotunda. Una creación de la casa DAZMOND & Co., diseñada para acompañarte del día a la noche.",
+ "desc_en": "Defined by bold contrast and a structured silhouette, the Maison Lattice Noir boots channel effortless modern elegance. Crafted for those who demand an commanding presence, they combine clean lines with subtle graphic detailing. Meticulous construction ensures an impeccable silhouette that complements any sophisticated wardrobe. Each pair is crafted to order, reflecting a commitment to exclusivity and refined artistry. Available with worldwide shipping for the global patron.",
+ "desc_es": "Definidas por un contraste audaz y una silueta estructurada, las botas Maison Lattice Noir canalizan una elegancia moderna y sin esfuerzo. Diseñadas para quienes exigen una presencia imponente, combinan líneas depuradas con detalles gráficos sutiles. La construcción meticulosa garantiza una silueta impecable que complementa cualquier guardarropa sofisticado. Cada par se confecciona bajo pedido, reflejando un compromiso con la exclusividad y la artesanía refinada. Disponibles con envío a todo el mundo para el cliente global.",
+ "details_en": "· Made to order\n· Worldwide shipping",
+ "details_es": "· Hecho a pedido\n· Envío a todo el mundo",
  "display_images": [
   "https://images-api.printify.com/mockup/6b0c82271e447343f20d2471/148231/119021/maison-lattice-noir-boot-boots.jpg?camera_label=both-angle",
   "https://images-api.printify.com/mockup/6b0c82271e447343f20d2471/148231/119018/maison-lattice-noir-boot-boots.jpg?camera_label=left-shoe-outside",
@@ -33,9 +48,10 @@
   "printify-6b0cc693f353bdbec60e915e"
  ],
  "material": "",
- "name_en": "Maison Lattice Noir Boots · Black",
- "name_es": "Botas Maison Lattice Noir · Negro",
+ "name_en": "Maison Lattice Noir Boot",
+ "name_es": "Bota Maison Lattice Noir",
  "needs_review": false,
+ "needs_studio": true,
  "page": true,
  "price_usd": 113.99,
  "rank": 79,

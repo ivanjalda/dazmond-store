@@ -1,16 +1,31 @@
 {
+ "ai_cats": [
+  "calzado-hombre/botas-botines-hombre",
+  "calzado-mujer/botas-botines"
+ ],
+ "ai_color": "white",
+ "ai_copy": true,
+ "ai_done": true,
+ "ai_gender": "unisex",
  "ai_priority": true,
+ "ai_type": "boots",
+ "ai_ver": 2,
+ "art_note": "Clean studio product shots with clear lighting, though lacking lifestyle context.",
+ "art_score": 6,
  "available": true,
  "badge": "new",
  "categories": [
-  "calzado-hombre/botas-botines-hombre"
+  "calzado-hombre/botas-botines-hombre",
+  "calzado-mujer/botas-botines"
  ],
  "cats_curador": "2026-11-30",
  "cg": "printify-6b0c823d1e447343f20d24b9",
  "color": "Black sole",
  "created": "2026-11-29",
- "desc_en": "Uncompromising American elegance. Each piece is produced only when you order it, so what you wear is as exclusive as you are.",
- "desc_es": "Una pieza pensada para quien no sigue tendencias: las crea. Confeccionada bajo demanda, con un acabado impecable y una silueta que habla por sí sola.",
+ "desc_en": "Crafted for the season, this silhouette redefines urban sophistication with a striking contrast between bordeaux and white tones. The robust structure is complemented by a durable black sole and tone-on-tone laces that deliver an imposing presence. Each pair is meticulously crafted to order, ensuring exclusivity in every detail. A versatile piece that balances contemporary aesthetics with essential everyday comfort. Available with worldwide shipping.",
+ "desc_es": "Diseñada para la temporada, esta silueta redefine la sofisticación urbana con un contraste audaz entre tonos burdeos y blancos. La estructura robusta se complementa con una suela negra duradera y cordones tono sobre tono que aportan una presencia imponente. Cada par es elaborado meticulosamente bajo demanda, asegurando exclusividad en cada detalle. Una pieza versátil que equilibra la estética contemporánea con el confort esencial para el día a día. Disponible con envíos a todo el mundo.",
+ "details_en": "· Made to order\n· Lace-up closure\n· Black sole",
+ "details_es": "· Hecho a pedido\n· Cierre con cordones\n· Suela negra",
  "display_images": [
   "https://images-api.printify.com/mockup/6b0c823d1e447343f20d24b9/148231/119021/maison-monogram-bordeaux-boot-boots.jpg?camera_label=both-angle",
   "https://images-api.printify.com/mockup/6b0c823d1e447343f20d24b9/148231/119018/maison-monogram-bordeaux-boot-boots.jpg?camera_label=left-shoe-outside",
@@ -33,9 +48,10 @@
   "printify-6b0cc693f353bdbec60e915e"
  ],
  "material": "",
- "name_en": "Maison Monogram Bordeaux Boots · Black",
- "name_es": "Botas Maison Monogram Bordeaux · Negro",
+ "name_en": "Maison Monogram Bordeaux Boot",
+ "name_es": "Bota Maison Monogram Burdeos",
  "needs_review": false,
+ "needs_studio": true,
  "page": true,
  "price_usd": 113.99,
  "rank": 81,

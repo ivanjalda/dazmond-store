@@ -1,16 +1,31 @@
 {
+ "ai_cats": [
+  "calzado-hombre/botas-botines-hombre",
+  "calzado-mujer/botas-botines"
+ ],
+ "ai_color": "Bordeaux and White",
+ "ai_copy": true,
+ "ai_done": true,
+ "ai_gender": "unisex",
  "ai_priority": true,
+ "ai_type": "Boots",
+ "ai_ver": 2,
+ "art_note": "Clean e-commerce studio shots with consistent lighting against a neutral background, though limited to standard product angles.",
+ "art_score": 6,
  "available": true,
  "badge": "new",
  "categories": [
-  "calzado-hombre/botas-botines-hombre"
+  "calzado-hombre/botas-botines-hombre",
+  "calzado-mujer/botas-botines"
  ],
  "cats_curador": "2026-11-30",
  "cg": "printify-6b0c90d160a1a77fdc0568f6",
  "color": "Black sole",
  "created": "2026-11-29",
- "desc_en": "Uncompromising American elegance. Each piece is produced only when you order it, so what you wear is as exclusive as you are.",
- "desc_es": "Una pieza pensada para quien no sigue tendencias: las crea. Confeccionada bajo demanda, con un acabado impecable y una silueta que habla por sí sola.",
+ "desc_en": "The Maison Monogram Bordeaux boot combines a structured design with an commanding presence. The contrast between the clean white finish and the bordeaux monogram pattern defines a bold and refined aesthetic. Designed for those who demand distinction in every step, this piece offers a versatile silhouette that complements any seasonal wardrobe. Each pair is individually crafted to order with worldwide shipping available to ensure an exclusive experience.",
+ "desc_es": "La bota Maison Monogram Burdeos combina un diseño estructurado con una presencia imponente. El contraste entre el acabado blanco y el patrón monograma en tonos burdeos define una estética audaz y refinada. Pensada para quienes exigen distinción en cada paso, esta pieza ofrece una silueta versátil que complementa cualquier guardarropa de temporada. Cada par se elabora de manera individual bajo pedido y cuenta con servicio de envío internacional para garantizar una experiencia exclusiva.",
+ "details_en": "· Made to order\n· Black sole\n· Lace-up closure",
+ "details_es": "· Hecho a pedido\n· Suela negra\n· Cierre con cordones",
  "display_images": [
   "https://images-api.printify.com/mockup/6b0c90d160a1a77fdc0568f6/148231/119021/maison-monogram-bordeaux-boot-boots.jpg?camera_label=both-angle",
   "https://images-api.printify.com/mockup/6b0c90d160a1a77fdc0568f6/148231/119018/maison-monogram-bordeaux-boot-boots.jpg?camera_label=left-shoe-outside",
@@ -33,9 +48,10 @@
   "printify-6b0cc693f353bdbec60e915e"
  ],
  "material": "",
- "name_en": "Maison Monogram Bordeaux Boots · Black",
- "name_es": "Botas Maison Monogram Bordeaux · Negro",
+ "name_en": "Maison Monogram Bordeaux Boot",
+ "name_es": "Bota Maison Monogram Burdeos",
  "needs_review": false,
+ "needs_studio": true,
  "page": true,
  "price_usd": 113.99,
  "rank": 93,

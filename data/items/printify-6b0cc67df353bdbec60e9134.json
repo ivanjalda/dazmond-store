@@ -1,5 +1,18 @@
 {
+ "ai_cats": [
+  "hombre/camiseta",
+  "mujer/camisetas-blusas-tops"
+ ],
+ "ai_color": "black",
+ "ai_copy": true,
+ "ai_done": true,
+ "ai_gender": "unisex",
  "ai_priority": true,
+ "ai_type": "t-shirt",
+ "ai_ver": 2,
+ "art_note": "Standard e-commerce product shots lacking high fashion campaign depth.",
+ "art_score": 5,
+ "audited": "2026-11-30",
  "available": true,
  "badge": "new",
  "categories": [
@@ -9,16 +22,16 @@
  "cg": "printify-6b0cc67df353bdbec60e9134",
  "color": "Black",
  "created": "2026-11-30",
- "desc_en": "Uncompromising American elegance. Each piece is produced only when you order it, so what you wear is as exclusive as you are.",
- "desc_es": "Elegancia americana sin concesiones. Cada unidad se produce solo cuando la pides, para que lo que vistas sea tan exclusivo como tú.",
+ "desc_en": "A statement of refined presence. This clean silhouette merges modern tailoring with a dark, sophisticated aesthetic. The central emblem provides a subtle contrast against the deep backdrop. Each piece is meticulously crafted to order. Available with worldwide shipping.",
+ "desc_es": "Una declaración de presencia refinada. Esta silueta depurada combina la sastrería moderna con una estética oscura y sofisticada. El emblema central aporta un contraste sutil sobre el fondo profundo. Cada pieza se elabora meticulosamente bajo demanda. Disponible con envío mundial.",
+ "details_en": "· Made to order",
+ "details_es": "· Hecho a pedido",
  "display_images": [
   "https://images-api.printify.com/mockup/6b0cc67df353bdbec60e9134/12124/102005/diamond-plaque-ii-tee.jpg?camera_label=front-2",
   "https://images-api.printify.com/mockup/6b0cc67df353bdbec60e9134/12124/102006/diamond-plaque-ii-tee.jpg?camera_label=back-2",
   "https://images-api.printify.com/mockup/6b0cc67df353bdbec60e9134/12124/102001/diamond-plaque-ii-tee.jpg?camera_label=folded",
-  "https://images-api.printify.com/mockup/6b0cc67df353bdbec60e9134/12124/127735/diamond-plaque-ii-tee.jpg?camera_label=folded-2",
   "https://images-api.printify.com/mockup/6b0cc67df353bdbec60e9134/12124/102002/diamond-plaque-ii-tee.jpg?camera_label=hanging-1",
-  "https://images-api.printify.com/mockup/6b0cc67df353bdbec60e9134/12124/102003/diamond-plaque-ii-tee.jpg?camera_label=hanging-2",
-  "https://images-api.printify.com/mockup/6b0cc67df353bdbec60e9134/12124/102004/diamond-plaque-ii-tee.jpg?camera_label=hanging-3"
+  "https://images-api.printify.com/mockup/6b0cc67df353bdbec60e9134/12124/102003/diamond-plaque-ii-tee.jpg?camera_label=hanging-2"
  ],
  "draft": false,
  "fam": "diamond-plaque-ii",
@@ -29,12 +42,13 @@
   "printify-6b0c821c60a1a77fdc0553b8",
   "printify-6b0cc66ff353bdbec60e9118",
   "printify-6b0cc697b322007ecc01fbbc",
-  "printify-6b0ca0ead27742f229010369"
+  "printify-6b0cc6894d4072425d0c98fc-black"
  ],
  "material": "",
- "name_en": "Diamond Plaque Tee · Black",
- "name_es": "Camiseta Diamond Plaque · Negro",
+ "name_en": "Diamond Plaque II T-Shirt",
+ "name_es": "Camiseta Diamond Plaque II",
  "needs_review": false,
+ "needs_studio": true,
  "page": true,
  "price_usd": 28.99,
  "rank": 18,

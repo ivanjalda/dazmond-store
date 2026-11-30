@@ -1,16 +1,31 @@
 {
+ "ai_cats": [
+  "calzado-hombre/botas-botines-hombre",
+  "calzado-mujer/botas-botines"
+ ],
+ "ai_color": "white",
+ "ai_copy": true,
+ "ai_done": true,
+ "ai_gender": "unisex",
  "ai_priority": true,
+ "ai_type": "boots",
+ "ai_ver": 2,
+ "art_note": "Clean studio product photography against a neutral background, capturing the monogram pattern and silhouette with precision.",
+ "art_score": 6,
  "available": true,
  "badge": "new",
  "categories": [
-  "calzado-hombre/botas-botines-hombre"
+  "calzado-hombre/botas-botines-hombre",
+  "calzado-mujer/botas-botines"
  ],
  "cats_curador": "2026-11-30",
  "cg": "printify-6b0c923378a4245a520dfeb0",
  "color": "Black sole",
  "created": "2026-11-29",
- "desc_en": "For those who don't follow trends — they set them. Made to order, with an impeccable finish and a silhouette that speaks for itself.",
- "desc_es": "Una pieza pensada para quien no sigue tendencias: las crea. Confeccionada bajo demanda, con un acabado impecable y una silueta que habla por sí sola.",
+ "desc_en": "A bold silhouette that fuses chromatic contrast with commanding presence. Designed for those who master the codes of contemporary elegance with absolute confidence. Each pair is meticulously crafted upon order to ensure uncompromising exclusivity. The distinctive monogram pattern and impeccable finish redefine winter footwear with unmistakable sophistication. Available exclusively through our online flagship with worldwide shipping services.",
+ "desc_es": "Una silueta audaz que fusiona el contraste cromático con una presencia imponente. Diseñada para quienes dominan los códigos de la elegancia contemporánea con absoluta seguridad. Cada par se elabora meticulosamente bajo pedido para garantizar la exclusividad absoluta. El distintivo patrón monigote y el acabado impecable redefinen el calzado de invierno con un toque de sofisticación inconfundible. Disponible exclusivamente en nuestra tienda online con servicio de envío internacional.",
+ "details_en": "· Made to order\n· Worldwide shipping",
+ "details_es": "· Made to order\n· Worldwide shipping",
  "display_images": [
   "https://images-api.printify.com/mockup/6b0c923378a4245a520dfeb0/148231/119021/maison-monogram-bordeaux-boot-boots.jpg?camera_label=both-angle",
   "https://images-api.printify.com/mockup/6b0c923378a4245a520dfeb0/148231/119018/maison-monogram-bordeaux-boot-boots.jpg?camera_label=left-shoe-outside",
@@ -33,9 +48,10 @@
   "printify-6b0cc693f353bdbec60e915e"
  ],
  "material": "",
- "name_en": "Maison Monogram Bordeaux Boots · Black",
- "name_es": "Botas Maison Monogram Bordeaux · Negro",
+ "name_en": "Maison Monogram Bordeaux Boot",
+ "name_es": "Bota Maison Monogram Burdeos",
  "needs_review": false,
+ "needs_studio": true,
  "page": true,
  "price_usd": 113.99,
  "rank": 99,

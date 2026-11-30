@@ -1,17 +1,31 @@
 {
+ "ai_cats": [
+  "calzado-hombre/zapatillas-hogar",
+  "calzado-mujer/zapatillas-casa"
+ ],
+ "ai_color": "Black and Gold",
+ "ai_copy": true,
+ "ai_done": true,
+ "ai_gender": "unisex",
  "ai_priority": true,
+ "ai_type": "Slippers",
+ "ai_ver": 2,
+ "art_note": "Clean digital mockups on pure white background, lacking rich studio lighting or immersive luxury atmosphere.",
+ "art_score": 5,
  "available": true,
  "badge": "new",
  "categories": [
-  "calzado-mujer/pantuflas",
-  "calzado-hombre/pantuflas-hombre"
+  "calzado-hombre/zapatillas-hogar",
+  "calzado-mujer/zapatillas-casa"
  ],
  "cats_curador": "2026-11-30",
  "cg": "printify-6b0c90cd1e447343f20d3af8",
  "color": "Black sole",
  "created": "2026-11-29",
- "desc_en": "Clean lines, commanding presence. A DAZMOND & Co. house creation, designed to take you from day to night.",
- "desc_es": "Una pieza pensada para quien no sigue tendencias: las crea. Confeccionada bajo demanda, con un acabado impecable y una silueta que habla por sí sola.",
+ "desc_en": "Elevate moments of repose with the refined Maison Lattice Noir slipper. Designed with a sophisticated black and gold geometric pattern, this piece unites comfort and distinction in every step. Its clean silhouette reflects a modern and understated aesthetic, ideal for the contemporary home. Each pair is meticulously crafted to order to ensure ultimate exclusivity. Indulge in everyday luxury with worldwide shipping available.",
+ "desc_es": "Eleve los momentos de descanso con la refinada pantufla Maison Lattice Noir. Diseñada con un patrón geométrico sofisticado en negro y oro, esta pieza combina comodidad y distinción en cada paso. Su silueta depurada refleja una estética moderna y discreta, ideal para el hogar contemporáneo. Cada par se elabora meticulosamente bajo pedido para garantizar la máxima exclusividad. Disfrute del lujo cotidiano con envío disponible a todo el mundo.",
+ "details_en": "· Made to order\n· Worldwide shipping",
+ "details_es": "· Hecho a pedido\n· Envío a todo el mundo",
  "display_images": [
   "https://images-api.printify.com/mockup/6b0c90cd1e447343f20d3af8/81807/51857/maison-lattice-noir-slipper-slippers.jpg?camera_label=left-and-right-slipper",
   "https://images-api.printify.com/mockup/6b0c90cd1e447343f20d3af8/81807/51858/maison-lattice-noir-slipper-slippers.jpg?camera_label=right-slipper-outside",
@@ -29,15 +43,16 @@
  "id": "printify-6b0c90cd1e447343f20d3af8",
  "img_checked": "2026-11-29",
  "look": [
-  "printify-6b0cc6894d4072425d0c98fc-black",
-  "printify-6b0ca0d8f353bdbec60e5cbd",
-  "printify-6b06674fd3c2aadbe1007e0e",
-  "printful-383192424-black"
+  "printify-6b0c821c60a1a77fdc0553b8",
+  "printify-6b0cc66ff353bdbec60e9118",
+  "printify-6b0cc697b322007ecc01fbbc",
+  "printify-6b0cc693f353bdbec60e915e"
  ],
  "material": "",
- "name_en": "Maison Lattice Noir House Slippers · Black",
- "name_es": "Zapatillas de Casa Maison Lattice Noir · Negro",
+ "name_en": "Maison Lattice Noir Slipper",
+ "name_es": "Pantufla Maison Lattice Noir",
  "needs_review": false,
+ "needs_studio": true,
  "page": true,
  "price_usd": 30.99,
  "rank": 38,

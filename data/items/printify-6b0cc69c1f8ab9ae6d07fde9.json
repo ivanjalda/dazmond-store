@@ -1,5 +1,18 @@
 {
+ "ai_cats": [
+  "hombre/chandal-sudaderas",
+  "mujer/chaqueta-sudadera-sueter"
+ ],
+ "ai_color": "black",
+ "ai_copy": true,
+ "ai_done": true,
+ "ai_gender": "unisex",
  "ai_priority": true,
+ "ai_type": "hoodie",
+ "ai_ver": 2,
+ "art_note": "Clean studio and lifestyle imagery representing the brand aesthetic cleanly, though standard mockups lower the overall luxury impact.",
+ "art_score": 6,
+ "audited": "2026-11-30",
  "available": true,
  "badge": "new",
  "categories": [
@@ -9,15 +22,16 @@
  "cg": "printify-6b0cc69c1f8ab9ae6d07fde9",
  "color": "Black",
  "created": "2026-11-30",
- "desc_en": "For those who don't follow trends — they set them. Made to order, with an impeccable finish and a silhouette that speaks for itself.",
- "desc_es": "Líneas limpias, presencia rotunda. Una creación de la casa DAZMOND & Co., diseñada para acompañarte del día a la noche.",
+ "desc_en": "Designed for modern sophistication, this hoodie embodies understated elegance. It features an impeccable silhouette in deep black, elevated by the signature emblem of the house. Crafted to offer absolute comfort without compromising aesthetic rigor. Each piece is exclusively made to order to ensure uncompromising exclusivity. Available with worldwide shipping.",
+ "desc_es": "Diseñada para la sofisticación moderna, esta sudadera con capucha encarna una elegancia discreta. Presenta una silueta impecable en tono negro profundo, realzada por el emblema distintivo de la casa. Creada para ofrecer confort absoluto sin comprometer el rigor estético. Cada pieza se elabora exclusivamente bajo demanda para garantizar una exclusividad sin concesiones. Disponible con envío a todo el mundo.",
+ "details_en": "· Made to order\n· Worldwide shipping",
+ "details_es": "· Hecho a pedido\n· Envío a todo el mundo",
  "display_images": [
   "https://images-api.printify.com/mockup/6b0cc69c1f8ab9ae6d07fde9/32920/98424/essential-logo-iii-hoodie.jpg?camera_label=front",
   "https://images-api.printify.com/mockup/6b0cc69c1f8ab9ae6d07fde9/32920/98425/essential-logo-iii-hoodie.jpg?camera_label=back",
   "https://images-api.printify.com/mockup/6b0cc69c1f8ab9ae6d07fde9/32920/98426/essential-logo-iii-hoodie.jpg?camera_label=back-2",
   "https://images-api.printify.com/mockup/6b0cc69c1f8ab9ae6d07fde9/32920/98432/essential-logo-iii-hoodie.jpg?camera_label=folded",
-  "https://images-api.printify.com/mockup/6b0cc69c1f8ab9ae6d07fde9/32920/100685/essential-logo-iii-hoodie.jpg?camera_label=front-collar-closeup",
-  "https://images-api.printify.com/mockup/6b0cc69c1f8ab9ae6d07fde9/32920/127738/essential-logo-iii-hoodie.jpg?camera_label=front-2"
+  "https://images-api.printify.com/mockup/6b0cc69c1f8ab9ae6d07fde9/32920/100685/essential-logo-iii-hoodie.jpg?camera_label=front-collar-closeup"
  ],
  "draft": false,
  "fam": "essential-logo-iii",
@@ -28,12 +42,13 @@
   "printify-6b0c821c60a1a77fdc0553b8",
   "printify-6b0cc697b322007ecc01fbbc",
   "printify-6b0cc693f353bdbec60e915e",
-  "printify-6b0ca0ead27742f229010369"
+  "printify-6b0cc6894d4072425d0c98fc-black"
  ],
  "material": "",
- "name_en": "Logo Iii Sweatshirt · Black",
- "name_es": "Sudadera Logo Iii · Negro",
+ "name_en": "Essential Logo III Hoodie",
+ "name_es": "Sudadera con capucha Essential Logo III",
  "needs_review": false,
+ "needs_studio": true,
  "page": true,
  "price_usd": 46.99,
  "rank": 11,

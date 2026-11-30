@@ -1,16 +1,31 @@
 {
+ "ai_cats": [
+  "calzado-hombre/botas-botines-hombre",
+  "calzado-mujer/botas-botines"
+ ],
+ "ai_color": "Black and White",
+ "ai_copy": true,
+ "ai_done": true,
+ "ai_gender": "unisex",
  "ai_priority": true,
+ "ai_type": "Boot",
+ "ai_ver": 2,
+ "art_note": "Clean e-commerce studio shots against a plain background, lacking dramatic luxury campaign lighting.",
+ "art_score": 5,
  "available": true,
  "badge": "new",
  "categories": [
-  "calzado-hombre/botas-botines-hombre"
+  "calzado-hombre/botas-botines-hombre",
+  "calzado-mujer/botas-botines"
  ],
  "cats_curador": "2026-11-30",
  "cg": "printify-6b0caa54082f56f43a0f877f",
  "color": "Black sole",
  "created": "2026-11-29",
- "desc_en": "Uncompromising American elegance. Each piece is produced only when you order it, so what you wear is as exclusive as you are.",
- "desc_es": "Elegancia americana sin concesiones. Cada unidad se produce solo cuando la pides, para que lo que vistas sea tan exclusivo como tú.",
+ "desc_en": "Defined by clean lines and striking contrast, this silhouette redefines winter footwear with an commanding presence. The design integrates a structured black sole and subtle monogram details that bring visual depth to every step. Crafted to order to ensure exclusivity, this piece adapts effortlessly to the most demanding urban environments. Available exclusively with worldwide shipping.",
+ "desc_es": "Definida por líneas depuradas y un contraste contundente, esta silueta redefine el calzado de invierno con una presencia imponente. El diseño integra una suela negra estructurada y detalles sutiles de monograma que aportan profundidad visual a cada paso. Confeccionada bajo demanda para garantizar exclusividad, esta pieza se adapta con naturalidad a los entornos urbanos más exigentes. Disponible exclusivamente con envío a todo el mundo.",
+ "details_en": "· Made to order\n· Black sole\n· Worldwide shipping",
+ "details_es": "· Hecho a pedido\n· Suela negra\n· Envío a todo el mundo",
  "display_images": [
   "https://images-api.printify.com/mockup/6b0caa54082f56f43a0f877f/148240/119020/maison-monogram-noir-boot-boots.jpg?camera_label=both-angle",
   "https://images-api.printify.com/mockup/6b0caa54082f56f43a0f877f/148240/119016/maison-monogram-noir-boot-boots.jpg?camera_label=left-shoe-outside",
@@ -33,9 +48,10 @@
   "printify-6b0cc693f353bdbec60e915e"
  ],
  "material": "",
- "name_en": "Maison Monogram Noir Boots · Black",
- "name_es": "Botas Maison Monogram Noir · Negro",
+ "name_en": "Maison Monogram Noir Boot",
+ "name_es": "Bota Maison Monogram Noir",
  "needs_review": false,
+ "needs_studio": true,
  "page": true,
  "price_usd": 113.99,
  "rank": 118,

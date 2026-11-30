@@ -1,17 +1,31 @@
 {
+ "ai_cats": [
+  "calzado-hombre/zapatillas-hogar",
+  "calzado-mujer/zapatillas-casa"
+ ],
+ "ai_color": "bordeaux",
+ "ai_copy": true,
+ "ai_done": true,
+ "ai_gender": "unisex",
  "ai_priority": true,
+ "ai_type": "slippers",
+ "ai_ver": 2,
+ "art_note": "Clean studio product photography with a standard e-commerce aesthetic, though lifestyle shots appear slightly synthetic.",
+ "art_score": 6,
  "available": true,
  "badge": "new",
  "categories": [
-  "calzado-mujer/pantuflas",
-  "calzado-hombre/pantuflas-hombre"
+  "calzado-hombre/zapatillas-hogar",
+  "calzado-mujer/zapatillas-casa"
  ],
  "cats_curador": "2026-11-30",
  "cg": "printify-6b0c90dd66c9fb541202126c",
  "color": "Black sole",
  "created": "2026-11-29",
- "desc_en": "Clean lines, commanding presence. A DAZMOND & Co. house creation, designed to take you from day to night.",
- "desc_es": "Una pieza pensada para quien no sigue tendencias: las crea. Confeccionada bajo demanda, con un acabado impecable y una silueta que habla por sí sola.",
+ "desc_en": "A distinctive presence for indoor leisure. This piece unites impeccable design with superior comfort for quiet moments at home. Crafted to order with precise attention to detail and a refined aesthetic, these slippers showcase the house's signature motif against a deep bordeaux background. Designed for those who appreciate understated elegance in every private moment. Available with worldwide shipping.",
+ "desc_es": "Una presencia distintiva para el descanso en el hogar. Esta pieza combina un diseño impecable con una comodidad superior para los momentos de tranquilidad. Confeccionadas bajo pedido con atención al detalle y una estética depurada, estas zapatillas presentan el motivo icónico de la casa sobre un fondo burdeos profundo. Diseñadas para quienes aprecian la elegancia discreta en cada instante de la vida privada. Disponibles con envío mundial.",
+ "details_en": "· Made to order\n· Black sole",
+ "details_es": "· Hecho a pedido\n· Suela negra",
  "display_images": [
   "https://images-api.printify.com/mockup/6b0c90dd66c9fb541202126c/81807/51857/maison-monogram-bordeaux-slipper-slippers.jpg?camera_label=left-and-right-slipper",
   "https://images-api.printify.com/mockup/6b0c90dd66c9fb541202126c/81807/51858/maison-monogram-bordeaux-slipper-slippers.jpg?camera_label=right-slipper-outside",
@@ -29,15 +43,16 @@
  "id": "printify-6b0c90dd66c9fb541202126c",
  "img_checked": "2026-11-29",
  "look": [
-  "printify-6b0cc6894d4072425d0c98fc-black",
-  "printify-6b0ca0d8f353bdbec60e5cbd",
-  "printify-6b06674fd3c2aadbe1007e0e",
-  "printful-383192424-black"
+  "printify-6b0c821c60a1a77fdc0553b8",
+  "printify-6b0cc66ff353bdbec60e9118",
+  "printify-6b0cc697b322007ecc01fbbc",
+  "printify-6b0cc693f353bdbec60e915e"
  ],
  "material": "",
- "name_en": "Maison Monogram Bordeaux House Slippers · Black",
- "name_es": "Zapatillas de Casa Maison Monogram Bordeaux · Negro",
+ "name_en": "Maison Monogram Bordeaux Slipper",
+ "name_es": "Mule Maison Monogram Burdeos",
  "needs_review": false,
+ "needs_studio": true,
  "page": true,
  "price_usd": 30.99,
  "rank": 40,

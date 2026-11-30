@@ -1,5 +1,18 @@
 {
+ "ai_cats": [
+  "hombre/camiseta",
+  "mujer/camisetas-blusas-tops"
+ ],
+ "ai_color": "Black",
+ "ai_copy": true,
+ "ai_done": true,
+ "ai_gender": "unisex",
  "ai_priority": true,
+ "ai_type": "Tee",
+ "ai_ver": 2,
+ "art_note": "The curated lifestyle lifestyle setting elevates the garment presentation to high-end standards.",
+ "art_score": 8,
+ "audited": "2026-11-30",
  "available": true,
  "badge": "new",
  "categories": [
@@ -9,16 +22,16 @@
  "cg": "printify-6b0cc669d27742f22901379d",
  "color": "Black",
  "created": "2026-11-30",
- "desc_en": "For those who don't follow trends — they set them. Made to order, with an impeccable finish and a silhouette that speaks for itself.",
- "desc_es": "Una pieza pensada para quien no sigue tendencias: las crea. Confeccionada bajo demanda, con un acabado impecable y una silueta que habla por sí sola.",
+ "desc_en": "A refined expression of contemporary design. This piece embodies the intersection between artistic vision and fashion craftsmanship. Defined by an impeccable silhouette and a distinctive graphic chest placement. Crafted to order to ensure absolute exclusivity. Available for worldwide shipping.",
+ "desc_es": "Una expresion depurada del diseño contemporaneo. Esta pieza encarna la interseccion entre la vision artistica y la artesania de la moda. Definida por una silueta impecable y una presencia grafica distintiva en el pecho. Creada bajo demanda para garantizar una exclusividad absoluta. Disponible para envio mundial.",
+ "details_en": "· Made to order",
+ "details_es": "· Hecho bajo demanda",
  "display_images": [
   "https://images-api.printify.com/mockup/6b0cc669d27742f22901379d/12124/102005/art-meets-fashion-tee.jpg?camera_label=front-2",
   "https://images-api.printify.com/mockup/6b0cc669d27742f22901379d/12124/102006/art-meets-fashion-tee.jpg?camera_label=back-2",
   "https://images-api.printify.com/mockup/6b0cc669d27742f22901379d/12124/102001/art-meets-fashion-tee.jpg?camera_label=folded",
-  "https://images-api.printify.com/mockup/6b0cc669d27742f22901379d/12124/127735/art-meets-fashion-tee.jpg?camera_label=folded-2",
   "https://images-api.printify.com/mockup/6b0cc669d27742f22901379d/12124/102002/art-meets-fashion-tee.jpg?camera_label=hanging-1",
-  "https://images-api.printify.com/mockup/6b0cc669d27742f22901379d/12124/102003/art-meets-fashion-tee.jpg?camera_label=hanging-2",
-  "https://images-api.printify.com/mockup/6b0cc669d27742f22901379d/12124/102004/art-meets-fashion-tee.jpg?camera_label=hanging-3"
+  "https://images-api.printify.com/mockup/6b0cc669d27742f22901379d/12124/102003/art-meets-fashion-tee.jpg?camera_label=hanging-2"
  ],
  "draft": false,
  "fam": "art-meets-fashion",
@@ -29,12 +42,13 @@
   "printify-6b0c821c60a1a77fdc0553b8",
   "printify-6b0cc66ff353bdbec60e9118",
   "printify-6b0cc697b322007ecc01fbbc",
-  "printify-6b0ca0ead27742f229010369"
+  "printify-6b0cc6894d4072425d0c98fc-black"
  ],
  "material": "",
- "name_en": "Art Meets Tee · Black",
- "name_es": "Camiseta Art Meets · Negro",
+ "name_en": "Art Meets Fashion Tee",
+ "name_es": "Camiseta Art Meets Fashion",
  "needs_review": false,
+ "needs_studio": false,
  "page": true,
  "price_usd": 28.99,
  "rank": 17,

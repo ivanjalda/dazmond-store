@@ -1,16 +1,31 @@
 {
+ "ai_cats": [
+  "calzado-hombre/botas-botines-hombre",
+  "calzado-mujer/botas-botines"
+ ],
+ "ai_color": "black and white",
+ "ai_copy": true,
+ "ai_done": true,
+ "ai_gender": "unisex",
  "ai_priority": true,
+ "ai_type": "boots",
+ "ai_ver": 2,
+ "art_note": "Clean studio isolation shots presenting the footwear clearly, though standard e-commerce staging lacks dramatic editorial lighting.",
+ "art_score": 7,
  "available": true,
  "badge": "new",
  "categories": [
-  "calzado-hombre/botas-botines-hombre"
+  "calzado-hombre/botas-botines-hombre",
+  "calzado-mujer/botas-botines"
  ],
  "cats_curador": "2026-11-30",
  "cg": "printify-6b0c922666c9fb541202145c",
  "color": "Black sole",
  "created": "2026-11-29",
- "desc_en": "Uncompromising American elegance. Each piece is produced only when you order it, so what you wear is as exclusive as you are.",
- "desc_es": "Elegancia americana sin concesiones. Cada unidad se produce solo cuando la pides, para que lo que vistas sea tan exclusivo como tú.",
+ "desc_en": "Bold and sophisticated design redefining urban elegance. These boots combine a classic silhouette with contrasting graphic details and a warm interior finish. Each pair is meticulously crafted to order to ensure ultimate exclusivity. Available with worldwide shipping.",
+ "desc_es": "Diseño audaz y sofisticado que redefine la elegancia urbana. Estas botas combinan una silueta clásica con detalles gráficos contrastantes y un acabado interior cálido. Cada par se elabora meticulosamente bajo pedido para garantizar la máxima exclusividad. Disponibles con envíos a todo el mundo.",
+ "details_en": "· Made to order\n· Worldwide shipping",
+ "details_es": "· Hecho a pedido\n· Envíos a todo el mundo",
  "display_images": [
   "https://images-api.printify.com/mockup/6b0c922666c9fb541202145c/148240/119020/maison-lattice-noir-boot-boots.jpg?camera_label=both-angle",
   "https://images-api.printify.com/mockup/6b0c922666c9fb541202145c/148240/119016/maison-lattice-noir-boot-boots.jpg?camera_label=left-shoe-outside",
@@ -33,9 +48,10 @@
   "printify-6b0cc693f353bdbec60e915e"
  ],
  "material": "",
- "name_en": "Maison Lattice Noir Boots · Black",
- "name_es": "Botas Maison Lattice Noir · Negro",
+ "name_en": "Maison Lattice Noir Boot",
+ "name_es": "Bota Maison Lattice Noir",
  "needs_review": false,
+ "needs_studio": true,
  "page": true,
  "price_usd": 113.99,
  "rank": 98,

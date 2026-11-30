@@ -1,16 +1,32 @@
 {
+ "ai_cats": [
+  "calzado-hombre/botas-botines-hombre",
+  "calzado-mujer/botas-botines"
+ ],
+ "ai_color": "Black and White",
+ "ai_copy": true,
+ "ai_done": true,
+ "ai_gender": "unisex",
+ "ai_material": "Unknown",
  "ai_priority": true,
+ "ai_type": "Boots",
+ "ai_ver": 2,
+ "art_note": "Clean studio isolation shots presenting the footwear clearly, lacking only editorial lifestyle context.",
+ "art_score": 7,
  "available": true,
  "badge": "new",
  "categories": [
-  "calzado-hombre/botas-botines-hombre"
+  "calzado-hombre/botas-botines-hombre",
+  "calzado-mujer/botas-botines"
  ],
  "cats_curador": "2026-11-30",
  "cg": "printify-6b0c8e11a1a9e69c940975f2",
  "color": "Black sole",
  "created": "2026-11-29",
- "desc_en": "Uncompromising American elegance. Each piece is produced only when you order it, so what you wear is as exclusive as you are.",
- "desc_es": "Elegancia americana sin concesiones. Cada unidad se produce solo cuando la pides, para que lo que vistas sea tan exclusivo como tú.",
+ "desc_en": "Elevate your presence with a bold silhouette merging chromatic contrast and sophisticated graphic design. Each pair is meticulously crafted to order to ensure absolute exclusivity. The robust construction balances with refined detailing, offering a striking style statement for the contemporary wardrobe. An imposing design piece that challenges traditional aesthetic conventions with absolute elegance.",
+ "desc_es": "Eleve su presencia con una silueta audaz que fusiona el contraste cromático con un diseño gráfico sofisticado. Cada par se elabora meticulosamente bajo pedido para garantizar una exclusividad absoluta. La construcción robusta se equilibra con detalles refinados, ofreciendo una declaración de estilo contundente para el guardarropa contemporáneo. Una pieza de diseño imponente que desafía las convenciones estéticas tradicionales con absoluta elegancia.",
+ "details_en": "· Made to order\n· Worldwide shipping available",
+ "details_es": "· Hecho a pedido\n· Envío mundial disponible",
  "display_images": [
   "https://images-api.printify.com/mockup/6b0c8e11a1a9e69c940975f2/148231/119021/maison-lattice-noir-boot-boots.jpg?camera_label=both-angle",
   "https://images-api.printify.com/mockup/6b0c8e11a1a9e69c940975f2/148231/119018/maison-lattice-noir-boot-boots.jpg?camera_label=left-shoe-outside",
@@ -33,9 +49,10 @@
   "printify-6b0cc693f353bdbec60e915e"
  ],
  "material": "",
- "name_en": "Maison Lattice Noir Boots · Black",
- "name_es": "Botas Maison Lattice Noir · Negro",
+ "name_en": "Maison Lattice Noir Boot",
+ "name_es": "Bota Maison Lattice Noir",
  "needs_review": false,
+ "needs_studio": true,
  "page": true,
  "price_usd": 113.99,
  "rank": 85,

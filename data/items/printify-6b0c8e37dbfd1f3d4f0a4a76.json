@@ -1,16 +1,31 @@
 {
+ "ai_cats": [
+  "calzado-hombre/botas-botines-hombre",
+  "calzado-mujer/botas-botines"
+ ],
+ "ai_color": "Black and White",
+ "ai_copy": true,
+ "ai_done": true,
+ "ai_gender": "unisex",
  "ai_priority": true,
+ "ai_type": "Boots",
+ "ai_ver": 2,
+ "art_note": "Clean studio product shots with plain white backgrounds, lacking lifestyle context.",
+ "art_score": 5,
  "available": true,
  "badge": "new",
  "categories": [
-  "calzado-hombre/botas-botines-hombre"
+  "calzado-hombre/botas-botines-hombre",
+  "calzado-mujer/botas-botines"
  ],
  "cats_curador": "2026-11-30",
  "cg": "printify-6b0c8e37dbfd1f3d4f0a4a76",
  "color": "Black sole",
  "created": "2026-11-29",
- "desc_en": "For those who don't follow trends — they set them. Made to order, with an impeccable finish and a silhouette that speaks for itself.",
- "desc_es": "Elegancia americana sin concesiones. Cada unidad se produce solo cuando la pides, para que lo que vistas sea tan exclusivo como tú.",
+ "desc_en": "Defined by bold contrast, this boot combines a structured silhouette with refined details. The design embodies a sober and contemporary aesthetic, ideal for those seeking a commanding presence. Each pair is made to order to ensure exclusivity. Available for worldwide shipping.",
+ "desc_es": "Definida por un contraste audaz, esta bota combina una silueta estructurada con detalles refinados. El diseño incorpora una estética sobria y contemporánea, ideal para quienes buscan una presencia imponente. Cada par se elabora bajo pedido para garantizar exclusividad. Disponible para envíos a todo el mundo.",
+ "details_en": "· Made to order\n· Worldwide shipping available",
+ "details_es": "· Hecho a pedido\n· Envío mundial disponible",
  "display_images": [
   "https://images-api.printify.com/mockup/6b0c8e37dbfd1f3d4f0a4a76/148240/119020/maison-monogram-noir-boot-boots.jpg?camera_label=both-angle",
   "https://images-api.printify.com/mockup/6b0c8e37dbfd1f3d4f0a4a76/148240/119016/maison-monogram-noir-boot-boots.jpg?camera_label=left-shoe-outside",
@@ -33,9 +48,10 @@
   "printify-6b0cc693f353bdbec60e915e"
  ],
  "material": "",
- "name_en": "Maison Monogram Noir Boots · Black",
- "name_es": "Botas Maison Monogram Noir · Negro",
+ "name_en": "Maison Monogram Noir Boot",
+ "name_es": "Bota Maison Monogram Noir",
  "needs_review": false,
+ "needs_studio": true,
  "page": true,
  "price_usd": 113.99,
  "rank": 90,

@@ -1,16 +1,31 @@
 {
+ "ai_cats": [
+  "calzado-hombre/botas-botines-hombre",
+  "calzado-mujer/botas-botines"
+ ],
+ "ai_color": "Bordeaux and White",
+ "ai_copy": true,
+ "ai_done": true,
+ "ai_gender": "unisex",
  "ai_priority": true,
+ "ai_type": "Boots",
+ "ai_ver": 2,
+ "art_note": "Clean studio product shots with good lighting, though standard e-commerce background lacks lifestyle context.",
+ "art_score": 6,
  "available": true,
  "badge": "new",
  "categories": [
-  "calzado-hombre/botas-botines-hombre"
+  "calzado-hombre/botas-botines-hombre",
+  "calzado-mujer/botas-botines"
  ],
  "cats_curador": "2026-11-30",
  "cg": "printify-6b0c8e245593bee60b0bbf27",
  "color": "Black sole",
  "created": "2026-11-29",
- "desc_en": "Uncompromising American elegance. Each piece is produced only when you order it, so what you wear is as exclusive as you are.",
- "desc_es": "Líneas limpias, presencia rotunda. Una creación de la casa DAZMOND & Co., diseñada para acompañarte del día a la noche.",
+ "desc_en": "A bold silhouette that redefines seasonal footwear with sophisticated character. This boot combines contrasting panels with a distinctive monogram pattern in rich bordeaux tones, creating an imposing visual presence. Designed for those seeking distinction without compromising functionality, it features dark laces and a robust sole with strong presence. Each pair is meticulously crafted to order in our facilities. We offer worldwide shipping to ensure this piece reaches its destination with the utmost exclusivity.",
+ "desc_es": "Una silueta audaz que redefine el calzado de temporada con un carácter sofisticado. Esta bota combina paneles en contraste con un distintivo patrón monograma en tonos burdeos, creando una presencia visual imponente. Diseñada para quienes buscan distinción sin renunciar a la funcionalidad, incorpora cordones oscuros y una suela robusta de gran presencia. Cada par se elabora meticulosamente bajo pedido en nuestras instalaciones. Ofrecemos envíos a todo el mundo para garantizar que esta pieza llegue a su destino con la máxima exclusividad.",
+ "details_en": "· Made to order\n· Worldwide shipping",
+ "details_es": "· Hecho a pedido\n· Envío a todo el mundo",
  "display_images": [
   "https://images-api.printify.com/mockup/6b0c8e245593bee60b0bbf27/148231/119021/maison-monogram-bordeaux-boot-boots.jpg?camera_label=both-angle",
   "https://images-api.printify.com/mockup/6b0c8e245593bee60b0bbf27/148231/119018/maison-monogram-bordeaux-boot-boots.jpg?camera_label=left-shoe-outside",
@@ -33,9 +48,10 @@
   "printify-6b0cc693f353bdbec60e915e"
  ],
  "material": "",
- "name_en": "Maison Monogram Bordeaux Boots · Black",
- "name_es": "Botas Maison Monogram Bordeaux · Negro",
+ "name_en": "Maison Monogram Bordeaux Boot",
+ "name_es": "Bota Maison Monogram Burdeos",
  "needs_review": false,
+ "needs_studio": true,
  "page": true,
  "price_usd": 113.99,
  "rank": 87,

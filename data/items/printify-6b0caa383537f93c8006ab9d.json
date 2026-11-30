@@ -1,16 +1,31 @@
 {
+ "ai_cats": [
+  "calzado-hombre/botas-botines-hombre",
+  "calzado-mujer/botas-botines"
+ ],
+ "ai_color": "white",
+ "ai_copy": true,
+ "ai_done": true,
+ "ai_gender": "unisex",
  "ai_priority": true,
+ "ai_type": "boots",
+ "ai_ver": 2,
+ "art_note": "Clean studio product photography against a neutral background, capturing the monogram pattern and silhouette with precision.",
+ "art_score": 6,
  "available": true,
  "badge": "new",
  "categories": [
-  "calzado-hombre/botas-botines-hombre"
+  "calzado-hombre/botas-botines-hombre",
+  "calzado-mujer/botas-botines"
  ],
  "cats_curador": "2026-11-30",
  "cg": "printify-6b0caa383537f93c8006ab9d",
  "color": "Black sole",
  "created": "2026-11-29",
- "desc_en": "For those who don't follow trends — they set them. Made to order, with an impeccable finish and a silhouette that speaks for itself.",
- "desc_es": "Líneas limpias, presencia rotunda. Una creación de la casa DAZMOND & Co., diseñada para acompañarte del día a la noche.",
+ "desc_en": "A bold silhouette fusing traditional craftsmanship with contemporary aesthetics. This boot features a distinctive bordeaux monogram pattern contrasting against an impeccable structure. Its robust design is completed with a durable black sole and a subtle inner lining for colder days. Each pair is exclusively crafted to order, ensuring a unique piece for your personal collection. Available with worldwide shipping to accompany you to every destination.",
+ "desc_es": "Una silueta audaz que fusiona la tradicion artesanal con la estetica contemporanea. Esta bota presenta un distintivo monograma en tonos burdeos contrastando con una estructura impecable. Su diseno robusto se completa con una suela negra resistente y un sutil acabado interno para los dias mas frios. Cada par se elabora de manera exclusiva bajo pedido, garantizando una pieza unica para su coleccion personal. Disponible con envio internacional para acompanarle en cada destino.",
+ "details_en": "· Made to order\n· Lace-up closure\n· Black sole\n· Shearling-style collar trim",
+ "details_es": "· Hecho a pedido\n· Cierre con cordones\n· Suela negra\n· Ribete superior de borreguillo",
  "display_images": [
   "https://images-api.printify.com/mockup/6b0caa383537f93c8006ab9d/148240/119020/maison-monogram-bordeaux-boot-boots.jpg?camera_label=both-angle",
   "https://images-api.printify.com/mockup/6b0caa383537f93c8006ab9d/148240/119016/maison-monogram-bordeaux-boot-boots.jpg?camera_label=left-shoe-outside",
@@ -33,9 +48,10 @@
   "printify-6b0cc693f353bdbec60e915e"
  ],
  "material": "",
- "name_en": "Maison Monogram Bordeaux Boots · Black",
- "name_es": "Botas Maison Monogram Bordeaux · Negro",
+ "name_en": "Maison Monogram Bordeaux Boot",
+ "name_es": "Bota Maison Monogram Burdeos",
  "needs_review": false,
+ "needs_studio": true,
  "page": true,
  "price_usd": 113.99,
  "rank": 116,

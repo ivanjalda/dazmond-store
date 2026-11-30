@@ -1,5 +1,14 @@
 {
+ "ai_color": "black",
+ "ai_copy": true,
+ "ai_done": true,
+ "ai_gender": "unisex",
  "ai_priority": true,
+ "ai_type": "crewneck",
+ "ai_ver": 2,
+ "art_note": "Clean studio presentation with standard e-commerce clarity.",
+ "art_score": 6,
+ "audited": "2026-11-30",
  "available": true,
  "badge": "new",
  "categories": [
@@ -9,13 +18,14 @@
  "cg": "printify-6b0cc6a1b322007ecc01fbc8",
  "color": "Black",
  "created": "2026-11-30",
- "desc_en": "Clean lines, commanding presence. A DAZMOND & Co. house creation, designed to take you from day to night.",
- "desc_es": "Elegancia americana sin concesiones. Cada unidad se produce solo cuando la pides, para que lo que vistas sea tan exclusivo como tú.",
+ "desc_en": "Essential silhouette tailored for the season. Crafted with precision to offer an immaculate presence. Clean lines defining modern luxury. An indispensable staple in the contemporary wardrobe. Each piece is crafted exclusively on demand. Available with worldwide shipping.",
+ "desc_es": "Silueta esencial diseñada para la temporada. Confeccionada con precisión para ofrecer una presencia impecable. Líneas limpias que definen el lujo moderno. Un básico indispensable en el armario contemporáneo. Cada pieza se elabora exclusivamente bajo pedido. Disponible con envío internacional.",
+ "details_en": "· Made to order",
+ "details_es": "· Hecho a pedido",
  "display_images": [
   "https://images-api.printify.com/mockup/6b0cc6a1b322007ecc01fbc8/25459/98502/essential-logo-iii-crewneck.jpg?camera_label=front",
   "https://images-api.printify.com/mockup/6b0cc6a1b322007ecc01fbc8/25459/98503/essential-logo-iii-crewneck.jpg?camera_label=back",
-  "https://images-api.printify.com/mockup/6b0cc6a1b322007ecc01fbc8/25459/100648/essential-logo-iii-crewneck.jpg?camera_label=folded",
-  "https://images-api.printify.com/mockup/6b0cc6a1b322007ecc01fbc8/25459/128101/essential-logo-iii-crewneck.jpg?camera_label=folded-2"
+  "https://images-api.printify.com/mockup/6b0cc6a1b322007ecc01fbc8/25459/100648/essential-logo-iii-crewneck.jpg?camera_label=folded"
  ],
  "draft": false,
  "fam": "essential-logo-iii",
@@ -26,12 +36,13 @@
   "printify-6b0c821c60a1a77fdc0553b8",
   "printify-6b0cc697b322007ecc01fbbc",
   "printify-6b0cc693f353bdbec60e915e",
-  "printify-6b0ca0ead27742f229010369"
+  "printify-6b0cc6894d4072425d0c98fc-black"
  ],
  "material": "",
- "name_en": "Logo Iii Sweatshirt · Black",
- "name_es": "Sudadera Logo Iii · Negro",
+ "name_en": "Essential Logo III Crewneck",
+ "name_es": "Sudadera Essential Logo III",
  "needs_review": false,
+ "needs_studio": true,
  "page": true,
  "price_usd": 45.99,
  "rank": 15,

@@ -1,17 +1,31 @@
 {
+ "ai_cats": [
+  "calzado-hombre/zapatillas-hogar",
+  "calzado-mujer/zapatillas-casa"
+ ],
+ "ai_color": "Bordeaux",
+ "ai_copy": true,
+ "ai_done": true,
+ "ai_gender": "unisex",
  "ai_priority": true,
+ "ai_type": "Slippers",
+ "ai_ver": 2,
+ "art_note": "Clean studio presentation with consistent lighting, though standard e-commerce mockups lack a high editorial atmosphere.",
+ "art_score": 6,
  "available": true,
  "badge": "new",
  "categories": [
-  "calzado-mujer/pantuflas",
-  "calzado-hombre/pantuflas-hombre"
+  "calzado-hombre/zapatillas-hogar",
+  "calzado-mujer/zapatillas-casa"
  ],
  "cats_curador": "2026-11-30",
  "cg": "printify-6b0c8e3078a4245a520df8c1",
  "color": "Black sole",
  "created": "2026-11-29",
- "desc_en": "Clean lines, commanding presence. A DAZMOND & Co. house creation, designed to take you from day to night.",
- "desc_es": "Elegancia americana sin concesiones. Cada unidad se produce solo cuando la pides, para que lo que vistas sea tan exclusivo como tú.",
+ "desc_en": "Elevate your private moments with the understated sophistication of the Maison Monogram slipper. Crafted for absolute comfort in the domestic sphere, this piece pairs a refined silhouette with the house signature motif. Made to order to ensure uncompromising exclusivity, it embodies a timeless aesthetic that defines the new standard of relaxed luxury at home. Available with worldwide shipping.",
+ "desc_es": "Eleve sus momentos de descanso con la sofisticación discreta de la pantufla Maison Monogram. Diseñada para ofrecer un confort absoluto en el ámbito privado, esta pieza combina una silueta depurada con el característico motivo de la casa. Confeccionada bajo pedido para garantizar una exclusividad absoluta, presenta una estética atemporal que define el nuevo estándar del lujo relajado en el hogar. Disponible con envío mundial.",
+ "details_en": "· Made to order\n· Black sole",
+ "details_es": "· Hecho a pedido\n· Suela negra",
  "display_images": [
   "https://images-api.printify.com/mockup/6b0c8e3078a4245a520df8c1/81807/51857/maison-monogram-bordeaux-slipper-slippers.jpg?camera_label=left-and-right-slipper",
   "https://images-api.printify.com/mockup/6b0c8e3078a4245a520df8c1/81807/51858/maison-monogram-bordeaux-slipper-slippers.jpg?camera_label=right-slipper-outside",
@@ -29,15 +43,16 @@
  "id": "printify-6b0c8e3078a4245a520df8c1",
  "img_checked": "2026-11-29",
  "look": [
-  "printify-6b0cc6894d4072425d0c98fc-black",
-  "printify-6b0ca0d8f353bdbec60e5cbd",
-  "printify-6b06674fd3c2aadbe1007e0e",
-  "printful-383192424-black"
+  "printify-6b0c821c60a1a77fdc0553b8",
+  "printify-6b0cc66ff353bdbec60e9118",
+  "printify-6b0cc697b322007ecc01fbbc",
+  "printify-6b0cc693f353bdbec60e915e"
  ],
  "material": "",
- "name_en": "Maison Monogram Bordeaux House Slippers · Black",
- "name_es": "Zapatillas de Casa Maison Monogram Bordeaux · Negro",
+ "name_en": "Maison Monogram Bordeaux Slipper",
+ "name_es": "Milla Monogram Bordeaux Slipper",
  "needs_review": false,
+ "needs_studio": true,
  "page": true,
  "price_usd": 30.99,
  "rank": 34,
