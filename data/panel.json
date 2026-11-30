@@ -1,19 +1,19 @@
 {
   "key": "",
   "owner": "891c8a9d330d7ced174a2a53929b4b26e365eca63e3fd0649e6c10ab07123735",
-  "updated": "2026-11-30 17:02 UTC",
+  "updated": "2026-11-30 17:42 UTC",
   "totals": {
-    "catalogo": 2660,
-    "a_la_vista": 2555,
-    "disenos_a_la_vista": 1064,
+    "catalogo": 2666,
+    "a_la_vista": 2561,
+    "disenos_a_la_vista": 1068,
     "ocultos": 105,
-    "ia_revisados": 2596,
+    "ia_revisados": 2602,
     "ia_pendientes": 0,
-    "con_boton_de_pago": 2555,
+    "con_boton_de_pago": 2561,
     "sin_boton_de_pago": 0,
     "seccion_dudosa": 9,
     "ventas_30_dias": 0,
-    "visitas_30_dias": 2676,
+    "visitas_30_dias": 2679,
     "fotos_de_campana": 0
   },
   "reasons": {
@@ -23,7 +23,7 @@
   },
   "suppliers": {
     "Printify": {
-      "visibles": 209,
+      "visibles": 215,
       "ocultos": 100
     },
     "Printful": {
@@ -112,19 +112,30 @@
     },
     {
       "date": "2026-11-30",
-      "n": 6,
+      "n": 8,
       "fixes": [
         "Pantalón de chándal forrado DAZ: inspección IA: era pants (men) → hombre/pantalones",
         "Pantalón de chándal All-Over Print: inspección IA: era trackpants (men) → hombre/pantalones",
         "Pantalón de chándal estampado All-Over: inspección IA: era trackpants (men) → hombre/pantalones",
         "Camiseta de baloncesto Monochrome Dynasty: inspección IA: era tank top (unisex) → hombre/camiseta, mujer/camisetas-blusas-tops",
         "Camiseta Orgánica Esencial · Negro: inspección IA: era t-shirt (women) → mujer/camisetas-blusas-tops",
-        "Camiseta Orgánica Esencial · Desert Dust: inspección IA: era t-shirt (women) → mujer/camisetas-blusas-tops"
+        "Camiseta Orgánica Esencial · Desert Dust: inspección IA: era t-shirt (women) → mujer/camisetas-blusas-tops",
+        "Gorra Desgastada DAZ Premium · Charcoal Grey: inspección IA: era baseball cap (men) → hombre/gorro-bufanda",
+        "Gorra Desgastada DAZ Premium · Azul Marino: inspección IA: era cap (men) → hombre/gorro-bufanda"
       ]
     }
   ],
   "top_sales": [],
   "top_views": [
+    {
+      "id": "printify-6b0c8246ef831803ba051dbe",
+      "n": "Mाइन Monogram Bordeaux Slipper",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0c8246ef831803ba051dbe/76881/42316/maison-monogram-bordeaux-slipper-slippers.jpg?camera_label=left-and-right-slipper",
+      "c": "calzado-mujer/pantuflas",
+      "pr": 30.99,
+      "v": 4
+    },
     {
       "id": "printful-365090873",
       "n": "Chaqueta Softshell Negra",
@@ -204,15 +215,6 @@
       "img": "https://files.cdn.printful.com/files/4bd/4bd06c7406c557b0deac431ff6f32fc0_preview.png",
       "c": "hombre/camisas",
       "pr": 64.99,
-      "v": 2
-    },
-    {
-      "id": "printful-350464341",
-      "n": "Toalla de Playa Primal Essence",
-      "s": "Printful",
-      "img": "https://files.cdn.printful.com/files/7ff/7ff014ceba4be5ed4abd9786b71399c6_preview.png",
-      "c": "decor",
-      "pr": 48.99,
       "v": 2
     }
   ],
@@ -1242,19 +1244,28 @@
     "CSV leído: nuevos_productos.csv",
     "CSV leído: shopify_productos.csv",
     "CSV leído: telegram.csv",
-    "Printify: 209 piezas leídas",
+    "Printify: 215 piezas leídas",
     "Printful: 769 piezas (0 actualizadas ahora)",
-    "⏱ lectura de proveedores: 19 s",
-    "Productos en catálogo: 2660 · a la vista: 2559 · archivados: 101",
+    "⏱ lectura de proveedores: 21 s",
+    "Productos en catálogo: 2666 · a la vista: 2565 · archivados: 101",
     "⏱ catálogo, precios y limpieza: 0 s",
     "Stripe: ventas leídas de 0 productos",
     "Firebase: visitas leídas de 2651 piezas",
     "⏱ ventas, visitas y cupones: 4 s",
     "Campaña activa: black-week · 0 ofertas · 0 regalos",
-    "⏱ revisión con IA: 0 s",
-    "⏱ vigilante: 96 s",
+    "IA: 6 productos revisados (fotos, guía de tallas y textos) · quedan 0",
+    "⏱ revisión con IA: 61 s",
+    "Vigilante: 2 correcciones en esta hora",
+    "⏱ vigilante: 85 s",
     "⏱ estudio de fotos: 0 s",
-    "⏱ enlaces de pago: 0 s",
+    "Stripe: enlace normal listo para printify-6b0db07f510fb7756a042b23",
+    "Stripe: enlace normal listo para printify-6b0db08b7d7e816e1102aca2",
+    "Stripe: enlace normal listo para printify-6b0db07ad3674341e90dc6ea-black",
+    "Stripe: enlace normal listo para printify-6b0db07ad3674341e90dc6ea-white",
+    "Stripe: enlace normal listo para printify-6b0db0858ec834c6420e3cb7-black",
+    "Stripe: enlace normal listo para printify-6b0db0858ec834c6420e3cb7-oyster",
+    "Stripe: 6 productos con enlace de pago nuevo en esta hora",
+    "⏱ enlaces de pago: 5 s",
     "Cambio actualizado: 1 USD = 0.9179 EUR",
     "Listo."
   ]
