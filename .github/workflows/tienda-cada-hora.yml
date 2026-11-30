@@ -72,6 +72,10 @@ jobs:
       - name: 3. Motor de la tienda (catálogo, precios, secciones, enlaces de pago)
         run: python scripts/autonomous_store_engine.py
 
+      - name: 3-bis. Control de calidad (nada sale a la venta sin revisar)
+        continue-on-error: true
+        run: python scripts/calidad.py
+
       - name: 3a. Vigilante (revisa y corrige errores solo)
         continue-on-error: true
         run: python scripts/vigilante.py
