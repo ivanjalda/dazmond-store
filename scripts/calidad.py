@@ -106,6 +106,9 @@ def main():
     desde = (NOW - timedelta(days=int(cfg.get("calidad", {}).get("dias", 3)))).strftime("%Y-%m-%d")
 
     # 1) todo producto nuevo sin revisar entra oculto
+    for p in ps:  # lo que el dueño retiró no vuelve nunca a la web
+        if str(p.get("hidden_reason") or "").startswith("retirado") and p.get("archived") != "retirado":
+            p["hidden"], p["archived"], p["available"] = True, "retirado", False
     nuevos = [p for p in ps if p.get("id") not in rev and str(p.get("created", ""))[:10] >= desde
               and p.get("archived") in (None, "", "revision")]
     for p in nuevos:
@@ -163,7 +166,7 @@ def main():
             visibles.append(p)
         rev[p["id"]] = {"fecha": TODAY, "ok": not motivo, "motivo": motivo}
 
-    if nuevos:
+    if True:
         save_json("products.json", data)
         try:
             from autonomous_store_engine import write_web_files
