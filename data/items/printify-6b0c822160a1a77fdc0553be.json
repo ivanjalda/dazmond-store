@@ -1,15 +1,29 @@
 {
+ "ai_cats": [
+  "hombre/corbatas"
+ ],
+ "ai_color": "noir / gold",
+ "ai_copy": true,
+ "ai_done": true,
+ "ai_gender": "men",
+ "ai_material": "100% polyester",
+ "ai_type": "necktie",
+ "ai_ver": 2,
+ "art_note": "Clean studio layout with adequate lighting, though lacking high-fashion atmospheric depth.",
+ "art_score": 6,
  "available": true,
  "badge": "new",
  "categories": [
-  "hombre/albornoz-pijama"
+  "hombre/corbatas"
  ],
  "cats_curador": "2026-11-30",
  "cg": "printify-6b0c822160a1a77fdc0553be",
  "color": "",
  "created": "2026-11-29",
- "desc_en": "Uncompromising American elegance. Each piece is produced only when you order it, so what you wear is as exclusive as you are.",
- "desc_es": "Líneas limpias, presencia rotunda. Una creación de la casa DAZMOND & Co., diseñada para acompañarte del día a la noche.",
+ "desc_en": "A refined expression of contemporary elegance. The Diamond Lattice Noir necktie combines a precise geometric design with a sober and distinguished presence. Crafted to order to ensure absolute exclusivity, this piece brings an accent of uncompromising sophistication to modern tailoring. Available for worldwide shipping.",
+ "desc_es": "Una expresión depurada de elegancia contemporánea. La corbata Diamond Lattice Noir combina un diseño geométrico preciso con una presencia sobria y distinguida. Confeccionada bajo pedido para garantizar una exclusividad absoluta, esta pieza aporta un acento de sofisticación rotunda a la sastrería moderna. Disponible para envío a todo el mundo.",
+ "details_en": "· 100% polyester\n· Made to order",
+ "details_es": "· 100% poliéster\n· Confección bajo pedido",
  "display_images": [
   "https://images-api.printify.com/mockup/6b0c822160a1a77fdc0553be/63353/99207/diamond-lattice-noir-necktie.jpg?camera_label=front",
   "https://images-api.printify.com/mockup/6b0c822160a1a77fdc0553be/63353/99322/diamond-lattice-noir-necktie.jpg?camera_label=context",
@@ -27,12 +41,13 @@
   "printify-6b0cc66ff353bdbec60e9118",
   "printify-6b0cc697b322007ecc01fbbc",
   "printify-6b0cc693f353bdbec60e915e",
-  "printify-6b0cc6894d4072425d0c98fc-black"
+  "printify-6b0ca0ead27742f229010369"
  ],
  "material": "",
- "name_en": "Diamond Lattice Noir Tie",
+ "name_en": "Diamond Lattice Noir Necktie",
  "name_es": "Corbata Diamond Lattice Noir",
  "needs_review": false,
+ "needs_studio": true,
  "page": true,
  "price_usd": 31.99,
  "rank": 2,

@@ -1,4 +1,16 @@
 {
+ "ai_cats": [
+  "mujer/falda"
+ ],
+ "ai_color": "noir",
+ "ai_copy": true,
+ "ai_done": true,
+ "ai_gender": "women",
+ "ai_type": "skirt",
+ "ai_ver": 2,
+ "art_note": "Flat, unconvincing digital renders with stark white backgrounds that lack luxury atmosphere.",
+ "art_score": 3,
+ "audited": "2026-11-30",
  "available": true,
  "badge": "new",
  "categories": [
@@ -7,8 +19,10 @@
  "cg": "printify-6b0ca41dd27742f2290108b8",
  "color": "",
  "created": "2026-11-29",
- "desc_en": "Uncompromising American elegance. Each piece is produced only when you order it, so what you wear is as exclusive as you are.",
- "desc_es": "Elegancia americana sin concesiones. Cada unidad se produce solo cuando la pides, para que lo que vistas sea tan exclusivo como tú.",
+ "desc_en": "This piece embodies modern sophistication with a geometric design inspired by deco styling. Made to order to ensure absolute exclusivity, the silhouette delivers fluid movement and a distinguished presence. Subtle contrasts define a refined aesthetic that transcends temporal trends. Available with worldwide shipping for the most discerning contemporary wardrobe.",
+ "desc_es": "Esta pieza encarna la sofisticacion moderna con un diseño geometrico inspirado en el estilo deco. Confeccionada bajo pedido para asegurar una exclusividad absoluta, la silueta ofrece movimiento fluido y una presencia distinguida. Los contrastes sutiles definen una estetica depurada que trasciende las tendencias temporales. Disponible con envio mundial para el guardarropa contemporaneo mas exigente.",
+ "details_en": "· Made to order",
+ "details_es": "· Hecho a pedido",
  "display_images": [
   "https://images-api.printify.com/mockup/6b0ca41dd27742f2290108b8/43199/699/gatsby-deco-pattern-noir-skater-skirt.jpg?camera_label=front",
   "https://images-api.printify.com/mockup/6b0ca41dd27742f2290108b8/43199/703/gatsby-deco-pattern-noir-skater-skirt.jpg?camera_label=back",
@@ -21,15 +35,16 @@
  "id": "printify-6b0ca41dd27742f2290108b8",
  "img_checked": "2026-11-29",
  "look": [
+  "printify-6b0cc6894d4072425d0c98fc-black",
   "printify-6b0c82341e447343f20d24a1",
-  "printify-6b0b74f0797173f431078356-black",
   "printify-6b06674fd3c2aadbe1007e0e",
   "printful-383192424-black"
  ],
  "material": "",
- "name_en": "Gatsby Deco Pattern Skirt",
- "name_es": "Falda Gatsby Deco Pattern",
+ "name_en": "Gatsby Deco Skater Skirt",
+ "name_es": "Falda Corta Gatsby Deco",
  "needs_review": false,
+ "needs_studio": true,
  "page": true,
  "price_usd": 47.99,
  "rank": 25,

@@ -1,16 +1,29 @@
 {
+ "ai_cats": [
+  "hombre/ropa-interior"
+ ],
+ "ai_color": "emerald",
+ "ai_copy": true,
+ "ai_done": true,
+ "ai_gender": "men",
  "ai_priority": true,
+ "ai_type": "boxer briefs",
+ "ai_ver": 2,
+ "art_note": "Clean studio product shots, but the model photography uses digital mockups that lower the luxury standard.",
+ "art_score": 5,
+ "audited": "2026-11-30",
  "available": true,
  "badge": "new",
  "categories": [
-  "hombre/ropa-interior",
-  "mujer/ropa-interior"
+  "hombre/ropa-interior"
  ],
  "cg": "printify-6b0ca41766c9fb5412022dc1",
  "color": "Black stitching",
  "created": "2026-11-29",
- "desc_en": "For those who don't follow trends — they set them. Made to order, with an impeccable finish and a silhouette that speaks for itself.",
- "desc_es": "Una pieza pensada para quien no sigue tendencias: las crea. Confeccionada bajo demanda, con un acabado impecable y una silueta que habla por sí sola.",
+ "desc_en": "Redefine your foundational essentials with a piece inspired by the elegance of a golden era. The geometric art deco pattern in rich emerald contrasts with precision against an immaculate base. Crafted for the modern man who values both aesthetics and understated comfort. Each piece is individually made to order in the United States. Available with worldwide shipping.",
+ "desc_es": "Redefina su colección esencial con esta pieza inspirada en la elegancia de la época dorada. El patrón geométrico estilo art déco en tono esmeralda contrasta con precisión sobre una base impecable. Diseñado para el hombre moderno que valora tanto la estética como el confort discreto. Cada prenda se confecciona individualmente bajo pedido en Estados Unidos. Disponible con envío a todo el mundo.",
+ "details_en": "· Made to order\n· Worldwide shipping",
+ "details_es": "· Hecho a pedido\n· Envío a todo el mundo",
  "display_images": [
   "https://images-api.printify.com/mockup/6b0ca41766c9fb5412022dc1/61882/2577/gatsby-deco-pattern-emerald-boxer-briefs.jpg?camera_label=front",
   "https://images-api.printify.com/mockup/6b0ca41766c9fb5412022dc1/61882/6579/gatsby-deco-pattern-emerald-boxer-briefs.jpg?camera_label=back"
@@ -27,9 +40,10 @@
   "printify-6b0cc693f353bdbec60e915e"
  ],
  "material": "",
- "name_en": "Gatsby Deco Pattern Underwear · Black",
- "name_es": "Ropa Interior Gatsby Deco Pattern · Negro",
+ "name_en": "Gatsby Deco Emerald Boxer Briefs",
+ "name_es": "Bóxer Gatsby Deco Esmeralda",
  "needs_review": false,
+ "needs_studio": true,
  "page": true,
  "price_usd": 41.99,
  "rank": 126,

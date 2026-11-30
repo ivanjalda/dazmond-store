@@ -1,16 +1,29 @@
 {
+ "ai_cats": [
+  "hombre/pantalones-cortos"
+ ],
+ "ai_color": "emerald and white",
+ "ai_copy": true,
+ "ai_done": true,
+ "ai_gender": "men",
  "ai_priority": true,
+ "ai_type": "board shorts",
+ "ai_ver": 2,
+ "art_note": "Standard digital mockups lacking luxury campaign atmosphere.",
+ "art_score": 4,
+ "audited": "2026-11-30",
  "available": true,
  "badge": "new",
  "categories": [
-  "hombre/pantalones-cortos",
-  "mujer/pantalones-cortos"
+  "hombre/pantalones-cortos"
  ],
  "cg": "printify-6b0ca0e0c7f6f7cf93039169",
  "color": "Seam thread color automatically matched to design",
  "created": "2026-11-29",
- "desc_en": "For those who don't follow trends — they set them. Made to order, with an impeccable finish and a silhouette that speaks for itself.",
- "desc_es": "Líneas limpias, presencia rotunda. Una creación de la casa DAZMOND & Co., diseñada para acompañarte del día a la noche.",
+ "desc_en": "Inspired by the sophistication of another era. This design combines a geometric deco pattern in emerald tones with contrasting panels. Made to order with rigorous attention to detail. Worldwide shipping available for international clients.",
+ "desc_es": "Inspirados en la sofisticación de otra época. Este diseño combina un patrón geométrico deco en tonos esmeralda con paneles en contraste. Confección bajo pedido con atención rigurosa al detalle. Envío mundial disponible para clientes internacionales.",
+ "details_en": "· Made to order\n· Worldwide shipping available",
+ "details_es": "· Hecho a pedido\n· Envío mundial disponible",
  "display_images": [
   "https://images-api.printify.com/mockup/6b0ca0e0c7f6f7cf93039169/76804/24869/gatsby-deco-pattern-emerald-board-shorts.jpg?camera_label=front",
   "https://images-api.printify.com/mockup/6b0ca0e0c7f6f7cf93039169/76804/25092/gatsby-deco-pattern-emerald-board-shorts.jpg?camera_label=back",
@@ -29,9 +42,10 @@
   "printify-6b0cc693f353bdbec60e915e"
  ],
  "material": "",
- "name_en": "Gatsby Deco Pattern Shorts",
- "name_es": "Bermuda Gatsby Deco Pattern",
+ "name_en": "Gatsby Deco Pattern Emerald Board Shorts",
+ "name_es": "Bañador Gatsby Deco Pattern Emerald",
  "needs_review": false,
+ "needs_studio": true,
  "page": true,
  "price_usd": 36.99,
  "rank": 123,

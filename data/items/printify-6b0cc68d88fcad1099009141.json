@@ -1,4 +1,16 @@
 {
+ "ai_cats": [
+  "decor"
+ ],
+ "ai_color": "white",
+ "ai_copy": true,
+ "ai_done": true,
+ "ai_gender": "unisex",
+ "ai_type": "mug",
+ "ai_ver": 2,
+ "art_note": "Clean studio and lifestyle mockups with a refined aesthetic.",
+ "art_score": 6,
+ "audited": "2026-11-30",
  "available": true,
  "badge": "new",
  "categories": [
@@ -7,17 +19,17 @@
  "cg": "printify-6b0cc68d88fcad1099009141",
  "color": "",
  "created": "2026-11-30",
- "desc_en": "For those who don't follow trends — they set them. Made to order, with an impeccable finish and a silhouette that speaks for itself.",
- "desc_es": "Líneas limpias, presencia rotunda. Una creación de la casa DAZMOND & Co., diseñada para acompañarte del día a la noche.",
+ "desc_en": "Elevate your daily rituals with this refined designer mug. The piece features the signature geometric emblem of the house, bringing a sophisticated presence to any setting. Crafted made to order to ensure absolute exclusivity, it combines clean lines with a functional and distinguished aesthetic. A subtle expression of everyday luxury designed for the modern home. Available with worldwide shipping.",
+ "desc_es": "Eleve sus rituales diarios con esta taza de diseño refinado. La pieza presenta el emblema geométrico de la casa, aportando una presencia sofisticada a cualquier entorno. Creada bajo demanda para garantizar una exclusividad absoluta, combina líneas limpias con una estética funcional y distinguida. Una expresión sutil de lujo cotidiano diseñada para el hogar moderno. Disponible con envío a todo el mundo.",
+ "details_en": "· Made to order",
+ "details_es": "· Hecho a pedido",
  "display_images": [
   "https://images-api.printify.com/mockup/6b0cc68d88fcad1099009141/62327/3387/diamond-plaque-ii-mug.jpg?camera_label=front",
   "https://images-api.printify.com/mockup/6b0cc68d88fcad1099009141/62327/3389/diamond-plaque-ii-mug.jpg?camera_label=right",
   "https://images-api.printify.com/mockup/6b0cc68d88fcad1099009141/62327/3391/diamond-plaque-ii-mug.jpg?camera_label=left",
-  "https://images-api.printify.com/mockup/6b0cc68d88fcad1099009141/62327/6562/diamond-plaque-ii-mug.jpg?camera_label=context",
   "https://images-api.printify.com/mockup/6b0cc68d88fcad1099009141/62328/3388/diamond-plaque-ii-mug.jpg?camera_label=front",
   "https://images-api.printify.com/mockup/6b0cc68d88fcad1099009141/62328/3390/diamond-plaque-ii-mug.jpg?camera_label=right",
-  "https://images-api.printify.com/mockup/6b0cc68d88fcad1099009141/62328/3392/diamond-plaque-ii-mug.jpg?camera_label=left",
-  "https://images-api.printify.com/mockup/6b0cc68d88fcad1099009141/62328/6563/diamond-plaque-ii-mug.jpg?camera_label=context"
+  "https://images-api.printify.com/mockup/6b0cc68d88fcad1099009141/62328/3392/diamond-plaque-ii-mug.jpg?camera_label=left"
  ],
  "draft": false,
  "fam": "diamond-plaque-ii",
@@ -28,9 +40,10 @@
   "printify-6b0b74e603aa4f85b606b71e"
  ],
  "material": "",
- "name_en": "Diamond Plaque Mug",
- "name_es": "Taza Diamond Plaque",
+ "name_en": "Diamond Plaque II Mug",
+ "name_es": "Taza Diamond Plaque II",
  "needs_review": false,
+ "needs_studio": true,
  "page": true,
  "price_usd": 51.99,
  "rank": 13,
