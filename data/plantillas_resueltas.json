@@ -377,7 +377,34 @@
     ],
     "position": "front",
     "ph_w": 1453,
-    "ph_h": 2528
+    "ph_h": 2528,
+    "areas": [
+      {
+        "position": "front",
+        "w": 1453,
+        "h": 2528
+      },
+      {
+        "position": "front_right_leg",
+        "w": 2539,
+        "h": 3461
+      },
+      {
+        "position": "front_left_leg",
+        "w": 2539,
+        "h": 3461
+      },
+      {
+        "position": "back",
+        "w": 5138,
+        "h": 3661
+      },
+      {
+        "position": "gusset",
+        "w": 3059,
+        "h": 898
+      }
+    ]
   },
   "falda-skater": {
     "blueprint_id": 286,
@@ -527,6 +554,89 @@
         "position": "Collar",
         "w": 3390,
         "h": 562
+      }
+    ]
+  },
+  "pijama": {
+    "blueprint_id": 1490,
+    "blueprint": "Men's Pajama Set (AOP)",
+    "provider_id": 14,
+    "provider": "ArtsAdd",
+    "variant_ids": [
+      107695,
+      107696,
+      107697,
+      107698,
+      107699
+    ],
+    "position": "front",
+    "ph_w": 3128,
+    "ph_h": 4422,
+    "areas": [
+      {
+        "position": "front",
+        "w": 3128,
+        "h": 4422
+      },
+      {
+        "position": "back",
+        "w": 3128,
+        "h": 4422
+      },
+      {
+        "position": "Collar",
+        "w": 2753,
+        "h": 307
+      },
+      {
+        "position": "right_sleeve",
+        "w": 2744,
+        "h": 3508
+      },
+      {
+        "position": "left_sleeve",
+        "w": 2744,
+        "h": 3508
+      },
+      {
+        "position": "right_cuff_panel",
+        "w": 1276,
+        "h": 744
+      },
+      {
+        "position": "left_cuff_panel",
+        "w": 1276,
+        "h": 744
+      },
+      {
+        "position": "front_right_leg",
+        "w": 1885,
+        "h": 6250
+      },
+      {
+        "position": "back_right_leg",
+        "w": 2406,
+        "h": 6391
+      },
+      {
+        "position": "right_leg_cuff_panel",
+        "w": 1465,
+        "h": 744
+      },
+      {
+        "position": "front_left_leg",
+        "w": 1885,
+        "h": 6250
+      },
+      {
+        "position": "back_left_leg",
+        "w": 2406,
+        "h": 6391
+      },
+      {
+        "position": "left_leg_cuff_panel",
+        "w": 1465,
+        "h": 744
       }
     ]
   }

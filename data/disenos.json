@@ -304,8 +304,9 @@
         "falda-lapiz": "6b0caa47f353bdbec60e6a38",
         "falda-skater": "6b0caa4c082f56f43a0f876e"
       },
-      "date": "2026-11-30",
-      "error": "no encuentro 'Wide Leg Pants (AOP)' en el catálogo de Printify"
+      "date": "2026-12-01",
+      "error": "no encuentro 'Wide Leg Pants (AOP)' en el catálogo de Printify",
+      "omitidas": {}
     },
     "maison-monogram-noir-boot__bota-hombre-bota-mujer.png": {
       "status": "hecho",
@@ -328,8 +329,9 @@
     "maison-monogram-noir__pantalon-hombre-bermuda-hombre-banador-hombre-boxer-hombre-camisa-hombre.png": {
       "status": "error",
       "products": {},
-      "date": "2026-11-30",
-      "error": "no encuentro 'Men's Joggers (AOP)' en el catálogo de Printify"
+      "date": "2026-12-01",
+      "error": "no encuentro 'Men's Joggers (AOP)' en el catálogo de Printify",
+      "omitidas": {}
     },
     "maison-stripe-navy-boot__bota-hombre-bota-mujer.png": {
       "status": "hecho",
@@ -424,7 +426,7 @@
       "omitidas": {
         "pantalon-mujer": "regla de calidad"
       },
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "error": "no encuentro 'Men's Joggers (AOP)' en el catálogo de Printify"
     },
     "crest-medallion-202612012-pattern__corbata-bolso-cojin.png": {
@@ -504,6 +506,29 @@
       },
       "date": "2026-12-01",
       "fit": 2
+    },
+    "regimental-stripe-202612013-pattern__pijama-boxer-hombre.png": {
+      "status": "hecho",
+      "products": {
+        "pijama": "6b0e260152de3f08940dfed1",
+        "boxer-hombre": "6b0e261452de3f08940dfef7"
+      },
+      "omitidas": {},
+      "fechas": {
+        "pijama": "2026-12-01",
+        "boxer-hombre": "2026-12-01"
+      },
+      "date": "2026-12-01",
+      "fit": 2
+    },
+    "riviera-deco-202612010-pattern__body-mujer-banador-mujer-banador-hombre.png": {
+      "status": "error",
+      "products": {},
+      "omitidas": {
+        "banador-hombre": "regla de calidad"
+      },
+      "date": "2026-12-01",
+      "error": "no encuentro 'Bodysuit (AOP)' en el catálogo de Printify"
     }
   }
 }
