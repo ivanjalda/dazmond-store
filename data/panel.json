@@ -1,15 +1,15 @@
 {
   "key": "",
   "owner": "891c8a9d330d7ced174a2a53929b4b26e365eca63e3fd0649e6c10ab07123735",
-  "updated": "2026-12-01 01:42 UTC",
+  "updated": "2026-12-01 02:41 UTC",
   "totals": {
     "catalogo": 2687,
-    "a_la_vista": 2406,
-    "disenos_a_la_vista": 919,
-    "ocultos": 281,
+    "a_la_vista": 2404,
+    "disenos_a_la_vista": 917,
+    "ocultos": 283,
     "ia_revisados": 2610,
     "ia_pendientes": 0,
-    "con_boton_de_pago": 2406,
+    "con_boton_de_pago": 2404,
     "sin_boton_de_pago": 0,
     "seccion_dudosa": 9,
     "ventas_30_dias": 0,
@@ -18,14 +18,14 @@
   },
   "reasons": {
     "Vigilante": 4,
-    "Archivado": 176,
+    "Archivado": 178,
     "Ya no está en el proveedor": 100,
     "No es un producto (venía de Shopify)": 1
   },
   "suppliers": {
     "Printify": {
-      "visibles": 60,
-      "ocultos": 276
+      "visibles": 58,
+      "ocultos": 278
     },
     "Printful": {
       "visibles": 769,
@@ -381,6 +381,15 @@
       "why": "Archivado: revision"
     },
     {
+      "id": "printify-6b0e260152de3f08940dfed1",
+      "n": "Conjunto de Pijama Regimental Stripe",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0e260152de3f08940dfed1/107695/105029/regimental-stripe-202612013-pattern-pajama-set.jpg?camera_label=front",
+      "c": "hombre/albornoz-pijama",
+      "pr": 61.99,
+      "why": "Archivado: revision"
+    },
+    {
       "id": "printify-6b0e181752de3f08940de96f",
       "n": "Sudadera Maison Crest · Negro",
       "s": "Printify",
@@ -459,6 +468,15 @@
       "img": "https://images-api.printify.com/mockup/6b0e182152de3f08940de97e/12124/102005/maison-logo-tee.jpg?camera_label=front-2",
       "c": "hombre/camiseta",
       "pr": 28.99,
+      "why": "Archivado: revision"
+    },
+    {
+      "id": "printify-6b0e261452de3f08940dfef7",
+      "n": "Bóxer de rayas regimental",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0e261452de3f08940dfef7/61882/2577/regimental-stripe-202612013-pattern-boxer-briefs.jpg?camera_label=front",
+      "c": "hombre/ropa-interior",
+      "pr": 41.99,
       "why": "Archivado: revision"
     },
     {
@@ -2827,21 +2845,17 @@
     "CSV leído: telegram.csv",
     "Printify: 98 piezas leídas",
     "Printful: 769 piezas (0 actualizadas ahora)",
-    "⏱ lectura de proveedores: 15 s",
-    "Productos en catálogo: 2687 · a la vista: 2410 · archivados: 277",
+    "⏱ lectura de proveedores: 16 s",
+    "Productos en catálogo: 2687 · a la vista: 2408 · archivados: 279",
     "⏱ catálogo, precios y limpieza: 0 s",
     "Stripe: ventas leídas de 0 productos",
     "Firebase: visitas leídas de 2651 piezas",
-    "⏱ ventas, visitas y cupones: 3 s",
+    "⏱ ventas, visitas y cupones: 4 s",
     "Campaña activa: gala-invierno · 0 ofertas · 24 regalos",
-    "IA: 2 productos revisados (fotos, guía de tallas y textos) · quedan 0",
-    "⏱ revisión con IA: 23 s",
-    "⏱ vigilante: 226 s",
+    "⏱ revisión con IA: 0 s",
+    "⏱ vigilante: 139 s",
     "⏱ estudio de fotos: 0 s",
-    "Stripe: enlace normal listo para printify-6b0e260152de3f08940dfed1",
-    "Stripe: enlace normal listo para printify-6b0e261452de3f08940dfef7",
-    "Stripe: 2 productos con enlace de pago nuevo en esta hora",
-    "⏱ enlaces de pago: 1 s",
+    "⏱ enlaces de pago: 0 s",
     "Cambio actualizado: 1 USD = 0.9179 EUR",
     "Listo."
   ]
