@@ -1,15 +1,15 @@
 {
   "key": "",
   "owner": "891c8a9d330d7ced174a2a53929b4b26e365eca63e3fd0649e6c10ab07123735",
-  "updated": "2026-11-30 23:41 UTC",
+  "updated": "2026-12-01 00:43 UTC",
   "totals": {
-    "catalogo": 2672,
-    "a_la_vista": 2404,
-    "disenos_a_la_vista": 917,
+    "catalogo": 2685,
+    "a_la_vista": 2417,
+    "disenos_a_la_vista": 929,
     "ocultos": 268,
     "ia_revisados": 2608,
-    "ia_pendientes": 0,
-    "con_boton_de_pago": 2404,
+    "ia_pendientes": 13,
+    "con_boton_de_pago": 2417,
     "sin_boton_de_pago": 0,
     "seccion_dudosa": 9,
     "ventas_30_dias": 0,
@@ -24,7 +24,7 @@
   },
   "suppliers": {
     "Printify": {
-      "visibles": 58,
+      "visibles": 71,
       "ocultos": 263
     },
     "Printful": {
@@ -41,19 +41,6 @@
     }
   },
   "guard": [
-    {
-      "date": "2026-11-24",
-      "n": 7,
-      "fixes": [
-        "Gorro de Punto con Pompón · Negro: inspección IA: era beanie (unisex) → hombre/gorro-bufanda, mujer/gorros-bufandas",
-        "Gorro de Punto con Pompón · Dark Heather Grey: inspección IA: era beanie (unisex) → hombre/gorro-bufanda, mujer/gorros-bufandas",
-        "Gorro de Punto con Pompón · Dark Heather Grey/ Red: inspección IA: era beanie (unisex) → hombre/gorro-bufanda, mujer/gorros-bufandas",
-        "Gorro de Punto con Pompón · Oro: inspección IA: era beanie (unisex) → hombre/gorro-bufanda, mujer/gorros-bufandas",
-        "Bañador Traje Baño Diseño: vuelve a la web",
-        "Gorro de Punto con Pompón · Rojo: inspección IA: era beanie (unisex) → hombre/gorro-bufanda, mujer/gorros-bufandas",
-        "Traje de Baño Halter Negro: oculto: repetido de shopify-design-swimsuit-set-front-side-printingmade-in-usa-azul-medio-profundo"
-      ]
-    },
     {
       "date": "2026-11-25",
       "n": 1,
@@ -128,6 +115,11 @@
         "Corbata Estrecha Negra · Black And White: inspección IA: era tie (unisex) → hombre/corbatas",
         "Camiseta Mesh · Blanco: inspección IA: era long-sleeve top (women) → mujer/camisetas-blusas-tops"
       ]
+    },
+    {
+      "date": "2026-12-01",
+      "n": 0,
+      "fixes": []
     }
   ],
   "top_sales": [],
@@ -350,7 +342,7 @@
       "img": "https://images-api.printify.com/mockup/6b0dcd48dbdcca7fb1076298/63353/99207/riviera-deco-202611302-pattern-necktie.jpg?camera_label=front",
       "c": "hombre/corbatas",
       "pr": 31.99,
-      "why": "Archivado: revision"
+      "why": "Archivado: retirado"
     },
     {
       "id": "printify-6b0c821c60a1a77fdc0553b8",
@@ -539,7 +531,7 @@
       "img": "https://images-api.printify.com/mockup/6b0dcd559376fbc4db097067/119445/109797/riviera-deco-202611302-pattern-tote.jpg?camera_label=front",
       "c": "hombre/bolsos-carteras",
       "pr": 35.99,
-      "why": "Archivado: revision"
+      "why": "Archivado: retirado"
     },
     {
       "id": "printify-6b0dcd559376fbc4db097067-oyster",
@@ -548,7 +540,7 @@
       "img": "https://images-api.printify.com/mockup/6b0dcd559376fbc4db097067/119446/109797/riviera-deco-202611302-pattern-tote.jpg?camera_label=front",
       "c": "hombre/bolsos-carteras",
       "pr": 35.99,
-      "why": "Archivado: revision"
+      "why": "Archivado: retirado"
     },
     {
       "id": "printify-6b0db08b7d7e816e1102aca2",
@@ -566,7 +558,7 @@
       "img": "https://images-api.printify.com/mockup/6b0dcd5b5271e393210dbed2/41521/47613/riviera-deco-202611302-pattern-cushion.jpg?camera_label=front",
       "c": "decor",
       "pr": 82.99,
-      "why": "Archivado: revision"
+      "why": "Archivado: retirado"
     },
     {
       "id": "printify-6b0db07ad3674341e90dc6ea-black",
@@ -611,7 +603,7 @@
       "img": "https://images-api.printify.com/mockup/6b0dcd6ecc3e868dfb081ee9/77591/34137/royal-check-202611303-pattern-resort-shirt.jpg?camera_label=front",
       "c": "hombre/camisas",
       "pr": 63.99,
-      "why": "Archivado: revision"
+      "why": "Archivado: retirado"
     },
     {
       "id": "printify-6b0dcd6ecc3e868dfb081ee9-white",
@@ -620,7 +612,7 @@
       "img": "https://images-api.printify.com/mockup/6b0dcd6ecc3e868dfb081ee9/77592/34138/royal-check-202611303-pattern-resort-shirt.jpg?camera_label=front",
       "c": "hombre/camisas",
       "pr": 63.99,
-      "why": "Archivado: revision"
+      "why": "Archivado: retirado"
     },
     {
       "id": "printify-6b0ca0d8f353bdbec60e5cbd",
@@ -2716,19 +2708,37 @@
     "CSV leído: nuevos_productos.csv",
     "CSV leído: shopify_productos.csv",
     "CSV leído: telegram.csv",
-    "Printify: 89 piezas leídas",
+    "Printify: 96 piezas leídas",
     "Printful: 769 piezas (0 actualizadas ahora)",
-    "⏱ lectura de proveedores: 13 s",
-    "Productos en catálogo: 2672 · a la vista: 2408 · archivados: 264",
+    "⏱ lectura de proveedores: 15 s",
+    "Productos en catálogo: 2685 · a la vista: 2421 · archivados: 264",
     "⏱ catálogo, precios y limpieza: 0 s",
     "Stripe: ventas leídas de 0 productos",
     "Firebase: visitas leídas de 2651 piezas",
     "⏱ ventas, visitas y cupones: 4 s",
-    "Campaña activa: black-week · 0 ofertas · 0 regalos",
-    "⏱ revisión con IA: 0 s",
-    "⏱ vigilante: 297 s",
+    "Campaña activa: gala-invierno · 0 ofertas · 24 regalos",
+    "IA: límite gratuito agotado en todos los modelos; sigo en la próxima hora. (gemini-flash-latest: HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For )",
+    "IA: 0 productos revisados (fotos, guía de tallas y textos) · quedan 13",
+    "⏱ revisión con IA: 133 s",
+    "⏱ vigilante: 12 s",
+    "Estudio de fotos: Google no permite crear imágenes con esta clave gratuita hoy. Se reintenta mañana.",
+    "Estudio de fotos: 0 fotos de campaña nuevas (de 1 intentos)",
     "⏱ estudio de fotos: 0 s",
-    "⏱ enlaces de pago: 0 s",
+    "Stripe: enlace normal listo para printify-6b0e17df52de3f08940de921",
+    "Stripe: enlace normal listo para printify-6b0e1810ec79e9c1cb0db86e",
+    "Stripe: enlace normal listo para printify-6b0e1800214056452001b447",
+    "Stripe: enlace normal listo para printify-6b0e181c3e54c7dbe7059ad1",
+    "Stripe: enlace normal listo para printify-6b0e181752de3f08940de96f",
+    "Stripe: enlace normal listo para printify-6b0e182cf8e856821b07e8dd",
+    "Stripe: enlace normal listo para printify-6b0e17e79376fbc4db09d8f1-black",
+    "Stripe: enlace normal listo para printify-6b0e17e79376fbc4db09d8f1-oyster",
+    "Stripe: enlace normal listo para printify-6b0e17fa693dc3d55a046253",
+    "Stripe: enlace normal listo para printify-6b0e1826509affb3c900219b",
+    "Stripe: enlace normal listo para printify-6b0e17ec214056452001b42a",
+    "Stripe: enlace normal listo para printify-6b0e18099376fbc4db09d933",
+    "Stripe: enlace normal listo para printify-6b0e182152de3f08940de97e",
+    "Stripe: 13 productos con enlace de pago nuevo en esta hora",
+    "⏱ enlaces de pago: 12 s",
     "Cambio actualizado: 1 USD = 0.9179 EUR",
     "Listo."
   ]

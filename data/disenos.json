@@ -231,14 +231,16 @@
       "products": {
         "falda-lapiz": "6b0ca3fe00d0f80543061540"
       },
-      "date": "2026-11-30",
-      "error": "no encuentro 'Wide Leg Pants (AOP)' en el catálogo de Printify"
+      "date": "2026-12-01",
+      "error": "no encuentro 'Wide Leg Pants (AOP)' en el catálogo de Printify",
+      "omitidas": {}
     },
     "diamond-lattice-navy-pattern__pantalon-hombre-bermuda-hombre-camisa-hombre-pijama.png": {
       "status": "error",
       "products": {},
-      "date": "2026-11-30",
-      "error": "no encuentro 'Men's Joggers (AOP)' en el catálogo de Printify"
+      "date": "2026-12-01",
+      "error": "no encuentro 'Men's Joggers (AOP)' en el catálogo de Printify",
+      "omitidas": {}
     },
     "gatsby-deco-pattern-emerald__bermuda-hombre-banador-hombre-boxer-hombre-pantalon-hombre.png": {
       "status": "error",
@@ -247,16 +249,18 @@
         "banador-hombre": "6b0ca41345fbfa32520910ac",
         "boxer-hombre": "6b0ca41766c9fb5412022dc1"
       },
-      "date": "2026-11-30",
-      "error": "no encuentro 'Men's Joggers (AOP)' en el catálogo de Printify"
+      "date": "2026-12-01",
+      "error": "no encuentro 'Men's Joggers (AOP)' en el catálogo de Printify",
+      "omitidas": {}
     },
     "gatsby-deco-pattern-noir__falda-skater-body-mujer-banador-mujer-pantalon-mujer-camisa-hombre.png": {
       "status": "error",
       "products": {
         "falda-skater": "6b0ca41dd27742f2290108b8"
       },
-      "date": "2026-11-30",
-      "error": "no encuentro 'Bodysuit (AOP)' en el catálogo de Printify"
+      "date": "2026-12-01",
+      "error": "no encuentro 'Bodysuit (AOP)' en el catálogo de Printify",
+      "omitidas": {}
     },
     "maison-lattice-noir-boot__bota-hombre-bota-mujer.png": {
       "status": "hecho",
@@ -383,7 +387,7 @@
       "omitidas": {
         "banador-hombre": "regla de calidad"
       },
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "error": "no encuentro 'Bodysuit (AOP)' en el catálogo de Printify"
     },
     "riviera-deco-202611302-pattern__corbata-bolso-cojin.png": {
@@ -422,6 +426,84 @@
       },
       "date": "2026-11-30",
       "error": "no encuentro 'Men's Joggers (AOP)' en el catálogo de Printify"
+    },
+    "crest-medallion-202612012-pattern__corbata-bolso-cojin.png": {
+      "status": "hecho",
+      "products": {
+        "corbata": "6b0e17df52de3f08940de921",
+        "bolso": "6b0e17e79376fbc4db09d8f1",
+        "cojin": "6b0e17ec214056452001b42a"
+      },
+      "omitidas": {},
+      "fechas": {
+        "corbata": "2026-12-01",
+        "bolso": "2026-12-01",
+        "cojin": "2026-12-01"
+      },
+      "date": "2026-12-01",
+      "fit": 2
+    },
+    "diamond-monogram__sudadera-capucha-cojin-bolso-taza.png": {
+      "status": "hecho",
+      "products": {
+        "sudadera-capucha": "6b0e17fa693dc3d55a046253",
+        "taza": "6b0e1800214056452001b447"
+      },
+      "omitidas": {
+        "cojin": "ya hay 2 diseños nuevos de esta prenda esta semana",
+        "bolso": "ya hay 2 diseños nuevos de esta prenda esta semana"
+      },
+      "fechas": {
+        "sudadera-capucha": "2026-12-01",
+        "taza": "2026-12-01"
+      },
+      "date": "2026-12-01",
+      "fit": 2
+    },
+    "gilded-trellis-202612011-pattern__pantalon-hombre-pantalon-mujer-bermuda-hombre.png": {
+      "status": "error",
+      "products": {},
+      "omitidas": {
+        "pantalon-mujer": "regla de calidad"
+      },
+      "date": "2026-12-01",
+      "error": "no encuentro 'Men's Joggers (AOP)' en el catálogo de Printify"
+    },
+    "maison-crest__camiseta-sudadera-capucha-sudadera-taza.png": {
+      "status": "hecho",
+      "products": {
+        "camiseta": "6b0e18099376fbc4db09d933",
+        "sudadera-capucha": "6b0e1810ec79e9c1cb0db86e",
+        "sudadera": "6b0e181752de3f08940de96f",
+        "taza": "6b0e181c3e54c7dbe7059ad1"
+      },
+      "omitidas": {},
+      "fechas": {
+        "camiseta": "2026-12-01",
+        "sudadera-capucha": "2026-12-01",
+        "sudadera": "2026-12-01",
+        "taza": "2026-12-01"
+      },
+      "date": "2026-12-01",
+      "fit": 2
+    },
+    "maison-logo__camiseta-camiseta-premium-sudadera-capucha-sudadera.png": {
+      "status": "hecho",
+      "products": {
+        "camiseta": "6b0e182152de3f08940de97e",
+        "camiseta-premium": "6b0e1826509affb3c900219b",
+        "sudadera": "6b0e182cf8e856821b07e8dd"
+      },
+      "omitidas": {
+        "sudadera-capucha": "ya hay 2 diseños nuevos de esta prenda esta semana"
+      },
+      "fechas": {
+        "camiseta": "2026-12-01",
+        "camiseta-premium": "2026-12-01",
+        "sudadera": "2026-12-01"
+      },
+      "date": "2026-12-01",
+      "fit": 2
     }
   }
 }

@@ -16,7 +16,34 @@
     ],
     "position": "front",
     "ph_w": 3951,
-    "ph_h": 4919
+    "ph_h": 4919,
+    "areas": [
+      {
+        "position": "back",
+        "w": 3951,
+        "h": 4919
+      },
+      {
+        "position": "neck",
+        "w": 750,
+        "h": 750
+      },
+      {
+        "position": "front",
+        "w": 3951,
+        "h": 4919
+      },
+      {
+        "position": "right_sleeve",
+        "w": 960,
+        "h": 960
+      },
+      {
+        "position": "left_sleeve",
+        "w": 960,
+        "h": 960
+      }
+    ]
   },
   "sudadera-capucha": {
     "blueprint_id": 77,
@@ -35,7 +62,34 @@
     ],
     "position": "front",
     "ph_w": 2919,
-    "ph_h": 1944
+    "ph_h": 1944,
+    "areas": [
+      {
+        "position": "back",
+        "w": 3033,
+        "h": 2528
+      },
+      {
+        "position": "left_sleeve",
+        "w": 1181,
+        "h": 4423
+      },
+      {
+        "position": "right_sleeve",
+        "w": 1181,
+        "h": 4423
+      },
+      {
+        "position": "neck",
+        "w": 750,
+        "h": 750
+      },
+      {
+        "position": "front",
+        "w": 2919,
+        "h": 1944
+      }
+    ]
   },
   "cojin": {
     "blueprint_id": 220,
@@ -122,7 +176,34 @@
     ],
     "position": "front",
     "ph_w": 3185,
-    "ph_h": 3636
+    "ph_h": 3636,
+    "areas": [
+      {
+        "position": "neck",
+        "w": 756,
+        "h": 756
+      },
+      {
+        "position": "right_sleeve",
+        "w": 1181,
+        "h": 4423
+      },
+      {
+        "position": "front",
+        "w": 3185,
+        "h": 3636
+      },
+      {
+        "position": "left_sleeve",
+        "w": 1181,
+        "h": 4423
+      },
+      {
+        "position": "back",
+        "w": 3185,
+        "h": 3636
+      }
+    ]
   },
   "taza": {
     "blueprint_id": 441,
@@ -135,7 +216,14 @@
     ],
     "position": "front",
     "ph_w": 2717,
-    "ph_h": 1146
+    "ph_h": 1146,
+    "areas": [
+      {
+        "position": "front",
+        "w": 2717,
+        "h": 1146
+      }
+    ]
   },
   "camiseta-premium": {
     "blueprint_id": 12,
@@ -155,7 +243,34 @@
     ],
     "position": "front",
     "ph_w": 2767,
-    "ph_h": 3362
+    "ph_h": 3362,
+    "areas": [
+      {
+        "position": "neck",
+        "w": 750,
+        "h": 750
+      },
+      {
+        "position": "back",
+        "w": 2767,
+        "h": 3362
+      },
+      {
+        "position": "front",
+        "w": 2767,
+        "h": 3362
+      },
+      {
+        "position": "left_sleeve",
+        "w": 960,
+        "h": 960
+      },
+      {
+        "position": "right_sleeve",
+        "w": 960,
+        "h": 960
+      }
+    ]
   },
   "polo": {
     "blueprint_id": 11005,
