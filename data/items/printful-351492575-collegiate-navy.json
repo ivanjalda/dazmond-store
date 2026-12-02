@@ -31,8 +31,10 @@
  "available": true,
  "badge": "new",
  "categories": [
-  "hombre/polos"
+  "hombre/polos",
+  "mujer/polo"
  ],
+ "cats_curador": "2026-12-02",
  "cg": "printful-351492575",
  "color": "Collegiate Navy",
  "created": "2026-11-22",
@@ -45,6 +47,10 @@
  ],
  "draft": false,
  "fam": "x-adidas-crest",
+ "fixed_cats": [
+  "hombre/polos",
+  "mujer/polo"
+ ],
  "gender": "men",
  "hidden": false,
  "id": "printful-351492575-collegiate-navy",
@@ -62,7 +68,7 @@
  "needs_studio": true,
  "page": true,
  "price_usd": 25.0,
- "rank": 5,
+ "rank": 1146,
  "shop_category": "Ropa y accesorios > Prendas de vestir > Prendas de ropa superiores > Polos",
  "shop_verified": true,
  "size_chart": null,
