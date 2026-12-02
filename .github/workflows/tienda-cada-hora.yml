@@ -29,6 +29,7 @@ jobs:
       PRINTIFY_SHOP_ID: ${{ secrets.PRINTIFY_SHOP_ID }}
       PRINTFUL_TOKEN: ${{ secrets.PRINTFUL_TOKEN }}
       PRINTFUL_STORE_ID: ${{ secrets.PRINTFUL_STORE_ID }}
+      PRINTFUL_TOKEN_API: ${{ secrets.PRINTFUL_TOKEN_API }}
       TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
       TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
