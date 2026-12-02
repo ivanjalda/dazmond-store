@@ -43,7 +43,7 @@ STORE = {"id": ""}  # tienda «Pedido manual / API» de Printful (config.json �
 
 
 def pf(path, body=None):
-    tok = os.environ.get("PRINTFUL_TOKEN")
+    tok = os.environ.get("PRINTFUL_TOKEN_API") or os.environ.get("PRINTFUL_TOKEN")  # llave de la tienda «Pedido manual / API»
     h = {"Authorization": f"Bearer {tok}", "Content-Type": "application/json", "User-Agent": "dazmond-bot"}
     if STORE["id"]:
         h["X-PF-Store-Id"] = str(STORE["id"])
@@ -78,8 +78,11 @@ def nombre_bonito(fichero):
 
 def main():
     cfg = load_json("config.json", {}).get("fabrica_printful", {})
-    if cfg.get("enabled", True) is False or not os.environ.get("PRINTFUL_TOKEN"):
-        log("apagada o sin llave de Printful")
+    if cfg.get("enabled", True) is False:
+        log("apagada")
+        return 0
+    if not os.environ.get("PRINTFUL_TOKEN_API"):
+        log("falta la llave PRINTFUL_TOKEN_API de la tienda «Pedido manual / API»; espero a que esté")
         return 0
     STORE["id"] = str(cfg.get("store_id") or "19171257")
     st = load_json("printful_fabrica.json", {"dias": {}, "hechos": []})
