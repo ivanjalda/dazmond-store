@@ -55,10 +55,19 @@ jobs:
           git add -A data assets p feeds sitemap.xml robots.txt index.html
           if git diff --cached --quiet; then echo "cambios=no" >> $GITHUB_OUTPUT; exit 0; fi
           git commit -m "Médico y mejora diaria: arreglos automáticos"
-          for i in 1 2 3 4; do
-            git pull --rebase -X theirs -q && git push && break
-            git rebase --abort 2>/dev/null || true
-            sleep 8
+          CHANGED=$(git diff --name-only HEAD~1 HEAD)
+          for i in 1 2 3 4 5; do
+            git push -q && break
+            echo "Otro motor guardó antes: junto los cambios y reintento ($i)"
+            git fetch -q origin main
+            rm -rf /tmp/keep && mkdir -p /tmp/keep
+            for f in $CHANGED; do if [ -f "$f" ]; then mkdir -p "/tmp/keep/$(dirname "$f")"; cp "$f" "/tmp/keep/$f"; fi; done
+            git reset -q --hard origin/main
+            cp -r /tmp/keep/. .
+            git add -A data assets p feeds sitemap.xml robots.txt index.html
+            git diff --cached --quiet && break
+            git commit -q -m "Médico y mejora diaria: arreglos automáticos"
+            sleep $((i * 4))
           done
           echo "cambios=si" >> $GITHUB_OUTPUT
 
