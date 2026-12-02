@@ -39,11 +39,14 @@ def log(m):
     print(f"[printful-fábrica] {m}", flush=True)
 
 
+STORE = {"id": ""}  # tienda «Pedido manual / API» de Printful (config.json → fabrica_printful.store_id)
+
+
 def pf(path, body=None):
     tok = os.environ.get("PRINTFUL_TOKEN")
     h = {"Authorization": f"Bearer {tok}", "Content-Type": "application/json", "User-Agent": "dazmond-bot"}
-    if os.environ.get("PRINTFUL_STORE_ID"):
-        h["X-PF-Store-Id"] = os.environ["PRINTFUL_STORE_ID"]
+    if STORE["id"]:
+        h["X-PF-Store-Id"] = str(STORE["id"])
     req = urllib.request.Request(API + path, data=json.dumps(body).encode() if body is not None else None,
                                  headers=h, method="POST" if body is not None else "GET")
     try:
@@ -78,8 +81,10 @@ def main():
     if cfg.get("enabled", True) is False or not os.environ.get("PRINTFUL_TOKEN"):
         log("apagada o sin llave de Printful")
         return 0
+    STORE["id"] = str(cfg.get("store_id") or "19171257")
     st = load_json("printful_fabrica.json", {"dias": {}, "hechos": []})
-    if TODAY in st["dias"]:
+    hoy = st["dias"].get(TODAY) or {}
+    if hoy.get("creados") or hoy.get("intentos", 1 if hoy else 0) >= 3:
         log("la de hoy ya está hecha")
         return 0
     por_dia = int(cfg.get("productos_por_dia", 2))
@@ -122,10 +127,10 @@ def main():
         except Exception as e:
             errores.append(f"{base['nombre']}: {str(e)[:160]}")
     st["hechos"] = sorted(hechos)
-    st["dias"][TODAY] = {"creados": creados, "errores": errores}
+    st["dias"][TODAY] = {"creados": creados, "errores": errores, "intentos": hoy.get("intentos", 1 if hoy else 0) + 1}
     st["dias"] = dict(list(st["dias"].items())[-60:])
     save_json("printful_fabrica.json", st)
-    if creados or errores:
+    if creados or (errores and st["dias"][TODAY]["intentos"] >= 3):
         msg = "🧵 Fábrica diaria de Printful\n"
         if creados:
             msg += "\n✅ Creados (pasarán por calidad y te llegarán para tu Sí):\n" + "\n".join("• " + c for c in creados)
