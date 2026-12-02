@@ -174,6 +174,11 @@ def familias_por_debilidad(products, known):
 
 
 def main():
+    try:  # cada día, productos nuevos también en Printful
+        import fabrica_printful
+        fabrica_printful.main()
+    except Exception as e:
+        print(f"[colección] Printful en la próxima vuelta: {e}")
     cfg = load_json("config.json", {}).get("coleccion_diaria", {})
     if cfg.get("enabled", True) is False:
         print("[colección] desactivada")
