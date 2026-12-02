@@ -46,7 +46,7 @@ def gemini_vision(img_bytes, prompt):
         {"inline_data": {"mime_type": "image/jpeg", "data": base64.b64encode(img_bytes).decode()}},
         {"text": prompt}]}], "generationConfig": {"temperature": 0, "response_mime_type": "application/json"}}).encode()
     for key in keys:
-        for model in ("gemini-2.5-flash", "gemini-flash-latest", "gemini-2.5-flash-lite", "gemini-flash-lite-latest"):
+        for model in ("gemini-3.5-flash", "gemini-flash-latest", "gemini-3.1-flash-lite", "gemini-flash-lite-latest"):
             try:
                 req = urllib.request.Request(
                     f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={key}",
