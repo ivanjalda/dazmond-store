@@ -12,6 +12,7 @@ on:
 
 permissions:
   contents: write
+  actions: write
   pages: write
   id-token: write
 
@@ -97,8 +98,18 @@ jobs:
           git add -A data assets disenos p feeds policies contact sitemap.xml robots.txt
           git diff --cached --quiet && exit 0
           git commit -m "Tienda: actualización automática"
-          git pull --rebase -q || true
-          git push
+          for i in 1 2 3; do
+            git pull --rebase -X theirs -q || git rebase --abort
+            git push && break
+            sleep 7
+          done
+
+      - name: 6. Lanzar el médico (revisa errores y mejora la web cada hora)
+        if: always()
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run medico-y-mejora.yml --ref main -R ${{ github.repository }}
 
   publicar:
     needs: tienda
