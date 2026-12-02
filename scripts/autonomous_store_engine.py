@@ -1350,7 +1350,7 @@ def photo_studio(plist, cfg):
     st = cfg.setdefault("studio", {})
     st.setdefault("enabled", True)
     st.setdefault("per_run", 12)
-    st.setdefault("model", "gemini-2.5-flash-image")
+    st.setdefault("model", "gemini-3.1-flash-image")
     studio_dir = os.path.join(ROOT, "assets", "products", "studio")
     for p in plist:  # las fotos ya hechas van primero (la original sigue detrás)
         sp = p.get("studio_img")
