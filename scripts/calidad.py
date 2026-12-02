@@ -185,7 +185,7 @@ def main():
             texto = (f"🆕 Nuevo producto listo para la tienda\n\n{nombre}\n"
                      f"Sección: {(p.get('categories') or ['—'])[0]}\n"
                      + (f"Precio: ${precio}\n" if precio else "") +
-                     + ("\n⚠️ La revisión automática de la foto no respondió: mírala tú.\n" if res and res.get("sin_ia") else
+                     ("\n⚠️ La revisión automática de la foto no respondió: mírala tú.\n" if res and res.get("sin_ia") else
                         "\nHa pasado el control de calidad.") + " ¿Lo publico? (si no contestas en 24 h, se publica)")
             try:
                 from aprobaciones import pedir
