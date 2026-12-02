@@ -12,7 +12,7 @@
  "ai_ver": 2,
  "art_note": "The image features a floating product composition with a generic marketplace aesthetic, lacking luxury lighting and staging.",
  "art_score": 3,
- "available": false,
+ "available": true,
  "badge": "new",
  "categories": [
   "calzado-hombre/zapatillas-hombre"
@@ -36,6 +36,7 @@
  "fixed_price": true,
  "gender": "men",
  "hidden": false,
+ "hidden_reason": "duplicado",
  "id": "shopify-mocasines-daz-luxury-de-lona-2-white",
  "look": [
   "printful-365090873",
