@@ -289,7 +289,34 @@
     ],
     "position": "left_chest_dtf",
     "ph_w": 1200,
-    "ph_h": 1050
+    "ph_h": 1050,
+    "areas": [
+      {
+        "position": "left_chest_dtf",
+        "w": 1200,
+        "h": 1050
+      },
+      {
+        "position": "right_chest_dtf",
+        "w": 1200,
+        "h": 1050
+      },
+      {
+        "position": "back_dtf",
+        "w": 3024,
+        "h": 3528
+      },
+      {
+        "position": "left_sleeve_dtf",
+        "w": 1050,
+        "h": 1050
+      },
+      {
+        "position": "right_sleeve_dtf",
+        "w": 1050,
+        "h": 1050
+      }
+    ]
   },
   "falda-lapiz": {
     "blueprint_id": 285,

@@ -1,15 +1,15 @@
 {
   "key": "",
   "owner": "891c8a9d330d7ced174a2a53929b4b26e365eca63e3fd0649e6c10ab07123735",
-  "updated": "2026-12-01 23:51 UTC",
+  "updated": "2026-12-02 00:21 UTC",
   "totals": {
-    "catalogo": 2687,
-    "a_la_vista": 2404,
-    "disenos_a_la_vista": 917,
+    "catalogo": 2691,
+    "a_la_vista": 2408,
+    "disenos_a_la_vista": 920,
     "ocultos": 283,
-    "ia_revisados": 2610,
+    "ia_revisados": 2614,
     "ia_pendientes": 0,
-    "con_boton_de_pago": 2404,
+    "con_boton_de_pago": 2408,
     "sin_boton_de_pago": 0,
     "seccion_dudosa": 9,
     "ventas_30_dias": 0,
@@ -24,7 +24,7 @@
   },
   "suppliers": {
     "Printify": {
-      "visibles": 58,
+      "visibles": 62,
       "ocultos": 278
     },
     "Printful": {
@@ -41,13 +41,6 @@
     }
   },
   "guard": [
-    {
-      "date": "2026-11-25",
-      "n": 1,
-      "fixes": [
-        "Manta Polar con Capucha Crema: inspección IA: era hooded blanket (unisex) → decor"
-      ]
-    },
     {
       "date": "2026-11-26",
       "n": 1,
@@ -141,6 +134,11 @@
         "Minivestido Ajustado Minimalista · Verde: inspección IA: era tank top (unisex) → hombre/camiseta, mujer/camisetas-blusas-tops",
         "Minivestido Ajustado Minimalista · Verde: sección corregida a mujer/vestidos-monos-petos"
       ]
+    },
+    {
+      "date": "2026-12-02",
+      "n": 0,
+      "fixes": []
     }
   ],
   "top_sales": [],
@@ -2864,19 +2862,27 @@
     "CSV leído: nuevos_productos.csv",
     "CSV leído: shopify_productos.csv",
     "CSV leído: telegram.csv",
-    "Printify: 98 piezas leídas",
-    "Printful: 769 piezas (0 actualizadas ahora)",
-    "⏱ lectura de proveedores: 11 s",
-    "Productos en catálogo: 2687 · a la vista: 2408 · archivados: 279",
+    "Printify: 102 piezas leídas",
+    "Printful: 769 piezas (459 actualizadas ahora)",
+    "⏱ lectura de proveedores: 388 s",
+    "Productos en catálogo: 2691 · a la vista: 2412 · archivados: 279",
     "⏱ catálogo, precios y limpieza: 0 s",
     "Stripe: ventas leídas de 0 productos",
     "Firebase: visitas leídas de 2651 piezas",
-    "⏱ ventas, visitas y cupones: 2 s",
+    "⏱ ventas, visitas y cupones: 3 s",
     "Campaña activa: gala-invierno · 0 ofertas · 24 regalos",
-    "⏱ revisión con IA: 0 s",
-    "⏱ vigilante: 0 s",
+    "IA: 4 productos revisados (fotos, guía de tallas y textos) · quedan 0",
+    "⏱ revisión con IA: 65 s",
+    "⏱ vigilante: 81 s",
+    "Estudio de fotos: Google no permite crear imágenes con esta clave gratuita hoy. Se reintenta mañana.",
+    "Estudio de fotos: 0 fotos de campaña nuevas (de 1 intentos)",
     "⏱ estudio de fotos: 0 s",
-    "⏱ enlaces de pago: 0 s",
+    "Stripe: enlace normal listo para printify-6b0f6452ce19445fe00c3c5d",
+    "Stripe: enlace normal listo para printify-6b0f644d00e40320de0b0c79",
+    "Stripe: enlace normal listo para printify-6b0f646dab3469c58701e652-black",
+    "Stripe: enlace normal listo para printify-6b0f646dab3469c58701e652-white",
+    "Stripe: 4 productos con enlace de pago nuevo en esta hora",
+    "⏱ enlaces de pago: 4 s",
     "Cambio actualizado: 1 USD = 0.9168 EUR",
     "Listo."
   ]

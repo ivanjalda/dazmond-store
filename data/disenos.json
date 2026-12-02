@@ -231,14 +231,14 @@
       "products": {
         "falda-lapiz": "6b0ca3fe00d0f80543061540"
       },
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "error": "no encuentro 'Wide Leg Pants (AOP)' en el catálogo de Printify",
       "omitidas": {}
     },
     "diamond-lattice-navy-pattern__pantalon-hombre-bermuda-hombre-camisa-hombre-pijama.png": {
       "status": "error",
       "products": {},
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "error": "no encuentro 'Men's Joggers (AOP)' en el catálogo de Printify",
       "omitidas": {}
     },
@@ -249,7 +249,7 @@
         "banador-hombre": "6b0ca41345fbfa32520910ac",
         "boxer-hombre": "6b0ca41766c9fb5412022dc1"
       },
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "error": "no encuentro 'Men's Joggers (AOP)' en el catálogo de Printify",
       "omitidas": {}
     },
@@ -258,7 +258,7 @@
       "products": {
         "falda-skater": "6b0ca41dd27742f2290108b8"
       },
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "error": "no encuentro 'Bodysuit (AOP)' en el catálogo de Printify",
       "omitidas": {}
     },
@@ -304,7 +304,7 @@
         "falda-lapiz": "6b0caa47f353bdbec60e6a38",
         "falda-skater": "6b0caa4c082f56f43a0f876e"
       },
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "error": "no encuentro 'Wide Leg Pants (AOP)' en el catálogo de Printify",
       "omitidas": {}
     },
@@ -329,7 +329,7 @@
     "maison-monogram-noir__pantalon-hombre-bermuda-hombre-banador-hombre-boxer-hombre-camisa-hombre.png": {
       "status": "error",
       "products": {},
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "error": "no encuentro 'Men's Joggers (AOP)' en el catálogo de Printify",
       "omitidas": {}
     },
@@ -389,7 +389,7 @@
       "omitidas": {
         "banador-hombre": "regla de calidad"
       },
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "error": "no encuentro 'Bodysuit (AOP)' en el catálogo de Printify"
     },
     "riviera-deco-202611302-pattern__corbata-bolso-cojin.png": {
@@ -426,7 +426,7 @@
       "omitidas": {
         "pantalon-mujer": "regla de calidad"
       },
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "error": "no encuentro 'Men's Joggers (AOP)' en el catálogo de Printify"
     },
     "crest-medallion-202612012-pattern__corbata-bolso-cojin.png": {
@@ -468,7 +468,7 @@
       "omitidas": {
         "pantalon-mujer": "regla de calidad"
       },
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "error": "no encuentro 'Men's Joggers (AOP)' en el catálogo de Printify"
     },
     "maison-crest__camiseta-sudadera-capucha-sudadera-taza.png": {
@@ -527,8 +527,89 @@
       "omitidas": {
         "banador-hombre": "regla de calidad"
       },
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "error": "no encuentro 'Bodysuit (AOP)' en el catálogo de Printify"
+    },
+    "classic-logo__camiseta-premium-polo-sudadera-capucha-sudadera.png": {
+      "status": "hecho",
+      "products": {
+        "camiseta-premium": "6b0f644d00e40320de0b0c79",
+        "polo": "6b0f6452ce19445fe00c3c5d"
+      },
+      "omitidas": {
+        "sudadera-capucha": "ya hay 2 diseños nuevos de esta prenda esta semana",
+        "sudadera": "ya hay 2 diseños nuevos de esta prenda esta semana"
+      },
+      "fechas": {
+        "camiseta-premium": "2026-12-02",
+        "polo": "2026-12-02"
+      },
+      "date": "2026-12-02",
+      "fit": 2
+    },
+    "club-stripe-202612020-pattern__body-mujer-banador-mujer-banador-hombre.png": {
+      "status": "error",
+      "products": {},
+      "omitidas": {
+        "banador-hombre": "regla de calidad"
+      },
+      "date": "2026-12-02",
+      "error": "no encuentro 'Bodysuit (AOP)' en el catálogo de Printify"
+    },
+    "diamond-lattice-202612021-pattern__pantalon-hombre-pantalon-mujer-bermuda-hombre.png": {
+      "status": "error",
+      "products": {},
+      "omitidas": {
+        "pantalon-mujer": "regla de calidad"
+      },
+      "date": "2026-12-02",
+      "error": "no encuentro 'Men's Joggers (AOP)' en el catálogo de Printify"
+    },
+    "imperial-medallion-202612022-pattern__corbata-bolso-cojin.png": {
+      "status": "hecho",
+      "products": {},
+      "omitidas": {
+        "corbata": "ya hay 2 diseños nuevos de esta prenda esta semana",
+        "bolso": "ya hay 2 diseños nuevos de esta prenda esta semana",
+        "cojin": "ya hay 2 diseños nuevos de esta prenda esta semana"
+      },
+      "date": "2026-12-02",
+      "fit": 2
+    },
+    "maison-plaque__camiseta-sudadera-capucha-bolso-taza.png": {
+      "status": "hecho",
+      "products": {},
+      "omitidas": {
+        "camiseta": "ya hay 2 diseños nuevos de esta prenda esta semana",
+        "sudadera-capucha": "ya hay 2 diseños nuevos de esta prenda esta semana",
+        "bolso": "ya hay 2 diseños nuevos de esta prenda esta semana",
+        "taza": "ya hay 2 diseños nuevos de esta prenda esta semana"
+      },
+      "date": "2026-12-02",
+      "fit": 2
+    },
+    "own-the-room__camiseta-sudadera-capucha-sudadera.png": {
+      "status": "hecho",
+      "products": {},
+      "omitidas": {
+        "camiseta": "ya hay 2 diseños nuevos de esta prenda esta semana",
+        "sudadera-capucha": "ya hay 2 diseños nuevos de esta prenda esta semana",
+        "sudadera": "ya hay 2 diseños nuevos de esta prenda esta semana"
+      },
+      "date": "2026-12-02",
+      "fit": 2
+    },
+    "riviera-deco-202612023-pattern__camisa-hombre.png": {
+      "status": "hecho",
+      "products": {
+        "camisa-hombre": "6b0f646dab3469c58701e652"
+      },
+      "omitidas": {},
+      "fechas": {
+        "camisa-hombre": "2026-12-02"
+      },
+      "date": "2026-12-02",
+      "fit": 2
     }
   }
 }
