@@ -94,6 +94,46 @@
       "fecha": "2026-12-02",
       "ok": true,
       "motivo": null
+    },
+    "printify-6b0a235d57da105ac506da06": {
+      "fecha": "2026-12-02",
+      "ok": true,
+      "motivo": null
+    },
+    "printify-6b0a236caec9e5ff69044e4b": {
+      "fecha": "2026-12-02",
+      "ok": true,
+      "motivo": null
+    },
+    "printify-6b0a23775345eefc050c934d": {
+      "fecha": "2026-12-02",
+      "ok": true,
+      "motivo": null
+    },
+    "printify-6b0a236acefbb1b2e9077a38": {
+      "fecha": "2026-12-02",
+      "ok": true,
+      "motivo": null
+    },
+    "printify-6b0a23625345eefc050c9328": {
+      "fecha": "2026-12-02",
+      "ok": true,
+      "motivo": null
+    },
+    "printify-6b0a236f57da105ac506da29": {
+      "fecha": "2026-12-02",
+      "ok": false,
+      "motivo": "repetido: ya hay otro producto con el mismo nombre"
+    },
+    "printify-6b0a237acc80e1f59c065604": {
+      "fecha": "2026-12-02",
+      "ok": false,
+      "motivo": "repetido: ya hay otro producto con el mismo nombre"
+    },
+    "printify-6b0a2366527d73062d024da8": {
+      "fecha": "2026-12-02",
+      "ok": true,
+      "motivo": null
     }
   },
   "log": [
@@ -376,6 +416,14 @@
       "t": "2026-12-02 20:03",
       "ok": 0,
       "no": 0
+    },
+    {
+      "t": "2026-12-02 20:43",
+      "ok": 6,
+      "no": 2
     }
-  ]
+  ],
+  "envios": {
+    "2026-12-02": 6
+  }
 }
