@@ -205,6 +205,11 @@ def main():
             visibles.append(p)
         rev[p["id"]] = {"fecha": TODAY, "ok": not motivo, "motivo": motivo}
 
+    try:  # cada producto en su sección (hombre / mujer) y nombres sin palabras repetidas
+        from secciones import aplicar
+        aplicar(ps, gemini_vision, bajar, foto, site)
+    except Exception as e:
+        log(f"Secciones en la próxima vuelta: {e}")
     if True:
         save_json("products.json", data)
         try:
