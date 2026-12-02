@@ -45,8 +45,8 @@ Never invent measurements: if a number is unreadable, write "?"."""
 # ------------------------------------------------ llamada a Gemini con reparto del límite gratuito
 # Cada modelo de Gemini tiene su propio límite gratuito, y cada clave creada en un proyecto distinto de
 # Google también. Si uno se agota, se prueba el siguiente. Si es el límite "por minuto", se espera un minuto.
-FALLBACK_MODELS = ["gemini-2.5-flash-lite", "gemini-2.0-flash-lite", "gemini-2.0-flash",
-                   "gemini-flash-lite-latest", "gemini-2.5-flash", "gemini-flash-latest"]
+FALLBACK_MODELS = ["gemini-3.1-flash-lite", "gemini-3.5-flash-lite", "gemini-3.5-flash-lite",
+                   "gemini-flash-lite-latest", "gemini-3.5-flash", "gemini-flash-latest"]
 EXHAUSTED = set()   # (clave, modelo) agotados en esta hora
 DAY_LIMIT_HIT = False
 LAST_ERROR = ""
@@ -58,7 +58,7 @@ def _keys():
 
 
 def _models():
-    first = load_json("config.json", {}).get("ai", {}).get("model", "gemini-2.5-flash-lite")
+    first = load_json("config.json", {}).get("ai", {}).get("model", "gemini-3.1-flash-lite")
     return [first] + [m for m in FALLBACK_MODELS if m != first]
 
 
@@ -303,7 +303,7 @@ def audit(image_path, claim):
 STUDIO_ERROR = ""
 
 
-def studio_photo(src_path, prompt, model="gemini-2.5-flash-image"):
+def studio_photo(src_path, prompt, model="gemini-3.1-flash-image"):
     """Crea una foto nueva (modelo real, sitio real) con la prenda de la foto original. Devuelve bytes JPEG/PNG o None.
     Deja el motivo del fallo en STUDIO_ERROR ("bloqueado" si Google no lo permite con esta clave)."""
     global STUDIO_ERROR
