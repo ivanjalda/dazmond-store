@@ -1,15 +1,15 @@
 {
   "key": "",
   "owner": "891c8a9d330d7ced174a2a53929b4b26e365eca63e3fd0649e6c10ab07123735",
-  "updated": "2026-12-02 00:21 UTC",
+  "updated": "2026-12-02 00:41 UTC",
   "totals": {
     "catalogo": 2691,
-    "a_la_vista": 2408,
-    "disenos_a_la_vista": 920,
-    "ocultos": 283,
+    "a_la_vista": 2404,
+    "disenos_a_la_vista": 917,
+    "ocultos": 287,
     "ia_revisados": 2614,
     "ia_pendientes": 0,
-    "con_boton_de_pago": 2408,
+    "con_boton_de_pago": 2404,
     "sin_boton_de_pago": 0,
     "seccion_dudosa": 9,
     "ventas_30_dias": 0,
@@ -18,14 +18,14 @@
   },
   "reasons": {
     "Vigilante": 4,
-    "Archivado": 178,
+    "Archivado": 182,
     "Ya no está en el proveedor": 100,
     "No es un producto (venía de Shopify)": 1
   },
   "suppliers": {
     "Printify": {
-      "visibles": 62,
-      "ocultos": 278
+      "visibles": 58,
+      "ocultos": 282
     },
     "Printful": {
       "visibles": 769,
@@ -137,8 +137,11 @@
     },
     {
       "date": "2026-12-02",
-      "n": 0,
-      "fixes": []
+      "n": 2,
+      "fixes": [
+        "Vestido Largo Drapeado · Verde: inspección IA: era t-shirt (women) → mujer/camisetas-blusas-tops",
+        "Vestido drapeado largo: inspección IA: era t-shirt (women) → mujer/camisetas-blusas-tops"
+      ]
     }
   ],
   "top_sales": [],
@@ -352,6 +355,42 @@
       "img": "https://images-api.printify.com/mockup/6b0e17df52de3f08940de921/63353/99207/crest-medallion-202612012-pattern-necktie.jpg?camera_label=front",
       "c": "hombre/corbatas",
       "pr": 31.99,
+      "why": "Archivado: revision"
+    },
+    {
+      "id": "printify-6b0f6452ce19445fe00c3c5d",
+      "n": "Polo clásico con logotipo negro",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0f6452ce19445fe00c3c5d/403971/147924/classic-logo-polo.jpg?camera_label=left-chest",
+      "c": "hombre/polos",
+      "pr": 52.99,
+      "why": "Archivado: revision"
+    },
+    {
+      "id": "printify-6b0f644d00e40320de0b0c79",
+      "n": "Camiseta Clásica con Logotipo",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0f644d00e40320de0b0c79/18102/102044/classic-logo-jersey-tee.jpg?camera_label=front-2",
+      "c": "hombre/camiseta",
+      "pr": 37.99,
+      "why": "Archivado: revision"
+    },
+    {
+      "id": "printify-6b0f646dab3469c58701e652-black",
+      "n": "Camisa Riviera Deco · Negro",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0f646dab3469c58701e652/77591/34137/riviera-deco-202612023-pattern-resort-shirt.jpg?camera_label=front",
+      "c": "hombre/camisas",
+      "pr": 63.99,
+      "why": "Archivado: revision"
+    },
+    {
+      "id": "printify-6b0f646dab3469c58701e652-white",
+      "n": "Camisa Riviera Deco · Blanco",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0f646dab3469c58701e652/77592/34138/riviera-deco-202612023-pattern-resort-shirt.jpg?camera_label=front",
+      "c": "hombre/camisas",
+      "pr": 63.99,
       "why": "Archivado: revision"
     },
     {
@@ -2863,26 +2902,19 @@
     "CSV leído: shopify_productos.csv",
     "CSV leído: telegram.csv",
     "Printify: 102 piezas leídas",
-    "Printful: 769 piezas (459 actualizadas ahora)",
-    "⏱ lectura de proveedores: 388 s",
-    "Productos en catálogo: 2691 · a la vista: 2412 · archivados: 279",
+    "Printful: 769 piezas (0 actualizadas ahora)",
+    "⏱ lectura de proveedores: 16 s",
+    "Productos en catálogo: 2691 · a la vista: 2408 · archivados: 283",
     "⏱ catálogo, precios y limpieza: 0 s",
     "Stripe: ventas leídas de 0 productos",
     "Firebase: visitas leídas de 2651 piezas",
-    "⏱ ventas, visitas y cupones: 3 s",
+    "⏱ ventas, visitas y cupones: 4 s",
     "Campaña activa: gala-invierno · 0 ofertas · 24 regalos",
-    "IA: 4 productos revisados (fotos, guía de tallas y textos) · quedan 0",
-    "⏱ revisión con IA: 65 s",
-    "⏱ vigilante: 81 s",
-    "Estudio de fotos: Google no permite crear imágenes con esta clave gratuita hoy. Se reintenta mañana.",
-    "Estudio de fotos: 0 fotos de campaña nuevas (de 1 intentos)",
+    "⏱ revisión con IA: 0 s",
+    "Vigilante: 2 correcciones en esta hora",
+    "⏱ vigilante: 147 s",
     "⏱ estudio de fotos: 0 s",
-    "Stripe: enlace normal listo para printify-6b0f6452ce19445fe00c3c5d",
-    "Stripe: enlace normal listo para printify-6b0f644d00e40320de0b0c79",
-    "Stripe: enlace normal listo para printify-6b0f646dab3469c58701e652-black",
-    "Stripe: enlace normal listo para printify-6b0f646dab3469c58701e652-white",
-    "Stripe: 4 productos con enlace de pago nuevo en esta hora",
-    "⏱ enlaces de pago: 4 s",
+    "⏱ enlaces de pago: 0 s",
     "Cambio actualizado: 1 USD = 0.9168 EUR",
     "Listo."
   ]
