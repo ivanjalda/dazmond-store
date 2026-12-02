@@ -164,6 +164,8 @@ def feed(lang, products, site, cat_names, rate):
     seen_ids = set()
     for p in products:
         name = p.get(f"name_{lang}", p.get("name_en", ""))
+        color_txt = p.get("color") or ""
+        titulo = name if len(name) >= 40 else (name + (f" - {color_txt}" if color_txt and color_txt.lower() not in name.lower() else "") + " | DAZMOND & Co.")
         desc = (p.get(f"desc_{lang}") or p.get("desc_en") or name).replace("\n", " ")
         imgs = list(dict.fromkeys(absolute(site, u) for u in p["display_images"]))  # sin fotos repetidas
         cat = cat_names.get(p["categories"][0], ("", ""))[0 if lang == "es" else 1]
@@ -180,7 +182,7 @@ def feed(lang, products, site, cat_names, rate):
             seen_ids.add(iid)
             parts = [
                 f"<g:id>{esc(iid)}</g:id>", f"<g:item_group_id>{esc((p.get('cg') or p['id'])[:50])}</g:item_group_id>",
-                f"<title>{esc(name[:150])}</title>", f"<description>{esc(desc[:4900])}</description>",
+                f"<title>{esc(titulo[:150])}</title>", f"<description>{esc(desc[:4900])}</description>",
                 f"<link>{site}/p/{p['id']}/?lang={lang}&amp;cur=USD</link>", f"<g:image_link>{esc(imgs[0])}</g:image_link>",
                 *[f"<g:additional_image_link>{esc(u)}</g:additional_image_link>" for u in imgs[1:10]],
                 "<g:availability>in_stock</g:availability>", "<g:condition>new</g:condition>",
@@ -191,7 +193,8 @@ def feed(lang, products, site, cat_names, rate):
             ]
             parts.append(f"<g:google_product_category>{google_cat(p)}</g:google_product_category>")
             if p.get("color"):
-                parts.append(f"<g:color>{esc(p['color'])}</g:color>")
+                pass
+            parts.append(f"<g:color>{esc(color_txt or 'Multicolor')}</g:color>")
             if s:
                 parts.append(f"<g:size>{esc(s)}</g:size>")
             if o:
