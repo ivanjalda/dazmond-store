@@ -1,7 +1,7 @@
 {
   "key": "",
   "owner": "891c8a9d330d7ced174a2a53929b4b26e365eca63e3fd0649e6c10ab07123735",
-  "updated": "2026-12-02 14:42 UTC",
+  "updated": "2026-12-02 15:01 UTC",
   "totals": {
     "catalogo": 2691,
     "a_la_vista": 2404,
@@ -13,7 +13,7 @@
     "sin_boton_de_pago": 0,
     "seccion_dudosa": 9,
     "ventas_30_dias": 0,
-    "visitas_30_dias": 2681,
+    "visitas_30_dias": 2686,
     "fotos_de_campana": 0
   },
   "reasons": {
@@ -137,7 +137,7 @@
     },
     {
       "date": "2026-12-02",
-      "n": 8,
+      "n": 9,
       "fixes": [
         "Vestido Largo Drapeado · Verde: inspección IA: era t-shirt (women) → mujer/camisetas-blusas-tops",
         "Vestido drapeado largo: inspección IA: era t-shirt (women) → mujer/camisetas-blusas-tops",
@@ -146,12 +146,22 @@
         "Chaleco con Cremallera y Estampado · Blanco: inspección IA: era crop top (women) → mujer/camisetas-blusas-tops",
         "Chaleco con Cremallera y Estampado · Blanco: inspección IA: era crop top (women) → mujer/camisetas-blusas-tops",
         "Chaleco con Cremallera y Estampado · Blanco: inspección IA: era tank top (women) → mujer/camisetas-blusas-tops",
-        "Vestido Mini Striped Hearts: inspección IA: era t-shirt (women) → mujer/camisetas-blusas-tops"
+        "Vestido Mini Striped Hearts: inspección IA: era t-shirt (women) → mujer/camisetas-blusas-tops",
+        "Vestido Midi de Volantes · Blanco: inspección IA: era blouse (women) → mujer/camisetas-blusas-tops"
       ]
     }
   ],
   "top_sales": [],
   "top_views": [
+    {
+      "id": "printify-6b066744255f2587670ee018",
+      "n": "Conjunto Pijama Corto DAZ Art",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b066744255f2587670ee018/75685/24428/conjunto-de-pijama-corto-daz-art-para-mujer.jpg?camera_label=front",
+      "c": "mujer/batas-pijamas",
+      "pr": 48.99,
+      "v": 6
+    },
     {
       "id": "printful-365090873",
       "n": "Chaqueta Softshell Negra",
@@ -231,15 +241,6 @@
       "img": "https://files.cdn.printful.com/files/e7a/e7ac21af2bfee8928e4d01d16444e62f_preview.png",
       "c": "hombre/camiseta",
       "pr": 39.99,
-      "v": 2
-    },
-    {
-      "id": "printful-383320103",
-      "n": "Camisa All-Over Print DAZ",
-      "s": "Printful",
-      "img": "https://files.cdn.printful.com/files/4bd/4bd06c7406c557b0deac431ff6f32fc0_preview.png",
-      "c": "hombre/camisas",
-      "pr": 64.99,
       "v": 2
     }
   ],
@@ -2909,19 +2910,19 @@
     "CSV leído: telegram.csv",
     "Printify: 102 piezas leídas",
     "Printful: 769 piezas (0 actualizadas ahora)",
-    "⏱ lectura de proveedores: 18 s",
+    "⏱ lectura de proveedores: 12 s",
     "Productos en catálogo: 2691 · a la vista: 2408 · archivados: 283",
     "⏱ catálogo, precios y limpieza: 0 s",
     "Stripe: ventas leídas de 0 productos",
     "Firebase: visitas leídas de 2651 piezas",
-    "⏱ ventas, visitas y cupones: 6 s",
+    "⏱ ventas, visitas y cupones: 3 s",
     "Campaña activa: gala-invierno · 0 ofertas · 24 regalos",
     "⏱ revisión con IA: 0 s",
     "Vigilante: 1 correcciones en esta hora",
-    "⏱ vigilante: 101 s",
+    "⏱ vigilante: 98 s",
     "⏱ estudio de fotos: 0 s",
     "⏱ enlaces de pago: 0 s",
-    "Cambio actualizado: 1 USD = 0.9168 EUR",
+    "Cambio actualizado: 1 USD = 0.9211 EUR",
     "Listo."
   ]
 }
