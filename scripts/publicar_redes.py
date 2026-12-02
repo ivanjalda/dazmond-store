@@ -56,6 +56,11 @@ def pick(products, state, n, rng):
 
 
 def main():
+    try:
+        from aprobaciones import auto_aprobar
+        auto_aprobar(24)  # si no contestas en un día, se publica igual
+    except Exception as e:
+        mp.log(f"Auto-aprobación pendiente: {e}")
     mp.pick = pick
     rc = mp.main()
     q = load_json("cola_redes.json", {"posts": {}})

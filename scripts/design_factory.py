@@ -48,6 +48,20 @@ def resolve_template(key, tpl, cache, catalog):
     want = tpl["buscar"].lower()
     matches = [b for b in catalog if want in b.get("title", "").lower()]
     matches.sort(key=lambda b: (b.get("title", "").lower() != want, len(b.get("title", ""))))
+    if not matches:  # nombre aproximado: todas las palabras clave, prefiriendo estampado completo (AOP)
+        def norm(t):
+            return re.sub(r"[^a-z0-9 ]+", " ", t.lower().replace("'s", "s").replace("all over print", "aop"))
+        stop = {"aop", "s", "the", "for", "and", "with", "of", "unisex", "mens", "womens", "men", "women"}
+        words = [w for w in norm(want).split() if w not in stop]
+        aop = "aop" in norm(want).split()
+        cand = [b for b in catalog if words and all(w.rstrip("s") in norm(b.get("title", "")) for w in words)]
+        cand.sort(key=lambda b: ((aop and "aop" not in norm(b.get("title", "")).split()),
+                                 not any(g in norm(b.get("title", "")).split() for g in norm(want).split()
+                                         if g in ("mens", "womens", "men", "women", "unisex")),
+                                 len(b.get("title", ""))))
+        matches = cand
+        if matches:
+            log(f"'{tpl['buscar']}' no existe tal cual; uso '{matches[0]['title']}'")
     if not matches:
         raise RuntimeError(f"no encuentro '{tpl['buscar']}' en el catálogo de Printify")
     old = cache.get(key) or {}

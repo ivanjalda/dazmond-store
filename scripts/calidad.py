@@ -19,6 +19,7 @@ import json
 import os
 import re
 import sys
+import urllib.error
 import urllib.request
 from datetime import datetime, timedelta, timezone
 
@@ -36,13 +37,16 @@ def log(m):
     print(f"[calidad] {m}", flush=True)
 
 
+ULTIMO_ERROR = {"txt": ""}
+
+
 def gemini_vision(img_bytes, prompt):
     keys = [os.environ.get(k) for k in ("GEMINI_API_KEY", "GEMINI_API_KEY_2") if os.environ.get(k)]
     body = json.dumps({"contents": [{"role": "user", "parts": [
         {"inline_data": {"mime_type": "image/jpeg", "data": base64.b64encode(img_bytes).decode()}},
         {"text": prompt}]}], "generationConfig": {"temperature": 0, "response_mime_type": "application/json"}}).encode()
     for key in keys:
-        for model in ("gemini-2.5-flash", "gemini-2.5-flash-lite", "gemini-2.0-flash"):
+        for model in ("gemini-2.5-flash", "gemini-flash-latest", "gemini-2.5-flash-lite", "gemini-flash-lite-latest"):
             try:
                 req = urllib.request.Request(
                     f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={key}",
@@ -50,8 +54,12 @@ def gemini_vision(img_bytes, prompt):
                 with urllib.request.urlopen(req, timeout=90) as r:
                     txt = json.loads(r.read())["candidates"][0]["content"]["parts"][0]["text"]
                 return json.loads(re.search(r"\{.*\}", txt, re.S).group(0))
-            except Exception:
-                continue
+            except urllib.error.HTTPError as e:
+                ULTIMO_ERROR["txt"] = f"{model}: HTTP {e.code} {e.read()[:160]!r}"
+            except Exception as e:
+                ULTIMO_ERROR["txt"] = f"{model}: {e}"[:200]
+    if not keys:
+        ULTIMO_ERROR["txt"] = "falta GEMINI_API_KEY"
     return None
 
 
@@ -69,7 +77,8 @@ def bajar(url, site):
         buf = io.BytesIO()
         im.save(buf, "JPEG", quality=85)
         return buf.getvalue()
-    except Exception:
+    except Exception as e:
+        log(f"No pude bajar la foto {u[:90]}: {e}")
         return None
 
 
@@ -98,6 +107,11 @@ def main():
     cfg = load_json("config.json", {})
     if cfg.get("calidad", {}).get("enabled", True) is False:
         return 0
+    try:
+        from aprobaciones import auto_aprobar
+        auto_aprobar(24)  # lo que lleva un día sin respuesta se publica igual
+    except Exception as e:
+        log(f"Auto-aprobación pendiente: {e}")
     site = (cfg.get("site_url") or "https://dazmond.com").rstrip("/")
     data = load_json("products.json", {"products": []})
     ps = data.get("products", [])
@@ -150,7 +164,12 @@ def main():
                                 "está mal escrito, mezcla palabras sin sentido o no corresponde a lo que se ve en la foto.")
             hechos += 1
             if res is None:
-                continue  # la IA no contesta: sigue oculto y se revisa luego
+                intentos = st.setdefault("intentos", {})
+                intentos[p["id"]] = intentos.get(p["id"], 0) + 1
+                log(f"La IA no pudo revisar «{nombre[:40]}» (intento {intentos[p['id']]}): {ULTIMO_ERROR['txt']}")
+                if intentos[p["id"]] < 4:
+                    continue  # sigue oculto y se reintenta en la próxima vuelta
+                res = {"ok": True, "sin_ia": True}  # tras 4 intentos decide el dueño mirando la foto
             if not res.get("ok"):
                 motivo = str(res.get("motivo") or "no pasa la revisión de la foto")[:120]
         if motivo:
@@ -166,7 +185,8 @@ def main():
             texto = (f"🆕 Nuevo producto listo para la tienda\n\n{nombre}\n"
                      f"Sección: {(p.get('categories') or ['—'])[0]}\n"
                      + (f"Precio: ${precio}\n" if precio else "") +
-                     "\nHa pasado el control de calidad. ¿Lo publico?")
+                     + ("\n⚠️ La revisión automática de la foto no respondió: mírala tú.\n" if res and res.get("sin_ia") else
+                        "\nHa pasado el control de calidad.") + " ¿Lo publico? (si no contestas en 24 h, se publica)")
             try:
                 from aprobaciones import pedir
                 if pedir("prod", p["id"], url, texto):
