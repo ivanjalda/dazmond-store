@@ -1,0 +1,212 @@
+{
+  "resumen": "La semana ha sido de estancamiento en ventas con cero transacciones registradas, aunque hemos estabilizado el catálogo tras una limpieza técnica. Es urgente activar la conversión y mejorar la visibilidad de los productos estrella.",
+  "que_hacen_los_referentes": [
+    "Crear exclusividad mediante colecciones cápsula de edición limitada.",
+    "Utilizar el storytelling del estilo de vida americano en cada descripción de producto.",
+    "Implementar una estrategia de escasez visual mostrando 'pocas unidades disponibles' aunque el stock sea gestionado."
+  ],
+  "decisiones": [
+    "Publicar 5 nuevos productos diarios en la sección de 'Mujer/Vestidos' para atraer tráfico recurrente.",
+    "Reorganizar el menú principal para destacar 'Más vendidos' y 'Novedades' en la parte superior.",
+    "Implementar una campaña de captación en redes sociales centrada en el estilo 'American Luxury' sin coste publicitario.",
+    "Revisar y optimizar los títulos de los 1413 productos actuales para mejorar el posicionamiento gratuito.",
+    "Establecer una meta semanal de 50 visitas únicas diarias mediante interacción activa en foros y comunidades de moda."
+  ],
+  "frases_disenos": {
+    "hombre": [
+      "DAZMOND LEGACY",
+      "AMERICAN HERITAGE",
+      "URBAN LUXURY CLUB",
+      "BORN IN THE STATES"
+    ],
+    "mujer": [
+      "TIMELESS ELEGANCE",
+      "DAZMOND ICON",
+      "SIMPLY LUXE",
+      "PURE AMERICAN STYLE"
+    ]
+  },
+  "temas_redes": [
+    "Lunes: Presentación de nuestra colección de sudaderas premium.",
+    "Martes: Historia de cómo elegimos nuestras telas de lujo.",
+    "Miércoles: Look del día con nuestros vestidos más vendidos.",
+    "Jueves: Sorteo de un cupón descuento por interacción en comentarios.",
+    "Viernes: Lanzamiento de la sección de decoración exclusiva.",
+    "Sábado: Guía de estilo: cómo combinar nuestras americanas.",
+    "Domingo: Inspiración americana para la semana que comienza."
+  ],
+  "servicio_cliente": [
+    "Implementar una respuesta automática personalizada en redes sociales que resuelva dudas en menos de una hora.",
+    "Crear una sección de preguntas frecuentes (FAQ) detallada para reducir la fricción en la compra."
+  ],
+  "tareas_dueno": [
+    "Contactar con 5 micro-influencers de moda para proponer colaboraciones basadas en intercambio de producto.",
+    "Validar personalmente el proceso de pago en Stripe para asegurar que no hay bloqueos técnicos ocultos."
+  ],
+  "fecha": "2026-12-02",
+  "datos": {
+    "productos_visibles": 1413,
+    "secciones": {
+      "mujer/vestidos-monos-petos": 141,
+      "mujer/camisetas-blusas-tops": 121,
+      "hombre/chandal-sudaderas": 119,
+      "hombre/camiseta": 108,
+      "hombre/gorro-bufanda": 81,
+      "decor": 75,
+      "mujer/trajes-bano": 72,
+      "hombre/camisas": 63,
+      "hombre/abrigo-chaqueta-sueter": 59,
+      "hombre/polos": 57,
+      "hombre/americana-blazer": 51,
+      "mujer/bolsos-carteras": 43,
+      "mujer/chaqueta-sudadera-sueter": 36,
+      "mujer/batas-pijamas": 35,
+      "mujer/pantalones": 35,
+      "mujer/camisas": 34,
+      "hombre/bolsos-carteras": 33,
+      "mujer/ropa-interior": 32,
+      "calzado-hombre/zapatillas-hombre": 26,
+      "calzado-hombre/sandalias-chanclas-hombre": 25,
+      "mujer/conjuntos": 22,
+      "calzado-mujer/zapatillas": 19,
+      "hombre/pantalones-cortos": 17,
+      "hombre/banador": 15,
+      "mujer/falda": 14,
+      "hombre/albornoz-pijama": 13,
+      "mujer/bodies": 11,
+      "mujer/pantalones-cortos": 8,
+      "hombre/ropa-interior": 8,
+      "calzado-mujer/sandalias-chanclas": 7
+    },
+    "mas_vendidos": [],
+    "mejora_diaria": [
+      {
+        "day": "2026-11-29",
+        "visible": 2331,
+        "new_week": 864,
+        "sold30": 0,
+        "sold_today": 0,
+        "rev30": 0,
+        "polished": 0
+      },
+      {
+        "day": "2026-11-30",
+        "visible": 1560,
+        "new_week": 209,
+        "sold30": 0,
+        "sold_today": 0,
+        "rev30": 0,
+        "polished": 0
+      },
+      {
+        "day": "2026-12-01",
+        "visible": 1408,
+        "new_week": 58,
+        "sold30": 0,
+        "sold_today": 0,
+        "rev30": 0,
+        "polished": 11
+      },
+      {
+        "day": "2026-12-02",
+        "visible": 1412,
+        "new_week": 58,
+        "sold30": 0,
+        "sold_today": 0,
+        "rev30": 0,
+        "polished": 0
+      }
+    ],
+    "medico": [
+      {
+        "t": "2026-11-29 02:10",
+        "fixes": 1,
+        "problems": 0
+      },
+      {
+        "t": "2026-11-29 11:23",
+        "fixes": 0,
+        "problems": 0
+      },
+      {
+        "t": "2026-11-29 19:05",
+        "fixes": 0,
+        "problems": 0
+      },
+      {
+        "t": "2026-11-29 19:52",
+        "fixes": 0,
+        "problems": 0
+      },
+      {
+        "t": "2026-11-29 22:03",
+        "fixes": 1,
+        "problems": 0
+      },
+      {
+        "t": "2026-11-30 01:46",
+        "fixes": 0,
+        "problems": 0
+      },
+      {
+        "t": "2026-11-30 10:55",
+        "fixes": 0,
+        "problems": 0
+      },
+      {
+        "t": "2026-11-30 17:31",
+        "fixes": 1,
+        "problems": 0
+      },
+      {
+        "t": "2026-11-30 17:49",
+        "fixes": 1,
+        "problems": 0
+      },
+      {
+        "t": "2026-11-30 23:59",
+        "fixes": 1,
+        "problems": 0
+      },
+      {
+        "t": "2026-12-01 16:57",
+        "fixes": 0,
+        "problems": 0
+      },
+      {
+        "t": "2026-12-02 14:48",
+        "fixes": 0,
+        "problems": 0
+      },
+      {
+        "t": "2026-12-02 19:45",
+        "fixes": 0,
+        "problems": 0
+      },
+      {
+        "t": "2026-12-02 19:53",
+        "fixes": 0,
+        "problems": 0
+      },
+      {
+        "t": "2026-12-02 20:11",
+        "fixes": 0,
+        "problems": 0
+      },
+      {
+        "t": "2026-12-02 20:45",
+        "fixes": 0,
+        "problems": 0
+      },
+      {
+        "t": "2026-12-02 21:43",
+        "fixes": 0,
+        "problems": 0
+      }
+    ],
+    "ventas_stripe": {
+      "pedidos_7_dias": 0,
+      "importe_7_dias": 0.0
+    }
+  }
+}

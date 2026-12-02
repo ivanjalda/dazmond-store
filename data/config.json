@@ -296,5 +296,17 @@
     "blocked_on": "2026-12-02",
     "blocked_reason": "bloqueado: HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://a"
   },
-  "migr_cls3": true
+  "migr_cls3": true,
+  "temas_redes_semana": {
+    "from": "2026-12-02",
+    "temas": [
+      "Lunes: Presentación de nuestra colección de sudaderas premium.",
+      "Martes: Historia de cómo elegimos nuestras telas de lujo.",
+      "Miércoles: Look del día con nuestros vestidos más vendidos.",
+      "Jueves: Sorteo de un cupón descuento por interacción en comentarios.",
+      "Viernes: Lanzamiento de la sección de decoración exclusiva.",
+      "Sábado: Guía de estilo: cómo combinar nuestras americanas.",
+      "Domingo: Inspiración americana para la semana que comienza."
+    ]
+  }
 }
