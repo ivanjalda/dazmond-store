@@ -62,7 +62,7 @@ jobs:
             git fetch -q origin main
             rm -rf /tmp/keep && mkdir -p /tmp/keep
             for f in $CHANGED; do if [ -f "$f" ]; then mkdir -p "/tmp/keep/$(dirname "$f")"; cp "$f" "/tmp/keep/$f"; fi; done
-            git reset -q --hard origin/main
+            git reset -q --hard FETCH_HEAD
             cp -r /tmp/keep/. .
             git add -A data assets p feeds sitemap.xml robots.txt index.html
             git diff --cached --quiet && break
