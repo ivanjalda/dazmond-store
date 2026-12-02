@@ -123,8 +123,12 @@ def main():
     for p in ps:  # lo que el dueño retiró no vuelve nunca a la web
         if str(p.get("hidden_reason") or "").startswith("retirado") and p.get("archived") != "retirado":
             p["hidden"], p["archived"], p["available"] = True, "retirado", False
-    nuevos = [p for p in ps if p.get("id") not in rev and str(p.get("created", ""))[:10] >= desde
-              and p.get("archived") in (None, "", "revision")]
+    nuevos = [p for p in ps if p.get("id") not in rev and (
+        (str(p.get("created", ""))[:10] >= desde and p.get("archived") in (None, "", "")) or p.get("archived") == "revision")]
+    # salida poco a poco: como mucho N productos nuevos al día a tu Telegram (lo demás espera oculto a mañana)
+    tope = int(cfg.get("calidad", {}).get("max_nuevos_dia", 6))
+    envios = st.setdefault("envios", {})
+    st["envios"] = envios = {k: v for k, v in envios.items() if k >= desde}
     for p in nuevos:
         if not p.get("archived"):
             p["hidden"], p["hidden_reason"], p["archived"], p["available"] = True, EN_REVISION, "revision", False
@@ -135,7 +139,7 @@ def main():
 
     aprobados, rechazados, hechos = [], [], 0
     for p in nuevos:
-        if hechos >= MAX_POR_RUN:
+        if hechos >= MAX_POR_RUN or envios.get(TODAY, 0) >= tope:
             break
         nombre = (p.get("name_es") or p.get("name") or "").strip()
         desc = (p.get("desc_es") or p.get("description_es") or p.get("description") or "").strip()
@@ -191,6 +195,7 @@ def main():
                 from aprobaciones import pedir
                 if pedir("prod", p["id"], url, texto):
                     aprobados.append(nombre + " (esperando tu sí)")
+                    envios[TODAY] = envios.get(TODAY, 0) + 1
             except Exception as e:
                 log(f"No pude pedir aprobación: {e}")
                 continue
