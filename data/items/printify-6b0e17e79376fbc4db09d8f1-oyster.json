@@ -3,9 +3,9 @@
  "available": true,
  "badge": "new",
  "categories": [
-  "hombre/bolsos-carteras",
   "mujer/bolsos-carteras"
  ],
+ "cats_curador": "2026-12-03",
  "cg": "printify-6b0e17e79376fbc4db09d8f1",
  "color": "Oyster",
  "created": "2026-12-01",
@@ -17,6 +17,9 @@
  ],
  "draft": false,
  "fam": "crest-medallion-pattern",
+ "fixed_cats": [
+  "mujer/bolsos-carteras"
+ ],
  "hidden": false,
  "hidden_reason": null,
  "id": "printify-6b0e17e79376fbc4db09d8f1-oyster",
@@ -31,9 +34,9 @@
  "name_en": "Crest Medallion Pattern Bag · Oyster",
  "name_es": "Bolso Crest Medallion Pattern · Oyster",
  "needs_review": false,
- "page": false,
+ "page": true,
  "price_usd": 35.99,
- "rank": 2484,
+ "rank": 1421,
  "shipping_usd": 4.95,
  "shipping_worst_usd": 4.95,
  "shop_category": "",
