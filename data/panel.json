@@ -1,15 +1,15 @@
 {
   "key": "",
   "owner": "891c8a9d330d7ced174a2a53929b4b26e365eca63e3fd0649e6c10ab07123735",
-  "updated": "2026-12-03 01:42 UTC",
+  "updated": "2026-12-03 02:41 UTC",
   "totals": {
     "catalogo": 2752,
-    "a_la_vista": 2412,
-    "disenos_a_la_vista": 920,
-    "ocultos": 340,
+    "a_la_vista": 2404,
+    "disenos_a_la_vista": 917,
+    "ocultos": 348,
     "ia_revisados": 2675,
     "ia_pendientes": 0,
-    "con_boton_de_pago": 2412,
+    "con_boton_de_pago": 2404,
     "sin_boton_de_pago": 0,
     "seccion_dudosa": 9,
     "ventas_30_dias": 0,
@@ -18,14 +18,14 @@
   },
   "reasons": {
     "Vigilante": 4,
-    "Archivado": 235,
+    "Archivado": 243,
     "Ya no está en el proveedor": 100,
     "No es un producto (venía de Shopify)": 1
   },
   "suppliers": {
     "Printify": {
-      "visibles": 66,
-      "ocultos": 335
+      "visibles": 58,
+      "ocultos": 343
     },
     "Printful": {
       "visibles": 769,
@@ -552,6 +552,15 @@
       "why": "Archivado: calidad"
     },
     {
+      "id": "printify-6b10c91234cb734f740312e0",
+      "n": "Vestido Skater Maison Monogram",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b10c91234cb734f740312e0/95203/94573/maison-monogram-ivory-skater-dress.jpg?camera_label=front",
+      "c": "mujer/vestidos-monos-petos",
+      "pr": 66.99,
+      "why": "Archivado: calidad"
+    },
+    {
       "id": "printify-6b10bb3124970dfabc071312-black",
       "n": "Traje de baño Club Stripe · Negro",
       "s": "Printify",
@@ -594,7 +603,7 @@
       "img": "https://images-api.printify.com/mockup/6b10bb3124970dfabc071312/44483/970/club-stripe-202612020-pattern-swimsuit.jpg?camera_label=front",
       "c": "mujer/trajes-bano",
       "pr": 33.99,
-      "why": "Archivado: revision"
+      "why": "Archivado: calidad"
     },
     {
       "id": "printify-6b10bb3124970dfabc071312-pink",
@@ -603,7 +612,7 @@
       "img": "https://images-api.printify.com/mockup/6b10bb3124970dfabc071312/44484/976/club-stripe-202612020-pattern-swimsuit.jpg?camera_label=front",
       "c": "mujer/trajes-bano",
       "pr": 33.99,
-      "why": "Archivado: revision"
+      "why": "Archivado: calidad"
     },
     {
       "id": "printify-6b10bb3124970dfabc071312-purple",
@@ -612,7 +621,7 @@
       "img": "https://images-api.printify.com/mockup/6b10bb3124970dfabc071312/44485/975/club-stripe-202612020-pattern-swimsuit.jpg?camera_label=front",
       "c": "mujer/trajes-bano",
       "pr": 33.99,
-      "why": "Archivado: revision"
+      "why": "Archivado: calidad"
     },
     {
       "id": "printify-6b10bb3124970dfabc071312-red",
@@ -621,7 +630,7 @@
       "img": "https://images-api.printify.com/mockup/6b10bb3124970dfabc071312/44486/968/club-stripe-202612020-pattern-swimsuit.jpg?camera_label=front",
       "c": "mujer/trajes-bano",
       "pr": 33.99,
-      "why": "Archivado: revision"
+      "why": "Archivado: calidad"
     },
     {
       "id": "printify-6b10bb3124970dfabc071312-white",
@@ -630,7 +639,7 @@
       "img": "https://images-api.printify.com/mockup/6b10bb3124970dfabc071312/44487/964/club-stripe-202612020-pattern-swimsuit.jpg?camera_label=front",
       "c": "mujer/trajes-bano",
       "pr": 33.99,
-      "why": "Archivado: revision"
+      "why": "Archivado: calidad"
     },
     {
       "id": "printify-6b10bb3124970dfabc071312-yellow",
@@ -639,7 +648,7 @@
       "img": "https://images-api.printify.com/mockup/6b10bb3124970dfabc071312/44488/971/club-stripe-202612020-pattern-swimsuit.jpg?camera_label=front",
       "c": "mujer/trajes-bano",
       "pr": 33.99,
-      "why": "Archivado: revision"
+      "why": "Archivado: calidad"
     },
     {
       "id": "printify-6b10bb716a11cc2435030608-black",
@@ -648,7 +657,7 @@
       "img": "https://images-api.printify.com/mockup/6b10bb716a11cc2435030608/44479/969/crest-medallion-202611300-pattern-swimsuit.jpg?camera_label=front",
       "c": "mujer/trajes-bano",
       "pr": 33.99,
-      "why": "Archivado: revision"
+      "why": "Archivado: calidad"
     },
     {
       "id": "printify-6b10bb716a11cc2435030608-light-pink",
@@ -657,7 +666,7 @@
       "img": "https://images-api.printify.com/mockup/6b10bb716a11cc2435030608/44480/977/crest-medallion-202611300-pattern-swimsuit.jpg?camera_label=front",
       "c": "mujer/trajes-bano",
       "pr": 33.99,
-      "why": "Archivado: revision"
+      "why": "Archivado: calidad"
     },
     {
       "id": "printify-6b10bb716a11cc2435030608-navy",
@@ -666,7 +675,7 @@
       "img": "https://images-api.printify.com/mockup/6b10bb716a11cc2435030608/44481/973/crest-medallion-202611300-pattern-swimsuit.jpg?camera_label=front",
       "c": "mujer/trajes-bano",
       "pr": 33.99,
-      "why": "Archivado: revision"
+      "why": "Archivado: calidad"
     },
     {
       "id": "printify-6b10bb716a11cc2435030608-ocean",
@@ -675,7 +684,7 @@
       "img": "https://images-api.printify.com/mockup/6b10bb716a11cc2435030608/44482/972/crest-medallion-202611300-pattern-swimsuit.jpg?camera_label=front",
       "c": "mujer/trajes-bano",
       "pr": 33.99,
-      "why": "Archivado: revision"
+      "why": "Archivado: calidad"
     },
     {
       "id": "printify-6b10bb716a11cc2435030608-orange",
@@ -684,7 +693,7 @@
       "img": "https://images-api.printify.com/mockup/6b10bb716a11cc2435030608/44483/970/crest-medallion-202611300-pattern-swimsuit.jpg?camera_label=front",
       "c": "mujer/trajes-bano",
       "pr": 33.99,
-      "why": "Archivado: revision"
+      "why": "Archivado: calidad"
     },
     {
       "id": "printify-6b10bb716a11cc2435030608-pink",
@@ -693,7 +702,7 @@
       "img": "https://images-api.printify.com/mockup/6b10bb716a11cc2435030608/44484/976/crest-medallion-202611300-pattern-swimsuit.jpg?camera_label=front",
       "c": "mujer/trajes-bano",
       "pr": 33.99,
-      "why": "Archivado: revision"
+      "why": "Archivado: calidad"
     },
     {
       "id": "printify-6b10bb716a11cc2435030608-purple",
@@ -702,7 +711,7 @@
       "img": "https://images-api.printify.com/mockup/6b10bb716a11cc2435030608/44485/975/crest-medallion-202611300-pattern-swimsuit.jpg?camera_label=front",
       "c": "mujer/trajes-bano",
       "pr": 33.99,
-      "why": "Archivado: revision"
+      "why": "Archivado: calidad"
     },
     {
       "id": "printify-6b10bb716a11cc2435030608-red",
@@ -711,7 +720,7 @@
       "img": "https://images-api.printify.com/mockup/6b10bb716a11cc2435030608/44486/968/crest-medallion-202611300-pattern-swimsuit.jpg?camera_label=front",
       "c": "mujer/trajes-bano",
       "pr": 33.99,
-      "why": "Archivado: revision"
+      "why": "Archivado: calidad"
     },
     {
       "id": "printify-6b10bb716a11cc2435030608-white",
@@ -720,7 +729,7 @@
       "img": "https://images-api.printify.com/mockup/6b10bb716a11cc2435030608/44487/964/crest-medallion-202611300-pattern-swimsuit.jpg?camera_label=front",
       "c": "mujer/trajes-bano",
       "pr": 33.99,
-      "why": "Archivado: revision"
+      "why": "Archivado: calidad"
     },
     {
       "id": "printify-6b10bb716a11cc2435030608-yellow",
@@ -729,7 +738,7 @@
       "img": "https://images-api.printify.com/mockup/6b10bb716a11cc2435030608/44488/971/crest-medallion-202611300-pattern-swimsuit.jpg?camera_label=front",
       "c": "mujer/trajes-bano",
       "pr": 33.99,
-      "why": "Archivado: revision"
+      "why": "Archivado: calidad"
     },
     {
       "id": "printify-6b10bb502cb1dea8580345d7",
@@ -738,7 +747,16 @@
       "img": "https://images-api.printify.com/mockup/6b10bb502cb1dea8580345d7/107695/105029/club-stripe-202612033-pattern-pajama-set.jpg?camera_label=front",
       "c": "hombre/albornoz-pijama",
       "pr": 61.99,
-      "why": "Archivado: revision"
+      "why": "Archivado: calidad"
+    },
+    {
+      "id": "printify-6b10c91c683ba99dde0d69ae",
+      "n": "Bañador Monogram Noir",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b10c91c683ba99dde0d69ae/72768/15957/maison-monogram-noir-swim-trunks.jpg?camera_label=front",
+      "c": "hombre/banador",
+      "pr": 68.99,
+      "why": "Archivado: calidad"
     },
     {
       "id": "printify-6b10bbd412c8b0f54f106d6c-black",
@@ -793,6 +811,60 @@
       "c": "mujer/pantalones",
       "pr": 87.99,
       "why": "Archivado: revision"
+    },
+    {
+      "id": "printify-6b10c90334cb734f740312bd-black",
+      "n": "Pantalón Gatsby Deco Noir · Negro",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b10c90334cb734f740312bd/327676/130713/gatsby-deco-pattern-noir-wide-leg-trousers.jpg?camera_label=front-left-leg",
+      "c": "hombre/pantalones",
+      "pr": 87.99,
+      "why": "Archivado: calidad"
+    },
+    {
+      "id": "printify-6b10c90334cb734f740312bd-heather-grey",
+      "n": "Pantalón Gatsby Deco Noir · Heather Grey",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b10c90334cb734f740312bd/327693/130713/gatsby-deco-pattern-noir-wide-leg-trousers.jpg?camera_label=front-left-leg",
+      "c": "hombre/pantalones",
+      "pr": 87.99,
+      "why": "Archivado: calidad"
+    },
+    {
+      "id": "printify-6b10c90334cb734f740312bd-lieutenant",
+      "n": "Pantalón Gatsby Deco Noir · Lieutenant",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b10c90334cb734f740312bd/327712/130713/gatsby-deco-pattern-noir-wide-leg-trousers.jpg?camera_label=front-left-leg",
+      "c": "hombre/pantalones",
+      "pr": 87.99,
+      "why": "Archivado: calidad"
+    },
+    {
+      "id": "printify-6b10c90334cb734f740312bd-powder-blue",
+      "n": "Pantalón Gatsby Deco Noir · Powder Blue",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b10c90334cb734f740312bd/327694/130713/gatsby-deco-pattern-noir-wide-leg-trousers.jpg?camera_label=front-left-leg",
+      "c": "hombre/pantalones",
+      "pr": 87.99,
+      "why": "Archivado: calidad"
+    },
+    {
+      "id": "printify-6b10c90334cb734f740312bd-powder-pink",
+      "n": "Pantalón Gatsby Deco Noir · Powder Pink",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b10c90334cb734f740312bd/327718/130713/gatsby-deco-pattern-noir-wide-leg-trousers.jpg?camera_label=front-left-leg",
+      "c": "mujer/pantalones",
+      "pr": 87.99,
+      "why": "Archivado: calidad"
+    },
+    {
+      "id": "printify-6b10c90334cb734f740312bd-savana",
+      "n": "Pantalón Gatsby Deco Noir · Savana",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b10c90334cb734f740312bd/327706/130713/gatsby-deco-pattern-noir-wide-leg-trousers.jpg?camera_label=front-left-leg",
+      "c": "hombre/pantalones",
+      "pr": 87.99,
+      "why": "Archivado: calidad"
     },
     {
       "id": "printify-6b10bb619168ead975106a75",
@@ -3394,28 +3466,17 @@
     "CSV leído: telegram.csv",
     "Printify: 163 piezas leídas",
     "Printful: 769 piezas (0 actualizadas ahora)",
-    "⏱ lectura de proveedores: 23 s",
-    "Productos en catálogo: 2752 · a la vista: 2416 · archivados: 336",
+    "⏱ lectura de proveedores: 18 s",
+    "Productos en catálogo: 2752 · a la vista: 2408 · archivados: 344",
     "⏱ catálogo, precios y limpieza: 0 s",
     "Stripe: ventas leídas de 0 productos",
     "Firebase: visitas leídas de 2651 piezas",
-    "⏱ ventas, visitas y cupones: 5 s",
+    "⏱ ventas, visitas y cupones: 3 s",
     "Campaña activa: gala-invierno · 0 ofertas · 24 regalos",
-    "IA: 8 productos revisados (fotos, guía de tallas y textos) · quedan 0",
-    "⏱ revisión con IA: 122 s",
-    "Vigilante: 2 correcciones en esta hora",
-    "⏱ vigilante: 122 s",
+    "⏱ revisión con IA: 0 s",
+    "⏱ vigilante: 87 s",
     "⏱ estudio de fotos: 0 s",
-    "Stripe: enlace normal listo para printify-6b10c91234cb734f740312e0",
-    "Stripe: enlace normal listo para printify-6b10c91c683ba99dde0d69ae",
-    "Stripe: enlace normal listo para printify-6b10c90334cb734f740312bd-black",
-    "Stripe: enlace normal listo para printify-6b10c90334cb734f740312bd-heather-grey",
-    "Stripe: enlace normal listo para printify-6b10c90334cb734f740312bd-lieutenant",
-    "Stripe: enlace normal listo para printify-6b10c90334cb734f740312bd-powder-blue",
-    "Stripe: enlace normal listo para printify-6b10c90334cb734f740312bd-powder-pink",
-    "Stripe: enlace normal listo para printify-6b10c90334cb734f740312bd-savana",
-    "Stripe: 8 productos con enlace de pago nuevo en esta hora",
-    "⏱ enlaces de pago: 5 s",
+    "⏱ enlaces de pago: 0 s",
     "Cambio actualizado: 1 USD = 0.9211 EUR",
     "Listo."
   ]
