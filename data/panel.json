@@ -1,7 +1,7 @@
 {
   "key": "",
   "owner": "891c8a9d330d7ced174a2a53929b4b26e365eca63e3fd0649e6c10ab07123735",
-  "updated": "2026-12-03 17:42 UTC",
+  "updated": "2026-12-03 18:42 UTC",
   "totals": {
     "catalogo": 2752,
     "a_la_vista": 2420,
@@ -13,7 +13,7 @@
     "sin_boton_de_pago": 0,
     "seccion_dudosa": 9,
     "ventas_30_dias": 0,
-    "visitas_30_dias": 2706,
+    "visitas_30_dias": 2707,
     "fotos_de_campana": 0
   },
   "reasons": {
@@ -151,7 +151,7 @@
     },
     {
       "date": "2026-12-03",
-      "n": 8,
+      "n": 9,
       "fixes": [
         "Vestido Midi de Volantes · Blanco: inspección IA: era t-shirt (unisex) → hombre/camiseta, mujer/camisetas-blusas-tops",
         "Vestido Midi de Volantes · Blanco: inspección IA: era t-shirt (unisex) → hombre/camiseta, mujer/camisetas-blusas-tops",
@@ -160,12 +160,22 @@
         "Camisa Hawaiana Geométrica Rosa DAZ · White / Green / Red: inspección IA: era shirt (unisex) → hombre/camisas, mujer/camisas",
         "Camisa Hawaiana Geométrica Rosa DAZ · Beige Multi: inspección IA: era shirt (unisex) → hombre/camisas, mujer/camisas",
         "Camisa Hawaiana Geométrica Rosa DAZ · Multi: inspección IA: era shirt (unisex) → hombre/camisas, mujer/camisas",
-        "Camisa Hawaiana Geométrica Rosa DAZ · Blanco: inspección IA: era shirt (unisex) → hombre/camisas, mujer/camisas"
+        "Camisa Hawaiana Geométrica Rosa DAZ · Blanco: inspección IA: era shirt (unisex) → hombre/camisas, mujer/camisas",
+        "Camiseta de Manga Larga: inspección IA: era long sleeve t-shirt (men) → hombre/camiseta"
       ]
     }
   ],
   "top_sales": [],
   "top_views": [
+    {
+      "id": "printful-382149130",
+      "n": "Vela aromática Salvia y Lavanda",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/d2e/d2e12e000869e4515d84a32c538f6d00_preview.png",
+      "c": "decor",
+      "pr": 52.99,
+      "v": 7
+    },
     {
       "id": "printify-6b07806db4135d2dee0d5e27-black",
       "n": "Bolso Tote Placa Dorada · Negro",
@@ -182,15 +192,6 @@
       "img": "https://images-api.printify.com/mockup/6b066744255f2587670ee018/75685/24428/conjunto-de-pijama-corto-daz-art-para-mujer.jpg?camera_label=front",
       "c": "mujer/batas-pijamas",
       "pr": 48.99,
-      "v": 6
-    },
-    {
-      "id": "printful-382149130",
-      "n": "Vela aromática Salvia y Lavanda",
-      "s": "Printful",
-      "img": "https://files.cdn.printful.com/files/d2e/d2e12e000869e4515d84a32c538f6d00_preview.png",
-      "c": "decor",
-      "pr": 52.99,
       "v": 6
     },
     {
@@ -3328,37 +3329,21 @@
     "CSV leído: telegram.csv",
     "Printify: 163 piezas leídas",
     "Printful: 769 piezas (0 actualizadas ahora)",
-    "⏱ lectura de proveedores: 19 s",
+    "⏱ lectura de proveedores: 22 s",
     "Productos en catálogo: 2752 · a la vista: 2424 · archivados: 328",
     "⏱ catálogo, precios y limpieza: 0 s",
     "Stripe: ventas leídas de 0 productos",
     "Firebase: visitas leídas de 2651 piezas",
-    "⏱ ventas, visitas y cupones: 4 s",
+    "⏱ ventas, visitas y cupones: 5 s",
     "Campaña activa: gala-invierno · 0 ofertas · 24 regalos",
     "⏱ revisión con IA: 0 s",
-    "⏱ vigilante: 344 s",
+    "Vigilante: 1 correcciones en esta hora",
+    "⏱ vigilante: 231 s",
     "⏱ estudio de fotos: 0 s",
-    "Stripe: enlace normal listo para printify-6b0f644d00e40320de0b0c79",
-    "Stripe: enlace normal listo para printify-6b0e1826509affb3c900219b",
-    "Stripe: enlace normal listo para printify-6b0e17ec214056452001b42a",
-    "Stripe: enlace normal listo para printify-6b0e18099376fbc4db09d933",
-    "Stripe: enlace normal listo para printify-6b07805807194ce1550beb5d",
-    "Stripe: enlace normal listo para printify-6b0780679a95a3a4b10eeb18",
-    "Stripe: enlace normal listo para printify-6b0780734ca2a016cf0642bb",
-    "Stripe: enlace normal listo para printify-6b06673962f038c4f00afb93",
-    "Stripe: enlace normal listo para printify-6b06673cfb3b556d1c05158f",
-    "Stripe: enlace normal listo para printify-6b066a4762f038c4f00b001f",
-    "Stripe: enlace normal listo para printify-6b066a4aeca3203e09099330",
-    "Stripe: enlace normal listo para printify-6b0e182152de3f08940de97e",
-    "Stripe: enlace normal listo para printify-6b0a2366527d73062d024da8",
-    "Stripe: enlace normal listo para printify-6b0a235a527d73062d024d93",
-    "Stripe: enlace normal listo para printify-6b0a2374cc80e1f59c0655f7",
-    "Stripe: enlace normal listo para printify-6b08d1f7c87e8df47b0948ca",
-    "Stripe: enlace normal listo para printify-6b08d1d908b8102972074ebe",
-    "Stripe: enlace normal listo para printify-6b08d1e4d4c50971c203623a",
-    "Stripe: enlace normal listo para printify-6b08d1f4c87e8df47b0948c2",
-    "Stripe: 19 productos con enlace de pago nuevo en esta hora",
-    "⏱ enlaces de pago: 17 s",
+    "Stripe: enlace normal listo para printify-6b0667526db425f6b50b967a-black",
+    "Stripe: enlace normal listo para printify-6b066a5d62f038c4f00b0038-black",
+    "Stripe: 2 productos con enlace de pago nuevo en esta hora",
+    "⏱ enlaces de pago: 1 s",
     "Cambio actualizado: 1 USD = 0.9236 EUR",
     "Listo."
   ]
