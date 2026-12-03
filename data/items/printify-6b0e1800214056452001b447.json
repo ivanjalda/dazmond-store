@@ -1,4 +1,16 @@
 {
+ "ai_cats": [
+  "decor"
+ ],
+ "ai_color": "White and Gold",
+ "ai_copy": true,
+ "ai_done": true,
+ "ai_gender": "unisex",
+ "ai_type": "Mug",
+ "ai_ver": 2,
+ "art_note": "Clean studio product shots with consistent lighting, though standard e-commerce mockups lack high editorial atmosphere.",
+ "art_score": 6,
+ "audited": "2026-12-03",
  "available": true,
  "badge": "new",
  "categories": [
@@ -7,17 +19,17 @@
  "cg": "printify-6b0e1800214056452001b447",
  "color": "",
  "created": "2026-12-01",
- "desc_en": "Clean lines, commanding presence. A DAZMOND & Co. house creation, designed to take you from day to night.",
- "desc_es": "Una pieza pensada para quien no sigue tendencias: las crea. Confeccionada bajo demanda, con un acabado impecable y una silueta que habla por sí sola.",
+ "desc_en": "Elevate your morning rituals with this refined piece from our exclusive collection. The Diamond Monogram motif brings a sophisticated presence to any space. Every detail reflects the timeless elegance of the house. Designed to accompany your moments of pause with absolute distinction. Available made to order with worldwide shipping.",
+ "desc_es": "Eleve sus rituales matutinos con esta pieza refinada de nuestra colección exclusiva. El motivo Diamond Monogram aporta una presencia sofisticada a cualquier espacio. Cada detalle refleja la elegancia atemporal de la casa. Diseñado para acompañar sus momentos de pausa con distinción absoluta. Disponible bajo pedido con envío a todo el mundo.",
+ "details_en": "· Made to order\n· Available with worldwide shipping",
+ "details_es": "· Hecho a pedido\n· Disponible con envío a todo el mundo",
  "display_images": [
   "https://images-api.printify.com/mockup/6b0e1800214056452001b447/62327/3387/diamond-monogram-mug.jpg?camera_label=front",
   "https://images-api.printify.com/mockup/6b0e1800214056452001b447/62327/3389/diamond-monogram-mug.jpg?camera_label=right",
   "https://images-api.printify.com/mockup/6b0e1800214056452001b447/62327/3391/diamond-monogram-mug.jpg?camera_label=left",
-  "https://images-api.printify.com/mockup/6b0e1800214056452001b447/62327/6562/diamond-monogram-mug.jpg?camera_label=context",
   "https://images-api.printify.com/mockup/6b0e1800214056452001b447/62328/3388/diamond-monogram-mug.jpg?camera_label=front",
   "https://images-api.printify.com/mockup/6b0e1800214056452001b447/62328/3390/diamond-monogram-mug.jpg?camera_label=right",
-  "https://images-api.printify.com/mockup/6b0e1800214056452001b447/62328/3392/diamond-monogram-mug.jpg?camera_label=left",
-  "https://images-api.printify.com/mockup/6b0e1800214056452001b447/62328/6563/diamond-monogram-mug.jpg?camera_label=context"
+  "https://images-api.printify.com/mockup/6b0e1800214056452001b447/62328/3392/diamond-monogram-mug.jpg?camera_label=left"
  ],
  "draft": false,
  "fam": "diamond-monogram-mug",
@@ -26,15 +38,16 @@
  "id": "printify-6b0e1800214056452001b447",
  "img_checked": "2026-12-01",
  "look": [
-  "printful-382149130"
+  "printify-6b0e181c3e54c7dbe7059ad1"
  ],
  "material": "",
  "name_en": "Diamond Monogram Mug",
- "name_es": "Taza Diamond Monogram",
+ "name_es": "Taza Monograma Diamond",
  "needs_review": false,
+ "needs_studio": true,
  "page": false,
  "price_usd": 51.99,
- "rank": 1400,
+ "rank": 7,
  "shipping_usd": 28.59,
  "shipping_worst_usd": 28.59,
  "shop_category": "",

@@ -1,5 +1,18 @@
 {
+ "ai_cats": [
+  "hombre/chandal-sudaderas",
+  "mujer/chaqueta-sudadera-sueter"
+ ],
+ "ai_color": "Black",
+ "ai_copy": true,
+ "ai_done": true,
+ "ai_gender": "unisex",
  "ai_priority": true,
+ "ai_type": "Sweatshirt",
+ "ai_ver": 2,
+ "art_note": "Standard e-commerce flat lay and mockup photography lacking high-end lighting and campaign depth.",
+ "art_score": 5,
+ "audited": "2026-12-03",
  "available": true,
  "badge": "new",
  "categories": [
@@ -9,13 +22,14 @@
  "cg": "printify-6b0e182cf8e856821b07e8dd",
  "color": "Black",
  "created": "2026-12-01",
- "desc_en": "Clean lines, commanding presence. A DAZMOND & Co. house creation, designed to take you from day to night.",
- "desc_es": "Líneas limpias, presencia rotunda. Una creación de la casa DAZMOND & Co., diseñada para acompañarte del día a la noche.",
+ "desc_en": "A refined expression of contemporary elegance. The Maison Logo sweatshirt defines an imposing silhouette in deep black, punctuated by the golden contrast of the house institutional emblem. Designed for absolute comfort and magnetic presence, this piece transcends temporal trends. Each garment is individually crafted to order exclusively. Available with worldwide shipping.",
+ "desc_es": "Una expresión depurada de la elegancia contemporánea. La sudadera Maison Logo define una silueta imponente en negro profundo, marcada por el contraste dorado del emblema institucional de la casa. Diseñada para un confort absoluto y una presencia magnética, esta pieza trasciende las tendencias temporales. Cada prenda se confecciona de manera individual bajo pedido exclusivo. Disponible con envíos a todo el mundo.",
+ "details_en": "· Made to order\n· Worldwide shipping",
+ "details_es": "· Hecho a pedido\n· Envío a todo el mundo",
  "display_images": [
   "https://images-api.printify.com/mockup/6b0e182cf8e856821b07e8dd/25459/98502/maison-logo-crewneck.jpg?camera_label=front",
   "https://images-api.printify.com/mockup/6b0e182cf8e856821b07e8dd/25459/98503/maison-logo-crewneck.jpg?camera_label=back",
-  "https://images-api.printify.com/mockup/6b0e182cf8e856821b07e8dd/25459/100648/maison-logo-crewneck.jpg?camera_label=folded",
-  "https://images-api.printify.com/mockup/6b0e182cf8e856821b07e8dd/25459/128101/maison-logo-crewneck.jpg?camera_label=folded-2"
+  "https://images-api.printify.com/mockup/6b0e182cf8e856821b07e8dd/25459/100648/maison-logo-crewneck.jpg?camera_label=folded"
  ],
  "draft": false,
  "fam": "maison-logo-crewneck",
@@ -24,18 +38,19 @@
  "id": "printify-6b0e182cf8e856821b07e8dd",
  "img_checked": "2026-12-01",
  "look": [
-  "printify-6b06675510baa70da607308a",
-  "printful-365090873",
-  "printful-351492575-collegiate-royal",
-  "printful-361906822"
+  "printify-6b0e17df52de3f08940de921",
+  "printify-6b0f6452ce19445fe00c3c5d",
+  "printify-6b0f644d00e40320de0b0c79",
+  "printify-6b0f646dab3469c58701e652-black"
  ],
  "material": "",
- "name_en": "Maison Logo Sweatshirt · Black",
- "name_es": "Sudadera Maison Logo · Negro",
+ "name_en": "Maison Logo Sweatshirt",
+ "name_es": "Sudadera Maison Logo",
  "needs_review": false,
+ "needs_studio": true,
  "page": false,
  "price_usd": 45.99,
- "rank": 391,
+ "rank": 9,
  "shipping_usd": 8.79,
  "shipping_worst_usd": 8.79,
  "shop_category": "",

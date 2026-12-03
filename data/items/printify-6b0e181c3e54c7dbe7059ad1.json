@@ -1,4 +1,16 @@
 {
+ "ai_cats": [
+  "decor"
+ ],
+ "ai_color": "white",
+ "ai_copy": true,
+ "ai_done": true,
+ "ai_gender": "unisex",
+ "ai_type": "mug",
+ "ai_ver": 2,
+ "art_note": "Clean studio and lifestyle imagery capturing the refined aesthetic of the brand.",
+ "art_score": 8,
+ "audited": "2026-12-03",
  "available": true,
  "badge": "new",
  "categories": [
@@ -7,17 +19,17 @@
  "cg": "printify-6b0e181c3e54c7dbe7059ad1",
  "color": "",
  "created": "2026-12-01",
- "desc_en": "Clean lines, commanding presence. A DAZMOND & Co. house creation, designed to take you from day to night.",
- "desc_es": "Una pieza pensada para quien no sigue tendencias: las crea. Confeccionada bajo demanda, con un acabado impecable y una silueta que habla por sí sola.",
+ "desc_en": "A sublime expression of everyday elegance. This piece reflects a commitment to refined design and understated sophistication. Every detail evokes the house tradition of excellence. Ideal for elevating your morning rituals with a touch of timeless distinction. Made to order with worldwide shipping available.",
+ "desc_es": "Una expresion sublime de elegancia cotidiana. Esta pieza refleja el compromiso con el diseño refinado y la sofisticacion discreta. Cada detalle evoca la tradicion de excelencia de la casa. Ideal para elevar sus momentos matutinos con un toque de distincion atemporal. Pieza elaborada bajo pedido con disponibilidad de envio a todo el mundo.",
+ "details_en": "· Made to order",
+ "details_es": "· Hecho bajo pedido",
  "display_images": [
   "https://images-api.printify.com/mockup/6b0e181c3e54c7dbe7059ad1/62327/3387/maison-crest-mug.jpg?camera_label=front",
   "https://images-api.printify.com/mockup/6b0e181c3e54c7dbe7059ad1/62327/3389/maison-crest-mug.jpg?camera_label=right",
   "https://images-api.printify.com/mockup/6b0e181c3e54c7dbe7059ad1/62327/3391/maison-crest-mug.jpg?camera_label=left",
-  "https://images-api.printify.com/mockup/6b0e181c3e54c7dbe7059ad1/62327/6562/maison-crest-mug.jpg?camera_label=context",
   "https://images-api.printify.com/mockup/6b0e181c3e54c7dbe7059ad1/62328/3388/maison-crest-mug.jpg?camera_label=front",
   "https://images-api.printify.com/mockup/6b0e181c3e54c7dbe7059ad1/62328/3390/maison-crest-mug.jpg?camera_label=right",
-  "https://images-api.printify.com/mockup/6b0e181c3e54c7dbe7059ad1/62328/3392/maison-crest-mug.jpg?camera_label=left",
-  "https://images-api.printify.com/mockup/6b0e181c3e54c7dbe7059ad1/62328/6563/maison-crest-mug.jpg?camera_label=context"
+  "https://images-api.printify.com/mockup/6b0e181c3e54c7dbe7059ad1/62328/3392/maison-crest-mug.jpg?camera_label=left"
  ],
  "draft": false,
  "fam": "maison-crest-mug",
@@ -26,15 +38,16 @@
  "id": "printify-6b0e181c3e54c7dbe7059ad1",
  "img_checked": "2026-12-01",
  "look": [
-  "printful-382149130"
+  "printify-6b0e1800214056452001b447"
  ],
  "material": "",
  "name_en": "Maison Crest Mug",
  "name_es": "Taza Maison Crest",
  "needs_review": false,
+ "needs_studio": false,
  "page": false,
  "price_usd": 51.99,
- "rank": 1401,
+ "rank": 8,
  "shipping_usd": 28.59,
  "shipping_worst_usd": 28.59,
  "shop_category": "",
