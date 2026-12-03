@@ -368,7 +368,49 @@
     ],
     "position": "front_right_leg",
     "ph_w": 2174,
-    "ph_h": 4053
+    "ph_h": 4053,
+    "areas": [
+      {
+        "position": "front_right_leg",
+        "w": 2174,
+        "h": 4053
+      },
+      {
+        "position": "front_left_leg",
+        "w": 2174,
+        "h": 4053
+      },
+      {
+        "position": "back_right_leg",
+        "w": 2764,
+        "h": 4264
+      },
+      {
+        "position": "back_left_leg",
+        "w": 2764,
+        "h": 4264
+      },
+      {
+        "position": "pocket_right",
+        "w": 1267,
+        "h": 1990
+      },
+      {
+        "position": "Pocket_lining_right",
+        "w": 1267,
+        "h": 1990
+      },
+      {
+        "position": "pocket_left",
+        "w": 1267,
+        "h": 1990
+      },
+      {
+        "position": "Pocket_lining_left",
+        "w": 1267,
+        "h": 1990
+      }
+    ]
   },
   "banador-hombre": {
     "blueprint_id": 589,
@@ -664,6 +706,322 @@
         "position": "left_leg_cuff_panel",
         "w": 1465,
         "h": 744
+      }
+    ]
+  },
+  "body-mujer": {
+    "blueprint_id": 561,
+    "blueprint": "Infant Baby Rib Bodysuit",
+    "provider_id": 70,
+    "provider": "Printed Mint",
+    "variant_ids": [
+      70808,
+      70812,
+      70813,
+      70814,
+      70815,
+      70817,
+      70820,
+      70821,
+      70822,
+      70823,
+      70824,
+      70825,
+      70828,
+      70829,
+      70830,
+      70831,
+      71313,
+      71314,
+      71315,
+      71317,
+      71318,
+      71319,
+      71320,
+      71321,
+      71322,
+      71323,
+      71324
+    ],
+    "position": "front",
+    "ph_w": 1576,
+    "ph_h": 1800,
+    "areas": [
+      {
+        "position": "front",
+        "w": 1576,
+        "h": 1800
+      }
+    ]
+  },
+  "banador-mujer": {
+    "blueprint_id": 350,
+    "blueprint": "Women's One-piece Swimsuit (AOP)",
+    "provider_id": 14,
+    "provider": "ArtsAdd",
+    "variant_ids": [
+      44449,
+      44450,
+      44451,
+      44452,
+      44453,
+      44454,
+      44455,
+      44456,
+      44457,
+      44458,
+      44459,
+      44460,
+      44461,
+      44462,
+      44463,
+      44464,
+      44465,
+      44466,
+      44467,
+      44468,
+      44469,
+      44470,
+      44471,
+      44472,
+      44473,
+      44474,
+      44475,
+      44476,
+      44477,
+      44478,
+      44479,
+      44480,
+      44481,
+      44482,
+      44483,
+      44484,
+      44485,
+      44486,
+      44487,
+      44488,
+      44489,
+      44490,
+      44491,
+      44492,
+      44493,
+      44494,
+      44495,
+      44496,
+      44497,
+      44498,
+      44499,
+      44500,
+      44501,
+      44502,
+      44503,
+      44504,
+      44505,
+      44506,
+      44507,
+      44508,
+      44509,
+      44510,
+      44511,
+      44512,
+      44513,
+      44514,
+      44515,
+      44516,
+      44517,
+      44518
+    ],
+    "position": "front",
+    "ph_w": 2620,
+    "ph_h": 3677,
+    "areas": [
+      {
+        "position": "front",
+        "w": 2620,
+        "h": 3677
+      },
+      {
+        "position": "back",
+        "w": 2484,
+        "h": 2999
+      },
+      {
+        "position": "strap",
+        "w": 1677,
+        "h": 690
+      }
+    ]
+  },
+  "pantalon-hombre": {
+    "blueprint_id": 757,
+    "blueprint": "Men's Jogger Shorts (AOP)",
+    "provider_id": 85,
+    "provider": "Custom Luxe",
+    "variant_ids": [
+      74413,
+      74414,
+      74415,
+      74416,
+      74417
+    ],
+    "position": "front_right_leg",
+    "ph_w": 2278,
+    "ph_h": 3738,
+    "areas": [
+      {
+        "position": "front_right_leg",
+        "w": 2278,
+        "h": 3738
+      },
+      {
+        "position": "front_left_leg",
+        "w": 2277,
+        "h": 3738
+      },
+      {
+        "position": "back_right_leg",
+        "w": 2819,
+        "h": 3741
+      },
+      {
+        "position": "back_left_leg",
+        "w": 2819,
+        "h": 3741
+      },
+      {
+        "position": "right_inner_pocket_front",
+        "w": 1091,
+        "h": 1950
+      },
+      {
+        "position": "right_inner_pocket_back",
+        "w": 1201,
+        "h": 1950
+      },
+      {
+        "position": "left_inner_pocket_front",
+        "w": 1091,
+        "h": 1950
+      },
+      {
+        "position": "left_inner_pocket_back",
+        "w": 1201,
+        "h": 1950
+      },
+      {
+        "position": "pocket_welt_right",
+        "w": 354,
+        "h": 1358
+      },
+      {
+        "position": "pocket_welt_left",
+        "w": 354,
+        "h": 1358
+      },
+      {
+        "position": "inner_back_pocket",
+        "w": 1181,
+        "h": 2244
+      },
+      {
+        "position": "back_pocket_welt_outer",
+        "w": 1181,
+        "h": 354
+      },
+      {
+        "position": "back_pocket_welt_inner",
+        "w": 1181,
+        "h": 354
+      }
+    ]
+  },
+  "pantalon-mujer": {
+    "blueprint_id": 7758,
+    "blueprint": "Women's French Terry Wide Leg Pants",
+    "provider_id": 217,
+    "provider": "Fulfill Engine",
+    "variant_ids": [
+      327672,
+      327676,
+      327678,
+      327681,
+      327683,
+      327691,
+      327693,
+      327694,
+      327696,
+      327697,
+      327698,
+      327700,
+      327701,
+      327702,
+      327704,
+      327705,
+      327706,
+      327707,
+      327708,
+      327709,
+      327711,
+      327712,
+      327713,
+      327714,
+      327715,
+      327717,
+      327718,
+      327719
+    ],
+    "position": "front_left_leg_dtf",
+    "ph_w": 1200,
+    "ph_h": 4200,
+    "areas": [
+      {
+        "position": "front_left_leg_dtf",
+        "w": 1200,
+        "h": 4200
+      },
+      {
+        "position": "front_right_leg_dtf",
+        "w": 1200,
+        "h": 4200
+      }
+    ]
+  },
+  "vestido": {
+    "blueprint_id": 1262,
+    "blueprint": "Women's Skater Dress (AOP)",
+    "provider_id": 47,
+    "provider": "Miami Sublimation",
+    "variant_ids": [
+      95203,
+      95204,
+      95205,
+      95206,
+      95207,
+      95208
+    ],
+    "position": "front_top",
+    "ph_w": 2464,
+    "ph_h": 2339,
+    "areas": [
+      {
+        "position": "front_top",
+        "w": 2464,
+        "h": 2339
+      },
+      {
+        "position": "back_top",
+        "w": 2464,
+        "h": 2340
+      },
+      {
+        "position": "front_bottom",
+        "w": 7454,
+        "h": 3769
+      },
+      {
+        "position": "back_bottom",
+        "w": 7454,
+        "h": 3769
       }
     ]
   }

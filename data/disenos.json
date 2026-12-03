@@ -227,13 +227,21 @@
       "fit": 2
     },
     "diamond-lattice-bordeaux-pattern__falda-lapiz-pantalon-mujer-body-mujer-vestido-pijama.png": {
-      "status": "error",
+      "status": "pendiente",
       "products": {
-        "falda-lapiz": "6b0ca3fe00d0f80543061540"
+        "falda-lapiz": "6b0ca3fe00d0f80543061540",
+        "pantalon-mujer": "6b10bbd412c8b0f54f106d6c",
+        "vestido": "6b10bbe5d975bbaf0310595c"
       },
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "error": "no encuentro 'Wide Leg Pants (AOP)' en el catálogo de Printify",
-      "omitidas": {}
+      "omitidas": {
+        "body-mujer": "ya hay 2 diseños nuevos de esta prenda esta semana"
+      },
+      "fechas": {
+        "pantalon-mujer": "2026-12-03",
+        "vestido": "2026-12-03"
+      }
     },
     "diamond-lattice-navy-pattern__pantalon-hombre-bermuda-hombre-camisa-hombre-pijama.png": {
       "status": "error",
@@ -384,13 +392,21 @@
       "fit": 2
     },
     "crest-medallion-202611300-pattern__body-mujer-banador-mujer-banador-hombre.png": {
-      "status": "error",
-      "products": {},
+      "status": "hecho",
+      "products": {
+        "body-mujer": "6b10bb662cb1dea858034602",
+        "banador-mujer": "6b10bb716a11cc2435030608"
+      },
       "omitidas": {
         "banador-hombre": "regla de calidad"
       },
-      "date": "2026-12-02",
-      "error": "no encuentro 'Bodysuit (AOP)' en el catálogo de Printify"
+      "date": "2026-12-03",
+      "error": "no encuentro 'Bodysuit (AOP)' en el catálogo de Printify",
+      "fechas": {
+        "body-mujer": "2026-12-03",
+        "banador-mujer": "2026-12-03"
+      },
+      "fit": 2
     },
     "riviera-deco-202611302-pattern__corbata-bolso-cojin.png": {
       "status": "hecho",
@@ -548,22 +564,38 @@
       "fit": 2
     },
     "club-stripe-202612020-pattern__body-mujer-banador-mujer-banador-hombre.png": {
-      "status": "error",
-      "products": {},
+      "status": "hecho",
+      "products": {
+        "body-mujer": "6b10bb23b39962257a0fd1d8",
+        "banador-mujer": "6b10bb3124970dfabc071312"
+      },
       "omitidas": {
         "banador-hombre": "regla de calidad"
       },
-      "date": "2026-12-02",
-      "error": "no encuentro 'Bodysuit (AOP)' en el catálogo de Printify"
+      "date": "2026-12-03",
+      "error": "no encuentro 'Bodysuit (AOP)' en el catálogo de Printify",
+      "fechas": {
+        "body-mujer": "2026-12-03",
+        "banador-mujer": "2026-12-03"
+      },
+      "fit": 2
     },
     "diamond-lattice-202612021-pattern__pantalon-hombre-pantalon-mujer-bermuda-hombre.png": {
-      "status": "error",
-      "products": {},
+      "status": "hecho",
+      "products": {
+        "pantalon-hombre": "6b10bb8b24970dfabc071387",
+        "bermuda-hombre": "6b10bba0d975bbaf031058f2"
+      },
       "omitidas": {
         "pantalon-mujer": "regla de calidad"
       },
-      "date": "2026-12-02",
-      "error": "no encuentro 'Men's Joggers (AOP)' en el catálogo de Printify"
+      "date": "2026-12-03",
+      "error": "no encuentro 'Men's Joggers (AOP)' en el catálogo de Printify",
+      "fechas": {
+        "pantalon-hombre": "2026-12-03",
+        "bermuda-hombre": "2026-12-03"
+      },
+      "fit": 2
     },
     "imperial-medallion-202612022-pattern__corbata-bolso-cojin.png": {
       "status": "hecho",
@@ -609,6 +641,71 @@
         "camisa-hombre": "2026-12-02"
       },
       "date": "2026-12-02",
+      "fit": 2
+    },
+    "baroque-medallion-202612032-pattern__corbata-bolso-cojin.png": {
+      "status": "hecho",
+      "products": {},
+      "omitidas": {
+        "corbata": "ya hay 2 diseños nuevos de esta prenda esta semana",
+        "bolso": "ya hay 2 diseños nuevos de esta prenda esta semana",
+        "cojin": "ya hay 2 diseños nuevos de esta prenda esta semana"
+      },
+      "date": "2026-12-03",
+      "fit": 2
+    },
+    "bold-logo-ii__camiseta-camiseta-premium-sudadera-capucha-sudadera.png": {
+      "status": "hecho",
+      "products": {},
+      "omitidas": {
+        "camiseta": "ya hay 2 diseños nuevos de esta prenda esta semana",
+        "camiseta-premium": "ya hay 2 diseños nuevos de esta prenda esta semana",
+        "sudadera-capucha": "ya hay 2 diseños nuevos de esta prenda esta semana",
+        "sudadera": "ya hay 2 diseños nuevos de esta prenda esta semana"
+      },
+      "date": "2026-12-03",
+      "fit": 2
+    },
+    "club-stripe-202612033-pattern__pijama-boxer-hombre.png": {
+      "status": "hecho",
+      "products": {
+        "pijama": "6b10bb502cb1dea8580345d7",
+        "boxer-hombre": "6b10bb619168ead975106a75"
+      },
+      "omitidas": {},
+      "fechas": {
+        "pijama": "2026-12-03",
+        "boxer-hombre": "2026-12-03"
+      },
+      "date": "2026-12-03",
+      "fit": 2
+    },
+    "d-monogram-ii__sudadera-capucha-cojin-bolso-taza.png": {
+      "status": "hecho",
+      "products": {},
+      "omitidas": {
+        "sudadera-capucha": "ya hay 2 diseños nuevos de esta prenda esta semana",
+        "cojin": "ya hay 2 diseños nuevos de esta prenda esta semana",
+        "bolso": "ya hay 2 diseños nuevos de esta prenda esta semana",
+        "taza": "ya hay 2 diseños nuevos de esta prenda esta semana"
+      },
+      "date": "2026-12-03",
+      "fit": 2
+    },
+    "diamond-lattice-202612031-pattern__pantalon-hombre-pantalon-mujer-bermuda-hombre.png": {
+      "status": "hecho",
+      "products": {
+        "pantalon-hombre": "6b10bbb9880d9c08ef0afd67",
+        "bermuda-hombre": "6b10bbcc9168ead975106b2a"
+      },
+      "omitidas": {
+        "pantalon-mujer": "regla de calidad"
+      },
+      "fechas": {
+        "pantalon-hombre": "2026-12-03",
+        "bermuda-hombre": "2026-12-03"
+      },
+      "date": "2026-12-03",
       "fit": 2
     }
   }
