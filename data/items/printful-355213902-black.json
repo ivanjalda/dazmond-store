@@ -32,8 +32,10 @@
  "available": true,
  "badge": "new",
  "categories": [
-  "hombre/polos"
+  "hombre/polos",
+  "mujer/polo"
  ],
+ "cats_curador": "2026-12-03",
  "cg": "printful-355213902",
  "color": "Black",
  "created": "2026-11-22",
@@ -46,6 +48,10 @@
  ],
  "draft": false,
  "fam": "heritage",
+ "fixed_cats": [
+  "hombre/polos",
+  "mujer/polo"
+ ],
  "gender": "men",
  "hidden": false,
  "id": "printful-355213902-black",
@@ -63,7 +69,7 @@
  "needs_studio": true,
  "page": true,
  "price_usd": 47.99,
- "rank": 629,
+ "rank": 632,
  "shipping_usd": 7.0,
  "shipping_worst_usd": 7.0,
  "shop_category": "Ropa y accesorios > Prendas de vestir > Prendas de ropa superiores > Polos",
