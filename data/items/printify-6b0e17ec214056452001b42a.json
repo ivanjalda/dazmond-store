@@ -1,4 +1,16 @@
 {
+ "ai_cats": [
+  "decor"
+ ],
+ "ai_color": "navy",
+ "ai_copy": true,
+ "ai_done": true,
+ "ai_gender": "unisex",
+ "ai_type": "cushion",
+ "ai_ver": 2,
+ "art_note": "Clean studio isolation shots with sharp detail focus, maintaining a refined aesthetic.",
+ "art_score": 6,
+ "audited": "2026-12-03",
  "available": true,
  "badge": "new",
  "categories": [
@@ -7,8 +19,10 @@
  "cg": "printify-6b0e17ec214056452001b42a",
  "color": "",
  "created": "2026-12-01",
- "desc_en": "Clean lines, commanding presence. A DAZMOND & Co. house creation, designed to take you from day to night.",
- "desc_es": "Líneas limpias, presencia rotunda. Una creación de la casa DAZMOND & Co., diseñada para acompañarte del día a la noche.",
+ "desc_en": "Elevate living spaces with the Crest Medallion cushion. Styled with a sophisticated geometric motif and the iconic house insignia. Deep tones and subtle contrasts define the piece's aesthetic. A refined expression of design for modern interiors. Each piece is made to order to ensure absolute exclusivity. Available with worldwide shipping.",
+ "desc_es": "Eleve los espacios habitables con el cojín Crest Medallion. Diseñado con un sofisticado motivo geométrico y la icónica insignia de la casa. Tonos profundos y contrastes sutiles que definen la estética de la pieza. Una expresión refinada de diseño para interiores modernos. Cada pieza se confecciona bajo demanda para garantizar una exclusividad absoluta. Disponible para envío a todo el mundo.",
+ "details_en": "· Made-to-order piece\n· Worldwide shipping available",
+ "details_es": "· Confección bajo demanda\n· Envío disponible a todo el mundo",
  "display_images": [
   "https://images-api.printify.com/mockup/6b0e17ec214056452001b42a/41521/47613/crest-medallion-202612012-pattern-cushion.jpg?camera_label=front",
   "https://images-api.printify.com/mockup/6b0e17ec214056452001b42a/41521/47617/crest-medallion-202612012-pattern-cushion.jpg?camera_label=back",
@@ -29,14 +43,15 @@
   "printify-6b0e1800214056452001b447"
  ],
  "material": "",
- "name_en": "Crest Medallion Pattern Cushion",
- "name_es": "Cojín Crest Medallion Pattern",
+ "name_en": "Crest Medallion Cushion",
+ "name_es": "Cojín Crest Medallion",
  "needs_review": false,
+ "needs_studio": true,
  "page": true,
- "price_usd": 82.99,
- "rank": 1406,
- "shipping_usd": 17.69,
- "shipping_worst_usd": 17.69,
+ "price_usd": 72.99,
+ "rank": 15,
+ "shipping_usd": 10.19,
+ "shipping_worst_usd": 12.79,
  "shop_category": "",
  "shop_verified": false,
  "size_chart": null,
@@ -60,7 +75,7 @@
   "46777781644160316023"
  ],
  "source_title": "Crest Medallion 202612012 Pattern Cushion",
- "stripe_payment_link": "https://buy.stripe.com/00wdRa3QU6mwfD0dKS1h80g",
+ "stripe_payment_link": "https://buy.stripe.com/9B614o736aCM76ueOW1h80D",
  "supplier": "Printify",
  "supplier_id": "6b0e17ec214056452001b42a",
  "visual_verified": false

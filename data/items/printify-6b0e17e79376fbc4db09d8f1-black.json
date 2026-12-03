@@ -1,5 +1,17 @@
 {
+ "ai_cats": [
+  "hombre/bolsos-carteras",
+  "mujer/bolsos-carteras"
+ ],
+ "ai_color": "Black",
+ "ai_copy": true,
+ "ai_done": true,
+ "ai_gender": "unisex",
  "ai_priority": true,
+ "ai_type": "tote bag",
+ "ai_ver": 2,
+ "art_note": "Flat digital product rendering against a plain white background, lacking the depth and sophistication of luxury editorial photography.",
+ "art_score": 3,
  "available": true,
  "badge": "new",
  "categories": [
@@ -9,8 +21,10 @@
  "cg": "printify-6b0e17e79376fbc4db09d8f1",
  "color": "Black",
  "created": "2026-12-01",
- "desc_en": "Clean lines, commanding presence. A DAZMOND & Co. house creation, designed to take you from day to night.",
- "desc_es": "Líneas limpias, presencia rotunda. Una creación de la casa DAZMOND & Co., diseñada para acompañarte del día a la noche.",
+ "desc_en": "An arresting presence for contemporary life. This tote bag pairs a refined aesthetic with uncompromising functionality. The patterned medallion motif introduces a subtle, distinguished contrast against the dark backdrop. Designed to accompany daily transits with a sober and deliberate elegance. Each piece is crafted exclusively upon request, ensuring rigorous attention to detail. Available for worldwide shipping.",
+ "desc_es": "Una presencia imponente para la vida contemporánea. Este bolso tote combina una estética depurada con una funcionalidad impecable. El motivo de medallón estampado aporta un contraste sutil y distinguido sobre el fondo oscuro. Diseñado para acompañar los desplazamientos diarios con una elegancia sobria y deliberada. Cada pieza se confecciona exclusivamente bajo pedido, garantizando una atención rigurosa a los detalles. Disponible para envío a todo el mundo.",
+ "details_en": "· Made-to-order piece\n· Worldwide shipping available",
+ "details_es": "· Confección exclusiva bajo pedido\n· Envío a todo el mundo disponible",
  "display_images": [
   "https://images-api.printify.com/mockup/6b0e17e79376fbc4db09d8f1/119445/109797/crest-medallion-202612012-pattern-tote.jpg?camera_label=front",
   "https://images-api.printify.com/mockup/6b0e17e79376fbc4db09d8f1/119445/109798/crest-medallion-202612012-pattern-tote.jpg?camera_label=back"
@@ -20,6 +34,7 @@
  "fixed_cats": [
   "mujer/bolsos-carteras"
  ],
+ "gender": "women",
  "hidden": false,
  "hidden_reason": null,
  "id": "printify-6b0e17e79376fbc4db09d8f1-black",
@@ -31,12 +46,13 @@
   "printify-6b0f646dab3469c58701e652-black"
  ],
  "material": "",
- "name_en": "Crest Medallion Pattern Bag · Black",
- "name_es": "Bolso Crest Medallion Pattern · Negro",
+ "name_en": "Crest Medallion Tote Bag · Black",
+ "name_es": "Bolso Tote Crest Medallion · Negro",
  "needs_review": false,
+ "needs_studio": true,
  "page": true,
  "price_usd": 35.99,
- "rank": 1420,
+ "rank": 10,
  "shipping_usd": 4.95,
  "shipping_worst_usd": 4.95,
  "shop_category": "",

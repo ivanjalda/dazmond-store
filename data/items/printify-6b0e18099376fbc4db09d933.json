@@ -1,5 +1,18 @@
 {
+ "ai_cats": [
+  "hombre/camiseta",
+  "mujer/camisetas-blusas-tops"
+ ],
+ "ai_color": "black",
+ "ai_copy": true,
+ "ai_done": true,
+ "ai_gender": "unisex",
  "ai_priority": true,
+ "ai_type": "T-shirt",
+ "ai_ver": 2,
+ "art_note": "Clean studio presentation with consistent lighting, though standard e-commerce compositions lack high editorial drama.",
+ "art_score": 6,
+ "audited": "2026-12-03",
  "available": true,
  "badge": "new",
  "categories": [
@@ -9,16 +22,16 @@
  "cg": "printify-6b0e18099376fbc4db09d933",
  "color": "Black",
  "created": "2026-12-01",
- "desc_en": "Uncompromising American elegance. Each piece is produced only when you order it, so what you wear is as exclusive as you are.",
- "desc_es": "Líneas limpias, presencia rotunda. Una creación de la casa DAZMOND & Co., diseñada para acompañarte del día a la noche.",
+ "desc_en": "The definitive house silhouette defines quiet, resolute elegance. Crafted with precision to offer an impeccable presence, this piece features the signature house emblem in refined tonal contrast against a deep black backdrop. Each garment is meticulously crafted to order in the United States to ensure exclusivity and uncompromising execution. Designed for a modern wardrobe that values sophisticated minimalism, this t-shirt pairs effortlessly with structured tailoring or relaxed denim. Available exclusively through our online flagship with worldwide shipping.",
+ "desc_es": "La silueta definitiva de la casa define una elegancia sobria y decidida. Confeccionada con precisión para ofrecer una presencia impecable, esta pieza presenta el emblema característico de la casa en un contraste tonal refinado sobre un fondo negro profundo. Cada prenda se elabora meticulosamente bajo pedido en los Estados Unidos para garantizar exclusividad y perfección artesanal. Diseñada para un guardarropa moderno que valora el minimalismo sofisticado, esta camiseta combina sin esfuerzo con sastrería estructurada o denim relajado. Disponible exclusivamente a través de nuestra tienda online con envíos internacionales.",
+ "details_en": "· Made to order in the United States\n· Worldwide shipping available",
+ "details_es": "· Hecho a pedido en los Estados Unidos\n· Envío a todo el mundo disponible",
  "display_images": [
   "https://images-api.printify.com/mockup/6b0e18099376fbc4db09d933/12124/102005/maison-crest-tee.jpg?camera_label=front-2",
   "https://images-api.printify.com/mockup/6b0e18099376fbc4db09d933/12124/102006/maison-crest-tee.jpg?camera_label=back-2",
   "https://images-api.printify.com/mockup/6b0e18099376fbc4db09d933/12124/102001/maison-crest-tee.jpg?camera_label=folded",
-  "https://images-api.printify.com/mockup/6b0e18099376fbc4db09d933/12124/127735/maison-crest-tee.jpg?camera_label=folded-2",
   "https://images-api.printify.com/mockup/6b0e18099376fbc4db09d933/12124/102002/maison-crest-tee.jpg?camera_label=hanging-1",
-  "https://images-api.printify.com/mockup/6b0e18099376fbc4db09d933/12124/102003/maison-crest-tee.jpg?camera_label=hanging-2",
-  "https://images-api.printify.com/mockup/6b0e18099376fbc4db09d933/12124/102004/maison-crest-tee.jpg?camera_label=hanging-3"
+  "https://images-api.printify.com/mockup/6b0e18099376fbc4db09d933/12124/102003/maison-crest-tee.jpg?camera_label=hanging-2"
  ],
  "draft": false,
  "fam": "maison-crest-tee",
@@ -33,14 +46,15 @@
   "printify-6b0e1810ec79e9c1cb0db86e"
  ],
  "material": "",
- "name_en": "Maison Crest Tee · Black",
- "name_es": "Camiseta Maison Crest · Negro",
+ "name_en": "Maison Crest Black T-Shirt",
+ "name_es": "Camiseta Maison Crest Negra",
  "needs_review": false,
+ "needs_studio": true,
  "page": true,
- "price_usd": 28.99,
- "rank": 332,
- "shipping_usd": 7.99,
- "shipping_worst_usd": 7.99,
+ "price_usd": 24.99,
+ "rank": 13,
+ "shipping_usd": 4.95,
+ "shipping_worst_usd": 4.95,
  "shop_category": "",
  "shop_verified": false,
  "size_chart": null,
@@ -66,7 +80,7 @@
   "87828407454792613460"
  ],
  "source_title": "Maison Crest Tee",
- "stripe_payment_link": "https://buy.stripe.com/dRm7sMafi7qA4YmcGO1h23j",
+ "stripe_payment_link": "https://buy.stripe.com/00wbJ29be12c2QecGO1h80B",
  "supplier": "Printify",
  "supplier_id": "6b0e18099376fbc4db09d933",
  "visual_verified": false

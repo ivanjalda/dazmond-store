@@ -1,5 +1,18 @@
 {
+ "ai_cats": [
+  "hombre/chandal-sudaderas",
+  "mujer/chaqueta-sudadera-sueter"
+ ],
+ "ai_color": "Black",
+ "ai_copy": true,
+ "ai_done": true,
+ "ai_gender": "unisex",
  "ai_priority": true,
+ "ai_type": "Hoodie",
+ "ai_ver": 2,
+ "art_note": "Clean studio presentation with consistent lighting, though standard e-commerce styling lacks high editorial drama.",
+ "art_score": 6,
+ "audited": "2026-12-03",
  "available": true,
  "badge": "new",
  "categories": [
@@ -9,15 +22,16 @@
  "cg": "printify-6b0e17fa693dc3d55a046253",
  "color": "Black",
  "created": "2026-12-01",
- "desc_en": "Clean lines, commanding presence. A DAZMOND & Co. house creation, designed to take you from day to night.",
- "desc_es": "Elegancia americana sin concesiones. Cada unidad se produce solo cuando la pides, para que lo que vistas sea tan exclusivo como tú.",
+ "desc_en": "This hoodie merges a relaxed silhouette with a refined graphic design. Crafted with meticulous attention to detail, it features the contrasting Diamond Monogram motif. The dark aesthetic projects a sophisticated and modern presence. Designed to offer versatility without compromising the house's distinct character. An essential piece for contemporary wardrobes valuing sobriety and visual impact. Each piece is made to order. Available with worldwide shipping.",
+ "desc_es": "Esta sudadera combina una silueta relajada con un diseño gráfico refinado. Confeccionada con atención al detalle, presenta el motivo Diamond Monogram en contraste. Su estética oscura proyecta una presencia sofisticada y moderna. Diseñada para ofrecer versatilidad sin renunciar al carácter distintivo de la casa. Una pieza esencial para guardarropas contemporáneos que valoran la sobriedad y el impacto visual. Cada pieza se confecciona bajo pedido. Disponible con envío a todo el mundo.",
+ "details_en": "· Made to order",
+ "details_es": "· Hecho a pedido",
  "display_images": [
   "https://images-api.printify.com/mockup/6b0e17fa693dc3d55a046253/32920/98424/diamond-monogram-hoodie.jpg?camera_label=front",
   "https://images-api.printify.com/mockup/6b0e17fa693dc3d55a046253/32920/98425/diamond-monogram-hoodie.jpg?camera_label=back",
   "https://images-api.printify.com/mockup/6b0e17fa693dc3d55a046253/32920/98426/diamond-monogram-hoodie.jpg?camera_label=back-2",
   "https://images-api.printify.com/mockup/6b0e17fa693dc3d55a046253/32920/98432/diamond-monogram-hoodie.jpg?camera_label=folded",
-  "https://images-api.printify.com/mockup/6b0e17fa693dc3d55a046253/32920/100685/diamond-monogram-hoodie.jpg?camera_label=front-collar-closeup",
-  "https://images-api.printify.com/mockup/6b0e17fa693dc3d55a046253/32920/127738/diamond-monogram-hoodie.jpg?camera_label=front-2"
+  "https://images-api.printify.com/mockup/6b0e17fa693dc3d55a046253/32920/100685/diamond-monogram-hoodie.jpg?camera_label=front-collar-closeup"
  ],
  "draft": false,
  "fam": "diamond-monogram-hoodie",
@@ -32,12 +46,13 @@
   "printify-6b0f646dab3469c58701e652-black"
  ],
  "material": "",
- "name_en": "Diamond Monogram Sweatshirt · Black",
- "name_es": "Sudadera Diamond Monogram · Negro",
+ "name_en": "Black Diamond Monogram Hoodie",
+ "name_es": "Sudadera Diamond Monogram Negra",
  "needs_review": false,
+ "needs_studio": true,
  "page": true,
  "price_usd": 72.99,
- "rank": 352,
+ "rank": 12,
  "shipping_usd": 8.79,
  "shipping_worst_usd": 8.79,
  "shop_category": "",

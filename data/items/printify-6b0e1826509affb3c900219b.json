@@ -1,5 +1,18 @@
 {
+ "ai_cats": [
+  "hombre/camiseta",
+  "mujer/camisetas-blusas-tops"
+ ],
+ "ai_color": "Black",
+ "ai_copy": true,
+ "ai_done": true,
+ "ai_gender": "unisex",
  "ai_priority": true,
+ "ai_type": "T-shirt",
+ "ai_ver": 2,
+ "art_note": "Clean studio presentation with flat lay and hanger variations, maintaining a minimalist aesthetic.",
+ "art_score": 5,
+ "audited": "2026-12-03",
  "available": true,
  "badge": "new",
  "categories": [
@@ -9,8 +22,10 @@
  "cg": "printify-6b0e1826509affb3c900219b",
  "color": "Black",
  "created": "2026-12-01",
- "desc_en": "Clean lines, commanding presence. A DAZMOND & Co. house creation, designed to take you from day to night.",
- "desc_es": "Líneas limpias, presencia rotunda. Una creación de la casa DAZMOND & Co., diseñada para acompañarte del día a la noche.",
+ "desc_en": "A refined expression of modern tailoring. This piece redefines contemporary simplicity with a structured design and clean lines. Crafted to order to ensure absolute exclusivity. Every detail reflects the house's relentless pursuit of elegance and sophistication. Available with worldwide shipping.",
+ "desc_es": "Una expresión depurada de la sastrería moderna. Esta pieza redefine la simplicidad contemporánea con un diseño estructurado y líneas limpias. Confeccionada bajo pedido para garantizar una exclusividad absoluta. Cada detalle refleja la búsqueda incesante de elegancia y sofisticación de la casa. Disponible con envío a todo el mundo.",
+ "details_en": "· Made to order\n· Worldwide shipping",
+ "details_es": "· Hecho a pedido\n· Envío a todo el mundo",
  "display_images": [
   "https://images-api.printify.com/mockup/6b0e1826509affb3c900219b/18102/102044/maison-logo-jersey-tee.jpg?camera_label=front-2",
   "https://images-api.printify.com/mockup/6b0e1826509affb3c900219b/18102/102045/maison-logo-jersey-tee.jpg?camera_label=back-2",
@@ -34,14 +49,15 @@
   "printify-6b0e1810ec79e9c1cb0db86e"
  ],
  "material": "",
- "name_en": "Maison Logo Tee · Black",
- "name_es": "Camiseta Maison Logo · Negro",
+ "name_en": "Maison Logo Tee",
+ "name_es": "Camiseta Maison Logo",
  "needs_review": false,
+ "needs_studio": true,
  "page": true,
- "price_usd": 37.99,
- "rank": 1405,
- "shipping_usd": 7.99,
- "shipping_worst_usd": 7.99,
+ "price_usd": 33.99,
+ "rank": 14,
+ "shipping_usd": 4.95,
+ "shipping_worst_usd": 4.95,
  "shop_category": "",
  "shop_verified": false,
  "size_chart": null,
@@ -69,7 +85,7 @@
   "13574733262557204707"
  ],
  "source_title": "Maison Logo Jersey Tee",
- "stripe_payment_link": "https://buy.stripe.com/00w8wQ5Z2eT29eCayG1h80f",
+ "stripe_payment_link": "https://buy.stripe.com/4gMcN687afX60I6fT01h80C",
  "supplier": "Printify",
  "supplier_id": "6b0e1826509affb3c900219b",
  "visual_verified": false
