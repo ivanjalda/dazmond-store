@@ -519,6 +519,11 @@
       "fecha": "2026-12-03",
       "ok": false,
       "motivo": "El diseño del estampado se corta abruptamente en la parte inferior, dando una apariencia de baja calidad y falta de acab"
+    },
+    "printify-6b08d1dcedc552ae3508a8dd-oyster": {
+      "fecha": "2026-12-03",
+      "ok": false,
+      "motivo": "El estampado presenta una calidad de impresión deficiente, con zonas borrosas y falta de nitidez que no cumplen con los "
     }
   },
   "log": [
@@ -846,6 +851,11 @@
       "t": "2026-12-03 03:49",
       "ok": 0,
       "no": 4
+    },
+    {
+      "t": "2026-12-03 04:50",
+      "ok": 0,
+      "no": 1
     }
   ],
   "envios": {
