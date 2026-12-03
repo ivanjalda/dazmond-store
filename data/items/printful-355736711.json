@@ -22,8 +22,10 @@
  "available": true,
  "badge": "new",
  "categories": [
-  "hombre/camisas"
+  "hombre/camisas",
+  "mujer/camisas"
  ],
+ "cats_curador": "2026-12-03",
  "cg": "printful-355736711",
  "color": "White",
  "created": "2026-11-22",
@@ -36,6 +38,10 @@
  ],
  "draft": false,
  "fam": "royal-amethyst",
+ "fixed_cats": [
+  "hombre/camisas",
+  "mujer/camisas"
+ ],
  "gender": "men",
  "hidden": false,
  "id": "printful-355736711",
@@ -53,7 +59,7 @@
  "needs_studio": true,
  "page": true,
  "price_usd": 64.99,
- "rank": 399,
+ "rank": 1252,
  "shipping_usd": 7.0,
  "shipping_worst_usd": 7.0,
  "shop_category": "Ropa y accesorios > Prendas de vestir > Prendas de ropa superiores > Camisas",
