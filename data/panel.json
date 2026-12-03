@@ -1,7 +1,7 @@
 {
   "key": "",
   "owner": "891c8a9d330d7ced174a2a53929b4b26e365eca63e3fd0649e6c10ab07123735",
-  "updated": "2026-12-03 12:42 UTC",
+  "updated": "2026-12-03 13:42 UTC",
   "totals": {
     "catalogo": 2752,
     "a_la_vista": 2404,
@@ -13,7 +13,7 @@
     "sin_boton_de_pago": 0,
     "seccion_dudosa": 9,
     "ventas_30_dias": 0,
-    "visitas_30_dias": 2696,
+    "visitas_30_dias": 2702,
     "fotos_de_campana": 0
   },
   "reasons": {
@@ -167,6 +167,15 @@
   "top_sales": [],
   "top_views": [
     {
+      "id": "printify-6b07806db4135d2dee0d5e27-black",
+      "n": "Bolso Tote Placa Dorada · Negro",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b07806db4135d2dee0d5e27/119445/109797/gold-plaque-tote.jpg?camera_label=front",
+      "c": "mujer/bolsos-carteras",
+      "pr": 27.99,
+      "v": 7
+    },
+    {
       "id": "printify-6b066744255f2587670ee018",
       "n": "Conjunto Pijama Corto DAZ Art",
       "s": "Printify",
@@ -245,15 +254,6 @@
       "img": "https://files.cdn.printful.com/files/d2e/d2e12e000869e4515d84a32c538f6d00_preview.png",
       "c": "decor",
       "pr": 52.99,
-      "v": 2
-    },
-    {
-      "id": "printful-350459260",
-      "n": "Fundas Para Lata Soul Manifest",
-      "s": "Printful",
-      "img": "https://files.cdn.printful.com/files/4d9/4d9af8078f89cb62c098bb43f6cc5edc_preview.png",
-      "c": "decor",
-      "pr": 14.99,
       "v": 2
     }
   ],
@@ -3472,15 +3472,15 @@
     "CSV leído: telegram.csv",
     "Printify: 163 piezas leídas",
     "Printful: 769 piezas (0 actualizadas ahora)",
-    "⏱ lectura de proveedores: 18 s",
+    "⏱ lectura de proveedores: 21 s",
     "Productos en catálogo: 2752 · a la vista: 2408 · archivados: 344",
     "⏱ catálogo, precios y limpieza: 0 s",
     "Stripe: ventas leídas de 0 productos",
     "Firebase: visitas leídas de 2651 piezas",
-    "⏱ ventas, visitas y cupones: 3 s",
+    "⏱ ventas, visitas y cupones: 4 s",
     "Campaña activa: gala-invierno · 0 ofertas · 24 regalos",
     "⏱ revisión con IA: 0 s",
-    "⏱ vigilante: 702 s",
+    "⏱ vigilante: 434 s",
     "⏱ estudio de fotos: 0 s",
     "⏱ enlaces de pago: 0 s",
     "Cambio actualizado: 1 USD = 0.9211 EUR",
