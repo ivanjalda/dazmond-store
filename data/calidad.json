@@ -499,6 +499,26 @@
       "fecha": "2026-12-03",
       "ok": false,
       "motivo": "El diseño parece un mockup digital básico y no un producto de lujo terminado."
+    },
+    "printify-6b08d1dfedc552ae3508a8e1": {
+      "fecha": "2026-12-03",
+      "ok": false,
+      "motivo": "El diseño presenta un patrón repetitivo básico y poco sofisticado que carece de la exclusividad y el acabado artesanal p"
+    },
+    "printify-6b08d1f7c87e8df47b0948ca": {
+      "fecha": "2026-12-03",
+      "ok": false,
+      "motivo": "El diseño carece de la sofisticación y el acabado premium esperados en una marca de lujo, pareciendo un montaje digital "
+    },
+    "printify-6b08d1f4c87e8df47b0948c2": {
+      "fecha": "2026-12-03",
+      "ok": false,
+      "motivo": "El diseño es un mockup digital básico y plano, carece de la calidad, textura y acabado premium esperados en una marca de"
+    },
+    "printify-6b08d1dcedc552ae3508a8dd-black": {
+      "fecha": "2026-12-03",
+      "ok": false,
+      "motivo": "El diseño del estampado se corta abruptamente en la parte inferior, dando una apariencia de baja calidad y falta de acab"
     }
   },
   "log": [
@@ -821,6 +841,11 @@
       "t": "2026-12-03 02:43",
       "ok": 4,
       "no": 19
+    },
+    {
+      "t": "2026-12-03 03:49",
+      "ok": 0,
+      "no": 4
     }
   ],
   "envios": {
@@ -829,6 +854,7 @@
   },
   "intentos": {
     "printify-6b08d1dfedc552ae3508a8e1": 1,
-    "printify-6b08d1f7c87e8df47b0948ca": 1
+    "printify-6b08d1f7c87e8df47b0948ca": 1,
+    "printify-6b08d1dcedc552ae3508a8dd-oyster": 1
   }
 }
