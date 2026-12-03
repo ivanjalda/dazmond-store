@@ -1,31 +1,31 @@
 {
   "key": "",
   "owner": "891c8a9d330d7ced174a2a53929b4b26e365eca63e3fd0649e6c10ab07123735",
-  "updated": "2026-12-03 00:46 UTC",
+  "updated": "2026-12-03 01:42 UTC",
   "totals": {
-    "catalogo": 2744,
-    "a_la_vista": 2457,
-    "disenos_a_la_vista": 929,
-    "ocultos": 287,
-    "ia_revisados": 2667,
+    "catalogo": 2752,
+    "a_la_vista": 2412,
+    "disenos_a_la_vista": 920,
+    "ocultos": 340,
+    "ia_revisados": 2675,
     "ia_pendientes": 0,
-    "con_boton_de_pago": 2457,
+    "con_boton_de_pago": 2412,
     "sin_boton_de_pago": 0,
     "seccion_dudosa": 9,
     "ventas_30_dias": 0,
-    "visitas_30_dias": 2692,
+    "visitas_30_dias": 2696,
     "fotos_de_campana": 0
   },
   "reasons": {
     "Vigilante": 4,
-    "Archivado": 182,
+    "Archivado": 235,
     "Ya no está en el proveedor": 100,
     "No es un producto (venía de Shopify)": 1
   },
   "suppliers": {
     "Printify": {
-      "visibles": 111,
-      "ocultos": 282
+      "visibles": 66,
+      "ocultos": 335
     },
     "Printful": {
       "visibles": 769,
@@ -151,8 +151,11 @@
     },
     {
       "date": "2026-12-03",
-      "n": 0,
-      "fixes": []
+      "n": 2,
+      "fixes": [
+        "Vestido Midi de Volantes · Blanco: inspección IA: era t-shirt (unisex) → hombre/camiseta, mujer/camisetas-blusas-tops",
+        "Vestido Midi de Volantes · Blanco: inspección IA: era t-shirt (unisex) → hombre/camiseta, mujer/camisetas-blusas-tops"
+      ]
     }
   ],
   "top_sales": [],
@@ -165,6 +168,15 @@
       "c": "mujer/batas-pijamas",
       "pr": 48.99,
       "v": 6
+    },
+    {
+      "id": "printful-351492575-collegiate-royal",
+      "n": "Polo Gold Crest · Collegiate Royal",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/69c/69cde56bd526681458d9760dd94bcb79_preview.png",
+      "c": "hombre/polos",
+      "pr": 25.0,
+      "v": 5
     },
     {
       "id": "printful-365090873",
@@ -236,15 +248,6 @@
       "img": "https://files.cdn.printful.com/files/4d9/4d9af8078f89cb62c098bb43f6cc5edc_preview.png",
       "c": "decor",
       "pr": 14.99,
-      "v": 2
-    },
-    {
-      "id": "printful-351973407",
-      "n": "Camiseta de Tirantes Botanical Eucalyptus",
-      "s": "Printful",
-      "img": "https://files.cdn.printful.com/files/035/03533450d2de45984d667307a9408f69_preview.png",
-      "c": "mujer/camisetas-blusas-tops",
-      "pr": 37.99,
       "v": 2
     }
   ],
@@ -358,6 +361,483 @@
       "c": "mujer/trajes-bano",
       "pr": 42.99,
       "why": "Vigilante: repetido de shopify-design-swimsuit-set-front-side-printingmade-in-usa-azul-medio-profundo"
+    },
+    {
+      "id": "printify-6b10bb23b39962257a0fd1d8-black",
+      "n": "Body Club Stripe · Negro",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b10bb23b39962257a0fd1d8/70824/137312/club-stripe-202612020-pattern-bodysuit.jpg?camera_label=neck-label-inner",
+      "c": "mujer/bodies",
+      "pr": 40.99,
+      "why": "Archivado: calidad"
+    },
+    {
+      "id": "printify-6b10bb23b39962257a0fd1d8-butter",
+      "n": "Body Club Stripe · Butter",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b10bb23b39962257a0fd1d8/71321/137312/club-stripe-202612020-pattern-bodysuit.jpg?camera_label=neck-label-inner",
+      "c": "mujer/bodies",
+      "pr": 40.99,
+      "why": "Archivado: calidad"
+    },
+    {
+      "id": "printify-6b10bb23b39962257a0fd1d8-caribbean",
+      "n": "Body Club Stripe · Caribbean",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b10bb23b39962257a0fd1d8/71322/108571/club-stripe-202612020-pattern-bodysuit.jpg?camera_label=front",
+      "c": "mujer/bodies",
+      "pr": 40.99,
+      "why": "Archivado: calidad"
+    },
+    {
+      "id": "printify-6b10bb23b39962257a0fd1d8-heather",
+      "n": "Body Club Stripe · Heather",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b10bb23b39962257a0fd1d8/70825/137312/club-stripe-202612020-pattern-bodysuit.jpg?camera_label=neck-label-inner",
+      "c": "mujer/bodies",
+      "pr": 40.99,
+      "why": "Archivado: calidad"
+    },
+    {
+      "id": "printify-6b10bb23b39962257a0fd1d8-hot-pink",
+      "n": "Body Club Stripe · Hot Pink",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b10bb23b39962257a0fd1d8/71323/137312/club-stripe-202612020-pattern-bodysuit.jpg?camera_label=neck-label-inner",
+      "c": "mujer/bodies",
+      "pr": 40.99,
+      "why": "Archivado: calidad"
+    },
+    {
+      "id": "printify-6b10bb23b39962257a0fd1d8-natural",
+      "n": "Body Club Stripe · Natural",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b10bb23b39962257a0fd1d8/71324/108571/club-stripe-202612020-pattern-bodysuit.jpg?camera_label=front",
+      "c": "mujer/bodies",
+      "pr": 40.99,
+      "why": "Archivado: calidad"
+    },
+    {
+      "id": "printify-6b10bb23b39962257a0fd1d8-pink",
+      "n": "Body Club Stripe · Rosa",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b10bb23b39962257a0fd1d8/70828/137312/club-stripe-202612020-pattern-bodysuit.jpg?camera_label=neck-label-inner",
+      "c": "mujer/bodies",
+      "pr": 40.99,
+      "why": "Archivado: calidad"
+    },
+    {
+      "id": "printify-6b10bb23b39962257a0fd1d8-red",
+      "n": "Body Club Stripe · Rojo",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b10bb23b39962257a0fd1d8/70829/137312/club-stripe-202612020-pattern-bodysuit.jpg?camera_label=neck-label-inner",
+      "c": "mujer/bodies",
+      "pr": 40.99,
+      "why": "Archivado: calidad"
+    },
+    {
+      "id": "printify-6b10bb23b39962257a0fd1d8-royal",
+      "n": "Body Club Stripe · Royal",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b10bb23b39962257a0fd1d8/70830/137312/club-stripe-202612020-pattern-bodysuit.jpg?camera_label=neck-label-inner",
+      "c": "mujer/bodies",
+      "pr": 40.99,
+      "why": "Archivado: calidad"
+    },
+    {
+      "id": "printify-6b10bb23b39962257a0fd1d8-white",
+      "n": "Body Club Stripe · Blanco",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b10bb23b39962257a0fd1d8/70831/137312/club-stripe-202612020-pattern-bodysuit.jpg?camera_label=neck-label-inner",
+      "c": "mujer/bodies",
+      "pr": 40.99,
+      "why": "Archivado: calidad"
+    },
+    {
+      "id": "printify-6b10bb662cb1dea858034602-black",
+      "n": "Body con Patrón Medallón · Negro",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b10bb662cb1dea858034602/70824/137312/crest-medallion-202611300-pattern-bodysuit.jpg?camera_label=neck-label-inner",
+      "c": "mujer/bodies",
+      "pr": 40.99,
+      "why": "Archivado: calidad"
+    },
+    {
+      "id": "printify-6b10bb662cb1dea858034602-butter",
+      "n": "Body con Patrón Medallón · Butter",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b10bb662cb1dea858034602/71321/137312/crest-medallion-202611300-pattern-bodysuit.jpg?camera_label=neck-label-inner",
+      "c": "mujer/bodies",
+      "pr": 40.99,
+      "why": "Archivado: calidad"
+    },
+    {
+      "id": "printify-6b10bb662cb1dea858034602-caribbean",
+      "n": "Body con Patrón Medallón · Caribbean",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b10bb662cb1dea858034602/71322/137312/crest-medallion-202611300-pattern-bodysuit.jpg?camera_label=neck-label-inner",
+      "c": "mujer/bodies",
+      "pr": 40.99,
+      "why": "Archivado: calidad"
+    },
+    {
+      "id": "printify-6b10bb662cb1dea858034602-heather",
+      "n": "Body con Patrón Medallón · Heather",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b10bb662cb1dea858034602/70825/137312/crest-medallion-202611300-pattern-bodysuit.jpg?camera_label=neck-label-inner",
+      "c": "mujer/bodies",
+      "pr": 40.99,
+      "why": "Archivado: calidad"
+    },
+    {
+      "id": "printify-6b10bb662cb1dea858034602-hot-pink",
+      "n": "Body con Patrón Medallón · Hot Pink",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b10bb662cb1dea858034602/71323/137312/crest-medallion-202611300-pattern-bodysuit.jpg?camera_label=neck-label-inner",
+      "c": "mujer/bodies",
+      "pr": 40.99,
+      "why": "Archivado: calidad"
+    },
+    {
+      "id": "printify-6b10bb662cb1dea858034602-natural",
+      "n": "Body con Patrón Medallón · Natural",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b10bb662cb1dea858034602/71324/137312/crest-medallion-202611300-pattern-bodysuit.jpg?camera_label=neck-label-inner",
+      "c": "mujer/bodies",
+      "pr": 40.99,
+      "why": "Archivado: calidad"
+    },
+    {
+      "id": "printify-6b10bb662cb1dea858034602-pink",
+      "n": "Body con Patrón Medallón · Rosa",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b10bb662cb1dea858034602/70828/137312/crest-medallion-202611300-pattern-bodysuit.jpg?camera_label=neck-label-inner",
+      "c": "mujer/bodies",
+      "pr": 40.99,
+      "why": "Archivado: calidad"
+    },
+    {
+      "id": "printify-6b10bb662cb1dea858034602-red",
+      "n": "Body con Patrón Medallón · Rojo",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b10bb662cb1dea858034602/70829/137312/crest-medallion-202611300-pattern-bodysuit.jpg?camera_label=neck-label-inner",
+      "c": "mujer/bodies",
+      "pr": 40.99,
+      "why": "Archivado: calidad"
+    },
+    {
+      "id": "printify-6b10bb662cb1dea858034602-royal",
+      "n": "Body con Patrón Medallón · Royal",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b10bb662cb1dea858034602/70830/137312/crest-medallion-202611300-pattern-bodysuit.jpg?camera_label=neck-label-inner",
+      "c": "mujer/bodies",
+      "pr": 40.99,
+      "why": "Archivado: calidad"
+    },
+    {
+      "id": "printify-6b10bb662cb1dea858034602-white",
+      "n": "Body con Patrón Medallón · Blanco",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b10bb662cb1dea858034602/70831/137312/crest-medallion-202611300-pattern-bodysuit.jpg?camera_label=neck-label-inner",
+      "c": "mujer/bodies",
+      "pr": 40.99,
+      "why": "Archivado: calidad"
+    },
+    {
+      "id": "printify-6b10bbe5d975bbaf0310595c",
+      "n": "Vestido skater estampado diamante",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b10bbe5d975bbaf0310595c/95203/94573/diamond-lattice-bordeaux-pattern-skater-dress.jpg?camera_label=front",
+      "c": "mujer/vestidos-monos-petos",
+      "pr": 66.99,
+      "why": "Archivado: calidad"
+    },
+    {
+      "id": "printify-6b10bb3124970dfabc071312-black",
+      "n": "Traje de baño Club Stripe · Negro",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b10bb3124970dfabc071312/44479/969/club-stripe-202612020-pattern-swimsuit.jpg?camera_label=front",
+      "c": "mujer/trajes-bano",
+      "pr": 33.99,
+      "why": "Archivado: calidad"
+    },
+    {
+      "id": "printify-6b10bb3124970dfabc071312-light-pink",
+      "n": "Traje de baño Club Stripe · Light Pink",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b10bb3124970dfabc071312/44480/977/club-stripe-202612020-pattern-swimsuit.jpg?camera_label=front",
+      "c": "mujer/trajes-bano",
+      "pr": 33.99,
+      "why": "Archivado: calidad"
+    },
+    {
+      "id": "printify-6b10bb3124970dfabc071312-navy",
+      "n": "Traje de baño Club Stripe · Azul Marino",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b10bb3124970dfabc071312/44481/973/club-stripe-202612020-pattern-swimsuit.jpg?camera_label=front",
+      "c": "mujer/trajes-bano",
+      "pr": 33.99,
+      "why": "Archivado: calidad"
+    },
+    {
+      "id": "printify-6b10bb3124970dfabc071312-ocean",
+      "n": "Traje de baño Club Stripe · Ocean",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b10bb3124970dfabc071312/44482/972/club-stripe-202612020-pattern-swimsuit.jpg?camera_label=front",
+      "c": "mujer/trajes-bano",
+      "pr": 33.99,
+      "why": "Archivado: calidad"
+    },
+    {
+      "id": "printify-6b10bb3124970dfabc071312-orange",
+      "n": "Traje de baño Club Stripe · Orange",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b10bb3124970dfabc071312/44483/970/club-stripe-202612020-pattern-swimsuit.jpg?camera_label=front",
+      "c": "mujer/trajes-bano",
+      "pr": 33.99,
+      "why": "Archivado: revision"
+    },
+    {
+      "id": "printify-6b10bb3124970dfabc071312-pink",
+      "n": "Traje de baño Club Stripe · Rosa",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b10bb3124970dfabc071312/44484/976/club-stripe-202612020-pattern-swimsuit.jpg?camera_label=front",
+      "c": "mujer/trajes-bano",
+      "pr": 33.99,
+      "why": "Archivado: revision"
+    },
+    {
+      "id": "printify-6b10bb3124970dfabc071312-purple",
+      "n": "Traje de baño Club Stripe · Púrpura",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b10bb3124970dfabc071312/44485/975/club-stripe-202612020-pattern-swimsuit.jpg?camera_label=front",
+      "c": "mujer/trajes-bano",
+      "pr": 33.99,
+      "why": "Archivado: revision"
+    },
+    {
+      "id": "printify-6b10bb3124970dfabc071312-red",
+      "n": "Traje de baño Club Stripe · Rojo",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b10bb3124970dfabc071312/44486/968/club-stripe-202612020-pattern-swimsuit.jpg?camera_label=front",
+      "c": "mujer/trajes-bano",
+      "pr": 33.99,
+      "why": "Archivado: revision"
+    },
+    {
+      "id": "printify-6b10bb3124970dfabc071312-white",
+      "n": "Traje de baño Club Stripe · Blanco",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b10bb3124970dfabc071312/44487/964/club-stripe-202612020-pattern-swimsuit.jpg?camera_label=front",
+      "c": "mujer/trajes-bano",
+      "pr": 33.99,
+      "why": "Archivado: revision"
+    },
+    {
+      "id": "printify-6b10bb3124970dfabc071312-yellow",
+      "n": "Traje de baño Club Stripe · Yellow",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b10bb3124970dfabc071312/44488/971/club-stripe-202612020-pattern-swimsuit.jpg?camera_label=front",
+      "c": "mujer/trajes-bano",
+      "pr": 33.99,
+      "why": "Archivado: revision"
+    },
+    {
+      "id": "printify-6b10bb716a11cc2435030608-black",
+      "n": "Traje de baño Crest Medallion · Negro",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b10bb716a11cc2435030608/44479/969/crest-medallion-202611300-pattern-swimsuit.jpg?camera_label=front",
+      "c": "mujer/trajes-bano",
+      "pr": 33.99,
+      "why": "Archivado: revision"
+    },
+    {
+      "id": "printify-6b10bb716a11cc2435030608-light-pink",
+      "n": "Traje de baño Crest Medallion · Light Pink",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b10bb716a11cc2435030608/44480/977/crest-medallion-202611300-pattern-swimsuit.jpg?camera_label=front",
+      "c": "mujer/trajes-bano",
+      "pr": 33.99,
+      "why": "Archivado: revision"
+    },
+    {
+      "id": "printify-6b10bb716a11cc2435030608-navy",
+      "n": "Traje de baño Crest Medallion · Azul Marino",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b10bb716a11cc2435030608/44481/973/crest-medallion-202611300-pattern-swimsuit.jpg?camera_label=front",
+      "c": "mujer/trajes-bano",
+      "pr": 33.99,
+      "why": "Archivado: revision"
+    },
+    {
+      "id": "printify-6b10bb716a11cc2435030608-ocean",
+      "n": "Traje de baño Crest Medallion · Ocean",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b10bb716a11cc2435030608/44482/972/crest-medallion-202611300-pattern-swimsuit.jpg?camera_label=front",
+      "c": "mujer/trajes-bano",
+      "pr": 33.99,
+      "why": "Archivado: revision"
+    },
+    {
+      "id": "printify-6b10bb716a11cc2435030608-orange",
+      "n": "Traje de baño Crest Medallion · Orange",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b10bb716a11cc2435030608/44483/970/crest-medallion-202611300-pattern-swimsuit.jpg?camera_label=front",
+      "c": "mujer/trajes-bano",
+      "pr": 33.99,
+      "why": "Archivado: revision"
+    },
+    {
+      "id": "printify-6b10bb716a11cc2435030608-pink",
+      "n": "Traje de baño Crest Medallion · Rosa",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b10bb716a11cc2435030608/44484/976/crest-medallion-202611300-pattern-swimsuit.jpg?camera_label=front",
+      "c": "mujer/trajes-bano",
+      "pr": 33.99,
+      "why": "Archivado: revision"
+    },
+    {
+      "id": "printify-6b10bb716a11cc2435030608-purple",
+      "n": "Traje de baño Crest Medallion · Púrpura",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b10bb716a11cc2435030608/44485/975/crest-medallion-202611300-pattern-swimsuit.jpg?camera_label=front",
+      "c": "mujer/trajes-bano",
+      "pr": 33.99,
+      "why": "Archivado: revision"
+    },
+    {
+      "id": "printify-6b10bb716a11cc2435030608-red",
+      "n": "Traje de baño Crest Medallion · Rojo",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b10bb716a11cc2435030608/44486/968/crest-medallion-202611300-pattern-swimsuit.jpg?camera_label=front",
+      "c": "mujer/trajes-bano",
+      "pr": 33.99,
+      "why": "Archivado: revision"
+    },
+    {
+      "id": "printify-6b10bb716a11cc2435030608-white",
+      "n": "Traje de baño Crest Medallion · Blanco",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b10bb716a11cc2435030608/44487/964/crest-medallion-202611300-pattern-swimsuit.jpg?camera_label=front",
+      "c": "mujer/trajes-bano",
+      "pr": 33.99,
+      "why": "Archivado: revision"
+    },
+    {
+      "id": "printify-6b10bb716a11cc2435030608-yellow",
+      "n": "Traje de baño Crest Medallion · Yellow",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b10bb716a11cc2435030608/44488/971/crest-medallion-202611300-pattern-swimsuit.jpg?camera_label=front",
+      "c": "mujer/trajes-bano",
+      "pr": 33.99,
+      "why": "Archivado: revision"
+    },
+    {
+      "id": "printify-6b10bb502cb1dea8580345d7",
+      "n": "Conjunto de Pijama Club Stripe",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b10bb502cb1dea8580345d7/107695/105029/club-stripe-202612033-pattern-pajama-set.jpg?camera_label=front",
+      "c": "hombre/albornoz-pijama",
+      "pr": 61.99,
+      "why": "Archivado: revision"
+    },
+    {
+      "id": "printify-6b10bbd412c8b0f54f106d6c-black",
+      "n": "Pantalones de Pierna Ancha Lattice · Negro",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b10bbd412c8b0f54f106d6c/327676/130713/diamond-lattice-bordeaux-pattern-wide-leg-trousers.jpg?camera_label=front-left-leg",
+      "c": "hombre/pantalones",
+      "pr": 87.99,
+      "why": "Archivado: revision"
+    },
+    {
+      "id": "printify-6b10bbd412c8b0f54f106d6c-heather-grey",
+      "n": "Pantalones de Pierna Ancha Lattice · Heather Grey",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b10bbd412c8b0f54f106d6c/327693/130713/diamond-lattice-bordeaux-pattern-wide-leg-trousers.jpg?camera_label=front-left-leg",
+      "c": "hombre/pantalones",
+      "pr": 87.99,
+      "why": "Archivado: revision"
+    },
+    {
+      "id": "printify-6b10bbd412c8b0f54f106d6c-lieutenant",
+      "n": "Pantalones de Pierna Ancha Lattice · Lieutenant",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b10bbd412c8b0f54f106d6c/327712/130713/diamond-lattice-bordeaux-pattern-wide-leg-trousers.jpg?camera_label=front-left-leg",
+      "c": "hombre/pantalones",
+      "pr": 87.99,
+      "why": "Archivado: revision"
+    },
+    {
+      "id": "printify-6b10bbd412c8b0f54f106d6c-powder-blue",
+      "n": "Pantalones de Pierna Ancha Lattice · Powder Blue",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b10bbd412c8b0f54f106d6c/327694/130713/diamond-lattice-bordeaux-pattern-wide-leg-trousers.jpg?camera_label=front-left-leg",
+      "c": "hombre/pantalones",
+      "pr": 87.99,
+      "why": "Archivado: revision"
+    },
+    {
+      "id": "printify-6b10bbd412c8b0f54f106d6c-powder-pink",
+      "n": "Pantalones de Pierna Ancha Lattice · Powder Pink",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b10bbd412c8b0f54f106d6c/327718/130713/diamond-lattice-bordeaux-pattern-wide-leg-trousers.jpg?camera_label=front-left-leg",
+      "c": "mujer/pantalones",
+      "pr": 87.99,
+      "why": "Archivado: revision"
+    },
+    {
+      "id": "printify-6b10bbd412c8b0f54f106d6c-savana",
+      "n": "Pantalones de Pierna Ancha Lattice · Savana",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b10bbd412c8b0f54f106d6c/327706/130713/diamond-lattice-bordeaux-pattern-wide-leg-trousers.jpg?camera_label=front-left-leg",
+      "c": "mujer/pantalones",
+      "pr": 87.99,
+      "why": "Archivado: revision"
+    },
+    {
+      "id": "printify-6b10bb619168ead975106a75",
+      "n": "Bóxer Club Stripe",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b10bb619168ead975106a75/61882/2577/club-stripe-202612033-pattern-boxer-briefs.jpg?camera_label=front",
+      "c": "hombre/ropa-interior",
+      "pr": 41.99,
+      "why": "Archivado: revision"
+    },
+    {
+      "id": "printify-6b10bb8b24970dfabc071387",
+      "n": "Joggers Sastreados Diamond Lattice",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b10bb8b24970dfabc071387/74413/45076/diamond-lattice-202612021-pattern-tailored-joggers.jpg?camera_label=closeup",
+      "c": "hombre/chandal-sudaderas",
+      "pr": 55.99,
+      "why": "Archivado: revision"
+    },
+    {
+      "id": "printify-6b10bba0d975bbaf031058f2",
+      "n": "Bermudas Diamond Lattice",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b10bba0d975bbaf031058f2/76804/24869/diamond-lattice-202612021-pattern-board-shorts.jpg?camera_label=front",
+      "c": "hombre/pantalones-cortos",
+      "pr": 36.99,
+      "why": "Archivado: revision"
+    },
+    {
+      "id": "printify-6b10bbb9880d9c08ef0afd67",
+      "n": "Joggers Sastre Diamond Lattice",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b10bbb9880d9c08ef0afd67/74413/21128/diamond-lattice-202612031-pattern-tailored-joggers.jpg?camera_label=front",
+      "c": "hombre/chandal-sudaderas",
+      "pr": 55.99,
+      "why": "Archivado: revision"
+    },
+    {
+      "id": "printify-6b10bbcc9168ead975106b2a",
+      "n": "Bermudas Diamond Lattice",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b10bbcc9168ead975106b2a/76804/24869/diamond-lattice-202612031-pattern-board-shorts.jpg?camera_label=front",
+      "c": "hombre/pantalones-cortos",
+      "pr": 36.99,
+      "why": "Archivado: revision"
     },
     {
       "id": "printify-6b0e17df52de3f08940de921",
@@ -2908,64 +3388,34 @@
     }
   ],
   "log": [
-    "Estudio de fotos: Google no permite crear imágenes con esta clave gratuita hoy. Se reintenta mañana.",
-    "Estudio de fotos: 0 fotos de campaña nuevas (de 1 intentos)",
-    "⏱ estudio de fotos: 1 s",
-    "Stripe: enlace normal listo para printify-6b10bb23b39962257a0fd1d8-black",
-    "Stripe: enlace normal listo para printify-6b10bb23b39962257a0fd1d8-butter",
-    "Stripe: enlace normal listo para printify-6b10bb23b39962257a0fd1d8-caribbean",
-    "Stripe: enlace normal listo para printify-6b10bb23b39962257a0fd1d8-heather",
-    "Stripe: enlace normal listo para printify-6b10bb23b39962257a0fd1d8-hot-pink",
-    "Stripe: enlace normal listo para printify-6b10bb23b39962257a0fd1d8-natural",
-    "Stripe: enlace normal listo para printify-6b10bb23b39962257a0fd1d8-pink",
-    "Stripe: enlace normal listo para printify-6b10bb23b39962257a0fd1d8-red",
-    "Stripe: enlace normal listo para printify-6b10bb23b39962257a0fd1d8-royal",
-    "Stripe: enlace normal listo para printify-6b10bb23b39962257a0fd1d8-white",
-    "Stripe: enlace normal listo para printify-6b10bb662cb1dea858034602-black",
-    "Stripe: enlace normal listo para printify-6b10bb662cb1dea858034602-butter",
-    "Stripe: enlace normal listo para printify-6b10bb662cb1dea858034602-caribbean",
-    "Stripe: enlace normal listo para printify-6b10bb662cb1dea858034602-heather",
-    "Stripe: enlace normal listo para printify-6b10bb662cb1dea858034602-hot-pink",
-    "Stripe: enlace normal listo para printify-6b10bb662cb1dea858034602-natural",
-    "Stripe: enlace normal listo para printify-6b10bb662cb1dea858034602-pink",
-    "Stripe: enlace normal listo para printify-6b10bb662cb1dea858034602-red",
-    "Stripe: enlace normal listo para printify-6b10bb662cb1dea858034602-royal",
-    "Stripe: enlace normal listo para printify-6b10bb662cb1dea858034602-white",
-    "Stripe: enlace normal listo para printify-6b10bbe5d975bbaf0310595c",
-    "Stripe: enlace normal listo para printify-6b10bb3124970dfabc071312-black",
-    "Stripe: enlace normal listo para printify-6b10bb3124970dfabc071312-light-pink",
-    "Stripe: enlace normal listo para printify-6b10bb3124970dfabc071312-navy",
-    "Stripe: enlace normal listo para printify-6b10bb3124970dfabc071312-ocean",
-    "Stripe: enlace normal listo para printify-6b10bb3124970dfabc071312-orange",
-    "Stripe: enlace normal listo para printify-6b10bb3124970dfabc071312-pink",
-    "Stripe: enlace normal listo para printify-6b10bb3124970dfabc071312-purple",
-    "Stripe: enlace normal listo para printify-6b10bb3124970dfabc071312-red",
-    "Stripe: enlace normal listo para printify-6b10bb3124970dfabc071312-white",
-    "Stripe: enlace normal listo para printify-6b10bb3124970dfabc071312-yellow",
-    "Stripe: enlace normal listo para printify-6b10bb716a11cc2435030608-black",
-    "Stripe: enlace normal listo para printify-6b10bb716a11cc2435030608-light-pink",
-    "Stripe: enlace normal listo para printify-6b10bb716a11cc2435030608-navy",
-    "Stripe: enlace normal listo para printify-6b10bb716a11cc2435030608-ocean",
-    "Stripe: enlace normal listo para printify-6b10bb716a11cc2435030608-orange",
-    "Stripe: enlace normal listo para printify-6b10bb716a11cc2435030608-pink",
-    "Stripe: enlace normal listo para printify-6b10bb716a11cc2435030608-purple",
-    "Stripe: enlace normal listo para printify-6b10bb716a11cc2435030608-red",
-    "Stripe: enlace normal listo para printify-6b10bb716a11cc2435030608-white",
-    "Stripe: enlace normal listo para printify-6b10bb716a11cc2435030608-yellow",
-    "Stripe: enlace normal listo para printify-6b10bb502cb1dea8580345d7",
-    "Stripe: enlace normal listo para printify-6b10bbd412c8b0f54f106d6c-black",
-    "Stripe: enlace normal listo para printify-6b10bbd412c8b0f54f106d6c-heather-grey",
-    "Stripe: enlace normal listo para printify-6b10bbd412c8b0f54f106d6c-lieutenant",
-    "Stripe: enlace normal listo para printify-6b10bbd412c8b0f54f106d6c-powder-blue",
-    "Stripe: enlace normal listo para printify-6b10bbd412c8b0f54f106d6c-powder-pink",
-    "Stripe: enlace normal listo para printify-6b10bbd412c8b0f54f106d6c-savana",
-    "Stripe: enlace normal listo para printify-6b10bb619168ead975106a75",
-    "Stripe: enlace normal listo para printify-6b10bb8b24970dfabc071387",
-    "Stripe: enlace normal listo para printify-6b10bba0d975bbaf031058f2",
-    "Stripe: enlace normal listo para printify-6b10bbb9880d9c08ef0afd67",
-    "Stripe: enlace normal listo para printify-6b10bbcc9168ead975106b2a",
-    "Stripe: 53 productos con enlace de pago nuevo en esta hora",
-    "⏱ enlaces de pago: 31 s",
+    "Dirección de la tienda: https://dazmond.com",
+    "CSV leído: nuevos_productos.csv",
+    "CSV leído: shopify_productos.csv",
+    "CSV leído: telegram.csv",
+    "Printify: 163 piezas leídas",
+    "Printful: 769 piezas (0 actualizadas ahora)",
+    "⏱ lectura de proveedores: 23 s",
+    "Productos en catálogo: 2752 · a la vista: 2416 · archivados: 336",
+    "⏱ catálogo, precios y limpieza: 0 s",
+    "Stripe: ventas leídas de 0 productos",
+    "Firebase: visitas leídas de 2651 piezas",
+    "⏱ ventas, visitas y cupones: 5 s",
+    "Campaña activa: gala-invierno · 0 ofertas · 24 regalos",
+    "IA: 8 productos revisados (fotos, guía de tallas y textos) · quedan 0",
+    "⏱ revisión con IA: 122 s",
+    "Vigilante: 2 correcciones en esta hora",
+    "⏱ vigilante: 122 s",
+    "⏱ estudio de fotos: 0 s",
+    "Stripe: enlace normal listo para printify-6b10c91234cb734f740312e0",
+    "Stripe: enlace normal listo para printify-6b10c91c683ba99dde0d69ae",
+    "Stripe: enlace normal listo para printify-6b10c90334cb734f740312bd-black",
+    "Stripe: enlace normal listo para printify-6b10c90334cb734f740312bd-heather-grey",
+    "Stripe: enlace normal listo para printify-6b10c90334cb734f740312bd-lieutenant",
+    "Stripe: enlace normal listo para printify-6b10c90334cb734f740312bd-powder-blue",
+    "Stripe: enlace normal listo para printify-6b10c90334cb734f740312bd-powder-pink",
+    "Stripe: enlace normal listo para printify-6b10c90334cb734f740312bd-savana",
+    "Stripe: 8 productos con enlace de pago nuevo en esta hora",
+    "⏱ enlaces de pago: 5 s",
     "Cambio actualizado: 1 USD = 0.9211 EUR",
     "Listo."
   ]

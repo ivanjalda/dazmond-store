@@ -428,7 +428,19 @@
     ],
     "position": "right_leg",
     "ph_w": 6000,
-    "ph_h": 4500
+    "ph_h": 4500,
+    "areas": [
+      {
+        "position": "right_leg",
+        "w": 6000,
+        "h": 4500
+      },
+      {
+        "position": "left_leg",
+        "w": 6000,
+        "h": 4500
+      }
+    ]
   },
   "boxer-hombre": {
     "blueprint_id": 406,
