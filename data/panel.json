@@ -1,15 +1,15 @@
 {
   "key": "",
   "owner": "891c8a9d330d7ced174a2a53929b4b26e365eca63e3fd0649e6c10ab07123735",
-  "updated": "2026-12-03 23:42 UTC",
+  "updated": "2026-12-04 00:42 UTC",
   "totals": {
-    "catalogo": 2752,
-    "a_la_vista": 2426,
-    "disenos_a_la_vista": 937,
+    "catalogo": 2753,
+    "a_la_vista": 2427,
+    "disenos_a_la_vista": 938,
     "ocultos": 326,
-    "ia_revisados": 2686,
+    "ia_revisados": 2687,
     "ia_pendientes": 0,
-    "con_boton_de_pago": 2426,
+    "con_boton_de_pago": 2427,
     "sin_boton_de_pago": 0,
     "seccion_dudosa": 9,
     "ventas_30_dias": 0,
@@ -24,7 +24,7 @@
   },
   "suppliers": {
     "Printify": {
-      "visibles": 80,
+      "visibles": 81,
       "ocultos": 321
     },
     "Printful": {
@@ -41,13 +41,6 @@
     }
   },
   "guard": [
-    {
-      "date": "2026-11-27",
-      "n": 1,
-      "fixes": [
-        "Leggings Capri Bohemian Tapestry: inspección IA: era leggings (women) → mujer/leggings"
-      ]
-    },
     {
       "date": "2026-11-28",
       "n": 7,
@@ -164,6 +157,11 @@
         "Camiseta de Manga Larga: inspección IA: era long sleeve t-shirt (men) → hombre/camiseta",
         "Falda Skater Botánica Nocturna: inspección IA: era dress (women) → mujer/vestidos-monos-petos"
       ]
+    },
+    {
+      "date": "2026-12-04",
+      "n": 0,
+      "fixes": []
     }
   ],
   "top_sales": [],
@@ -3274,19 +3272,24 @@
     "CSV leído: nuevos_productos.csv",
     "CSV leído: shopify_productos.csv",
     "CSV leído: telegram.csv",
-    "Printify: 163 piezas leídas",
-    "Printful: 769 piezas (0 actualizadas ahora)",
-    "⏱ lectura de proveedores: 18 s",
-    "Productos en catálogo: 2752 · a la vista: 2430 · archivados: 322",
+    "Printify: 164 piezas leídas",
+    "Printful: 769 piezas (459 actualizadas ahora)",
+    "⏱ lectura de proveedores: 387 s",
+    "Productos en catálogo: 2753 · a la vista: 2431 · archivados: 322",
     "⏱ catálogo, precios y limpieza: 0 s",
     "Stripe: ventas leídas de 0 productos",
     "Firebase: visitas leídas de 2651 piezas",
-    "⏱ ventas, visitas y cupones: 5 s",
+    "⏱ ventas, visitas y cupones: 4 s",
     "Campaña activa: gala-invierno · 0 ofertas · 24 regalos",
-    "⏱ revisión con IA: 0 s",
-    "⏱ vigilante: 311 s",
+    "IA: 1 productos revisados (fotos, guía de tallas y textos) · quedan 0",
+    "⏱ revisión con IA: 138 s",
+    "⏱ vigilante: 263 s",
+    "Estudio de fotos: Google no permite crear imágenes con esta clave gratuita hoy. Se reintenta mañana.",
+    "Estudio de fotos: 0 fotos de campaña nuevas (de 1 intentos)",
     "⏱ estudio de fotos: 0 s",
-    "⏱ enlaces de pago: 0 s",
+    "Stripe: enlace normal listo para printify-6b120c5a04085129d102f8ed",
+    "Stripe: 1 productos con enlace de pago nuevo en esta hora",
+    "⏱ enlaces de pago: 1 s",
     "Cambio actualizado: 1 USD = 0.9236 EUR",
     "Listo."
   ]

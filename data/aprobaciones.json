@@ -1,13 +1,5 @@
 {
   "pendientes": {
-    "post:2026-12-02-1": {
-      "fecha": "2026-12-02",
-      "msg": 885
-    },
-    "post:2026-12-02-13": {
-      "fecha": "2026-12-02",
-      "msg": 946
-    },
     "prod:printify-6b0a2360aec9e5ff69044e38-black": {
       "fecha": "2026-12-03",
       "ts": "2026-12-03T02:47+00:00",
@@ -182,6 +174,16 @@
     },
     "post:2026-12-02-22": {
       "fecha": "2026-12-03",
+      "decision": "ok",
+      "auto": true
+    },
+    "post:2026-12-02-1": {
+      "fecha": "2026-12-04",
+      "decision": "ok",
+      "auto": true
+    },
+    "post:2026-12-02-13": {
+      "fecha": "2026-12-04",
       "decision": "ok",
       "auto": true
     }
