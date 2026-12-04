@@ -30,6 +30,7 @@ jobs:
       PRINTFUL_TOKEN: ${{ secrets.PRINTFUL_TOKEN }}
       PRINTFUL_STORE_ID: ${{ secrets.PRINTFUL_STORE_ID }}
       PRINTFUL_TOKEN_API: ${{ secrets.PRINTFUL_TOKEN_API }}
+      BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
       TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
       TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
@@ -91,6 +92,10 @@ jobs:
 
       - name: 4. Enviar los pedidos nuevos a los talleres
         run: python scripts/order_router.py
+
+      - name: 4b. Seguimiento de pedidos (correo al cliente con su envío)
+        continue-on-error: true
+        run: python scripts/seguimiento_pedidos.py
 
       - name: 5. Guardar cambios
         run: |
