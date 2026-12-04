@@ -1,7 +1,7 @@
 {
   "key": "",
   "owner": "891c8a9d330d7ced174a2a53929b4b26e365eca63e3fd0649e6c10ab07123735",
-  "updated": "2026-12-04 16:43 UTC",
+  "updated": "2026-12-04 17:42 UTC",
   "totals": {
     "catalogo": 2753,
     "a_la_vista": 2430,
@@ -13,7 +13,7 @@
     "sin_boton_de_pago": 0,
     "seccion_dudosa": 9,
     "ventas_30_dias": 0,
-    "visitas_30_dias": 2731,
+    "visitas_30_dias": 2734,
     "fotos_de_campana": 0
   },
   "reasons": {
@@ -232,6 +232,15 @@
       "v": 4
     },
     {
+      "id": "printify-6b07805807194ce1550beb5d",
+      "n": "Camiseta Esencial con Logotipo",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b07805807194ce1550beb5d/18102/102044/essential-logo-jersey-tee.jpg?camera_label=front-2",
+      "c": "hombre/camiseta",
+      "pr": 37.99,
+      "v": 4
+    },
+    {
       "id": "printify-6b07806db4135d2dee0d5e27-oyster",
       "n": "Bolso Tote Placa Dorada · Oyster",
       "s": "Printify",
@@ -247,15 +256,6 @@
       "img": "https://files.cdn.printful.com/files/7d0/7d0f8d25ad65cf2002014e9a0b1199b1_preview.png",
       "c": "hombre/mallas",
       "pr": 56.99,
-      "v": 4
-    },
-    {
-      "id": "printify-6b0c8246ef831803ba051dbe",
-      "n": "Mाइन Monogram Bordeaux Slipper",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0c8246ef831803ba051dbe/76881/42316/maison-monogram-bordeaux-slipper-slippers.jpg?camera_label=left-and-right-slipper",
-      "c": "calzado-mujer/pantuflas",
-      "pr": 30.99,
       "v": 4
     }
   ],
@@ -3249,7 +3249,7 @@
     "CSV leído: telegram.csv",
     "Printify: 164 piezas leídas",
     "Printful: 769 piezas (0 actualizadas ahora)",
-    "⏱ lectura de proveedores: 18 s",
+    "⏱ lectura de proveedores: 19 s",
     "Productos en catálogo: 2753 · a la vista: 2434 · archivados: 319",
     "⏱ catálogo, precios y limpieza: 0 s",
     "Stripe: ventas leídas de 0 productos",
