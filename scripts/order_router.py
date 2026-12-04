@@ -17,6 +17,7 @@ los registros ni en archivos: solo viajan de Stripe al taller y a tu Telegram pr
 """
 
 import os
+import re
 import sys
 from datetime import timedelta
 
@@ -85,6 +86,69 @@ def send_printful(p, vid, qty, a, ref, cfg):
         "items": [{"sync_variant_id": int(vid), "quantity": qty}],
     })
     return f"printful:{(order.get('result') or {}).get('id')}"
+
+
+def _pf(path, body=None, token=None, store=None):
+    """Llamada a Printful con una llave concreta (la de la tienda antigua o la de «Pedido manual / API»)."""
+    import json as _j
+    import urllib.error as _ue
+    import urllib.request as _ur
+    h = {"Authorization": f"Bearer {token}", "Content-Type": "application/json", "User-Agent": "dazmond-bot"}
+    if store:
+        h["X-PF-Store-Id"] = str(store)
+    req = _ur.Request("https://api.printful.com" + path, data=_j.dumps(body).encode() if body is not None else None,
+                      headers=h, method="POST" if body is not None else "GET")
+    try:
+        with _ur.urlopen(req, timeout=60) as r:
+            return _j.loads(r.read()).get("result")
+    except _ue.HTTPError as e:
+        raise RuntimeError(f"Printful {path}: {e.code} {e.read()[:200]!r}")
+
+
+def send_printful_api(vid, qty, a, ref, cfg):
+    """Pide en la tienda «Pedido manual / API» de Printful copiando la prenda y el diseño exactos
+    del producto de la tienda antigua (que Printful ya no deja pedir por la API)."""
+    sv = _pf(f"/store/variants/{int(vid)}", token=env("PRINTFUL_TOKEN")) or {}
+    files = []
+    for f in sv.get("files") or []:
+        if f.get("type") == "preview" or not (f.get("url") or f.get("preview_url")):
+            continue
+        item = {"type": f.get("type") or "default", "url": f.get("url") or f.get("preview_url")}
+        if f.get("position"):
+            item["position"] = f["position"]
+        files.append(item)
+    if not sv.get("variant_id") or not files:
+        raise RuntimeError("no pude copiar la prenda o el diseño desde Printful")
+    confirm = "true" if cfg.get("orders", {}).get("auto_send_to_production", True) else "false"
+    store = (cfg.get("fabrica_printful") or {}).get("store_id") or "19171257"
+    order = _pf(f"/orders?confirm={confirm}", {
+        "external_id": ref[-32:],
+        "recipient": {"name": a["name"], "address1": a["line1"], "address2": a["line2"], "city": a["city"],
+                      "state_code": a["state"], "country_code": a["country"], "zip": a["zip"],
+                      "email": a["email"], "phone": a["phone"]},
+        "items": [{"variant_id": sv["variant_id"], "quantity": qty, "files": files,
+                   "options": sv.get("options") or []}],
+    }, token=env("PRINTFUL_TOKEN_API"), store=store)
+    return f"printful-api:{(order or {}).get('id')}"
+
+
+def send_printify_sku(p, size, qty, a, ref, cfg):
+    """Productos que venían de Shopify pero se fabrican en Printify: se piden por su SKU."""
+    sm = p.get("sku_map") or {}
+    sku = str(sm.get(size or "") or next(iter(sm.values()), "")).lstrip("'")
+    shop = printify_shop_id()
+    order = printify(f"/shops/{shop}/orders.json", {
+        "external_id": ref, "label": ref[-12:],
+        "line_items": [{"sku": sku, "quantity": qty}],
+        "shipping_method": 1, "send_shipping_notification": False,
+        "address_to": {"first_name": a["first"], "last_name": a["last"], "email": a["email"], "phone": a["phone"],
+                       "country": a["country"], "region": a["state"], "address1": a["line1"],
+                       "address2": a["line2"], "city": a["city"], "zip": a["zip"]},
+    })
+    oid = order.get("id")
+    if cfg.get("orders", {}).get("auto_send_to_production", True) and oid:
+        printify(f"/shops/{shop}/orders/{oid}/send_to_production.json", {})
+    return f"printify:{oid}"
 
 
 def _php_query(data, prefix=""):
@@ -193,12 +257,21 @@ def main():
                 raise RuntimeError("no encuentro el producto en el catálogo")
             vid = variant_for(p, size)
             supplier = (p.get("supplier") or "").lower()
+            sku0 = str(next(iter((p.get("sku_map") or {}).values()), "")).lstrip("'")
+            if supplier == "shopify" and re.match(r"^D\d{7}$", sku0):
+                supplier = "interestprint"  # diseño de InterestPrint que entró por Shopify
+            elif supplier == "shopify" and re.match(r"^\d{18,22}$", sku0):
+                supplier = "printify-sku"  # producto de Printify que entró por Shopify
             if supplier == "printify" and env("PRINTIFY_TOKEN") and vid:
                 result = send_printify(p, vid, qty, a, ref, cfg)
                 notify(f"{head}\n✓ Pedido enviado solo a Printify ({result}).")
-            elif supplier == "printful" and env("PRINTFUL_TOKEN") and vid and not cfg.get("orders", {}).get("printful_manual"):
+            elif supplier == "printful" and env("PRINTFUL_TOKEN") and vid and (
+                    env("PRINTFUL_TOKEN_API") or not cfg.get("orders", {}).get("printful_manual")):
                 try:
-                    result = send_printful(p, vid, qty, a, ref, cfg)
+                    if env("PRINTFUL_TOKEN_API") and cfg.get("orders", {}).get("printful_manual"):
+                        result = send_printful_api(vid, qty, a, ref, cfg)
+                    else:
+                        result = send_printful(p, vid, qty, a, ref, cfg)
                     notify(f"{head}\n✓ Pedido enviado solo a Printful ({result}).")
                 except Exception as e:
                     if "Manual Order" not in str(e) and "platform" not in str(e).lower():
@@ -207,7 +280,14 @@ def main():
                     # te llega el pedido completo por Telegram para hacerlo tú (y no se vuelve a intentar)
                     cfg.setdefault("orders", {})["printful_manual"] = True
                     save_json("config.json", cfg)
-                    result = manual(p, head, size, qty, a, ref)
+                    if env("PRINTFUL_TOKEN_API"):
+                        result = send_printful_api(vid, qty, a, ref, cfg)
+                        notify(f"{head}\n✓ Pedido enviado solo a Printful ({result}).")
+                    else:
+                        result = manual(p, head, size, qty, a, ref)
+            elif supplier == "printify-sku" and env("PRINTIFY_TOKEN"):
+                result = send_printify_sku(p, size, qty, a, ref, cfg)
+                notify(f"{head}\n✓ Pedido enviado solo a Printify ({result}).")
             elif supplier == "interestprint" and env("INTERESTPRINT_APPKEY") and env("INTERESTPRINT_STOREID"):
                 try:
                     result = send_interestprint(p, size, qty, a, ref, amount)
