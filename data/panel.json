@@ -1,15 +1,15 @@
 {
   "key": "",
   "owner": "891c8a9d330d7ced174a2a53929b4b26e365eca63e3fd0649e6c10ab07123735",
-  "updated": "2026-12-04 00:42 UTC",
+  "updated": "2026-12-04 01:42 UTC",
   "totals": {
     "catalogo": 2753,
-    "a_la_vista": 2427,
-    "disenos_a_la_vista": 938,
-    "ocultos": 326,
+    "a_la_vista": 2426,
+    "disenos_a_la_vista": 937,
+    "ocultos": 327,
     "ia_revisados": 2687,
     "ia_pendientes": 0,
-    "con_boton_de_pago": 2427,
+    "con_boton_de_pago": 2426,
     "sin_boton_de_pago": 0,
     "seccion_dudosa": 9,
     "ventas_30_dias": 0,
@@ -18,14 +18,14 @@
   },
   "reasons": {
     "Vigilante": 4,
-    "Archivado": 221,
+    "Archivado": 222,
     "Ya no está en el proveedor": 100,
     "No es un producto (venía de Shopify)": 1
   },
   "suppliers": {
     "Printify": {
-      "visibles": 81,
-      "ocultos": 321
+      "visibles": 80,
+      "ocultos": 322
     },
     "Printful": {
       "visibles": 769,
@@ -367,6 +367,15 @@
       "c": "mujer/trajes-bano",
       "pr": 42.99,
       "why": "Vigilante: repetido de shopify-design-swimsuit-set-front-side-printingmade-in-usa-azul-medio-profundo"
+    },
+    {
+      "id": "printify-6b120c5a04085129d102f8ed",
+      "n": "Polo Classic Logo II",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b120c5a04085129d102f8ed/403971/147924/classic-logo-ii-polo.jpg?camera_label=left-chest",
+      "c": "hombre/polos",
+      "pr": 52.99,
+      "why": "Archivado: calidad"
     },
     {
       "id": "printify-6b10bb23b39962257a0fd1d8-black",
@@ -3273,23 +3282,18 @@
     "CSV leído: shopify_productos.csv",
     "CSV leído: telegram.csv",
     "Printify: 164 piezas leídas",
-    "Printful: 769 piezas (459 actualizadas ahora)",
-    "⏱ lectura de proveedores: 387 s",
-    "Productos en catálogo: 2753 · a la vista: 2431 · archivados: 322",
+    "Printful: 769 piezas (0 actualizadas ahora)",
+    "⏱ lectura de proveedores: 18 s",
+    "Productos en catálogo: 2753 · a la vista: 2430 · archivados: 323",
     "⏱ catálogo, precios y limpieza: 0 s",
     "Stripe: ventas leídas de 0 productos",
     "Firebase: visitas leídas de 2651 piezas",
     "⏱ ventas, visitas y cupones: 4 s",
     "Campaña activa: gala-invierno · 0 ofertas · 24 regalos",
-    "IA: 1 productos revisados (fotos, guía de tallas y textos) · quedan 0",
-    "⏱ revisión con IA: 138 s",
-    "⏱ vigilante: 263 s",
-    "Estudio de fotos: Google no permite crear imágenes con esta clave gratuita hoy. Se reintenta mañana.",
-    "Estudio de fotos: 0 fotos de campaña nuevas (de 1 intentos)",
+    "⏱ revisión con IA: 0 s",
+    "⏱ vigilante: 311 s",
     "⏱ estudio de fotos: 0 s",
-    "Stripe: enlace normal listo para printify-6b120c5a04085129d102f8ed",
-    "Stripe: 1 productos con enlace de pago nuevo en esta hora",
-    "⏱ enlaces de pago: 1 s",
+    "⏱ enlaces de pago: 0 s",
     "Cambio actualizado: 1 USD = 0.9236 EUR",
     "Listo."
   ]
