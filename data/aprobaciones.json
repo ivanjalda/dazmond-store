@@ -1,26 +1,5 @@
 {
-  "pendientes": {
-    "prod:printify-6b0a2360aec9e5ff69044e38-black": {
-      "fecha": "2026-12-03",
-      "ts": "2026-12-03T02:47+00:00",
-      "msg": 1112
-    },
-    "prod:printify-6b0a2360aec9e5ff69044e38-oyster": {
-      "fecha": "2026-12-03",
-      "ts": "2026-12-03T02:48+00:00",
-      "msg": 1113
-    },
-    "prod:printify-6b08d1ecf7ed4c973b05978a": {
-      "fecha": "2026-12-03",
-      "ts": "2026-12-03T02:48+00:00",
-      "msg": 1114
-    },
-    "prod:printify-6b08d1e9edc552ae3508a8f0": {
-      "fecha": "2026-12-03",
-      "ts": "2026-12-03T02:48+00:00",
-      "msg": 1115
-    }
-  },
+  "pendientes": {},
   "hechas": {
     "post:2026-11-30-19": {
       "fecha": "2026-12-02",
@@ -183,6 +162,26 @@
       "auto": true
     },
     "post:2026-12-02-13": {
+      "fecha": "2026-12-04",
+      "decision": "ok",
+      "auto": true
+    },
+    "prod:printify-6b0a2360aec9e5ff69044e38-black": {
+      "fecha": "2026-12-04",
+      "decision": "ok",
+      "auto": true
+    },
+    "prod:printify-6b0a2360aec9e5ff69044e38-oyster": {
+      "fecha": "2026-12-04",
+      "decision": "ok",
+      "auto": true
+    },
+    "prod:printify-6b08d1ecf7ed4c973b05978a": {
+      "fecha": "2026-12-04",
+      "decision": "ok",
+      "auto": true
+    },
+    "prod:printify-6b08d1e9edc552ae3508a8f0": {
       "fecha": "2026-12-04",
       "decision": "ok",
       "auto": true

@@ -1,7 +1,7 @@
 {
   "key": "",
   "owner": "891c8a9d330d7ced174a2a53929b4b26e365eca63e3fd0649e6c10ab07123735",
-  "updated": "2026-12-04 01:42 UTC",
+  "updated": "2026-12-04 02:42 UTC",
   "totals": {
     "catalogo": 2753,
     "a_la_vista": 2426,
@@ -13,7 +13,7 @@
     "sin_boton_de_pago": 0,
     "seccion_dudosa": 9,
     "ventas_30_dias": 0,
-    "visitas_30_dias": 2711,
+    "visitas_30_dias": 2715,
     "fotos_de_campana": 0
   },
   "reasons": {
@@ -212,6 +212,15 @@
       "v": 5
     },
     {
+      "id": "printify-6b06756c10baa70da60745ec",
+      "n": "Copa de vino sin tallo",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b06756c10baa70da60745ec/98948/88877/copa-de-vino-sin-tallo-1175-oz.jpg?camera_label=front",
+      "c": "decor",
+      "pr": 23.99,
+      "v": 5
+    },
+    {
       "id": "printful-365090873",
       "n": "Chaqueta Softshell Negra",
       "s": "Printful",
@@ -246,15 +255,6 @@
       "c": "calzado-mujer/pantuflas",
       "pr": 30.99,
       "v": 4
-    },
-    {
-      "id": "printful-357300009-black",
-      "n": "Camiseta sin mangas Iconic Stealth · Negro",
-      "s": "Printful",
-      "img": "https://files.cdn.printful.com/files/ad5/ad5d1a5e466d827e26eb5dad88781288_preview.png",
-      "c": "hombre/camiseta",
-      "pr": 34.99,
-      "v": 3
     }
   ],
   "review": [
@@ -3288,7 +3288,7 @@
     "⏱ catálogo, precios y limpieza: 0 s",
     "Stripe: ventas leídas de 0 productos",
     "Firebase: visitas leídas de 2651 piezas",
-    "⏱ ventas, visitas y cupones: 4 s",
+    "⏱ ventas, visitas y cupones: 3 s",
     "Campaña activa: gala-invierno · 0 ofertas · 24 regalos",
     "⏱ revisión con IA: 0 s",
     "⏱ vigilante: 311 s",
