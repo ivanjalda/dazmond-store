@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "repo": "dazmond-store",
+  "url": "https://ivanjalda.github.io/dazmond-store/",
+  "nombre": "DAZMOND & Co.",
+  "marca": {
+    "nombre": "DAZMOND & Co.",
+    "logo": "https://dazmond.com/assets/brand/logo-512.jpg",
+    "colores": [
+      "#000000"
+    ]
+  },
+  "tipo": "tienda",
+  "descripcion": "Moda de lujo americana con diseños originales bajo pedido para mujeres y hombres.",
+  "productos": [],
+  "enlaces_pago": [],
+  "idiomas": [
+    "es",
+    "en"
+  ],
+  "paises": [
+    "US"
+  ],
+  "publico": "mujeres y hombres interesados en moda de lujo americana",
+  "llamada_a_la_accion": "",
+  "objetivo_mensual_eur": null,
+  "stripe": {
+    "productos": [],
+    "palabras": [
+      "dazmond-store"
+    ]
+  },
+  "autonomia": {
+    "mejora_diaria": true,
+    "arreglos_automaticos": true,
+    "cambios_grandes": "pedir_permiso",
+    "publicar_redes": "pedir_permiso"
+  },
+  "motores_propios": [
+    "medico-y-mejora.yml",
+    "motor-diario.yml",
+    "publicar-web.yml",
+    "tienda-cada-hora.yml"
+  ],
+  "creada": "2026-12-04",
+  "revisada_por_dueno": false
+}
