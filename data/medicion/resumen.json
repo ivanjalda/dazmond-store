@@ -1,0 +1,47 @@
+{
+  "actualizado": "2026-12-05 18:37 UTC",
+  "desde": "20261205",
+  "hoy": {
+    "visitantes": 0,
+    "visitantes_nuevos": 0,
+    "sesiones": 0,
+    "paginas": 0,
+    "fichas": 0,
+    "carritos": 0,
+    "pagar_web": 0,
+    "sesiones_con_ficha": 0,
+    "sesiones_con_carrito": 0,
+    "sesiones_con_pagar": 0,
+    "procedencia": {},
+    "dispositivo": {},
+    "idioma": {},
+    "zona_horaria": {},
+    "productos_mas_vistos": [],
+    "productos_en_carrito": [],
+    "productos_a_pagar": []
+  },
+  "ultimos_7_dias": {
+    "visitantes": 0,
+    "visitantes_nuevos": 0,
+    "sesiones": 0,
+    "paginas": 0,
+    "fichas": 0,
+    "carritos": 0,
+    "pagar_web": 0,
+    "sesiones_con_ficha": 0,
+    "sesiones_con_carrito": 0,
+    "sesiones_con_pagar": 0,
+    "procedencia": {},
+    "dispositivo": {},
+    "idioma": {},
+    "zona_horaria": {},
+    "productos_mas_vistos": [],
+    "productos_en_carrito": [],
+    "productos_a_pagar": []
+  },
+  "excluido": {
+    "paginas_de_pruebas": 2,
+    "paginas_internas": 1
+  },
+  "nota": "Solo clientes reales. Robots, pruebas (?prueba=1) e internas (?interno=1) van aparte. Las cifras de pagos de Stripe no se publican aquí: llegan solo por Telegram."
+}
