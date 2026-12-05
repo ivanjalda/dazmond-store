@@ -13,8 +13,13 @@
     "max_per_day": 5,
     "min_gap_hours": 2.5
   },
+  "fabrica_printful": {
+    "enabled": false,
+    "nota": "Pausada el 05/12/2026 por orden del dueño (U2): solo creaba camisetas y sudaderas con logo, sin diseño original."
+  },
   "coleccion_diaria": {
-    "enabled": true,
+    "enabled": false,
+    "nota": "Pausada el 05/12/2026 por orden del dueño (U2): estampados genéricos. Se sustituirá por el motor creativo propio.",
     "estampados_por_dia": 4
   },
   "store_name": "DAZMOND & Co.",
