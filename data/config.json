@@ -13,6 +13,11 @@
     "max_per_day": 5,
     "min_gap_hours": 2.5
   },
+  "design_studio": {
+    "enabled": true,
+    "publicar_productos": false,
+    "nota": "05/12/2026, orden del dueño: el estudio sigue creando diseños, pero los guarda como bocetos en data/bocetos/estudio/ y no se fabrican ni publican. Antes de fabricar, control de calidad."
+  },
   "fabrica_printful": {
     "enabled": false,
     "nota": "Pausada el 05/12/2026 por orden del dueño (U2): solo creaba camisetas y sudaderas con logo, sin diseño original."
