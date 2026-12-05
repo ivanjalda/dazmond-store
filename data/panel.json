@@ -1,15 +1,15 @@
 {
   "key": "",
   "owner": "891c8a9d330d7ced174a2a53929b4b26e365eca63e3fd0649e6c10ab07123735",
-  "updated": "2026-12-05 16:42 UTC",
+  "updated": "2026-12-05 17:34 UTC",
   "totals": {
     "catalogo": 2753,
-    "a_la_vista": 2430,
-    "disenos_a_la_vista": 940,
-    "ocultos": 323,
+    "a_la_vista": 2183,
+    "disenos_a_la_vista": 906,
+    "ocultos": 570,
     "ia_revisados": 2687,
     "ia_pendientes": 0,
-    "con_boton_de_pago": 2430,
+    "con_boton_de_pago": 2183,
     "sin_boton_de_pago": 0,
     "seccion_dudosa": 9,
     "ventas_30_dias": 0,
@@ -17,10 +17,11 @@
     "fotos_de_campana": 0
   },
   "reasons": {
-    "Vigilante": 4,
+    "Vigilante": 3,
     "Archivado": 218,
     "Ya no está en el proveedor": 100,
-    "No es un producto (venía de Shopify)": 1
+    "No es un producto (venía de Shopify)": 1,
+    "Lo quitaste tú (AGOTADO)": 248
   },
   "suppliers": {
     "Printify": {
@@ -32,8 +33,8 @@
       "ocultos": 0
     },
     "Shopify": {
-      "visibles": 1120,
-      "ocultos": 5
+      "visibles": 873,
+      "ocultos": 252
     },
     "InterestPrint": {
       "visibles": 457,
@@ -154,8 +155,10 @@
     },
     {
       "date": "2026-12-05",
-      "n": 0,
-      "fixes": []
+      "n": 1,
+      "fixes": [
+        "Braguita Rosa Estampada Daz · Blanco: vuelve a la web"
+      ]
     }
   ],
   "top_sales": [],
@@ -326,15 +329,6 @@
     }
   ],
   "hidden": [
-    {
-      "id": "shopify-braguita-daz-de-mujer-1-white",
-      "n": "Braguita Rosa Estampada Daz · Blanco",
-      "s": "Shopify",
-      "img": "assets/products/shop/7dfca11f1c9e11eb00bc.jpg",
-      "c": "mujer/ropa-interior",
-      "pr": 19.99,
-      "why": "Vigilante: repetido de shopify-braguita-daz-de-mujer-1-black"
-    },
     {
       "id": "shopify-design-womens-seamless-bramade-in-usa",
       "n": "Sujetador sin costuras esencial negro · Negro",
@@ -2469,6 +2463,1887 @@
       "why": "No es un producto (venía de Shopify)"
     },
     {
+      "id": "shopify-braguitas-daz-sin-costuras-para-mujer-10",
+      "n": "Braguitas Estampadas Talle Bajo · Blanco",
+      "s": "Shopify",
+      "img": "assets/products/shop/2b6e732445f9b33c77b1.jpg",
+      "c": "mujer/ropa-interior",
+      "pr": 18.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-braguitas-daz-sin-costuras-para-mujer-8",
+      "n": "Braguitas Estampadas Talle Bajo · Multi",
+      "s": "Shopify",
+      "img": "assets/products/shop/bdd7187b390e781581a8.jpg",
+      "c": "mujer/ropa-interior",
+      "pr": 18.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-braguitas-daz-sin-costuras-para-mujer-9",
+      "n": "Braguitas Estampadas Talle Bajo · Púrpura",
+      "s": "Shopify",
+      "img": "assets/products/shop/6cfe7f3a8c72876741c6.jpg",
+      "c": "mujer/ropa-interior",
+      "pr": 18.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-corbata-tipo-bandana-daz-con-estampado-integral-14",
+      "n": "Corbata Estrecha Negra · Blanco",
+      "s": "Shopify",
+      "img": "assets/products/shop/22c014957d3be40446f4.jpg",
+      "c": "hombre/albornoz-pijama",
+      "pr": 19.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-corbata-tipo-bandana-daz-con-estampado-integral-19",
+      "n": "Corbata Estrecha Negra · Multicolor",
+      "s": "Shopify",
+      "img": "assets/products/shop/def25e7d39297ceb6375.jpg",
+      "c": "hombre/albornoz-pijama",
+      "pr": 19.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-corbata-tipo-bandana-daz-con-estampado-integral-2",
+      "n": "Corbata Estrecha Negra · Blanco",
+      "s": "Shopify",
+      "img": "assets/products/shop/22b9c7c1cedff6349019.jpg",
+      "c": "hombre/albornoz-pijama",
+      "pr": 19.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-gorra-daz-de-malla-2",
+      "n": "Gorro Gorra Daz Malla · Negro",
+      "s": "Shopify",
+      "img": "assets/products/shop/996beb12870ccd16c2b8.jpg",
+      "c": "hombre/gorro-bufanda",
+      "pr": 20.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-vestido-daz-de-manga-corta-para-mujer-10",
+      "n": "Vestido Midi Esencial de Manga Corta · White And Black",
+      "s": "Shopify",
+      "img": "assets/products/shop/6c648468b7e7d34ca83f.jpg",
+      "c": "mujer/vestidos-monos-petos",
+      "pr": 21.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-vestido-daz-de-manga-corta-para-mujer-2",
+      "n": "Vestido Midi Esencial de Manga Corta · Orange",
+      "s": "Shopify",
+      "img": "assets/products/shop/40f2d36bc65a3151fe7e.jpg",
+      "c": "mujer/vestidos-monos-petos",
+      "pr": 21.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-vestido-daz-de-manga-corta-para-mujer-9",
+      "n": "Vestido Midi Esencial de Manga Corta · White / Floral",
+      "s": "Shopify",
+      "img": "assets/products/shop/a6a0cd2adfa26a74fe38.jpg",
+      "c": "mujer/vestidos-monos-petos",
+      "pr": 21.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-braguita-daz-de-mujer",
+      "n": "Braguita Rosa Estampada Daz · White / Multi / Black",
+      "s": "Shopify",
+      "img": "assets/products/shop/8cded2399cf44cb02017.jpg",
+      "c": "mujer/ropa-interior",
+      "pr": 19.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-braguita-daz-de-mujer-1-black",
+      "n": "Braguita Rosa Estampada Daz · Negro",
+      "s": "Shopify",
+      "img": "assets/products/shop/7dfca11f1c9e11eb00bc.jpg",
+      "c": "mujer/ropa-interior",
+      "pr": 19.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-braguita-daz-de-mujer-3",
+      "n": "Braguita Rosa Estampada Daz · Multicolor",
+      "s": "Shopify",
+      "img": "assets/products/shop/6f47c67504307213ea01.jpg",
+      "c": "mujer/trajes-bano",
+      "pr": 19.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-cinturon-daz-de-cuero-negro",
+      "n": "Cinturón de Cuero Negro DAZ · Negro",
+      "s": "Shopify",
+      "img": "assets/products/shop/c6f9a18675342c13cdf4.jpg",
+      "c": "hombre/cinturon",
+      "pr": 21.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-camiseta-corta-daz-premium",
+      "n": "Top Corto Estampado Arquitectónico",
+      "s": "Shopify",
+      "img": "assets/products/shop/44039d624a2762244dca.jpg",
+      "c": "mujer/camisetas-blusas-tops",
+      "pr": 19.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-cartera-de-piel-sintetica-2-0-daz-luxury-2-black",
+      "n": "Billetera de Piel Sintética con Estampado · Negro",
+      "s": "Shopify",
+      "img": "assets/products/shop/d597657f741621167b48.jpg",
+      "c": "hombre/bolsos-carteras",
+      "pr": 22.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-cartera-de-piel-sintetica-2-0-daz-luxury-2-white",
+      "n": "Billetera de Piel Sintética con Estampado · Blanco",
+      "s": "Shopify",
+      "img": "assets/products/shop/9f9e8adfff870d06eb79.jpg",
+      "c": "hombre/bolsos-carteras",
+      "pr": 22.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-cartera-de-piel-sintetica-2-0-daz-luxury-4-black",
+      "n": "Billetera de Piel Sintética con Estampado · Negro",
+      "s": "Shopify",
+      "img": "assets/products/shop/5b59355d9cab8532a95b.jpg",
+      "c": "hombre/bolsos-carteras",
+      "pr": 22.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-cartera-de-piel-sintetica-2-0-daz-luxury-5-black",
+      "n": "Billetera de Piel Sintética con Estampado · Negro",
+      "s": "Shopify",
+      "img": "assets/products/shop/bb0323192bb8759b5694.jpg",
+      "c": "hombre/bolsos-carteras",
+      "pr": 22.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-gorro-de-punto-daz-premium-black",
+      "n": "Gorro de Punto Tie-Dye · Negro",
+      "s": "Shopify",
+      "img": "assets/products/shop/f6b113c7de97be8c078b.jpg",
+      "c": "hombre/gorro-bufanda",
+      "pr": 22.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-gorro-de-punto-daz-premium-blue",
+      "n": "Gorro de Punto Tie-Dye · Azul",
+      "s": "Shopify",
+      "img": "assets/products/shop/93c92589c94101da9fdb.jpg",
+      "c": "hombre/gorro-bufanda",
+      "pr": 22.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-gorro-de-punto-daz-premium-green",
+      "n": "Gorro de Punto Tie-Dye · Verde",
+      "s": "Shopify",
+      "img": "assets/products/shop/f57c848677adeff0814d.jpg",
+      "c": "hombre/gorro-bufanda",
+      "pr": 22.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-gorro-de-punto-daz-premium-orange",
+      "n": "Gorro de Punto Tie-Dye · Orange",
+      "s": "Shopify",
+      "img": "assets/products/shop/8fa647c6be49e738e9d2.jpg",
+      "c": "hombre/gorro-bufanda",
+      "pr": 22.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-gorro-de-punto-daz-premium-pink",
+      "n": "Gorro de Punto Tie-Dye · Rosa",
+      "s": "Shopify",
+      "img": "assets/products/shop/9984ebb82587ffaede5b.jpg",
+      "c": "hombre/gorro-bufanda",
+      "pr": 22.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-sombrero-de-pescador-daz-premium-unisex-de-moda-black",
+      "n": "Sombrero de Pescador DAZ Signature · Negro",
+      "s": "Shopify",
+      "img": "assets/products/shop/3aee0c15417782574a57.jpg",
+      "c": "hombre/gorro-bufanda",
+      "pr": 22.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-sombrero-de-pescador-daz-premium-unisex-de-moda-white",
+      "n": "Sombrero de Pescador DAZ Signature · Blanco",
+      "s": "Shopify",
+      "img": "assets/products/shop/ae3b51867b19773e0365.jpg",
+      "c": "hombre/gorro-bufanda",
+      "pr": 22.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-top-corto-daz-premium",
+      "n": "Top Corto Cathedral Dome · Gold / Blue",
+      "s": "Shopify",
+      "img": "assets/products/shop/fc7c2a2904887c27fbc0.jpg",
+      "c": "mujer/camisetas-blusas-tops",
+      "pr": 19.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-top-corto-daz-premium-1",
+      "n": "Top Corto Cathedral Dome · Multicolor",
+      "s": "Shopify",
+      "img": "assets/products/shop/f01ce09b100909141c44.jpg",
+      "c": "mujer/camisetas-blusas-tops",
+      "pr": 19.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-top-corto-daz-premium-2",
+      "n": "Top Corto Cathedral Dome DAZMOND & Co.",
+      "s": "Shopify",
+      "img": "assets/products/shop/1ffa824fa9faf4bc01d3.jpg",
+      "c": "mujer/camisetas-blusas-tops",
+      "pr": 19.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-top-corto-daz-premium-3",
+      "n": "Top Corto Cathedral Dome DAZMOND & Co.",
+      "s": "Shopify",
+      "img": "assets/products/shop/9a64bed6dba161426a34.jpg",
+      "c": "mujer/camisetas-blusas-tops",
+      "pr": 19.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-traje-de-bano-daz-luxury-de-una-pieza-con-volantes-y-borde-cruzado-para-mujer-2",
+      "n": "Traje de Baño Floral Escalonado · Orange",
+      "s": "Shopify",
+      "img": "assets/products/shop/1ebc2835172c8477cba0.jpg",
+      "c": "mujer/trajes-bano",
+      "pr": 22.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-traje-de-bano-de-pierna-recta-daz-luxury-con-pantalones-transparentes-para-mujer-4",
+      "n": "Pantalón de playa floral transparente · White / Blue",
+      "s": "Shopify",
+      "img": "assets/products/shop/6a80242a453484621609.jpg",
+      "c": "mujer/pantalones",
+      "pr": 20.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-body-ajustado-daz-de-manga-corta-y-cuello-redondo-para-mujer",
+      "n": "Body Ajustado de Manga Corta · Blanco",
+      "s": "Shopify",
+      "img": "assets/products/shop/459848478c2aa1a1f1e3.jpg",
+      "c": "mujer/bodies",
+      "pr": 21.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-body-ajustado-daz-de-manga-corta-y-cuello-redondo-para-mujer-11",
+      "n": "Body Ajustado de Manga Corta · Rust",
+      "s": "Shopify",
+      "img": "assets/products/shop/98d7f6efbb6944948369.jpg",
+      "c": "mujer/bodies",
+      "pr": 21.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-body-ajustado-daz-de-manga-corta-y-cuello-redondo-para-mujer-12",
+      "n": "Body Ajustado de Manga Corta · Marrón",
+      "s": "Shopify",
+      "img": "assets/products/shop/a60ee81b9328cb0ffcd4.jpg",
+      "c": "mujer/bodies",
+      "pr": 21.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-body-ajustado-daz-de-manga-corta-y-cuello-redondo-para-mujer-13",
+      "n": "Body Ajustado de Manga Corta · Peach",
+      "s": "Shopify",
+      "img": "assets/products/shop/833992c34215e81a22f7.jpg",
+      "c": "mujer/bodies",
+      "pr": 21.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-body-ajustado-daz-de-manga-corta-y-cuello-redondo-para-mujer-17",
+      "n": "Body Ajustado de Manga Corta · Azul",
+      "s": "Shopify",
+      "img": "assets/products/shop/d85139b6f094a47aace2.jpg",
+      "c": "mujer/bodies",
+      "pr": 21.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-body-ajustado-daz-de-manga-corta-y-cuello-redondo-para-mujer-19",
+      "n": "Body Ajustado de Manga Corta · Multicolor",
+      "s": "Shopify",
+      "img": "assets/products/shop/68b575c2db7f0cd86840.jpg",
+      "c": "mujer/bodies",
+      "pr": 21.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-body-ajustado-daz-de-manga-corta-y-cuello-redondo-para-mujer-21",
+      "n": "Body Ajustado de Manga Corta · Blanco",
+      "s": "Shopify",
+      "img": "assets/products/shop/52aac0878c4a5036dcb5.jpg",
+      "c": "mujer/bodies",
+      "pr": 21.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-body-ajustado-daz-de-manga-corta-y-cuello-redondo-para-mujer-22",
+      "n": "Body Ajustado de Manga Corta · Blanco",
+      "s": "Shopify",
+      "img": "assets/products/shop/b505617b4bd3de0f2025.jpg",
+      "c": "mujer/bodies",
+      "pr": 21.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-body-ajustado-daz-de-manga-corta-y-cuello-redondo-para-mujer-4",
+      "n": "Body Ajustado de Manga Corta · Amber Orange",
+      "s": "Shopify",
+      "img": "assets/products/shop/3c271b6d6216fb6d38b5.jpg",
+      "c": "mujer/bodies",
+      "pr": 21.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-body-ajustado-daz-de-manga-corta-y-cuello-redondo-para-mujer-6",
+      "n": "Body Ajustado de Manga Corta · Verde",
+      "s": "Shopify",
+      "img": "assets/products/shop/315ac4239be07561559c.jpg",
+      "c": "mujer/bodies",
+      "pr": 21.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-body-ajustado-daz-de-manga-corta-y-cuello-redondo-para-mujer-9",
+      "n": "Body Ajustado de Manga Corta · Rosa",
+      "s": "Shopify",
+      "img": "assets/products/shop/57ee8a66ee743b78ef3f.jpg",
+      "c": "mujer/bodies",
+      "pr": 21.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-gorra-daz-premium-red",
+      "n": "Visera de algodón DAZ · Rojo",
+      "s": "Shopify",
+      "img": "assets/products/shop/873f19e7082758f0c547.jpg",
+      "c": "hombre/gorro-bufanda",
+      "pr": 21.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-gorra-daz-premium-white",
+      "n": "Visera de algodón DAZ · Blanco",
+      "s": "Shopify",
+      "img": "assets/products/shop/6a17004966a9e60be76a.jpg",
+      "c": "hombre/gorro-bufanda",
+      "pr": 21.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-un-par-de-mangas-de-enfriamiento-daz-premium-para-el-brazo-de-proteccion-solar-uv",
+      "n": "Mangas protectoras con motivo botánico · Blanco",
+      "s": "Shopify",
+      "img": "assets/products/shop/885a03d32cfa67172873.jpg",
+      "c": "decor",
+      "pr": 21.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-un-par-de-mangas-de-enfriamiento-daz-premium-para-el-brazo-de-proteccion-solar-uv-1",
+      "n": "Mangas protectoras con motivo botánico · Blanco",
+      "s": "Shopify",
+      "img": "assets/products/shop/b516989356fe3e52c602.jpg",
+      "c": "decor",
+      "pr": 21.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-un-par-de-mangas-de-enfriamiento-daz-premium-para-el-brazo-de-proteccion-solar-uv-2",
+      "n": "Mangas protectoras con motivo botánico · Multicolor",
+      "s": "Shopify",
+      "img": "assets/products/shop/9551099f62cceb49d608.jpg",
+      "c": "decor",
+      "pr": 21.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-un-par-de-mangas-de-enfriamiento-daz-premium-para-los-brazos-para-protegerse-del-sol-uv",
+      "n": "Mangas protectoras de elastano",
+      "s": "Shopify",
+      "img": "assets/products/shop/89536c915bea4324514e.jpg",
+      "c": "decor",
+      "pr": 21.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-cartera-fina-de-cuero-daz-luxury",
+      "n": "Billetera de cuero DAZ Diamond",
+      "s": "Shopify",
+      "img": "assets/products/shop/7d46d3b1ef7b66bd9d6c.jpg",
+      "c": "hombre/bolsos-carteras",
+      "pr": 23.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-vestido-corto-daz-con-tirantes-finos-ajustables-y-sin-mangas-para-mujer-4",
+      "n": "Vestido Corto con Tirantes · Azul",
+      "s": "Shopify",
+      "img": "assets/products/shop/7e1047efa2693e5f07f0.jpg",
+      "c": "mujer/vestidos-monos-petos",
+      "pr": 20.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-vestido-daz-luxury-corto-con-tirantes-finos-ajustables-y-sin-mangas-para-mujer-4",
+      "n": "Minivestido Estampado con Tirantes · Negro",
+      "s": "Shopify",
+      "img": "assets/products/shop/91896a6855808d52c5d5.jpg",
+      "c": "mujer/vestidos-monos-petos",
+      "pr": 20.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-vestido-daz-luxury-corto-con-tirantes-finos-ajustables-y-sin-mangas-para-mujer-5",
+      "n": "Minivestido Estampado con Tirantes · Yellow",
+      "s": "Shopify",
+      "img": "assets/products/shop/a053decdd0ce5388ebb5.jpg",
+      "c": "mujer/vestidos-monos-petos",
+      "pr": 20.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-zapatos-acuaticos-daz-premium-para-adultos-7",
+      "n": "Zapatos Zapatos Acuáticos Daz · Multicolor",
+      "s": "Shopify",
+      "img": "assets/products/shop/3938c85e8929ccd4856e.jpg",
+      "c": "calzado-mujer/zapatillas",
+      "pr": 20.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-camiseta-de-beisbol-daz-de-manga-corta-para-hombre-1",
+      "n": "Camisa de béisbol DAZ · Yellow",
+      "s": "Shopify",
+      "img": "assets/products/shop/c2303065ddce1ee56265.jpg",
+      "c": "hombre/camisas",
+      "pr": 22.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-camiseta-de-beisbol-daz-de-manga-corta-para-hombre-4",
+      "n": "Camisa de béisbol DAZ · Blanco",
+      "s": "Shopify",
+      "img": "assets/products/shop/810ddf28a56f5e758390.jpg",
+      "c": "hombre/camisas",
+      "pr": 22.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-camiseta-de-beisbol-daz-de-manga-corta-para-hombre-5",
+      "n": "Camisa de béisbol DAZ · Yellow",
+      "s": "Shopify",
+      "img": "assets/products/shop/5e673a3b7f50aaee5155.jpg",
+      "c": "hombre/camisas",
+      "pr": 22.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-cartera-daz-premium-de-cuero-sintetico-para-hombre",
+      "n": "Cartera de piel sintética · Gris Y Negro",
+      "s": "Shopify",
+      "img": "assets/products/shop/fb68145f7823f74e408c.jpg",
+      "c": "hombre/bolsos-carteras",
+      "pr": 23.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-gorra-daz-premium-144-de-malla-black",
+      "n": "Gorra de Malla DAZ Premium · Negro",
+      "s": "Shopify",
+      "img": "assets/products/shop/184d68d7c8cb467db25f.jpg",
+      "c": "hombre/gorro-bufanda",
+      "pr": 23.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-polo-daz-premium-de-algodon-con-estampado-medio-royal-blue",
+      "n": "Polo de Algodón Estampado Poles · Royal Blue",
+      "s": "Shopify",
+      "img": "assets/products/shop/05f06cc9cca83024dc66.jpg",
+      "c": "hombre/polos",
+      "pr": 23.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-vestido-de-noche-daz-lujo-elegante-sin-mangas-para-mujer-1",
+      "n": "Vestido largo estampado de lujo · Azul",
+      "s": "Shopify",
+      "img": "assets/products/shop/c9bfbbd6a6011179c638.jpg",
+      "c": "mujer/vestidos-monos-petos",
+      "pr": 23.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-vestido-de-noche-daz-lujo-elegante-sin-mangas-para-mujer-2",
+      "n": "Vestido largo estampado de lujo · Morado",
+      "s": "Shopify",
+      "img": "assets/products/shop/7e185e832f027398704a.jpg",
+      "c": "mujer/vestidos-monos-petos",
+      "pr": 23.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-vestido-de-noche-daz-lujo-elegante-sin-mangas-para-mujer-4",
+      "n": "Vestido largo estampado de lujo · Rojo",
+      "s": "Shopify",
+      "img": "assets/products/shop/6f1b98d45395baea16d3.jpg",
+      "c": "mujer/vestidos-monos-petos",
+      "pr": 23.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-blusa-suelta-daz-premium-de-manga-corta-con-escote-redondo-para-mujer",
+      "n": "Blusa Suelta Daz",
+      "s": "Shopify",
+      "img": "assets/products/shop/2445d53deb2c0c230b4f.jpg",
+      "c": "mujer/camisetas-blusas-tops",
+      "pr": 24.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-blusa-suelta-daz-premium-de-manga-corta-con-escote-redondo-para-mujer-11",
+      "n": "Blusa Suelta Daz · Verde",
+      "s": "Shopify",
+      "img": "assets/products/shop/59e3caf72979a8d96213.jpg",
+      "c": "mujer/camisetas-blusas-tops",
+      "pr": 24.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-blusa-suelta-daz-premium-de-manga-corta-con-escote-redondo-para-mujer-2",
+      "n": "Blusa Suelta Daz · Orange",
+      "s": "Shopify",
+      "img": "assets/products/shop/192eeb52b423a8d5a2ca.jpg",
+      "c": "mujer/camisetas-blusas-tops",
+      "pr": 24.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-blusa-suelta-daz-premium-de-manga-corta-con-escote-redondo-para-mujer-7",
+      "n": "Blusa Suelta Daz · Azul",
+      "s": "Shopify",
+      "img": "assets/products/shop/7583819c95aecd1e0ad9.jpg",
+      "c": "mujer/camisetas-blusas-tops",
+      "pr": 24.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-funda-con-tapa-de-cuero-sintetico-daz-marron-para-telefono",
+      "n": "Funda tipo billetera DAZ · Marrón",
+      "s": "Shopify",
+      "img": "assets/products/shop/1a90357cdc2b0fd25d6c.jpg",
+      "c": "decor",
+      "pr": 24.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-funda-con-tapa-de-cuero-sintetico-daz-marron-para-telefono-1",
+      "n": "Funda tipo billetera DAZ · Marrón",
+      "s": "Shopify",
+      "img": "assets/products/shop/6359b9978d293bdbd07d.jpg",
+      "c": "decor",
+      "pr": 24.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-funda-con-tapa-de-cuero-sintetico-daz-marron-para-telefono-2",
+      "n": "Funda tipo billetera DAZ · Marrón",
+      "s": "Shopify",
+      "img": "assets/products/shop/0030ecac3828c57de6b6.jpg",
+      "c": "decor",
+      "pr": 24.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-funda-con-tapa-de-cuero-sintetico-daz-marron-para-telefono-3",
+      "n": "Funda tipo billetera DAZ · Marrón",
+      "s": "Shopify",
+      "img": "assets/products/shop/375c438750718f8d0da8.jpg",
+      "c": "decor",
+      "pr": 24.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-funda-de-cuero-sintetico-daz-premium-con-tapa-para-telefono",
+      "n": "Funda Billetera DAZ Premium",
+      "s": "Shopify",
+      "img": "assets/products/shop/9739beb47f51c3bb94b8.jpg",
+      "c": "decor",
+      "pr": 24.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-pantalones-acampanados-elegantes-daz-premium-con-estampado-para-mujer-4",
+      "n": "Pantalones acampanados con estampado DAZ · Mustard",
+      "s": "Shopify",
+      "img": "assets/products/shop/78ab0bf0baab8eb4ebdd.jpg",
+      "c": "mujer/pantalones",
+      "pr": 22.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-vestido-daz-de-tirantes-con-cuello-redondo-y-sin-mangas-5",
+      "n": "Vestido Midi Acampanado · Rojo",
+      "s": "Shopify",
+      "img": "assets/products/shop/b3f731df92df0665cdf7.jpg",
+      "c": "mujer/vestidos-monos-petos",
+      "pr": 22.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-vestido-daz-de-tirantes-para-mujer",
+      "n": "Vestido midi estampado floral · Yellow",
+      "s": "Shopify",
+      "img": "assets/products/shop/f71a28fe429959322f81.jpg",
+      "c": "mujer/vestidos-monos-petos",
+      "pr": 22.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-vestidos-daz-para-mujer-ajustado-con-escote-y-realce-en-la-cadera",
+      "n": "Minivestido Estampado Rosas Negras",
+      "s": "Shopify",
+      "img": "assets/products/shop/92ceb0c4640f2eb01708.jpg",
+      "c": "mujer/vestidos-monos-petos",
+      "pr": 22.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-vestidos-daz-para-mujer-ajustados-con-escote-y-realce-en-la-cadera",
+      "n": "Minivestido Estampado de Rosas",
+      "s": "Shopify",
+      "img": "assets/products/shop/8caf0730b273c9ba0126.jpg",
+      "c": "mujer/vestidos-monos-petos",
+      "pr": 22.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-vestidos-para-mujer-ajustado-con-escote-y-realce-de-la-cadera",
+      "n": "Minivestido Ajustado Minimalista · Blanco",
+      "s": "Shopify",
+      "img": "assets/products/shop/244e69c26ffb1395b219.jpg",
+      "c": "mujer/camisetas-blusas-tops",
+      "pr": 22.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-vestidos-para-mujer-ajustado-con-escote-y-realce-de-la-cadera-12",
+      "n": "Minivestido Ajustado Minimalista · Multicolor",
+      "s": "Shopify",
+      "img": "assets/products/shop/4c7c352f2c934e124069.jpg",
+      "c": "mujer/vestidos-monos-petos",
+      "pr": 22.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-vestidos-para-mujer-ajustado-con-escote-y-realce-de-la-cadera-9",
+      "n": "Minivestido Ajustado Minimalista · Multicolor",
+      "s": "Shopify",
+      "img": "assets/products/shop/9babc25b2467397322bd.jpg",
+      "c": "mujer/vestidos-monos-petos",
+      "pr": 22.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-blusa-de-gasa-daz-premium-con-nudo-delantero-y-escote-en-v-para-mujer",
+      "n": "Blusa de gasa con nudo · Blanco",
+      "s": "Shopify",
+      "img": "assets/products/shop/7ec4366b6f735ad2a265.jpg",
+      "c": "mujer/camisetas-blusas-tops",
+      "pr": 22.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-blusa-de-gasa-daz-premium-con-nudo-delantero-y-escote-en-v-para-mujer-10",
+      "n": "Blusa de gasa con nudo · Gris",
+      "s": "Shopify",
+      "img": "assets/products/shop/c3431d5d74b8bcdf163f.jpg",
+      "c": "mujer/camisetas-blusas-tops",
+      "pr": 22.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-blusa-de-gasa-daz-premium-con-nudo-delantero-y-escote-en-v-para-mujer-12",
+      "n": "Blusa de gasa con nudo · Azul",
+      "s": "Shopify",
+      "img": "assets/products/shop/fa9bb7efb83f53897db7.jpg",
+      "c": "mujer/camisetas-blusas-tops",
+      "pr": 22.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-blusa-de-gasa-daz-premium-con-nudo-delantero-y-escote-en-v-para-mujer-15",
+      "n": "Blusa de gasa con nudo · Rojo",
+      "s": "Shopify",
+      "img": "assets/products/shop/096579e87d291976dd24.jpg",
+      "c": "mujer/camisetas-blusas-tops",
+      "pr": 22.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-blusa-de-gasa-daz-premium-con-nudo-delantero-y-escote-en-v-para-mujer-16",
+      "n": "Blusa de gasa con nudo · White / Blue / Green",
+      "s": "Shopify",
+      "img": "assets/products/shop/97f1dd4c2ea3ee68645c.jpg",
+      "c": "mujer/camisetas-blusas-tops",
+      "pr": 22.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-blusa-de-gasa-daz-premium-con-nudo-delantero-y-escote-en-v-para-mujer-18",
+      "n": "Blusa de gasa con nudo · Multicolor",
+      "s": "Shopify",
+      "img": "assets/products/shop/68a9dd76cef58d11388a.jpg",
+      "c": "mujer/camisetas-blusas-tops",
+      "pr": 22.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-blusa-de-gasa-daz-premium-con-nudo-delantero-y-escote-en-v-para-mujer-20",
+      "n": "Blusa de gasa con nudo · Multicolor",
+      "s": "Shopify",
+      "img": "assets/products/shop/b0362ba5c71538aa1175.jpg",
+      "c": "mujer/camisetas-blusas-tops",
+      "pr": 22.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-blusa-de-gasa-daz-premium-con-nudo-delantero-y-escote-en-v-para-mujer-4",
+      "n": "Blusa de gasa con nudo · Yellow",
+      "s": "Shopify",
+      "img": "assets/products/shop/9284133e35ff37e23f06.jpg",
+      "c": "mujer/camisetas-blusas-tops",
+      "pr": 22.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-blusa-de-gasa-daz-premium-con-nudo-delantero-y-escote-en-v-para-mujer-8",
+      "n": "Blusa de gasa con nudo · Rosa",
+      "s": "Shopify",
+      "img": "assets/products/shop/63eec6809799a8cf1975.jpg",
+      "c": "mujer/camisetas-blusas-tops",
+      "pr": 22.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-bolso-daz-con-bandolera-brown",
+      "n": "Bolso de paja tejido · Marrón",
+      "s": "Shopify",
+      "img": "assets/products/shop/0cda7bfa7a80e942de20.jpg",
+      "c": "mujer/bolsos-carteras",
+      "pr": 23.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-bolso-daz-con-bandolera-white",
+      "n": "Bolso de paja tejido · Blanco",
+      "s": "Shopify",
+      "img": "assets/products/shop/05e6d5812885ec141cd9.jpg",
+      "c": "mujer/bolsos-carteras",
+      "pr": 23.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-juego-de-petaca-personalizada-de-7-oz-de-acero-inoxidable-negro-daz-luxury-con-caja-de-regalo",
+      "n": "Juego de Petaca de Lujo",
+      "s": "Shopify",
+      "img": "assets/products/shop/17a58bfebf8867a4bb0d.jpg",
+      "c": "decor",
+      "pr": 22.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-sudadera-daz-premium-con-capucha-y-cuello-alto-con-cremallera",
+      "n": "Sudadera con Capucha Keep Alive · Negro",
+      "s": "Shopify",
+      "img": "assets/products/shop/f1460e0b5a185c56f96b.jpg",
+      "c": "hombre/chandal-sudaderas",
+      "pr": 22.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-mochila-daz-luxury-de-cuero-sintetico-para-mujer-10",
+      "n": "Mochila Estampada de Cuero Sintético · Azul / Blue",
+      "s": "Shopify",
+      "img": "assets/products/shop/395f59cdb52d459f24da.jpg",
+      "c": "hombre/bolsos-carteras",
+      "pr": 25.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-mochila-daz-luxury-de-cuero-sintetico-para-mujer-12",
+      "n": "Mochila Estampada de Cuero Sintético · Multi",
+      "s": "Shopify",
+      "img": "assets/products/shop/cb3b04ab447a31de7743.jpg",
+      "c": "hombre/bolsos-carteras",
+      "pr": 25.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-vestido-daz-de-lujo-largo-drapeado-de-manga-corta-para-mujer-1",
+      "n": "Vestido Largo Drapeado · Azul",
+      "s": "Shopify",
+      "img": "assets/products/shop/9c92f41eb097a1429afd.jpg",
+      "c": "mujer/vestidos-monos-petos",
+      "pr": 24.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-vestido-daz-de-lujo-largo-drapeado-de-manga-corta-para-mujer-2",
+      "n": "Vestido Largo Drapeado · Púrpura",
+      "s": "Shopify",
+      "img": "assets/products/shop/bb728b9fe1e94a15c9de.jpg",
+      "c": "mujer/vestidos-monos-petos",
+      "pr": 24.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-vestido-daz-de-lujo-largo-drapeado-de-manga-corta-para-mujer-3",
+      "n": "Vestido Largo Drapeado · Verde",
+      "s": "Shopify",
+      "img": "assets/products/shop/22716ecd8e73c0cefd0f.jpg",
+      "c": "mujer/camisetas-blusas-tops",
+      "pr": 24.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-vestido-daz-premium-de-verano-con-volantes-en-la-parte-superior-de-color-negro-para-mujer-13",
+      "n": "Vestido Negro con Volantes DAZ · Black And Blue",
+      "s": "Shopify",
+      "img": "assets/products/shop/f9e5f8f1aa85b53db6d3.jpg",
+      "c": "mujer/vestidos-monos-petos",
+      "pr": 24.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-vestido-daz-premium-de-verano-con-volantes-en-la-parte-superior-de-color-negro-para-mujer-2",
+      "n": "Vestido Negro con Volantes DAZ · Black And White",
+      "s": "Shopify",
+      "img": "assets/products/shop/d248a6d9b8d34f6fd486.jpg",
+      "c": "mujer/vestidos-monos-petos",
+      "pr": 24.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-vestido-daz-premium-de-verano-con-volantes-en-la-parte-superior-de-color-negro-para-mujer-9",
+      "n": "Vestido Negro con Volantes DAZ · Black And Blue",
+      "s": "Shopify",
+      "img": "assets/products/shop/420726fcf0bf6883eb7a.jpg",
+      "c": "mujer/vestidos-monos-petos",
+      "pr": 24.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-camisa-informal-daz-luxury-de-manga-larga-con-botones-para-mujer-11",
+      "n": "Camisa Abotonada Clásica Daz · Rosa",
+      "s": "Shopify",
+      "img": "assets/products/shop/f70f300b884e0ac2705c.jpg",
+      "c": "mujer/camisas",
+      "pr": 26.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-camisa-informal-daz-luxury-de-manga-larga-con-botones-para-mujer-15",
+      "n": "Camisa Abotonada Clásica Daz · Rosa",
+      "s": "Shopify",
+      "img": "assets/products/shop/b1f2194cb9769bfcdbdb.jpg",
+      "c": "mujer/camisas",
+      "pr": 26.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-camisa-informal-daz-luxury-de-manga-larga-con-botones-para-mujer-19",
+      "n": "Camisa Abotonada Clásica Daz · Negro",
+      "s": "Shopify",
+      "img": "assets/products/shop/5cc41e33c5cda0f17bc2.jpg",
+      "c": "mujer/camisas",
+      "pr": 26.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-vestido-daz-con-capucha-largo-informal-y-ligero-para-mujer",
+      "n": "Vestido Largo Con Capucha · Blanco",
+      "s": "Shopify",
+      "img": "assets/products/shop/44c7f9d04aa87e2f191f.jpg",
+      "c": "mujer/vestidos-monos-petos",
+      "pr": 26.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-vestido-daz-con-capucha-largo-informal-y-ligero-para-mujer-4",
+      "n": "Vestido Largo Con Capucha · Yellow",
+      "s": "Shopify",
+      "img": "assets/products/shop/57c837f2c09a7b33c260.jpg",
+      "c": "mujer/vestidos-monos-petos",
+      "pr": 26.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-vestido-daz-con-capucha-y-estampado-integral-de-terciopelo-calido-para-mujer-1",
+      "n": "Vestido con capucha de terciopelo · Azul",
+      "s": "Shopify",
+      "img": "assets/products/shop/adde858621770e7ef1e4.jpg",
+      "c": "mujer/vestidos-monos-petos",
+      "pr": 22.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-vestido-daz-con-capucha-y-estampado-integral-de-terciopelo-calido-para-mujer-4",
+      "n": "Vestido con capucha de terciopelo · Amarillo",
+      "s": "Shopify",
+      "img": "assets/products/shop/efe98badfba12eb20cdc.jpg",
+      "c": "mujer/vestidos-monos-petos",
+      "pr": 22.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-vestido-daz-con-capucha-y-estampado-integral-de-terciopelo-calido-para-mujer-5",
+      "n": "Vestido con capucha de terciopelo · Yellow",
+      "s": "Shopify",
+      "img": "assets/products/shop/2cc9af266c054207433b.jpg",
+      "c": "mujer/chaqueta-sudadera-sueter",
+      "pr": 22.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-vestido-daz-con-capucha-y-estampado-integral-de-terciopelo-calido-para-mujer-7",
+      "n": "Vestido con capucha de terciopelo · Negro",
+      "s": "Shopify",
+      "img": "assets/products/shop/136f38ddb7575cb405e7.jpg",
+      "c": "mujer/vestidos-monos-petos",
+      "pr": 22.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-vestido-daz-con-capucha-y-estampado-integral-de-terciopelo-calido-para-mujer-8",
+      "n": "Vestido con capucha de terciopelo · Blanco",
+      "s": "Shopify",
+      "img": "assets/products/shop/fc5d002e06c99cadbe78.jpg",
+      "c": "mujer/vestidos-monos-petos",
+      "pr": 22.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-mens-minimalist-pu-leather-wallet-paper-folded-wallet",
+      "n": "Billetera Minimalista de Piel Sintética",
+      "s": "Shopify",
+      "img": "assets/products/shop/611f864e1cf64e252bbf.jpg",
+      "c": "hombre/bolsos-carteras",
+      "pr": 23.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-pantalones-cortos-casuales-daz-luxury-para-mujer",
+      "n": "Shorts Casuales Damasco · Black And White",
+      "s": "Shopify",
+      "img": "assets/products/shop/298fc53142749038793d.jpg",
+      "c": "mujer/pantalones-cortos",
+      "pr": 25.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-shorts-casuales-daz-luxury-para-mujer",
+      "n": "Shorts Casuales Damasco · Blanco",
+      "s": "Shopify",
+      "img": "assets/products/shop/4c1b944c219d7c5fb37d.jpg",
+      "c": "mujer/pantalones-cortos",
+      "pr": 25.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-vestido-cruzado-elegante-daz-luxury-de-manga-corta-con-hombros-descubiertos-para-mujer",
+      "n": "Vestido Tubo Hombros Descubiertos · Blanco",
+      "s": "Shopify",
+      "img": "assets/products/shop/a87c72126d145b09d336.jpg",
+      "c": "mujer/vestidos-monos-petos",
+      "pr": 23.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-vestido-cruzado-elegante-daz-luxury-de-manga-corta-con-hombros-descubiertos-para-mujer-10",
+      "n": "Vestido Tubo Hombros Descubiertos · Negro Y Rosa / Black And Pink",
+      "s": "Shopify",
+      "img": "assets/products/shop/ba77cc1e7984ab5968fc.jpg",
+      "c": "mujer/vestidos-monos-petos",
+      "pr": 23.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-vestido-cruzado-elegante-daz-luxury-de-manga-corta-con-hombros-descubiertos-para-mujer-12",
+      "n": "Vestido Tubo Hombros Descubiertos · Azul Y Negro",
+      "s": "Shopify",
+      "img": "assets/products/shop/380730954e12f7fff18b.jpg",
+      "c": "mujer/vestidos-monos-petos",
+      "pr": 23.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-vestido-cruzado-elegante-daz-luxury-de-manga-corta-con-hombros-descubiertos-para-mujer-14",
+      "n": "Vestido Tubo Hombros Descubiertos · Caramel",
+      "s": "Shopify",
+      "img": "assets/products/shop/1b2a90046f40553bdb68.jpg",
+      "c": "mujer/vestidos-monos-petos",
+      "pr": 23.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-vestido-cruzado-elegante-daz-luxury-de-manga-corta-con-hombros-descubiertos-para-mujer-6",
+      "n": "Vestido Tubo Hombros Descubiertos · Turquoise",
+      "s": "Shopify",
+      "img": "assets/products/shop/d1986abe214b6db75893.jpg",
+      "c": "mujer/vestidos-monos-petos",
+      "pr": 23.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-vestido-daz-de-lujo-largo-drapeado-de-manga-corta-para-mujer-4",
+      "n": "Vestido Largo Drapeado · Blanco",
+      "s": "Shopify",
+      "img": "assets/products/shop/f25dd2bf21c58c31ce4a.jpg",
+      "c": "mujer/vestidos-monos-petos",
+      "pr": 23.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-vestido-daz-de-lujo-largo-drapeado-de-manga-corta-para-mujer-6",
+      "n": "Vestido Largo Drapeado · Teal",
+      "s": "Shopify",
+      "img": "assets/products/shop/0b3705bc1d0d964aae6e.jpg",
+      "c": "mujer/vestidos-monos-petos",
+      "pr": 23.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-vestido-daz-de-lujo-largo-drapeado-de-manga-corta-para-mujer-8",
+      "n": "Vestido Largo Drapeado · Multicolor",
+      "s": "Shopify",
+      "img": "assets/products/shop/63f7db5f9b0790930839.jpg",
+      "c": "mujer/vestidos-monos-petos",
+      "pr": 23.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-vestido-daz-de-lujo-largo-drapeado-de-manga-corta-para-mujer-9",
+      "n": "Vestido Largo Drapeado · White And Blue",
+      "s": "Shopify",
+      "img": "assets/products/shop/230c7313d6dd4c0feb96.jpg",
+      "c": "mujer/vestidos-monos-petos",
+      "pr": 23.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-zuecos-daz-premium-blancos-con-forro-de-piel-para-adultos",
+      "n": "Zuecos Forrados Estampados Daz · Blanco",
+      "s": "Shopify",
+      "img": "assets/products/shop/050e24007365fed11bc4.jpg",
+      "c": "calzado-hombre/zuecos-hombre",
+      "pr": 23.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-zuecos-daz-premium-blancos-con-forro-de-piel-para-adultos-1",
+      "n": "Zuecos Forrados Estampados Daz · Blanco",
+      "s": "Shopify",
+      "img": "assets/products/shop/4f22a660a2039b02c9e7.jpg",
+      "c": "calzado-hombre/zuecos-hombre",
+      "pr": 23.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-zuecos-daz-premium-blancos-con-forro-de-piel-para-adultos-5",
+      "n": "Zuecos Forrados Estampados Daz · Blanco",
+      "s": "Shopify",
+      "img": "assets/products/shop/cd0f92e48c2f19d2bd43.jpg",
+      "c": "calzado-hombre/zuecos-hombre",
+      "pr": 23.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-zuecos-de-lujo-daz-para-adultos-con-forro-de-piel-negra-calida-1",
+      "n": "Zuecos Forrados Estampados Daz · Multicolor",
+      "s": "Shopify",
+      "img": "assets/products/shop/ee54c5aed88a55c673f6.jpg",
+      "c": "calzado-hombre/zuecos-hombre",
+      "pr": 23.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-vestido-corto-daz-luxury-con-tirantes-finos-ajustables-para-mujer-3",
+      "n": "Vestido Corto con Tirantes · Negro",
+      "s": "Shopify",
+      "img": "assets/products/shop/fb5dc0d96418df94fed8.jpg",
+      "c": "mujer/vestidos-monos-petos",
+      "pr": 27.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-blusa-casual-daz-premium-con-cuello-babydoll-para-mujer-10",
+      "n": "Blusa Babydoll de Manga Larga · Verde",
+      "s": "Shopify",
+      "img": "assets/products/shop/ffc2321cb8f46f926081.jpg",
+      "c": "mujer/camisetas-blusas-tops",
+      "pr": 25.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-blusa-casual-daz-premium-con-cuello-babydoll-para-mujer-11",
+      "n": "Blusa Babydoll de Manga Larga · Ochre",
+      "s": "Shopify",
+      "img": "assets/products/shop/53355b1d5afa8242323c.jpg",
+      "c": "mujer/camisetas-blusas-tops",
+      "pr": 25.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-blusa-casual-daz-premium-con-cuello-babydoll-para-mujer-3",
+      "n": "Blusa Babydoll de Manga Larga · Yellow",
+      "s": "Shopify",
+      "img": "assets/products/shop/6831b3e62c391e351cd1.jpg",
+      "c": "mujer/camisetas-blusas-tops",
+      "pr": 25.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-blusa-casual-daz-premium-con-cuello-babydoll-para-mujer-4",
+      "n": "Blusa Babydoll de Manga Larga · Verde",
+      "s": "Shopify",
+      "img": "assets/products/shop/091b8f396de1e3919c0b.jpg",
+      "c": "mujer/camisetas-blusas-tops",
+      "pr": 25.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-top-casual-daz-premium-con-cuello-babydoll-para-mujer",
+      "n": "Blusa Fluida con Cuello Babydoll",
+      "s": "Shopify",
+      "img": "assets/products/shop/a93da9265d408d75f1b2.jpg",
+      "c": "mujer/camisetas-blusas-tops",
+      "pr": 25.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-vestido-daz-holgado-de-talla-grande-con-escote-en-v-para-mujer",
+      "n": "Vestido Holgado Estampado · Turquoise",
+      "s": "Shopify",
+      "img": "assets/products/shop/6b62b1f131886e51ebfa.jpg",
+      "c": "mujer/vestidos-monos-petos",
+      "pr": 25.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-vestido-daz-holgado-de-talla-grande-con-escote-en-v-para-mujer-1",
+      "n": "Vestido Holgado Estampado · Verde",
+      "s": "Shopify",
+      "img": "assets/products/shop/7c810fcd9babe9a3d7a6.jpg",
+      "c": "mujer/vestidos-monos-petos",
+      "pr": 25.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-chaqueta-bomber-daz-con-cremallera-y-estampado-integral-para-hombre-3",
+      "n": "Chaqueta Bomber Estampada DAZ · Rojo",
+      "s": "Shopify",
+      "img": "assets/products/shop/9dc479e464ee7b3d764d.jpg",
+      "c": "hombre/abrigo-chaqueta-sueter",
+      "pr": 27.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-chaqueta-bomber-daz-con-cremallera-y-estampado-integral-para-hombre-4",
+      "n": "Chaqueta Bomber Estampada DAZ · Amarillo",
+      "s": "Shopify",
+      "img": "assets/products/shop/0dfb82cfea73a6aa6c9d.jpg",
+      "c": "hombre/abrigo-chaqueta-sueter",
+      "pr": 27.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-conjunto-de-dos-piezas-de-camiseta-de-manga-corta-daz-y-falda-midi-daz-de-gran-tamano-y-peso-ligero-para-mujer",
+      "n": "Conjunto Oversize de Camiseta y Falda Midi · Negro",
+      "s": "Shopify",
+      "img": "assets/products/shop/32ef29e6bee718387212.jpg",
+      "c": "mujer/conjuntos",
+      "pr": 27.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-conjunto-de-dos-piezas-de-camiseta-de-manga-corta-daz-y-falda-midi-daz-de-gran-tamano-y-peso-ligero-para-mujer-10",
+      "n": "Conjunto de camiseta y falda midi · White And Blue",
+      "s": "Shopify",
+      "img": "assets/products/shop/c6ea95e8e81b5a123ba6.jpg",
+      "c": "mujer/conjuntos",
+      "pr": 27.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-conjunto-de-dos-piezas-de-camiseta-de-manga-corta-daz-y-falda-midi-daz-de-gran-tamano-y-peso-ligero-para-mujer-3",
+      "n": "Conjunto Oversize de Camiseta y Falda Midi · Rosa",
+      "s": "Shopify",
+      "img": "assets/products/shop/8cd50c31d31da658b6c5.jpg",
+      "c": "mujer/conjuntos",
+      "pr": 27.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-conjunto-de-dos-piezas-de-camiseta-de-manga-corta-daz-y-falda-midi-daz-de-gran-tamano-y-peso-ligero-para-mujer-9",
+      "n": "Conjunto de camiseta y falda midi · Púrpura",
+      "s": "Shopify",
+      "img": "assets/products/shop/056656dce99e78fa130d.jpg",
+      "c": "mujer/conjuntos",
+      "pr": 27.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-vestido-daz-luxury-cruzado-con-hombros-descubiertos-para-mujer",
+      "n": "Vestido cruzado de hombros descubiertos · Negro",
+      "s": "Shopify",
+      "img": "assets/products/shop/e3fa4d964878f9256c88.jpg",
+      "c": "mujer/vestidos-monos-petos",
+      "pr": 25.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-vestido-daz-luxury-cruzado-con-hombros-descubiertos-para-mujer-1",
+      "n": "Vestido cruzado de hombros descubiertos · Naranja",
+      "s": "Shopify",
+      "img": "assets/products/shop/03a9fdbd7d35d9b72a88.jpg",
+      "c": "mujer/vestidos-monos-petos",
+      "pr": 25.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-vestido-daz-luxury-cruzado-con-hombros-descubiertos-para-mujer-11",
+      "n": "Vestido cruzado de hombros descubiertos · Blanco Con Estampado Rosa",
+      "s": "Shopify",
+      "img": "assets/products/shop/f98f39b41767d74a2e2c.jpg",
+      "c": "mujer/vestidos-monos-petos",
+      "pr": 25.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-vestido-daz-luxury-cruzado-con-hombros-descubiertos-para-mujer-12",
+      "n": "Vestido cruzado de hombros descubiertos · Blanco",
+      "s": "Shopify",
+      "img": "assets/products/shop/f1aff09cba1acee10c03.jpg",
+      "c": "mujer/vestidos-monos-petos",
+      "pr": 25.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-vestido-daz-luxury-cruzado-con-hombros-descubiertos-para-mujer-14",
+      "n": "Vestido cruzado de hombros descubiertos · Azul",
+      "s": "Shopify",
+      "img": "assets/products/shop/bfc298747c5fa59fe590.jpg",
+      "c": "mujer/vestidos-monos-petos",
+      "pr": 25.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-vestido-daz-luxury-cruzado-con-hombros-descubiertos-para-mujer-2",
+      "n": "Vestido cruzado de hombros descubiertos · Yellow",
+      "s": "Shopify",
+      "img": "assets/products/shop/32aae8877b69911defe9.jpg",
+      "c": "mujer/vestidos-monos-petos",
+      "pr": 25.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-vestido-daz-luxury-cruzado-con-hombros-descubiertos-para-mujer-4",
+      "n": "Vestido cruzado de hombros descubiertos · Turquoise",
+      "s": "Shopify",
+      "img": "assets/products/shop/00c35a1aca1796630d2a.jpg",
+      "c": "mujer/vestidos-monos-petos",
+      "pr": 25.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-falda-larga-tipo-pareo-daz-premium-con-volantes-y-lazos-laterales-para-playa-de-mujer-1",
+      "n": "Falda Pareo Estampada Tulipanes · White And Black",
+      "s": "Shopify",
+      "img": "assets/products/shop/b92eaf18e185629715fd.jpg",
+      "c": "mujer/falda",
+      "pr": 24.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-vestido-largo-cruzado-daz-luxury-con-hombros-descubiertos-para-mujer-1",
+      "n": "Vestido largo cruzado con hombros descubiertos · Azul",
+      "s": "Shopify",
+      "img": "assets/products/shop/ba107bc7701f6630ec43.jpg",
+      "c": "mujer/vestidos-monos-petos",
+      "pr": 24.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-vestido-largo-cruzado-daz-luxury-con-hombros-descubiertos-para-mujer-5",
+      "n": "Vestido largo cruzado con hombros descubiertos · Orange",
+      "s": "Shopify",
+      "img": "assets/products/shop/69a40d5f1fa1cd3d510b.jpg",
+      "c": "mujer/vestidos-monos-petos",
+      "pr": 24.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-vestido-largo-cruzado-daz-luxury-con-hombros-descubiertos-para-mujer-6",
+      "n": "Vestido largo cruzado con hombros descubiertos · Negro Con Azul",
+      "s": "Shopify",
+      "img": "assets/products/shop/8fab42e8b0646882c0d2.jpg",
+      "c": "mujer/vestidos-monos-petos",
+      "pr": 24.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-bolso-bandolera-daz-luxury-con-cadena-de-pu-para-mujer-8",
+      "n": "Bolso Bandolera Tulipán DAZ · Multicolor",
+      "s": "Shopify",
+      "img": "assets/products/shop/6ad165b38245ee77508b.jpg",
+      "c": "mujer/bolsos-carteras",
+      "pr": 28.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-bolso-bandolera-daz-luxury-tipo-cubo-de-pu-para-mujer",
+      "n": "Bolso Cubo Estampado Tulipanes · Blanco, Rojo, Verde",
+      "s": "Shopify",
+      "img": "assets/products/shop/f7ebbcb8308fa2f72d84.jpg",
+      "c": "mujer/bolsos-carteras",
+      "pr": 28.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-gorra-de-hip-hop-daz-luxury",
+      "n": "Gorra de Lujo Daz Luxury",
+      "s": "Shopify",
+      "img": "assets/products/shop/bb1a7ea07daebffcbf0e.jpg",
+      "c": "hombre/gorro-bufanda",
+      "pr": 29.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-gorra-de-malla-daz-luxury",
+      "n": "Gorra de malla Diamond Sketch",
+      "s": "Shopify",
+      "img": "assets/products/shop/81581f171c35c6728de4.jpg",
+      "c": "hombre/gorro-bufanda",
+      "pr": 29.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-mochila-daz-art-de-pu-para-viajes",
+      "n": "Mochila Estampada de Piel PU · Multicolor",
+      "s": "Shopify",
+      "img": "assets/products/shop/5701f9d0984c78e2fdd3.jpg",
+      "c": "hombre/bolsos-carteras",
+      "pr": 28.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-mochila-daz-art-de-pu-para-viajes-1",
+      "n": "Mochila Estampada de Piel PU · Multi",
+      "s": "Shopify",
+      "img": "assets/products/shop/2a90c3e975e58c9d99f9.jpg",
+      "c": "hombre/bolsos-carteras",
+      "pr": 28.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-mochila-daz-art-de-pu-para-viajes-10",
+      "n": "Mochila Estampada de Piel PU · Multi",
+      "s": "Shopify",
+      "img": "assets/products/shop/53e7a8e04dd7fca4b61a.jpg",
+      "c": "hombre/bolsos-carteras",
+      "pr": 28.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-mochila-daz-art-de-pu-para-viajes-12",
+      "n": "Mochila Estampada de Piel PU · White / Black",
+      "s": "Shopify",
+      "img": "assets/products/shop/ec2c079838341dbea125.jpg",
+      "c": "hombre/bolsos-carteras",
+      "pr": 28.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-mochila-daz-art-de-pu-para-viajes-2",
+      "n": "Mochila Estampada de Piel PU · Monochrome",
+      "s": "Shopify",
+      "img": "assets/products/shop/8882defee4aec806e934.jpg",
+      "c": "hombre/bolsos-carteras",
+      "pr": 28.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-mochila-daz-art-de-pu-para-viajes-8",
+      "n": "Mochila Estampada de Piel PU · Multicolor",
+      "s": "Shopify",
+      "img": "assets/products/shop/1759c30ff245eeaff34d.jpg",
+      "c": "hombre/bolsos-carteras",
+      "pr": 28.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-polo-daz-luxury-de-golf-y-tenis-de-manga-corta-para-hombre-2",
+      "n": "Polo de Lujo Daz · Azul",
+      "s": "Shopify",
+      "img": "assets/products/shop/cad512bf86ef506f7db5.jpg",
+      "c": "hombre/polos",
+      "pr": 28.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-zapatillas-de-deporte-daz-premium-1-black",
+      "n": "Zapatillas de Deporte DAZ Premium · Negro",
+      "s": "Shopify",
+      "img": "assets/products/shop/79269dfa81e0bc18c837.jpg",
+      "c": "calzado-hombre/zapatillas-hombre",
+      "pr": 28.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-zapatillas-de-deporte-daz-premium-black",
+      "n": "Zapatillas de Deporte DAZ Premium · Negro",
+      "s": "Shopify",
+      "img": "assets/products/shop/01b3f5a51ed86b95b4d9.jpg",
+      "c": "calzado-hombre/zapatillas-hombre",
+      "pr": 28.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-chaleco-acolchado-unisex-ligero-con-cuello-alto-y-estampado-integral-con-cremallera-11",
+      "n": "Chaleco acolchado ligero · Púrpura",
+      "s": "Shopify",
+      "img": "assets/products/shop/7dae443d892a4632cdbc.jpg",
+      "c": "hombre/abrigo-chaqueta-sueter",
+      "pr": 27.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-chaleco-acolchado-unisex-ligero-con-cuello-alto-y-estampado-integral-con-cremallera-12",
+      "n": "Chaleco acolchado de cuello alto · White And Black",
+      "s": "Shopify",
+      "img": "assets/products/shop/c2f41ac418edc8729af9.jpg",
+      "c": "hombre/abrigo-chaqueta-sueter",
+      "pr": 27.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-chaleco-acolchado-unisex-ligero-con-cuello-alto-y-estampado-integral-con-cremallera-13",
+      "n": "Chaleco acolchado de cuello alto · Blanco Y Azul",
+      "s": "Shopify",
+      "img": "assets/products/shop/24df3e2ae392a8b0691a.jpg",
+      "c": "hombre/abrigo-chaqueta-sueter",
+      "pr": 27.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-chaleco-acolchado-unisex-ligero-con-cuello-alto-y-estampado-integral-con-cremallera-2",
+      "n": "Chaleco acolchado de cuello alto · Yellow",
+      "s": "Shopify",
+      "img": "assets/products/shop/97bf0f1efae44edf4ef1.jpg",
+      "c": "hombre/abrigo-chaqueta-sueter",
+      "pr": 27.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-chaleco-acolchado-unisex-ligero-con-cuello-alto-y-estampado-integral-con-cremallera-8",
+      "n": "Chaleco acolchado ligero · Beige",
+      "s": "Shopify",
+      "img": "assets/products/shop/858b6d7ebd2908591b4d.jpg",
+      "c": "hombre/abrigo-chaqueta-sueter",
+      "pr": 27.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-chaleco-daz-acolchado-unisex-ligero-con-cuello-alto-cremallera-y-estampado",
+      "n": "Chaleco acolchado ligero",
+      "s": "Shopify",
+      "img": "assets/products/shop/c600c27bf02a9f0bdcb5.jpg",
+      "c": "hombre/abrigo-chaqueta-sueter",
+      "pr": 27.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-sudadera-daz-unisex-de-algodon-black",
+      "n": "Sudadera con Capucha Keep Alive · Negro",
+      "s": "Shopify",
+      "img": "assets/products/shop/d2ff8359135c99eadfc6.jpg",
+      "c": "hombre/chandal-sudaderas",
+      "pr": 26.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-albornoz-daz-luxury-con-estampado-integral-para-hombre",
+      "n": "Albornoz de Lujo Dazmond · Negro",
+      "s": "Shopify",
+      "img": "assets/products/shop/813c668a63af38231ddf.jpg",
+      "c": "hombre/albornoz-pijama",
+      "pr": 29.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-albornoz-daz-luxury-con-estampado-integral-para-hombre-1",
+      "n": "Albornoz de Lujo Dazmond · Azul",
+      "s": "Shopify",
+      "img": "assets/products/shop/be83e4d350f2675f39b9.jpg",
+      "c": "hombre/albornoz-pijama",
+      "pr": 29.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-albornoz-daz-luxury-con-estampado-integral-para-hombre-2",
+      "n": "Albornoz de Lujo Dazmond · Yellow",
+      "s": "Shopify",
+      "img": "assets/products/shop/90ee441f10edfee4aba3.jpg",
+      "c": "hombre/albornoz-pijama",
+      "pr": 29.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-zapatos-daz-premium-de-goma-sin-cordones-para-hombre-5-white",
+      "n": "Zapatillas Sin Cordones Estampadas Daz · Blanco",
+      "s": "Shopify",
+      "img": "assets/products/shop/477275a30f943e32908e.jpg",
+      "c": "calzado-hombre/zapatillas-hombre",
+      "pr": 29.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-conjunto-de-pijama-daz-luxury-de-manga-larga-para-hombre-1-black",
+      "n": "Conjunto de Pijama Estampado · Negro",
+      "s": "Shopify",
+      "img": "assets/products/shop/a6859663c806fb7792c6.jpg",
+      "c": "hombre/albornoz-pijama",
+      "pr": 31.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-traje-de-bano-daz-luxury-de-una-pieza-con-escote-halter-lazo-y-espalda-descubierta",
+      "n": "Traje de baño halter estampado · Multicolor",
+      "s": "Shopify",
+      "img": "assets/products/shop/45e1018d32c32e29a3cf.jpg",
+      "c": "mujer/trajes-bano",
+      "pr": 29.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-traje-de-bano-daz-luxury-de-una-pieza-con-escote-halter-lazo-y-espalda-descubierta-3",
+      "n": "Traje de baño halter estampado · Multicolor",
+      "s": "Shopify",
+      "img": "assets/products/shop/296effca7c909e01c540.jpg",
+      "c": "mujer/trajes-bano",
+      "pr": 29.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-estuche-para-pasaporte-de-cuero-sintetico-con-tarjetero-daz-luxury",
+      "n": "Estuche para Pasaporte Diamond · Negro",
+      "s": "Shopify",
+      "img": "assets/products/shop/f70c9db5930c31bc681c.jpg",
+      "c": "hombre/bolsos-carteras",
+      "pr": 27.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-gorra-de-beisbol-daz-luxury",
+      "n": "Gorra DAZ Diamond Art",
+      "s": "Shopify",
+      "img": "assets/products/shop/917d5997a287d53deffb.jpg",
+      "c": "hombre/camisas",
+      "pr": 27.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-taza-de-cafe-daz",
+      "n": "Taza de Cerámica DAZ",
+      "s": "Shopify",
+      "img": "assets/products/shop/c964ec9fdfc8284951a0.jpg",
+      "c": "decor",
+      "pr": 28.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-taza-de-cafe-daz-11-oz",
+      "n": "Taza de cerámica DAZ",
+      "s": "Shopify",
+      "img": "assets/products/shop/8ac8ea86b242913789d7.jpg",
+      "c": "decor",
+      "pr": 28.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-bata-corta-daz-luxury-de-bano-para-mujer",
+      "n": "Bata Corta DAZ Luxury · Blue / Gold",
+      "s": "Shopify",
+      "img": "assets/products/shop/d8ae72052085dd4fb14e.jpg",
+      "c": "mujer/batas-pijamas",
+      "pr": 28.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-bata-corta-daz-luxury-de-bano-para-mujer-1",
+      "n": "Bata Corta DAZ Luxury · Multicolor",
+      "s": "Shopify",
+      "img": "assets/products/shop/82c5d9f5d48362a147bf.jpg",
+      "c": "mujer/batas-pijamas",
+      "pr": 28.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-bata-corta-daz-luxury-de-bano-para-mujer-2",
+      "n": "Bata Corta DAZ Luxury · Multicolor",
+      "s": "Shopify",
+      "img": "assets/products/shop/ad676e3d0995ee4d62f1.jpg",
+      "c": "mujer/batas-pijamas",
+      "pr": 28.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-bata-corta-daz-luxury-de-bano-para-mujer-3",
+      "n": "Bata Corta DAZ Luxury · Multicolor",
+      "s": "Shopify",
+      "img": "assets/products/shop/7f059f10bfb20d425826.jpg",
+      "c": "mujer/batas-pijamas",
+      "pr": 28.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-conjunto-de-camisa-y-pantalones-cortos-daz-premium-hawaianos-de-manga-corta-y-corte-regular-para-hombre-5",
+      "n": "Conjunto Camisa y Short Hawaiano · Amarillo Y Negro",
+      "s": "Shopify",
+      "img": "assets/products/shop/b96c3ee4fc0923f0c9ef.jpg",
+      "c": "hombre/conjuntos",
+      "pr": 28.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-bolso-de-hombro-daz-luxury-para-mujer-con-decoracion-de-cadena-1",
+      "n": "Bolso de Hombro Floral DAZ · Multicolor",
+      "s": "Shopify",
+      "img": "assets/products/shop/97c0c1e778b750b7b989.jpg",
+      "c": "mujer/bolsos-carteras",
+      "pr": 30.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-luz-nocturna-led-daz-acrilica",
+      "n": "Lámpara LED Decorativa DAZ",
+      "s": "Shopify",
+      "img": "assets/products/shop/ed3dc1b4d3aa63cb2934.jpg",
+      "c": "decor",
+      "pr": 36.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-sudadera-daz-bordado-unisex-black",
+      "n": "Sudadera Bordada Dazmond · Negro",
+      "s": "Shopify",
+      "img": "assets/products/shop/89117ef9c8974bf5b0a8.jpg",
+      "c": "hombre/chandal-sudaderas",
+      "pr": 32.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-sudadera-daz-bordado-unisex-white",
+      "n": "Sudadera Bordada Dazmond · Blanco",
+      "s": "Shopify",
+      "img": "assets/products/shop/67049d7abefd90ff4bc8.jpg",
+      "c": "hombre/chandal-sudaderas",
+      "pr": 32.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-camisetas-dazmond-de-cuello-redondo-para-mujer-blanco",
+      "n": "Camiseta DAZMONDI · Blanco",
+      "s": "Shopify",
+      "img": "assets/products/shop/5fc962f30d0a4cbe7837.jpg",
+      "c": "mujer/camisetas-blusas-tops",
+      "pr": 31.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-cartera-de-mano-larga-de-cuero-triple-daz-luxury",
+      "n": "Cartera Tríptica Larga · Púrpura",
+      "s": "Shopify",
+      "img": "assets/products/shop/9564782775c3a6337004.jpg",
+      "c": "hombre/bolsos-carteras",
+      "pr": 28.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-bolso-daz-luxury-con-forma-de-libro",
+      "n": "Bolso Bolso Daz Forma · Blanco",
+      "s": "Shopify",
+      "img": "assets/products/shop/374c9c402bff379beb8a.jpg",
+      "c": "mujer/bolsos-carteras",
+      "pr": 35.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-bolso-daz-luxury-con-forma-de-libro-2",
+      "n": "Bolso Bolso Daz Forma · Multicolor",
+      "s": "Shopify",
+      "img": "assets/products/shop/3cf20b3e018e279ab437.jpg",
+      "c": "mujer/bolsos-carteras",
+      "pr": 35.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-bolso-bandolera-boston-pequeno-de-cuero-daz-luxury-2-beige",
+      "n": "Bolso Boston Estampado Pequeño · Beige",
+      "s": "Shopify",
+      "img": "assets/products/shop/ffcee768b6a073e3140e.jpg",
+      "c": "mujer/bolsos-carteras",
+      "pr": 34.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-bolso-bandolera-boston-pequeno-de-cuero-daz-luxury-2-black",
+      "n": "Bolso Boston Estampado Pequeño · Negro",
+      "s": "Shopify",
+      "img": "assets/products/shop/931f1fb5ec5ea6b385b8.jpg",
+      "c": "mujer/bolsos-carteras",
+      "pr": 34.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-bolso-de-lona-premium-daz-con-estampado-integral-3-capas",
+      "n": "Bolso Tote de Lona Premium",
+      "s": "Shopify",
+      "img": "assets/products/shop/848e521826cc0884ac66.jpg",
+      "c": "mujer/bolsos-carteras",
+      "pr": 36.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-taza-de-acero-inoxidable-daz-luxury-14-oz",
+      "n": "Taza de Viaje de Acero",
+      "s": "Shopify",
+      "img": "assets/products/shop/073d2b98b327f7b4d839.jpg",
+      "c": "decor",
+      "pr": 35.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-camiseta-de-beisbol-dazmond-de-manga-corta-para-hombre-1",
+      "n": "Camisa de béisbol Platinum Classic",
+      "s": "Shopify",
+      "img": "assets/products/shopify-camiseta-de-beisbol-dazmond-de-manga-corta-para-hombre-1-1.webp",
+      "c": "hombre/camisas",
+      "pr": 30.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-camiseta-de-beisbol-dazmond-de-manga-corta-para-hombre-2",
+      "n": "Camisa de béisbol Midnight Classic",
+      "s": "Shopify",
+      "img": "assets/products/shopify-camiseta-de-beisbol-dazmond-de-manga-corta-para-hombre-2-1.webp",
+      "c": "hombre/camisas",
+      "pr": 30.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-camiseta-de-beisbol-dazmond-de-manga-corta-para-hombre-3",
+      "n": "Camisa de béisbol Emerald Classic",
+      "s": "Shopify",
+      "img": "assets/products/shopify-camiseta-de-beisbol-dazmond-de-manga-corta-para-hombre-3-1.webp",
+      "c": "hombre/camisas",
+      "pr": 30.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-zapatillas-altas-daz-para-hombre-1",
+      "n": "Zapatillas altas con estampado · Multicolor",
+      "s": "Shopify",
+      "img": "assets/products/shop/a12f3601896f1ebfc8e7.jpg",
+      "c": "calzado-hombre/zapatillas-hombre",
+      "pr": 31.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-zapatillas-altas-daz-para-hombre-3-white",
+      "n": "Zapatillas altas con estampado · Blanco",
+      "s": "Shopify",
+      "img": "assets/products/shop/fb1b2934400eec5c478c.jpg",
+      "c": "calzado-hombre/zapatillas-hombre",
+      "pr": 31.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-zapatillas-altas-para-mujer-daz-3-black",
+      "n": "Zapatillas altas con estampado · Negro",
+      "s": "Shopify",
+      "img": "assets/products/shop/8e5f82ebf28c0abd59b9.jpg",
+      "c": "calzado-mujer/zapatillas",
+      "pr": 31.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-zapatillas-altas-para-mujer-daz-3-white",
+      "n": "Zapatillas altas con estampado · Blanco",
+      "s": "Shopify",
+      "img": "assets/products/shop/e65b85008bf597a2ba68.jpg",
+      "c": "calzado-mujer/zapatillas",
+      "pr": 31.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-zapatillas-de-skate-ligeras-daz-premium-1-black",
+      "n": "Zapatillas Bajas DAZ Premium · Negro",
+      "s": "Shopify",
+      "img": "assets/products/shop/19e2efe9b2ec44323768.jpg",
+      "c": "calzado-hombre/zapatillas-hombre",
+      "pr": 33.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-zapatillas-de-skate-ligeras-daz-premium-1-white",
+      "n": "Zapatillas Bajas DAZ Premium · Blanco",
+      "s": "Shopify",
+      "img": "assets/products/shop/92c8cd40eb496d932162.jpg",
+      "c": "calzado-hombre/zapatillas-hombre",
+      "pr": 33.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
       "id": "printify-66c7788478bf9b611c0137c9-black",
       "n": "Bata Kimono Art Negra · Negro",
       "s": "Printify",
@@ -2485,6 +4360,96 @@
       "c": "mujer/batas-pijamas",
       "pr": 56.99,
       "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "shopify-bolso-de-mano-de-cuero-sintetico-daz-luxury-1-beige",
+      "n": "Bolso de mano de cuero sintético · Beige",
+      "s": "Shopify",
+      "img": "assets/products/shop/8b18db17445c154eded9.jpg",
+      "c": "mujer/bolsos-carteras",
+      "pr": 37.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-bolso-de-mano-de-cuero-sintetico-daz-luxury-1-black",
+      "n": "Bolso de mano de cuero sintético · Negro",
+      "s": "Shopify",
+      "img": "assets/products/shop/99554bb48d67c0608ca4.jpg",
+      "c": "mujer/bolsos-carteras",
+      "pr": 37.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-bolso-de-mano-de-cuero-sintetico-daz-luxury-2-beige",
+      "n": "Bolso de mano de cuero sintético · Beige",
+      "s": "Shopify",
+      "img": "assets/products/shop/b876aae1770f497ffe6a.jpg",
+      "c": "mujer/bolsos-carteras",
+      "pr": 37.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-bolso-de-mano-de-cuero-sintetico-daz-luxury-beige",
+      "n": "Bolso de mano de cuero sintético · Beige",
+      "s": "Shopify",
+      "img": "assets/products/shop/3448d0c797114f4451a6.jpg",
+      "c": "mujer/bolsos-carteras",
+      "pr": 37.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-bolso-de-mano-de-cuero-sintetico-daz-luxury-black",
+      "n": "Bolso de mano de cuero sintético · Negro",
+      "s": "Shopify",
+      "img": "assets/products/shop/3c66fd8d2cd7f64a2351.jpg",
+      "c": "mujer/bolsos-carteras",
+      "pr": 37.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-gorra-de-beisbol-vaquera-daz-black",
+      "n": "Gorra de béisbol de algodón · Negro",
+      "s": "Shopify",
+      "img": "assets/products/shop/90911ccd8132c3abff5f.jpg",
+      "c": "hombre/gorro-bufanda",
+      "pr": 30.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-gorra-de-beisbol-vaquera-daz-blue",
+      "n": "Gorra de béisbol de algodón · Azul",
+      "s": "Shopify",
+      "img": "assets/products/shop/09d58e7985c375ee37eb.jpg",
+      "c": "hombre/camisas",
+      "pr": 30.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-zapatillas-altas-daz-premium-de-piel-para-mujer",
+      "n": "Zapatillas Altas DAZ Premium de Piel · Púrpura",
+      "s": "Shopify",
+      "img": "assets/products/shop/3a055a209b9050479ace.jpg",
+      "c": "calzado-mujer/zapatillas",
+      "pr": 37.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-zapatillas-daz-premium-de-deporte-de-cuero-para-hombre-1",
+      "n": "Zapatillas Altas Estampadas Daz · Multicolor",
+      "s": "Shopify",
+      "img": "assets/products/shop/f9c96b70f8e1230c7242.jpg",
+      "c": "calzado-hombre/zapatillas-hombre",
+      "pr": 37.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-chaleco-acolchado-ligero-daz-luxury-8",
+      "n": "Chaleco acolchado ligero · Rosa Y Blanco",
+      "s": "Shopify",
+      "img": "assets/products/shop/c084ebccf2716c7ba792.jpg",
+      "c": "hombre/abrigo-chaqueta-sueter",
+      "pr": 34.99,
+      "why": "Lo quitaste tú (AGOTADO)"
     },
     {
       "id": "printify-66d98379266c81aff6086146",
@@ -2505,6 +4470,69 @@
       "why": "Ya no está en el proveedor"
     },
     {
+      "id": "shopify-camiseta-dazmond-de-cuello-redondo-para-mujer-rosa-claro",
+      "n": "Camiseta de Algodón con Logo · Rosa Claro",
+      "s": "Shopify",
+      "img": "assets/products/shop/4805f3f764511c03c32e.jpg",
+      "c": "mujer/camisetas-blusas-tops",
+      "pr": 31.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-camiseta-dazmond-de-cuello-redondo-para-mujer-turquesa",
+      "n": "Camiseta de Algodón con Logo · Turquesa",
+      "s": "Shopify",
+      "img": "assets/products/shop/f1a5a631bbf8a9093502.jpg",
+      "c": "mujer/camisetas-blusas-tops",
+      "pr": 31.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-camisetas-dazmond-de-cuello-redondo-para-mujer-gris",
+      "n": "Camiseta DAZMONDI · Gris",
+      "s": "Shopify",
+      "img": "assets/products/shop/492da23214acafa40f42.jpg",
+      "c": "mujer/camisetas-blusas-tops",
+      "pr": 31.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-cartera-de-cuero-de-grano-superior-daz-luxury-para-hombre",
+      "n": "Cartera plegable de cuero sintético · Marrón",
+      "s": "Shopify",
+      "img": "assets/products/shop/ca3cd9c09386e78863ef.jpg",
+      "c": "hombre/bolsos-carteras",
+      "pr": 30.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-cuaderno-de-piel-sintetica-daz-luxury",
+      "n": "Cuaderno DAZ Luxury Negro · Negro",
+      "s": "Shopify",
+      "img": "assets/products/shop/7a48f195b2e03e39627e.jpg",
+      "c": "decor",
+      "pr": 30.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-cuaderno-de-piel-sintetica-daz-luxury-1",
+      "n": "Cuaderno DAZ Luxury Negro · Marrón",
+      "s": "Shopify",
+      "img": "assets/products/shop/0209a96db60dae118964.jpg",
+      "c": "decor",
+      "pr": 30.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-camisetas-de-manga-larga-y-cuello-redondo-dazmond",
+      "n": "Camiseta de Manga Larga",
+      "s": "Shopify",
+      "img": "assets/products/shop/fe1cf52865230a5214c1.jpg",
+      "c": "hombre/camiseta",
+      "pr": 32.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
       "id": "printify-6750352c74c95aa2af003f06-black-sole",
       "n": "Zapatillas Daz Malla · Black Sole",
       "s": "Printify",
@@ -2521,6 +4549,159 @@
       "c": "calzado-hombre/zapatillas-hombre",
       "pr": 76.99,
       "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "shopify-bolso-bandolera-daz-de-lujo-de-cuero-sintetico",
+      "n": "Bolso Bandolera de Cuero Sintético · Yellow",
+      "s": "Shopify",
+      "img": "assets/products/shop/097ff56bebd32402af59.jpg",
+      "c": "mujer/bolsos-carteras",
+      "pr": 32.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-bolso-bandolera-daz-de-lujo-de-cuero-sintetico-2",
+      "n": "Bolso Bandolera de Cuero Sintético · Taupe",
+      "s": "Shopify",
+      "img": "assets/products/shop/01e5bfe541b93c209657.jpg",
+      "c": "mujer/bolsos-carteras",
+      "pr": 32.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-bolso-bandolera-daz-luxury-de-cuero-sintetico",
+      "n": "Bolso Bandolera Portabotellas de Cuero",
+      "s": "Shopify",
+      "img": "assets/products/shop/9dba49519258630709a8.jpg",
+      "c": "mujer/bolsos-carteras",
+      "pr": 32.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-bolso-de-mano-daz-luxury-con-correa-para-el-hombro-1-black",
+      "n": "Bolso de Mano DAZ Luxury · Negro",
+      "s": "Shopify",
+      "img": "assets/products/shop/049a74e68a7c944bda4b.jpg",
+      "c": "mujer/bolsos-carteras",
+      "pr": 34.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-bolso-de-mano-daz-luxury-con-correa-para-el-hombro-white",
+      "n": "Bolso de Mano DAZ Luxury · Blanco",
+      "s": "Shopify",
+      "img": "assets/products/shop/2a065a857c525d9c1049.jpg",
+      "c": "mujer/bolsos-carteras",
+      "pr": 34.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-bolso-satchel-daz-luxury-de-cuero-1",
+      "n": "Bolso Satchel DAZ Luxury de Cuero · White And Black",
+      "s": "Shopify",
+      "img": "assets/products/shop/411b4d0ee3bdc278554b.jpg",
+      "c": "mujer/bolsos-carteras",
+      "pr": 34.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-bolso-satchel-daz-luxury-de-cuero-2",
+      "n": "Bolso Satchel DAZ Luxury de Cuero · Verde",
+      "s": "Shopify",
+      "img": "assets/products/shop/7c97dbf2473fd7dabd5e.jpg",
+      "c": "mujer/bolsos-carteras",
+      "pr": 34.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-bolso-tote-de-cuero-daz-luxury",
+      "n": "Bolso Tote de Cuero PU · Rosa",
+      "s": "Shopify",
+      "img": "assets/products/shop/73a063eb0eec9ac36b43.jpg",
+      "c": "mujer/bolsos-carteras",
+      "pr": 38.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-bolso-tote-de-cuero-daz-luxury-1",
+      "n": "Bolso Tote de Cuero PU · Rojo",
+      "s": "Shopify",
+      "img": "assets/products/shop/b333d61721b278c5ff47.jpg",
+      "c": "mujer/bolsos-carteras",
+      "pr": 38.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-polo-de-algodon-daz-bordado-azul",
+      "n": "Polo de Algodón Bordado DAZ · Azul",
+      "s": "Shopify",
+      "img": "assets/products/shop/dff65cf8364e3e87ccd2.jpg",
+      "c": "hombre/polos",
+      "pr": 36.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-zapatillas-altas-daz-luxury-de-piel-sintetica-de-primera-calidad-1-black",
+      "n": "Zapatillas Altas DAZ Luxury · Negro",
+      "s": "Shopify",
+      "img": "assets/products/shop/21f5943c9b5aa87889f1.jpg",
+      "c": "calzado-hombre/zapatillas-hombre",
+      "pr": 34.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-zapatillas-altas-daz-luxury-de-piel-sintetica-de-primera-calidad-black",
+      "n": "Zapatillas Altas DAZ Luxury · Negro",
+      "s": "Shopify",
+      "img": "assets/products/shop/fa272d2b078d5e7ae0ae.jpg",
+      "c": "calzado-hombre/zapatillas-hombre",
+      "pr": 34.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-zapatillas-altas-daz-luxury-de-piel-sintetica-de-primera-calidad-white",
+      "n": "Zapatillas Altas DAZ Luxury · Blanco",
+      "s": "Shopify",
+      "img": "assets/products/shop/edcdae80404aaa077a8f.jpg",
+      "c": "calzado-hombre/zapatillas-hombre",
+      "pr": 34.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-zapatillas-daz-luxury-de-cuero-retro-2-black",
+      "n": "Zapatillas Retro de Cuero Rosa · Negro",
+      "s": "Shopify",
+      "img": "assets/products/shop/e986c5d31197940f602d.jpg",
+      "c": "calzado-hombre/zapatillas-hombre",
+      "pr": 38.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-zapatos-de-skate-daz-premium-de-cuero-de-cana-baja-ligeros-para-adultos-1-white",
+      "n": "Zapatillas de plataforma DAZ Premium · Blanco",
+      "s": "Shopify",
+      "img": "assets/products/shop/e1819c661cb18f833b64.jpg",
+      "c": "calzado-mujer/zapatillas",
+      "pr": 34.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-zapatos-de-skate-daz-premium-de-cuero-de-cana-baja-ligeros-para-adultos-3-black",
+      "n": "Zapatillas de plataforma DAZ Premium · Negro",
+      "s": "Shopify",
+      "img": "assets/products/shop/77c94783f76aaee423ef.jpg",
+      "c": "calzado-mujer/zapatillas",
+      "pr": 34.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-camisa-manga-corta-dazmond-informal-para-hombre-con-estampado-integral",
+      "n": "Camisa de Bolos Crimson Thorns",
+      "s": "Shopify",
+      "img": "assets/products/shopify-camisa-manga-corta-dazmond-informal-para-hombre-con-estampado--1.webp",
+      "c": "hombre/camisas",
+      "pr": 31.99,
+      "why": "Lo quitaste tú (AGOTADO)"
     },
     {
       "id": "printify-66ce0992d02dceb72c028348",
@@ -2541,6 +4722,42 @@
       "why": "Ya no está en el proveedor"
     },
     {
+      "id": "shopify-bolso-tote-comodo-daz-luxury",
+      "n": "Bolso Tote Estampado Lotus · Blanco",
+      "s": "Shopify",
+      "img": "assets/products/shop/a4c5fc3f5a1002d88f42.jpg",
+      "c": "mujer/bolsos-carteras",
+      "pr": 38.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-bolso-tote-comodo-daz-luxury-1",
+      "n": "Bolso Tote Estampado Lotus · Negro",
+      "s": "Shopify",
+      "img": "assets/products/shop/ac6ae4f6215fee4fdf8a.jpg",
+      "c": "mujer/bolsos-carteras",
+      "pr": 38.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-bolso-tote-comodo-daz-luxury-2",
+      "n": "Bolso Tote Estampado Lotus · Rojo",
+      "s": "Shopify",
+      "img": "assets/products/shop/d5d12ee46bbf19ef8844.jpg",
+      "c": "mujer/bolsos-carteras",
+      "pr": 38.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-polo-negro-de-hombre-dazmond-luxury-con-estampado",
+      "n": "Polo Estampado Edición Limitada",
+      "s": "Shopify",
+      "img": "assets/products/shop/08cac2885e26d4b36ca2.jpg",
+      "c": "hombre/polos",
+      "pr": 36.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
       "id": "printify-66c77521952a7b43690bcfdd-black",
       "n": "Bata Kimono Minimalista · Negro",
       "s": "Printify",
@@ -2557,6 +4774,15 @@
       "c": "mujer/batas-pijamas",
       "pr": 54.99,
       "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "shopify-bolsa-de-viaje-plegable-de-cuero-daz-luxury",
+      "n": "Bolsa de Viaje Plegable Marbled",
+      "s": "Shopify",
+      "img": "assets/products/shop/f4d68cee966125bfb44b.jpg",
+      "c": "mujer/bolsos-carteras",
+      "pr": 65.99,
+      "why": "Lo quitaste tú (AGOTADO)"
     },
     {
       "id": "printify-6682f7eaabc218c5680b99db",
@@ -3241,15 +5467,16 @@
     "CSV leído: telegram.csv",
     "Printify: 164 piezas leídas",
     "Printful: 769 piezas (0 actualizadas ahora)",
-    "⏱ lectura de proveedores: 20 s",
-    "Productos en catálogo: 2753 · a la vista: 2434 · archivados: 319",
+    "⏱ lectura de proveedores: 21 s",
+    "Productos en catálogo: 2753 · a la vista: 2186 · archivados: 567",
     "⏱ catálogo, precios y limpieza: 0 s",
     "Stripe: ventas leídas de 0 productos",
     "Firebase: visitas leídas de 2667 piezas",
-    "⏱ ventas, visitas y cupones: 3 s",
+    "⏱ ventas, visitas y cupones: 4 s",
     "Campaña activa: gala-invierno · 582 ofertas · 24 regalos",
     "⏱ revisión con IA: 0 s",
-    "⏱ vigilante: 0 s",
+    "Vigilante: 1 correcciones en esta hora",
+    "⏱ vigilante: 35 s",
     "⏱ estudio de fotos: 0 s",
     "⏱ enlaces de pago: 0 s",
     "Cambio actualizado: 1 USD = 0.9258 EUR",
