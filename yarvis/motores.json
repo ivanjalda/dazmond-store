@@ -1,6 +1,116 @@
 {
  "negocio": "DAZMOND",
- "actualizado": "2026-12-05T21:58:42+00:00",
+ "actualizado": "2026-12-05T22:01:51+00:00",
+ "motores_oficiales": [
+  {
+   "id": "product_intelligence",
+   "nombre": "Product Intelligence Engine",
+   "objetivo": "Conocer cada producto: tipo, sección, calidad de fotos, ficha, originalidad y rendimiento",
+   "componentes": [
+    "ai_vision",
+    "calidad",
+    "secciones"
+   ],
+   "estado": "parcial",
+   "falta": "puntuación unificada por producto y rendimiento con datos de medición"
+  },
+  {
+   "id": "pricing_margin",
+   "nombre": "Pricing & Margin Engine",
+   "objetivo": "Precio y margen neto real por producto: coste, envío, comisión de Stripe, impuestos y descuentos",
+   "componentes": [
+    "autonomous_store_engine (parte de precios)"
+   ],
+   "estado": "parcial",
+   "falta": "margen neto real con comisión de Stripe y envío peor caso; alertas de margen bajo; impuestos"
+  },
+  {
+   "id": "trend_hunter",
+   "nombre": "Trend Hunter Engine",
+   "objetivo": "Investigar tendencias de moda, colores y estilos para hombre y mujer",
+   "componentes": [
+    "reunion (análisis semanal con IA)"
+   ],
+   "estado": "nuevo",
+   "falta": "investigación periódica de tendencias y entrega de briefs al motor creativo"
+  },
+  {
+   "id": "conversion_optimization",
+   "nombre": "Conversion Optimization Engine",
+   "objetivo": "Convertir visitas en ventas: embudo, fichas, carrito y pago",
+   "componentes": [
+    "medicion",
+    "mejora_web",
+    "mejora_diaria"
+   ],
+   "estado": "parcial",
+   "falta": "diagnóstico del embudo por producto y pruebas de mejora medidas"
+  },
+  {
+   "id": "customer_retention",
+   "nombre": "Customer Retention Engine",
+   "objetivo": "Que el cliente vuelva: bienvenida, seguimiento, novedades y recompra",
+   "componentes": [
+    "daily_fashion_mailer",
+    "seguimiento_pedidos"
+   ],
+   "estado": "parcial",
+   "falta": "segmentos, carrito abandonado (si el pago lo permite) y recompra"
+  },
+  {
+   "id": "autonomous_merchandising",
+   "nombre": "Autonomous Merchandising Engine",
+   "objetivo": "Qué se muestra, dónde y cuándo: portada, colecciones, rotación del catálogo",
+   "componentes": [
+    "curador",
+    "autonomous_store_engine (orden y campañas)"
+   ],
+   "estado": "parcial",
+   "falta": "rotación semanal con reglas aprobadas y registro de motivos"
+  }
+ ],
+ "modulos": {
+  "creativo": [
+   "design_studio",
+   "coleccion_diaria"
+  ],
+  "fabrica_productos": [
+   "design_factory",
+   "fabrica_printful"
+  ],
+  "pedidos_proveedores": [
+   "order_router",
+   "seguimiento_pedidos"
+  ],
+  "redes_sociales": [
+   "social_media_factory",
+   "social_studio",
+   "brand_reel",
+   "publicar_redes",
+   "meta_publisher"
+  ],
+  "canales_externos": [
+   "feeds_and_pages"
+  ],
+  "mantenimiento": [
+   "doctor",
+   "vigilante"
+  ],
+  "direccion": [
+   "director",
+   "telegram_inbox",
+   "asistente",
+   "aprobaciones",
+   "reunion",
+   "informe_diario",
+   "daily_report"
+  ],
+  "obsoletos": [
+   "shopify_import",
+   "mirror_shopify_images",
+   "printify_migrate"
+  ]
+ },
  "motores": [
   {
    "id": "telegram_inbox",
