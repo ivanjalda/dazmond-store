@@ -1,0 +1,355 @@
+{
+ "negocio": "DAZMOND",
+ "actualizado": "2026-12-05T21:58:42+00:00",
+ "motores": [
+  {
+   "id": "telegram_inbox",
+   "nombre": "Buzón de Telegram",
+   "departamento": "Dirección y comunicación",
+   "objetivo": "Recibe diseños, productos y órdenes del dueño por Telegram",
+   "programacion": "cada hora",
+   "paso": "1. Leer lo que me mandaste",
+   "salidas": "disenos/, data/suppliers/telegram.csv",
+   "permisos": "escribe diseños nuevos",
+   "ultimo_resultado": "success"
+  },
+  {
+   "id": "asistente",
+   "nombre": "Asistente de Telegram",
+   "departamento": "Dirección y comunicación",
+   "objetivo": "Voz de los motores: entiende al dueño y responde",
+   "programacion": "cada hora",
+   "paso": "",
+   "salidas": "mensajes",
+   "permisos": "solo mensajes"
+  },
+  {
+   "id": "aprobaciones",
+   "nombre": "Aprobaciones del dueño",
+   "departamento": "Dirección y comunicación",
+   "objetivo": "Nada sale a la venta ni a redes sin Sí (o 24 h sin respuesta)",
+   "programacion": "cada hora",
+   "paso": "",
+   "salidas": "data/aprobaciones.json",
+   "permisos": "decide publicaciones"
+  },
+  {
+   "id": "reunion",
+   "nombre": "Reunión semanal de dirección",
+   "departamento": "Dirección y comunicación",
+   "objetivo": "Análisis semanal con IA y acciones seguras",
+   "programacion": "semanal",
+   "paso": "",
+   "salidas": "data/reuniones/",
+   "permisos": "acciones seguras"
+  },
+  {
+   "id": "informe_diario",
+   "nombre": "Informe diario",
+   "departamento": "Dirección y comunicación",
+   "objetivo": "Resumen diario por Telegram",
+   "programacion": "diario",
+   "paso": "",
+   "salidas": "Telegram",
+   "permisos": "solo lectura"
+  },
+  {
+   "id": "daily_report",
+   "nombre": "Informe del motor diario",
+   "departamento": "Dirección y comunicación",
+   "objetivo": "Resumen del motor diario",
+   "programacion": "diario",
+   "paso": "2. Informe diario por Telegram",
+   "salidas": "Telegram",
+   "permisos": "solo lectura",
+   "ultimo_resultado": "success"
+  },
+  {
+   "id": "design_studio",
+   "nombre": "Estudio de diseño",
+   "departamento": "Creatividad y diseño",
+   "objetivo": "Genera diseños propios; ahora solo bocetos",
+   "programacion": "cada hora (3 al día)",
+   "paso": "1d.",
+   "salidas": "data/bocetos/estudio/",
+   "permisos": "solo bocetos (pausada la publicación)",
+   "ultimo_resultado": "success"
+  },
+  {
+   "id": "coleccion_diaria",
+   "nombre": "Colección diaria",
+   "departamento": "Creatividad y diseño",
+   "objetivo": "Estampados genéricos diarios",
+   "programacion": "diario",
+   "paso": "1f.",
+   "salidas": "disenos/",
+   "permisos": "PAUSADO por orden del dueño",
+   "ultimo_resultado": "success"
+  },
+  {
+   "id": "design_factory",
+   "nombre": "Fábrica de diseños",
+   "departamento": "Fábrica y catálogo",
+   "objetivo": "Convierte diseños en productos de Printify",
+   "programacion": "cada hora",
+   "paso": "2. Convertir diseños",
+   "salidas": "Printify, data/disenos.json",
+   "permisos": "crea productos en Printify",
+   "ultimo_resultado": "success"
+  },
+  {
+   "id": "fabrica_printful",
+   "nombre": "Fábrica de Printful",
+   "departamento": "Fábrica y catálogo",
+   "objetivo": "Camisetas y sudaderas con logo en Printful",
+   "programacion": "diario",
+   "paso": "1f.",
+   "salidas": "Printful",
+   "permisos": "PAUSADO por orden del dueño",
+   "ultimo_resultado": "success"
+  },
+  {
+   "id": "autonomous_store_engine",
+   "nombre": "Motor de la tienda",
+   "departamento": "Fábrica y catálogo",
+   "objetivo": "Catálogo, precios, campañas, cupones y orden",
+   "programacion": "cada hora y diario",
+   "paso": "3. Motor de la tienda",
+   "salidas": "data/products.json",
+   "permisos": "cambia catálogo y precios",
+   "ultimo_resultado": "success"
+  },
+  {
+   "id": "calidad",
+   "nombre": "Control de calidad",
+   "departamento": "Fábrica y catálogo",
+   "objetivo": "Revisa cada producto nuevo antes de venderlo",
+   "programacion": "cada hora",
+   "paso": "3-bis.",
+   "salidas": "data/calidad.json",
+   "permisos": "oculta o aprueba",
+   "ultimo_resultado": "success"
+  },
+  {
+   "id": "ai_vision",
+   "nombre": "Visión con IA",
+   "departamento": "Fábrica y catálogo",
+   "objetivo": "Lee fotos: tipo, color, género, tallas",
+   "programacion": "con calidad",
+   "paso": "",
+   "salidas": "data/products.json",
+   "permisos": "completa fichas"
+  },
+  {
+   "id": "secciones",
+   "nombre": "Secciones hombre/mujer",
+   "departamento": "Fábrica y catálogo",
+   "objetivo": "Cada producto en su sección",
+   "programacion": "con calidad",
+   "paso": "",
+   "salidas": "data/products.json",
+   "permisos": "mueve secciones"
+  },
+  {
+   "id": "curador",
+   "nombre": "Curador",
+   "departamento": "Tienda y web",
+   "objetivo": "Orden de la portada y escaparate",
+   "programacion": "cada hora",
+   "paso": "",
+   "salidas": "data/curador.json",
+   "permisos": "orden del escaparate"
+  },
+  {
+   "id": "vigilante",
+   "nombre": "Vigilante",
+   "departamento": "Tienda y web",
+   "objetivo": "Revisa y corrige errores de la web",
+   "programacion": "cada hora",
+   "paso": "3a.",
+   "salidas": "data/",
+   "permisos": "arreglos reversibles",
+   "ultimo_resultado": "success"
+  },
+  {
+   "id": "doctor",
+   "nombre": "Médico",
+   "departamento": "Tienda y web",
+   "objetivo": "Mantenimiento: detecta y arregla fallos",
+   "programacion": "cada hora",
+   "paso": "médico",
+   "salidas": "data/medico.json",
+   "permisos": "arreglos reversibles"
+  },
+  {
+   "id": "mejora_diaria",
+   "nombre": "Mejora diaria",
+   "departamento": "Tienda y web",
+   "objetivo": "Una mejora al día",
+   "programacion": "diario",
+   "paso": "médico",
+   "salidas": "web",
+   "permisos": "cambios pequeños"
+  },
+  {
+   "id": "mejora_web",
+   "nombre": "Mejora de la web",
+   "departamento": "Tienda y web",
+   "objetivo": "Mejoras de diseño y textos de la web",
+   "programacion": "diario",
+   "paso": "médico",
+   "salidas": "web",
+   "permisos": "cambios pequeños"
+  },
+  {
+   "id": "feeds_and_pages",
+   "nombre": "Escaparates y catálogos",
+   "departamento": "Canales externos",
+   "objetivo": "Páginas de producto y catálogos para Google, Bing, Pinterest, Meta y TikTok",
+   "programacion": "cada hora y diario",
+   "paso": "3b.",
+   "salidas": "p/, feeds/, sitemap.xml",
+   "permisos": "regenera páginas",
+   "ultimo_resultado": "success"
+  },
+  {
+   "id": "order_router",
+   "nombre": "Pedidos automáticos",
+   "departamento": "Pedidos y proveedores",
+   "objetivo": "Envía cada venta pagada al taller correcto",
+   "programacion": "cada hora",
+   "paso": "4. Enviar los pedidos",
+   "salidas": "Printful, Printify, InterestPrint",
+   "permisos": "crea pedidos pagados por clientes",
+   "ultimo_resultado": "success"
+  },
+  {
+   "id": "seguimiento_pedidos",
+   "nombre": "Seguimiento de pedidos",
+   "departamento": "Pedidos y proveedores",
+   "objetivo": "Correo al cliente con su envío",
+   "programacion": "cada hora",
+   "paso": "4b.",
+   "salidas": "Brevo, Telegram",
+   "permisos": "correos a clientes",
+   "ultimo_resultado": "success"
+  },
+  {
+   "id": "medicion",
+   "nombre": "Medición comercial",
+   "departamento": "Datos y clientes",
+   "objetivo": "Visitas, embudo y Stripe en solo lectura",
+   "programacion": "cada hora (informe diario)",
+   "paso": "4c.",
+   "salidas": "data/medicion/",
+   "permisos": "solo lectura",
+   "ultimo_resultado": "success"
+  },
+  {
+   "id": "daily_fashion_mailer",
+   "nombre": "Correo diario",
+   "departamento": "Marketing y redes",
+   "objetivo": "Novedades y bienvenidas con cupón",
+   "programacion": "diario",
+   "paso": "3. Correo diario",
+   "salidas": "Brevo",
+   "permisos": "correos a suscriptores",
+   "ultimo_resultado": "success"
+  },
+  {
+   "id": "social_media_factory",
+   "nombre": "Fábrica de contenido",
+   "departamento": "Marketing y redes",
+   "objetivo": "Vídeos e imágenes diarios para redes",
+   "programacion": "diario",
+   "paso": "",
+   "salidas": "Telegram",
+   "permisos": "prepara contenido"
+  },
+  {
+   "id": "social_studio",
+   "nombre": "Estudio de imagen para redes",
+   "departamento": "Marketing y redes",
+   "objetivo": "Convierte fotos de producto en piezas para redes",
+   "programacion": "con redes",
+   "paso": "",
+   "salidas": "imágenes",
+   "permisos": "prepara contenido"
+  },
+  {
+   "id": "brand_reel",
+   "nombre": "Vídeo de marca",
+   "departamento": "Marketing y redes",
+   "objetivo": "Reel vertical de 15 s con FFmpeg",
+   "programacion": "con redes",
+   "paso": "",
+   "salidas": "vídeo",
+   "permisos": "prepara contenido"
+  },
+  {
+   "id": "publicar_redes",
+   "nombre": "Publicación con aprobación",
+   "departamento": "Marketing y redes",
+   "objetivo": "Capa de aprobación antes de publicar",
+   "programacion": "cada hora",
+   "paso": "3c.",
+   "salidas": "Instagram, Facebook",
+   "permisos": "publica tras Sí",
+   "ultimo_resultado": "success"
+  },
+  {
+   "id": "meta_publisher",
+   "nombre": "Publicador de Meta",
+   "departamento": "Marketing y redes",
+   "objetivo": "Publica en Instagram y Facebook",
+   "programacion": "cada hora",
+   "paso": "3c.",
+   "salidas": "Instagram, Facebook",
+   "permisos": "publica",
+   "ultimo_resultado": "success"
+  },
+  {
+   "id": "shopify_import",
+   "nombre": "Mudanza desde Shopify",
+   "departamento": "Obsoletos (Shopify cerrado)",
+   "objetivo": "Importaba productos de Shopify",
+   "programacion": "cada hora",
+   "paso": "1b.",
+   "salidas": "data/products.json",
+   "permisos": "OBSOLETO: proponer retirar",
+   "ultimo_resultado": "success"
+  },
+  {
+   "id": "mirror_shopify_images",
+   "nombre": "Copia de fotos de Shopify",
+   "departamento": "Obsoletos (Shopify cerrado)",
+   "objetivo": "Copiaba fotos de Shopify a la web",
+   "programacion": "cada hora",
+   "paso": "1c.",
+   "salidas": "assets/products/",
+   "permisos": "OBSOLETO: proponer retirar",
+   "ultimo_resultado": "success"
+  },
+  {
+   "id": "printify_migrate",
+   "nombre": "Mudanza de Printify",
+   "departamento": "Obsoletos (Shopify cerrado)",
+   "objetivo": "Copiaba productos de la tienda antigua de Printify",
+   "programacion": "cada hora",
+   "paso": "1e.",
+   "salidas": "data/products.json",
+   "permisos": "OBSOLETO: proponer retirar",
+   "ultimo_resultado": "success"
+  },
+  {
+   "id": "director",
+   "nombre": "Director de DAZMOND",
+   "departamento": "Dirección y comunicación",
+   "objetivo": "Coordina los motores, informa a YARVIS y ejecuta órdenes seguras",
+   "programacion": "diario y bajo demanda",
+   "paso": "director",
+   "salidas": "yarvis/estado.json",
+   "permisos": "solo lectura de la tienda"
+  }
+ ]
+}

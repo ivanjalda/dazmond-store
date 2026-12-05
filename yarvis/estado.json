@@ -1,0 +1,58 @@
+{
+ "negocio": "DAZMOND",
+ "director_version": 1,
+ "actualizado": "2026-12-05T21:58:42+00:00",
+ "tienda": {
+  "productos_total": 2753,
+  "productos_a_la_venta": 1192,
+  "por_proveedor": {
+   "Printify": {
+    "total": 402,
+    "a_la_venta": 84
+   },
+   "Printful": {
+    "total": 769,
+    "a_la_venta": 707
+   },
+   "InterestPrint": {
+    "total": 457,
+    "a_la_venta": 157
+   },
+   "Shopify": {
+    "total": 1125,
+    "a_la_venta": 244
+   }
+  },
+  "disenos_repositorio": 77,
+  "bocetos_estudio": 0,
+  "sustitucion_pendiente": 376,
+  "interruptores": {
+   "estudio_publica_productos": false,
+   "coleccion_diaria": false,
+   "fabrica_printful": false
+  }
+ },
+ "ejecuciones": {
+  "tienda-cada-hora.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-05T21:44:48Z",
+   "fallos_recientes": 0
+  },
+  "medico-y-mejora.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-05T21:46:43Z",
+   "fallos_recientes": 0
+  },
+  "motor-diario.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-05T14:24:39Z",
+   "fallos_recientes": 0
+  },
+  "publicar-web.yml": {
+   "resultado": "cancelled",
+   "fecha": "2026-12-05T21:58:07Z",
+   "fallos_recientes": 0
+  }
+ },
+ "problemas": []
+}
