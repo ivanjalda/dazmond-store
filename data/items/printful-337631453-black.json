@@ -25,7 +25,6 @@
  "available": true,
  "badge": "new",
  "categories": [
-  "hombre/gorro-bufanda",
   "mujer/gorros-bufandas"
  ],
  "cats_curador": "2026-12-05",
@@ -63,13 +62,14 @@
  "offer": {
   "campaign": "gala-invierno",
   "ends": "2026-12-31",
+  "payment_link": "https://buy.stripe.com/00w14ocnq7qA4Ym0Y61hb0H",
   "pct": 6,
   "price_usd": 32.0,
   "ref_price_usd": 33.99
  },
  "page": true,
  "price_usd": 33.99,
- "rank": 870,
+ "rank": 824,
  "shipping_usd": 7.0,
  "shipping_worst_usd": 7.0,
  "shop_category": "Ropa y accesorios > Complementos > Sombreros > Viseras",
@@ -83,6 +83,7 @@
   "5079245_8913"
  ],
  "source_title": "DAZMOND® \"Apex Blessed\" Luxury Visor",
+ "stripe_offer_link": "https://buy.stripe.com/00w14ocnq7qA4Ym0Y61hb0H",
  "stripe_payment_link": "https://buy.stripe.com/dRm9AU5Z25isaiG7mu1gN1I",
  "supplier": "Printful",
  "supplier_id": "337631453-black",
