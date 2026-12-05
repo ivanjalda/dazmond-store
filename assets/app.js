@@ -172,7 +172,7 @@
     } catch (e) {}
     if (!S.lang) S.lang = (navigator.language || 'es').toLowerCase().startsWith('es') ? 'es' : (cfg.default_lang || 'en');
     if (!S.cur) S.cur = S.lang === 'es' && /^es|^fr|^de|^it|^pt|^nl/.test((navigator.language || '').toLowerCase()) ? 'EUR' : (cfg.default_currency || 'USD');
-    bindUI(); applyStatic(); renderNav(); route(); updateCounts(); initFirebase(); initAnalytics();
+    bindUI(); applyStatic(); renderNav(); route(); updateCounts(); initFirebase(); initAnalytics(); MED.start(); MED.page();
   }
 
   /* ---------- Textos fijos y botones ---------- */
@@ -205,7 +205,7 @@
     $('#lbImg').onclick = () => $('#lbClose').click();
     $('#searchInput').oninput = e => renderSearch(e.target.value);
     document.addEventListener('keydown', e => { if (e.key === 'Escape') { closeLayers(); closeMega(); } });
-    window.addEventListener('hashchange', () => { closeMega(); route(); });
+    window.addEventListener('hashchange', () => { closeMega(); route(); MED.page(); });
     $('#subForm').onsubmit = subscribe;
     document.addEventListener('click', e => {
       const a = e.target.closest('a[href^="#/"]');
@@ -525,7 +525,7 @@
       ${look.length ? `<div class="look section" style="padding-top:0"><div class="section-head"><p class="eyebrow">DAZMOND &amp; Co.</p><h2>${t('look')}</h2><div class="rule"></div></div><div class="grid">${look.map(card).join('')}</div></div>` : ''}
     </section>`;
     bindZoom();
-    track('views', p.id);
+    track('views', p.id); MED.step('ficha', p.id);
     $$('#sizes button').forEach(b => { b.onclick = () => { size = b.dataset.size; $$('#sizes button').forEach(x => x.classList.toggle('sel', x === b)); }; });
     const needSize = () => p.sizes && p.sizes.length && !size;
     if ($('#addBtn')) $('#addBtn').onclick = () => { if (needSize()) { toast(t('choose_size')); return; } addToCart(p.id, size); };
@@ -558,7 +558,7 @@
   }
 
   async function pay(p) {
-    track('clicks', p.id);
+    track('clicks', p.id); MED.step('pagar', p.id);
     await full(p.id);
     const link = (p.offer && p.offer.payment_link) || p.stripe_payment_link;
     if (!link) { toast(t('soon')); return; }
@@ -570,7 +570,7 @@
 
   /* ---------- Carrito ---------- */
   function addToCart(id, size) {
-    track('clicks', id);
+    track('clicks', id); MED.step('carrito', id);
     const line = S.cart.find(l => l.id === id && l.size === size);
     if (line) line.qty += 1; else S.cart.push({ id, size, qty: 1 });
     store.set('dz_cart', S.cart); updateCounts(); toast(t('added'));
@@ -858,13 +858,101 @@
     } catch (e) { /* sin conexión */ }
   }
 
+  /* ---------- Medición comercial v2 (anónima: sin nombres, correos ni direcciones) ----------
+     Cuenta por separado: real (clientes), prueba (?prueba=1, solo esa pestaña) e interno (?interno=1, este navegador).
+     Robots y navegadores automáticos no se cuentan. Visitante = navegador anónimo; sesión = 30 min sin actividad.
+     Cada ficha / carrito / pagar se cuenta una vez por sesión y producto. Se guarda en Firebase (stats/m2_AAAAMMDD). */
+  const MED = (() => {
+    const M = { bucket: 'real', bot: false, ready: false };
+    try {
+      const qs = new URLSearchParams(location.search);
+      if (qs.get('interno') === '1') store.set('dz_interno', 1);
+      if (qs.get('interno') === '0') store.set('dz_interno', 0);
+      if (qs.get('prueba') === '1') sessionStorage.setItem('dz_prueba', '1');
+      if (qs.get('prueba') === '0') sessionStorage.removeItem('dz_prueba');
+      const ua = navigator.userAgent || '';
+      M.bot = !!navigator.webdriver || /bot|crawl|spider|slurp|headless|lighthouse|pagespeed|preview|facebookexternalhit|embedly|python|curl|wget|httpclient|monitor|uptime|scrap|phantom|selenium|puppeteer/i.test(ua);
+      M.bucket = sessionStorage.getItem('dz_prueba') === '1' ? 'prueba' : (store.get('dz_interno', 0) ? 'interno' : 'real');
+    } catch (e) { M.bot = true; }
+    const day = () => new Date().toISOString().slice(0, 10).replace(/-/g, '');
+    const clean = s => String(s || '').toLowerCase().replace(/[^a-z0-9_\-]/g, '').slice(0, 40) || 'na';
+    const q = k => '`' + String(k).replace(/[`\\]/g, '') + '`';
+    let queue = [];
+    function send(keys) {
+      if (M.bot || !keys.length) return;
+      const c = (S.cfg && S.cfg.firebase) || {};
+      if (!c.apiKey || !c.projectId) return;
+      const doc = `projects/${c.projectId}/databases/(default)/documents/stats/m2_${day()}`;
+      const body = { writes: [{ update: { name: doc, fields: {} }, updateMask: { fieldPaths: [] },
+        updateTransforms: keys.map(k => ({ fieldPath: 'views.' + q(M.bucket + '__' + k), increment: { integerValue: '1' } })) }] };
+      try {
+        fetch(`https://firestore.googleapis.com/v1/projects/${c.projectId}/databases/(default)/documents:commit?key=${c.apiKey}`,
+          { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body), keepalive: true }).catch(() => {});
+      } catch (e) { /* sin conexión */ }
+    }
+    function emit(keys) { if (M.ready) send(keys); else queue = queue.concat(keys); }
+    function fuente() {
+      try {
+        const qs = new URLSearchParams(location.search);
+        const u = qs.get('utm_source') || qs.get('ref');
+        if (u) return 'utm_' + clean(u);
+        if (!document.referrer) return 'directo';
+        const h = new URL(document.referrer).hostname.replace(/^(www|m|l|lm|web|mobile)\./, '');
+        if (h === location.hostname || h.endsWith('.' + location.hostname)) return 'interna';
+        const map = [[/google\./, 'google'], [/bing\.|duckduckgo|yahoo\.|ecosia|yandex|baidu|brave/, 'otros_buscadores'],
+          [/instagram/, 'instagram'], [/facebook|fb\.com|fb\.me/, 'facebook'], [/pinterest|pin\.it/, 'pinterest'],
+          [/tiktok/, 'tiktok'], [/threads\./, 'threads'], [/(^|\.)t\.co$|twitter|(^|\.)x\.com$/, 'x'],
+          [/youtube|youtu\.be/, 'youtube'], [/stripe\.com/, 'stripe'], [/mail|outlook|brevo|sendibt/, 'correo']];
+        for (const [re, n] of map) if (re.test(h)) return n;
+        return 'otras_webs';
+      } catch (e) { return 'directo'; }
+    }
+    function dispositivo() {
+      const ua = navigator.userAgent || '';
+      if (/iPad|Tablet|PlayBook|Silk|(Android(?!.*Mobile))/i.test(ua)) return 'tablet';
+      return /Mobi|iPhone|Android/i.test(ua) ? 'movil' : 'ordenador';
+    }
+    // sesión (30 minutos sin actividad) y visitante del día
+    const now = Date.now();
+    let ses = store.get('dz_ses', null);
+    const nueva = !ses || (now - (ses.t || 0)) > 30 * 60 * 1000;
+    if (nueva) ses = { id: Math.random().toString(36).slice(2), t: now, seen: {} };
+    ses.t = now; store.set('dz_ses', ses);
+    if (!M.bot) {
+      const k = [];
+      if (!store.get('dz_vid', null)) { store.set('dz_vid', Math.random().toString(36).slice(2)); k.push('visitantes_nuevos'); }
+      if (store.get('dz_vday', '') !== day()) { store.set('dz_vday', day()); k.push('visitantes'); }
+      if (nueva) {
+        let tz = 'na'; try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || 'na'; } catch (e) { /* */ }
+        k.push('sesiones', 'src__' + fuente(), 'dev__' + dispositivo(),
+          'lang__' + clean((navigator.language || 'na').slice(0, 2)), 'tz__' + String(tz).replace(/[`\\]/g, '').slice(0, 40));
+      }
+      emit(k);
+    }
+    // API pública del módulo
+    M.start = () => { M.ready = true; const k = queue; queue = []; send(k); };
+    M.page = () => { if (!M.bot) emit(['paginas']); };
+    M.step = (paso, id) => {  // paso: ficha | carrito | pagar
+      if (M.bot || !id) return;
+      const s = store.get('dz_ses', null) || ses;
+      s.seen = s.seen || {};
+      const k = [];
+      if (!s.seen[paso]) { s.seen[paso] = 1; k.push('ses_' + paso); }
+      const total = { ficha: 'fichas', carrito: 'carritos', pagar: 'pagar_web' }[paso] || paso;
+      if (!s.seen[paso + ':' + id]) { s.seen[paso + ':' + id] = 1; k.push(total, 'item_' + paso + '__' + id); }
+      s.t = Date.now(); store.set('dz_ses', s);
+      emit(k);
+    };
+    return M;
+  })();
+
   /* ---------- Analítica de la web ---------- */
   function initAnalytics() {
     const a = S.cfg.analytics || {};
-    if (a.cloudflare_token) {  // sin cookies: no necesita aviso
+    if (a.cloudflare_token && MED.bucket === 'real' && !MED.bot) {  // sin cookies: no necesita aviso
       const s = document.createElement('script');
       s.defer = true; s.src = 'https://static.cloudflareinsights.com/beacon.min.js';
-      s.setAttribute('data-cf-beacon', JSON.stringify({ token: a.cloudflare_token }));
+      s.setAttribute('data-cf-beacon', JSON.stringify({ token: a.cloudflare_token, spa: true }));
       document.head.appendChild(s);
     }
     if (a.ga4_id) {
