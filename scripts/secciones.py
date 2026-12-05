@@ -51,7 +51,15 @@ def aplicar(ps, gemini_vision=None, bajar=None, foto=None, site="https://dazmond
     existentes = {c for p in ps for c in (p.get("categories") or [])}
     nuevos_ia, cambios, nombres = 0, 0, 0
 
+    retirados = 0
     for p in ps:
+        # proveedores sin pedido automático (POPCUSTOMS / Inkpod, SKU tipo «ABCD1234-1»): fuera de la venta
+        sm = p.get("sku_map") or {}
+        if (p.get("supplier") == "Shopify" and sm and re.match(r"^[A-Z0-9]{8}-\d+$", str(next(iter(sm.values()))))
+                and p.get("archived") not in ("manual", "descartado", "retirado")):
+            p["hidden"], p["available"], p["archived"] = True, False, "manual"
+            p["hidden_reason"] = "proveedor sin pedido automático (se sustituye)"
+            retirados += 1
         for k in ("name_es", "name_en"):
             limpio = _sin_repetidas(p.get(k))
             if limpio and limpio != p.get(k):
@@ -98,5 +106,5 @@ def aplicar(ps, gemini_vision=None, bajar=None, foto=None, site="https://dazmond
 
     save_json("secciones_ia.json", st)
     log(f"{nuevos_ia} fotos revisadas hoy · {cambios} productos recolocados · {nombres} nombres limpiados "
-        f"· {len(dec)} decisiones guardadas")
+        f"· {len(dec)} decisiones guardadas · {retirados} retirados por proveedor sin pedido automático")
     return cambios + nombres
