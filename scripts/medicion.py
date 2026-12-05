@@ -152,12 +152,13 @@ def main():
     # Informe diario por Telegram (una vez al día, desde las 20:00 UTC)
     st = load_json("medicion/estado.json", {})
     forzar = os.environ.get("MEDICION_INFORME_AHORA") == "1"
-    if not forzar and (NOW.hour < 20 or st.get("ultimo_informe") == hoy):
+    primero = not st.get("primer_informe")  # el primero sale nada más activar la medición
+    if not forzar and not primero and (NOW.hour < 20 or st.get("ultimo_informe") == hoy):
         return 0
     propios = {e.lower() for e in [cfg.get("contact_email"), "community16jalda@gmail.com"] + list(
         (cfg.get("medicion") or {}).get("correos_propios", [])) if e}
     try:
-        desde_ts = int(datetime.strptime(max(INICIO, (NOW - timedelta(days=1)).strftime("%Y%m%d")), "%Y%m%d")
+        desde_ts = int(datetime.strptime(max(INICIO, hoy), "%Y%m%d")
                        .replace(tzinfo=timezone.utc).timestamp())
         sp_dia = stripe_dazmond(desde_ts, productos, propios) if env("STRIPE_SECRET_KEY") else None
         desde7 = int(datetime.strptime(min(dias7) if dias7 else INICIO, "%Y%m%d").replace(tzinfo=timezone.utc).timestamp())
@@ -178,7 +179,8 @@ def main():
                 f"cobrado {sp['cobradas']} ({sp['importe']:.2f})")
 
     ventas7 = sp_7["cobradas"] if sp_7 else 0
-    msg = (f"📊 DAZMOND · Medición del día {NOW:%d/%m}\n"
+    msg = (("🟢 Medición activada. Primer informe (cifras desde hoy):\n\n" if primero else "") +
+           f"📊 DAZMOND · Medición del día {NOW:%d/%m}\n"
            f"(solo clientes reales; robots, pruebas e internas excluidos)\n\n"
            f"HOY\n"
            f"👥 Visitantes {h['visitantes']} (nuevos {h['visitantes_nuevos']}) · sesiones {h['sesiones']} · páginas {h['paginas']}\n"
@@ -198,7 +200,10 @@ def main():
         msg += "\n🧪 Medición en prueba los primeros 7 días."
     try:
         telegram("sendMessage", {"chat_id": env("TELEGRAM_CHAT_ID"), "text": msg[:3900]})
-        st["ultimo_informe"] = hoy
+        if primero:
+            st["primer_informe"] = NOW.strftime("%Y-%m-%d %H:%M UTC")
+        else:
+            st["ultimo_informe"] = hoy
         save_json("medicion/estado.json", st)
         log("Informe diario enviado por Telegram.")
     except Exception as e:
