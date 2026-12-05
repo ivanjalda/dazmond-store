@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Panel de medición · DAZMOND & Co.</title>
+<style>
+  :root { --oro: #c9a45c; --fondo: #0b0b0b; --tarjeta: #141414; --linea: #262626; --texto: #eee; --suave: #9a9a9a; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--fondo); color: var(--texto); font-family: Georgia, "Times New Roman", serif; }
+  header { display: flex; align-items: center; gap: 18px; padding: 22px 4vw; border-bottom: 1px solid var(--linea); }
+  header img { height: 56px; }
+  header h1 { font-weight: normal; letter-spacing: 6px; color: var(--oro); font-size: 22px; margin: 0; }
+  header p { margin: 4px 0 0; color: var(--suave); font-size: 13px; font-family: Arial, sans-serif; }
+  main { width: 100%; padding: 24px 4vw 60px; }
+  .tabs { display: flex; gap: 10px; margin-bottom: 20px; }
+  .tabs button { background: none; border: 1px solid var(--linea); color: var(--texto); padding: 8px 18px; cursor: pointer; font-family: inherit; }
+  .tabs button.on { border-color: var(--oro); color: var(--oro); }
+  .kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 14px; }
+  .kpi { background: var(--tarjeta); border: 1px solid var(--linea); padding: 18px; }
+  .kpi b { display: block; font-size: 30px; color: var(--oro); font-weight: normal; }
+  .kpi span { color: var(--suave); font-size: 13px; font-family: Arial, sans-serif; }
+  h2 { font-weight: normal; letter-spacing: 3px; color: var(--oro); font-size: 16px; margin: 34px 0 12px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 14px; }
+  .box { background: var(--tarjeta); border: 1px solid var(--linea); padding: 16px; font-family: Arial, sans-serif; font-size: 14px; }
+  .row { display: flex; align-items: center; gap: 10px; margin: 7px 0; }
+  .row .n { width: 42%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .row .bar { flex: 1; height: 8px; background: #222; }
+  .row .bar i { display: block; height: 100%; background: var(--oro); }
+  .row .v { width: 48px; text-align: right; color: var(--suave); }
+  .embudo { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+  .paso { background: var(--tarjeta); border: 1px solid var(--linea); padding: 16px; text-align: center; font-family: Arial, sans-serif; }
+  .paso b { display: block; font-size: 26px; color: var(--oro); font-family: Georgia, serif; font-weight: normal; }
+  .nota { color: var(--suave); font-size: 12px; font-family: Arial, sans-serif; margin-top: 26px; line-height: 1.6; }
+</style>
+</head>
+<body>
+<header>
+  <img src="/assets/brand/logo-512.jpg" alt="DAZMOND & Co.">
+  <div><h1>PANEL DE MEDICIÓN</h1><p id="upd">Cargando…</p></div>
+</header>
+<main>
+  <div class="tabs"><button data-k="hoy" class="on">Hoy</button><button data-k="ultimos_7_dias">Últimos 7 días</button></div>
+  <div class="kpis" id="kpis"></div>
+  <h2>RECORRIDO DE COMPRA (POR SESIONES)</h2>
+  <div class="embudo" id="embudo"></div>
+  <h2>DE DÓNDE VIENEN</h2>
+  <div class="grid"><div class="box" id="src"></div><div class="box" id="dev"></div><div class="box" id="tz"></div></div>
+  <h2>PRODUCTOS</h2>
+  <div class="grid"><div class="box" id="pv"></div><div class="box" id="pc"></div><div class="box" id="pp"></div></div>
+  <p class="nota" id="nota"></p>
+</main>
+<script>
+(async () => {
+  let R;
+  try { R = await (await fetch('/data/medicion/resumen.json', { cache: 'no-cache' })).json(); }
+  catch (e) { document.getElementById('upd').textContent = 'Todavía no hay datos de medición.'; return; }
+  const $ = id => document.getElementById(id);
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  function lista(el, titulo, pares) {
+    const arr = Array.isArray(pares) ? pares : Object.entries(pares || {});
+    const max = Math.max(1, ...arr.map(x => x[1]));
+    $(el).innerHTML = `<b>${titulo}</b>` + (arr.length ? arr.map(([n, v]) =>
+      `<div class="row"><span class="n" title="${esc(n)}">${esc(n)}</span><span class="bar"><i style="width:${100 * v / max}%"></i></span><span class="v">${v}</span></div>`).join('')
+      : '<p style="color:#777">Sin datos todavía</p>');
+  }
+  function pinta(k) {
+    const b = R[k];
+    const kp = [['Visitantes', b.visitantes], ['Nuevos', b.visitantes_nuevos], ['Sesiones', b.sesiones], ['Páginas vistas', b.paginas],
+      ['Fichas vistas', b.fichas], ['Añadidos al carrito', b.carritos], ['Pulsan «pagar»', b.pagar_web]];
+    $('kpis').innerHTML = kp.map(([n, v]) => `<div class="kpi"><b>${v}</b><span>${n}</span></div>`).join('');
+    const pasos = [['Sesiones', b.sesiones], ['Ven una ficha', b.sesiones_con_ficha], ['Añaden al carrito', b.sesiones_con_carrito], ['Pulsan pagar', b.sesiones_con_pagar]];
+    $('embudo').innerHTML = pasos.map(([n, v], i) => `<div class="paso"><b>${v}</b>${n}${i && pasos[i - 1][1] ? `<br><small style="color:#888">${Math.round(100 * v / pasos[i - 1][1])} % del paso anterior</small>` : ''}</div>`).join('');
+    lista('src', 'Procedencia', b.procedencia); lista('dev', 'Dispositivo', b.dispositivo); lista('tz', 'Zona horaria (país aproximado)', b.zona_horaria);
+    lista('pv', 'Más vistos', b.productos_mas_vistos); lista('pc', 'Añadidos al carrito', b.productos_en_carrito); lista('pp', 'Pulsan pagar', b.productos_a_pagar);
+  }
+  document.querySelectorAll('.tabs button').forEach(bt => bt.onclick = () => {
+    document.querySelectorAll('.tabs button').forEach(x => x.classList.toggle('on', x === bt)); pinta(bt.dataset.k);
+  });
+  $('upd').textContent = `Actualizado: ${R.actualizado} · medición filtrada desde ${R.desde.slice(6)}/${R.desde.slice(4, 6)}/${R.desde.slice(0, 4)}`;
+  $('nota').textContent = R.nota + ` Excluido (no cuenta como cliente): ${R.excluido.paginas_de_pruebas} páginas de pruebas y ${R.excluido.paginas_internas} internas en 7 días. ` +
+    'Procedencia, país y dispositivo más completos en Cloudflare Web Analytics.';
+  pinta('hoy');
+})();
+</script>
+</body>
+</html>
