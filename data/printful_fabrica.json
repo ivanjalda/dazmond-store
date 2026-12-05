@@ -7,7 +7,18 @@
         "Sudadera con capucha: Printful /store/products: 400 b'{\"code\":400,\"result\":\"This API endpoint applies only to Printful stores based on the Manual Order / API platform. Find out more "
       ],
       "intentos": 2
+    },
+    "2026-12-05": {
+      "creados": [
+        "Camiseta Maison Monogram Bordeaux Boot · DAZMOND (9 tallas)",
+        "Sudadera con capucha Maison Monogram Bordeaux Boot · DAZMOND (8 tallas)"
+      ],
+      "errores": [],
+      "intentos": 1
     }
   },
-  "hechos": []
+  "hechos": [
+    "camiseta:maison-monogram-bordeaux-boot__bota-hombre-bota-mujer.png",
+    "sudadera-capucha:maison-monogram-bordeaux-boot__bota-hombre-bota-mujer.png"
+  ]
 }
