@@ -97,6 +97,10 @@ jobs:
         continue-on-error: true
         run: python scripts/seguimiento_pedidos.py
 
+      - name: 4c. Medición comercial (panel y informe diario por Telegram)
+        continue-on-error: true
+        run: python scripts/medicion.py
+
       - name: 5. Guardar cambios
         run: |
           git config user.name "dazmond-bot"
