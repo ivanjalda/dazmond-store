@@ -28,6 +28,8 @@ from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "disenos")
+# Bocetos: diseños nuevos que NO se convierten en productos (la fábrica solo lee disenos/).
+BOCETOS = os.path.join(ROOT, "data", "bocetos", "estudio")
 STATE = os.path.join(ROOT, "data", "design_studio.json")
 CFG = os.path.join(ROOT, "data", "config.json")
 FONT_SERIF = os.path.join(ROOT, "assets", "fonts", "Cardo.ttf")
@@ -359,7 +361,10 @@ def main():
     if done_today >= per_day:
         print(f"[estudio] Hoy ya hay {done_today} diseños nuevos. Nada que hacer.")
         return 0
-    os.makedirs(OUT, exist_ok=True)
+    # publicar_productos = false: el estudio sigue creando, pero guarda bocetos que no se fabrican ni publican.
+    publicar = conf.get("publicar_productos", True) is not False
+    out = OUT if publicar else BOCETOS
+    os.makedirs(out, exist_ok=True)
     styles = conf.get("styles") or ["emblema", "wordmark", "monogram", "minimal", "plaque", "frase"]
     used = {x["name"] for x in state["made"]}
     made = 0
@@ -372,11 +377,16 @@ def main():
         title = f"{name}" if edition == 1 else f"{name} {['', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X'][min(edition, 10)]}"
         art = gold_fill(mask, rng)
         fname = f"{slug(title)}__{TEMPLATES[style]}.png"
-        art.save(os.path.join(OUT, fname), optimize=True)
-        state["made"].append({"name": title, "style": style, "file": fname, "date": today})
+        v = 2  # nunca sobrescribir: si el nombre ya existe, se guarda como versión nueva
+        while os.path.exists(os.path.join(out, fname)) or os.path.exists(os.path.join(OUT, fname)):
+            fname = f"{slug(title)}-v{v}__{TEMPLATES[style]}.png"
+            v += 1
+        art.save(os.path.join(out, fname), optimize=True)
+        state["made"].append({"name": title, "style": style, "file": fname, "date": today,
+                              "carpeta": "disenos" if publicar else "data/bocetos/estudio", "publicable": publicar})
         used.add(title)
         made += 1
-        print(f"[estudio] Nuevo diseño: {title} ({style}) → disenos/{fname}")
+        print(f"[estudio] Nuevo diseño: {title} ({style}) → " + (f"disenos/{fname}" if publicar else f"data/bocetos/estudio/{fname} (boceto: no se fabrica ni se publica)"))
     state["days"] = {k: v for k, v in state["days"].items() if k >= today[:7]}
     state["days"][today] = done_today + made
     with open(STATE, "w", encoding="utf-8") as f:
