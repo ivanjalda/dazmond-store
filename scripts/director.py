@@ -45,7 +45,7 @@ except Exception:  # pruebas fuera de la tienda
         print("[telegram]", text)
 
 NOW = datetime.now(timezone.utc)
-VERSION = 1
+VERSION = 2
 NEGOCIO = "DAZMOND"
 YARVIS_DIR = os.path.join(ROOT, "yarvis")
 REPO = os.environ.get("GITHUB_REPOSITORY", "ivanjalda/dazmond-store")
@@ -92,6 +92,45 @@ MOTORES = [
     ("printify_migrate", "Mudanza de Printify", "Obsoletos (Shopify cerrado)", "Copiaba productos de la tienda antigua de Printify", "cada hora", "1e.", "data/products.json", "OBSOLETO: proponer retirar"),
     ("director", "Director de DAZMOND", "Dirección y comunicación", "Coordina los motores, informa a YARVIS y ejecuta órdenes seguras", "diario y bajo demanda", "director", "yarvis/estado.json", "solo lectura de la tienda"),
 ]
+
+# Arquitectura oficial de DAZMOND: 6 motores especializados + módulos operativos.
+# componentes = scripts que ya existen y hacen parte de esa función (no se duplican).
+MOTORES_OFICIALES = [
+    {"id": "product_intelligence", "nombre": "Product Intelligence Engine",
+     "objetivo": "Conocer cada producto: tipo, sección, calidad de fotos, ficha, originalidad y rendimiento",
+     "componentes": ["ai_vision", "calidad", "secciones"], "estado": "parcial",
+     "falta": "puntuación unificada por producto y rendimiento con datos de medición"},
+    {"id": "pricing_margin", "nombre": "Pricing & Margin Engine",
+     "objetivo": "Precio y margen neto real por producto: coste, envío, comisión de Stripe, impuestos y descuentos",
+     "componentes": ["autonomous_store_engine (parte de precios)"], "estado": "parcial",
+     "falta": "margen neto real con comisión de Stripe y envío peor caso; alertas de margen bajo; impuestos"},
+    {"id": "trend_hunter", "nombre": "Trend Hunter Engine",
+     "objetivo": "Investigar tendencias de moda, colores y estilos para hombre y mujer",
+     "componentes": ["reunion (análisis semanal con IA)"], "estado": "nuevo",
+     "falta": "investigación periódica de tendencias y entrega de briefs al motor creativo"},
+    {"id": "conversion_optimization", "nombre": "Conversion Optimization Engine",
+     "objetivo": "Convertir visitas en ventas: embudo, fichas, carrito y pago",
+     "componentes": ["medicion", "mejora_web", "mejora_diaria"], "estado": "parcial",
+     "falta": "diagnóstico del embudo por producto y pruebas de mejora medidas"},
+    {"id": "customer_retention", "nombre": "Customer Retention Engine",
+     "objetivo": "Que el cliente vuelva: bienvenida, seguimiento, novedades y recompra",
+     "componentes": ["daily_fashion_mailer", "seguimiento_pedidos"], "estado": "parcial",
+     "falta": "segmentos, carrito abandonado (si el pago lo permite) y recompra"},
+    {"id": "autonomous_merchandising", "nombre": "Autonomous Merchandising Engine",
+     "objetivo": "Qué se muestra, dónde y cuándo: portada, colecciones, rotación del catálogo",
+     "componentes": ["curador", "autonomous_store_engine (orden y campañas)"], "estado": "parcial",
+     "falta": "rotación semanal con reglas aprobadas y registro de motivos"},
+]
+MODULOS = {
+    "creativo": ["design_studio", "coleccion_diaria"],
+    "fabrica_productos": ["design_factory", "fabrica_printful"],
+    "pedidos_proveedores": ["order_router", "seguimiento_pedidos"],
+    "redes_sociales": ["social_media_factory", "social_studio", "brand_reel", "publicar_redes", "meta_publisher"],
+    "canales_externos": ["feeds_and_pages"],
+    "mantenimiento": ["doctor", "vigilante"],
+    "direccion": ["director", "telegram_inbox", "asistente", "aprobaciones", "reunion", "informe_diario", "daily_report"],
+    "obsoletos": ["shopify_import", "mirror_shopify_images", "printify_migrate"],
+}
 CAMPOS = ["id", "nombre", "departamento", "objetivo", "programacion", "paso", "salidas", "permisos"]
 
 
@@ -265,7 +304,8 @@ def main():
         motores.append(d)
     resultados = procesar_ordenes(estado)
     guardar_yarvis("estado.json", estado)
-    guardar_yarvis("motores.json", {"negocio": NEGOCIO, "actualizado": estado["actualizado"], "motores": motores})
+    guardar_yarvis("motores.json", {"negocio": NEGOCIO, "actualizado": estado["actualizado"],
+                                    "motores_oficiales": MOTORES_OFICIALES, "modulos": MODULOS, "motores": motores})
     if resultados:
         prev = []
         try:
