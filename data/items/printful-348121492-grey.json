@@ -25,8 +25,7 @@
  "available": true,
  "badge": "new",
  "categories": [
-  "hombre/gorro-bufanda",
-  "mujer/gorros-bufandas"
+  "hombre/gorro-bufanda"
  ],
  "cats_curador": "2026-12-04",
  "cg": "printful-348121492",
@@ -60,9 +59,17 @@
  "name_es": "Gorra Apex Performance · Gris",
  "needs_review": false,
  "needs_studio": true,
+ "offer": {
+  "campaign": "gala-invierno",
+  "ends": "2026-12-31",
+  "payment_link": "https://buy.stripe.com/4gM5kEbjm3akcqOayG1h925",
+  "pct": 7,
+  "price_usd": 41.0,
+  "ref_price_usd": 43.99
+ },
  "page": true,
  "price_usd": 43.99,
- "rank": 1243,
+ "rank": 310,
  "shipping_usd": 7.0,
  "shipping_worst_usd": 7.0,
  "shop_category": "Ropa y accesorios > Complementos > Sombreros > Gorras de béisbol",
@@ -76,6 +83,7 @@
   "3756085_19343"
  ],
  "source_title": "DAZMOND® x Under Armour® \"Apex Performance\" Cap",
+ "stripe_offer_link": "https://buy.stripe.com/4gM5kEbjm3akcqOayG1h925",
  "stripe_payment_link": "https://buy.stripe.com/bJe3cw1IM3ak0I6fT01gL1E",
  "supplier": "Printful",
  "supplier_id": "348121492-grey",

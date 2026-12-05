@@ -24,7 +24,6 @@
  "available": true,
  "badge": "new",
  "categories": [
-  "hombre/gorro-bufanda",
   "mujer/gorros-bufandas"
  ],
  "cats_curador": "2026-12-04",
@@ -59,9 +58,17 @@
  "name_es": "Gorro Pom-Pom Chalk",
  "needs_review": false,
  "needs_studio": true,
+ "offer": {
+  "campaign": "gala-invierno",
+  "ends": "2026-12-31",
+  "payment_link": "https://buy.stripe.com/fZu9AU73626g9eCgX41h82V",
+  "pct": 16,
+  "price_usd": 21.0,
+  "ref_price_usd": 25.0
+ },
  "page": true,
  "price_usd": 25.0,
- "rank": 443,
+ "rank": 33,
  "shop_category": "Arte y ocio > Hobbies y artes creativas > Coleccionables > Coleccionables deportivos > Accesorios para aficionados a los deportes > Sombreros",
  "shop_verified": true,
  "size_chart": null,
@@ -73,6 +80,7 @@
   "6020133_20426"
  ],
  "source_title": "Gorro con pompón DAZ & Columbia",
+ "stripe_offer_link": "https://buy.stripe.com/fZu9AU73626g9eCgX41h82V",
  "stripe_payment_link": "https://buy.stripe.com/00w8wQ87a9yI4Ym5em1gK2h",
  "supplier": "Printful",
  "supplier_id": "361906822",

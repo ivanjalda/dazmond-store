@@ -32,8 +32,7 @@
  "available": true,
  "badge": "new",
  "categories": [
-  "hombre/camisas",
-  "mujer/camisas"
+  "hombre/camisas"
  ],
  "cats_curador": "2026-12-04",
  "cg": "printful-374479157",
@@ -67,9 +66,17 @@
  "name_es": "Camiseta de Manga Larga Athletic Heather · Military Green",
  "needs_review": false,
  "needs_studio": true,
+ "offer": {
+  "campaign": "gala-invierno",
+  "ends": "2026-12-31",
+  "payment_link": "https://buy.stripe.com/aFa14o87aaCM9eC9uC1h83h",
+  "pct": 5,
+  "price_usd": 36.0,
+  "ref_price_usd": 37.99
+ },
  "page": true,
  "price_usd": 37.99,
- "rank": 1177,
+ "rank": 119,
  "shipping_usd": 7.0,
  "shipping_worst_usd": 7.0,
  "shop_category": "Ropa y accesorios > Prendas de vestir > Prendas de ropa superiores > Camisetas de manga corta",
@@ -93,6 +100,7 @@
   "4141348_10122"
  ],
  "source_title": "Camiseta manga larga DAZ Luxury",
+ "stripe_offer_link": "https://buy.stripe.com/aFa14o87aaCM9eC9uC1h83h",
  "stripe_payment_link": "https://buy.stripe.com/aFa3cw2MQ12c76ugX41gK2G",
  "supplier": "Printful",
  "supplier_id": "374479157-military-green",

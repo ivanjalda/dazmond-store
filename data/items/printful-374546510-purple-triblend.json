@@ -32,7 +32,6 @@
  "available": true,
  "badge": "new",
  "categories": [
-  "hombre/camiseta",
   "mujer/camisetas-blusas-tops"
  ],
  "cats_curador": "2026-12-04",
@@ -67,9 +66,17 @@
  "name_es": "Camiseta Triblend Gris Athletic · Purple Triblend",
  "needs_review": false,
  "needs_studio": true,
+ "offer": {
+  "campaign": "gala-invierno",
+  "ends": "2026-12-31",
+  "payment_link": "https://buy.stripe.com/bJe14oafieT20I6cGO1h845",
+  "pct": 7,
+  "price_usd": 37.0,
+  "ref_price_usd": 39.99
+ },
  "page": true,
  "price_usd": 39.99,
- "rank": 465,
+ "rank": 171,
  "shipping_usd": 7.0,
  "shipping_worst_usd": 7.0,
  "shop_category": "Ropa y accesorios > Prendas de vestir > Prendas de ropa superiores > Camisetas de manga corta",
@@ -95,6 +102,7 @@
   "3001670_6574"
  ],
  "source_title": "Camiseta de manga corta DAZ Luxury",
+ "stripe_offer_link": "https://buy.stripe.com/bJe14oafieT20I6cGO1h845",
  "stripe_payment_link": "https://buy.stripe.com/dRmcN6dru4eo8ayfT01gK3y",
  "supplier": "Printful",
  "supplier_id": "374546510-purple-triblend",

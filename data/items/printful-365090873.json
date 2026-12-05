@@ -26,8 +26,7 @@
  "available": true,
  "badge": "new",
  "categories": [
-  "hombre/abrigo-chaqueta-sueter",
-  "mujer/chaqueta-sudadera-sueter"
+  "hombre/abrigo-chaqueta-sueter"
  ],
  "cats_curador": "2026-12-04",
  "cg": "printful-365090873",
@@ -61,9 +60,17 @@
  "name_es": "Chaqueta Softshell Negra",
  "needs_review": false,
  "needs_studio": true,
+ "offer": {
+  "campaign": "gala-invierno",
+  "ends": "2026-12-31",
+  "payment_link": "https://buy.stripe.com/dRm6oIevy3akgH4cGO1h82P",
+  "pct": 16,
+  "price_usd": 21.0,
+  "ref_price_usd": 25.0
+ },
  "page": true,
  "price_usd": 25.0,
- "rank": 442,
+ "rank": 27,
  "shop_category": "Ropa y accesorios > Prendas de vestir > Ropa deportiva > Chalecos y chaquetas deportivas > Chaquetas",
  "shop_verified": true,
  "size_chart": null,
@@ -87,6 +94,7 @@
   "8079290_20225"
  ],
  "source_title": "Chaqueta softshell Columbia & DAZ (Colaboración)",
+ "stripe_offer_link": "https://buy.stripe.com/dRm6oIevy3akgH4cGO1h82P",
  "stripe_payment_link": "https://buy.stripe.com/9B64gAgDG26g2Qe9uC1gK2b",
  "supplier": "Printful",
  "supplier_id": "365090873",

@@ -27,7 +27,6 @@
  "available": true,
  "badge": "new",
  "categories": [
-  "hombre/chandal-sudaderas",
   "mujer/pantalones"
  ],
  "cats_curador": "2026-12-04",
@@ -61,9 +60,17 @@
  "name_en": "Elite Lounge Fleece Joggers · Black",
  "name_es": "Joggers de Ensueño Elite Lounge · Negro",
  "needs_review": false,
+ "offer": {
+  "campaign": "gala-invierno",
+  "ends": "2026-12-31",
+  "payment_link": "https://buy.stripe.com/4gM5kEdru9yIbmK5em1h907",
+  "pct": 6,
+  "price_usd": 50.0,
+  "ref_price_usd": 52.99
+ },
  "page": true,
  "price_usd": 52.99,
- "rank": 1432,
+ "rank": 181,
  "shipping_usd": 7.0,
  "shipping_worst_usd": 7.29,
  "shop_category": "Ropa y accesorios > Prendas de vestir > Ropa deportiva > Pantalones deportivos > Pantalones de franela",
@@ -87,6 +94,7 @@
   "8465782_11270"
  ],
  "source_title": "DAZMOND® \"Elite Lounge\" Fleece Joggers",
+ "stripe_offer_link": "https://buy.stripe.com/4gM5kEdru9yIbmK5em1h907",
  "stripe_payment_link": "https://buy.stripe.com/00w00k87acKU76ugX41gK3I",
  "supplier": "Printful",
  "supplier_id": "337647274-black",

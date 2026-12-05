@@ -28,7 +28,6 @@
  "available": true,
  "badge": "new",
  "categories": [
-  "hombre/gorro-bufanda",
   "mujer/gorros-bufandas"
  ],
  "cats_curador": "2026-12-04",
@@ -63,9 +62,17 @@
  "name_es": "Gorra Vintage de Sarga de Algodón",
  "needs_review": false,
  "needs_studio": true,
+ "offer": {
+  "campaign": "gala-invierno",
+  "ends": "2026-12-31",
+  "payment_link": "https://buy.stripe.com/aFa4gAgDGdOYbmKeOW1h90k",
+  "pct": 6,
+  "price_usd": 31.0,
+  "ref_price_usd": 32.99
+ },
  "page": true,
  "price_usd": 32.99,
- "rank": 472,
+ "rank": 194,
  "shipping_usd": 7.0,
  "shipping_worst_usd": 7.0,
  "shop_category": "Ropa y accesorios > Complementos > Sombreros > Gorras de béisbol",
@@ -79,6 +86,7 @@
   "6656107_9791"
  ],
  "source_title": "Gorra DAZ Luxury vintage",
+ "stripe_offer_link": "https://buy.stripe.com/aFa4gAgDGdOYbmKeOW1h90k",
  "stripe_payment_link": "https://buy.stripe.com/5kQ7sMcnq8uEduS5em1gK3V",
  "supplier": "Printful",
  "supplier_id": "382447883",
