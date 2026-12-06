@@ -167,7 +167,7 @@ def main():
     groups, singles = {}, []
     for u in updates:
         state["offset"] = u["update_id"] + 1
-        if u.get("callback_query"):  # botones ✅ / ❌ de aprobación
+        if u.get("callback_query"):  # botones de Telegram: ✅ / ❌ (productos) y 🚫 No publicar (redes)
             try:
                 __import__("aprobaciones").callback(u["callback_query"], me)
             except Exception as e:

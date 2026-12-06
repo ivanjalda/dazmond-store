@@ -8,6 +8,10 @@ En cada turno:
   - Instagram: un carrusel con 3 productos distintos (o una foto si solo hay una).
   - Facebook: una publicación con la foto y el enlace directo al producto en dazmond.com.
 Rota los productos para no repetir y prioriza novedades y diseños propios.
+Los textos van en inglés y en español.
+
+Este publicador lo usa publicar_redes.py: antes de salir, cada publicación pasa la revisión automática
+(revision_redes.py), te llega a Telegram y sale sola a las 2 horas si no pulsas «🚫 No publicar».
 
 Necesita el secreto META_PAGE_TOKEN (token permanente de la página). Sin él no hace nada.
 Guarda lo publicado en data/meta_publisher.json.
@@ -93,13 +97,39 @@ def pick(products, state, n, rng):
     return out
 
 
+# Firma de la casa en los dos idiomas (la revisión automática comprueba que estén las dos).
+FIRMA = {
+    "dazmond": ("DAZMOND — American Luxury House. Made to order.",
+                "DAZMOND — Casa de lujo americana. Hecho por encargo."),
+    "dpf": ("Built to train. DAZ Premium Fit.", "Hecho para entrenar. DAZ Premium Fit."),
+}
+
+
+def firmas():
+    """(firma en inglés, firma en español) de la marca de esta tienda."""
+    return FIRMA.get(BRAND, FIRMA["dazmond"])
+
+
 def caption(items, site):
-    """Texto sobrio, como las grandes casas: el nombre, la firma y la web. Sin precios ni emojis."""
-    names = [p.get("name_en") or "DAZMOND" for p in items]
-    head = names[0] if len(names) == 1 else " · ".join(names[:3])
-    if BRAND == "dpf":
-        return f"{head}\n\nBuilt to train. DAZ Premium Fit.\n{site.replace('https://', '')}\n\n{TAGS}"
-    return f"{head}\n\nDAZMOND — American Luxury House.\nMade to order · {site.replace('https://', '')}\n\n{TAGS}"
+    """Texto sobrio, como las grandes casas, en inglés y en español: el nombre, la firma y la web.
+    Sin precios ni emojis."""
+    en = [p.get("name_en") or p.get("name_es") or "DAZMOND" for p in items]
+    es = [p.get("name_es") or p.get("name_en") or "DAZMOND" for p in items]
+    head_en = en[0] if len(en) == 1 else " · ".join(en[:3])
+    head_es = es[0] if len(es) == 1 else " · ".join(es[:3])
+    names = head_en if head_es == head_en else f"{head_en}\n{head_es}"
+    f_en, f_es = firmas()
+    return f"{names}\n\n{f_en}\n{f_es}\n{site.replace('https://', '')}\n\n{TAGS}"
+
+
+def facebook_message(p, site):
+    """Texto de la publicación de Facebook (inglés y español) con el enlace directo al producto."""
+    link = f"{site}/p/{p['id']}/?lang=en&cur=USD"
+    en = p.get("name_en") or p.get("name_es") or "DAZMOND"
+    es = p.get("name_es") or en
+    f_en, f_es = firmas()
+    names = en if es == en else f"{en}\n{es}"
+    return f"{names}\n\n{f_en}\n{f_es}\n{link}"
 
 
 def _multipart(fields, file_field, filename, data, ctype="image/jpeg"):
@@ -267,9 +297,7 @@ def page_token(page, token):
 def publish_facebook(page, token, p, site, card_jpg=None):
     token = page_token(page, token)
     link = f"{site}/p/{p['id']}/?lang=en&cur=USD"
-    name = p.get("name_en", "DAZMOND")
-    sign = "DAZ Premium Fit" if BRAND == "dpf" else "DAZMOND — American Luxury House"
-    msg = f"{name}\n\n{sign}\n{link}"
+    msg = facebook_message(p, site)
     if card_jpg:
         r = upload_photo(page, token, card_jpg, published=True, message=msg)
         return r.get("post_id") or r.get("id")
