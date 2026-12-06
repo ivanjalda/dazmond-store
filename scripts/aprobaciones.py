@@ -101,7 +101,7 @@ def auto_aprobar(horas=24):
     hechos = []
     for key, v in list(st["pendientes"].items()):
         edad = _edad_horas(v)
-        if edad < horas:
+        if edad < horas or (key.startswith("post:") and edad <= 72):  # redes: solo con tu Sí expreso
             continue
         kind, pid = key.split(":", 1)
         decision = "no" if (kind == "post" and edad > 72) else "ok"
