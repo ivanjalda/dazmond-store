@@ -461,8 +461,9 @@ def main():
     except Exception:
         pass
 
-    for p in products:  # los duplicados se recalculan en cada pasada (nada se pierde por un error anterior)
-        if p.get("hidden_reason") == "duplicado" and not p.get("owner_lock"):
+    for p in products:  # duplicados, collages y deporte se recalculan en cada pasada (nada se pierde por un error anterior)
+        if p.get("hidden_reason") in ("duplicado", "solo fotos digitales o collage", "deporte: pasa a DAZ Premium Fit") \
+                and not p.get("owner_lock"):
             p["hidden"] = False
             p.pop("hidden_reason", None)
     for p in products:  # reparación: «fixed_cats» siempre es la lista de secciones fijadas (el motor la usa así)
@@ -481,7 +482,7 @@ def main():
         typ = f"{p.get('ai_type') or ''} {base_name(p)}"
         # 3. deporte → DAZ Premium Fit (solo en DAZMOND)
         if not DPF and SPORT.search(typ) and not re.search(r"baseball|b[ée]isbol|hockey", typ, re.I):
-            p["hidden"], p["moved_to"] = True, "dpf"
+            p["hidden"], p["moved_to"], p["hidden_reason"] = True, "dpf", "deporte: pasa a DAZ Premium Fit"
             moved.append(p)
             continue
         # 1/2. sección correcta (el calzado también: botas, pantuflas, zuecos, sandalias, zapatillas)
