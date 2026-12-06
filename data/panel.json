@@ -1,15 +1,15 @@
 {
   "key": "",
   "owner": "891c8a9d330d7ced174a2a53929b4b26e365eca63e3fd0649e6c10ab07123735",
-  "updated": "2026-12-06 18:14 UTC",
+  "updated": "2026-12-06 18:42 UTC",
   "totals": {
     "catalogo": 2753,
-    "a_la_vista": 1634,
-    "disenos_a_la_vista": 816,
-    "ocultos": 1119,
+    "a_la_vista": 1632,
+    "disenos_a_la_vista": 814,
+    "ocultos": 1121,
     "ia_revisados": 2687,
     "ia_pendientes": 0,
-    "con_boton_de_pago": 1634,
+    "con_boton_de_pago": 1632,
     "sin_boton_de_pago": 0,
     "seccion_dudosa": 9,
     "ventas_30_dias": 0,
@@ -21,7 +21,7 @@
     "Archivado": 218,
     "Ya no está en el proveedor": 100,
     "No es un producto (venía de Shopify)": 1,
-    "Lo quitaste tú (AGOTADO)": 797
+    "Lo quitaste tú (AGOTADO)": 799
   },
   "suppliers": {
     "Printify": {
@@ -37,8 +37,8 @@
       "ocultos": 0
     },
     "Shopify": {
-      "visibles": 324,
-      "ocultos": 801
+      "visibles": 322,
+      "ocultos": 803
     }
   },
   "guard": [
@@ -9627,6 +9627,15 @@
       "why": "Lo quitaste tú (AGOTADO)"
     },
     {
+      "id": "shopify-collar-de-corazon",
+      "n": "Collar Corazón Eterno DAZ",
+      "s": "Shopify",
+      "img": "assets/products/shop/f7e772031cad3e8de9c4.jpg",
+      "c": "decor",
+      "pr": 44.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
       "id": "printify-66ce0992d02dceb72c028348",
       "n": "Pijama Pantalones Pijama Daz · Blanco",
       "s": "Printify",
@@ -9705,6 +9714,15 @@
       "img": "assets/products/shop/f4d68cee966125bfb44b.jpg",
       "c": "mujer/bolsos-carteras",
       "pr": 65.99,
+      "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-reloj-calado-daz-luxury-para-hombre",
+      "n": "Reloj Calado Automático de Cuero",
+      "s": "Shopify",
+      "img": "assets/products/shop/ec6696e604d62565051b.jpg",
+      "c": "decor",
+      "pr": 68.99,
       "why": "Lo quitaste tú (AGOTADO)"
     },
     {
@@ -10390,12 +10408,12 @@
     "CSV leído: telegram.csv",
     "Printify: 164 piezas leídas",
     "Printful: 769 piezas (0 actualizadas ahora)",
-    "⏱ lectura de proveedores: 19 s",
-    "Productos en catálogo: 2753 · a la vista: 1637 · archivados: 1116",
+    "⏱ lectura de proveedores: 18 s",
+    "Productos en catálogo: 2753 · a la vista: 1635 · archivados: 1118",
     "⏱ catálogo, precios y limpieza: 0 s",
     "Stripe: ventas leídas de 0 productos",
     "Firebase: visitas leídas de 2667 piezas",
-    "⏱ ventas, visitas y cupones: 4 s",
+    "⏱ ventas, visitas y cupones: 3 s",
     "Campaña activa: gala-invierno · 582 ofertas · 24 regalos",
     "⏱ revisión con IA: 0 s",
     "⏱ vigilante: 0 s",
