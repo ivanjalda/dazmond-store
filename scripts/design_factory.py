@@ -345,8 +345,8 @@ def main():
             entry["date"] = TODAY
             if entry["status"] == "hecho":
                 entry["fit"] = FIT_VERSION
-                notify(f"✦ Diseño «{title}» convertido en {len(entry['products'])} productos "
-                       f"({', '.join(entry['products'])}), con el diseño ajustado a cada pieza.")
+                if entry["products"]:
+                    notify(f"✦ Nuevo diseño en la tienda: «{title}» ya está en {len(entry['products'])} prendas: {', '.join(entry['products'])}.")
         except Exception as e:
             entry["status"] = "error"
             entry["date"] = TODAY
