@@ -1,23 +1,23 @@
 {
   "key": "",
   "owner": "891c8a9d330d7ced174a2a53929b4b26e365eca63e3fd0649e6c10ab07123735",
-  "updated": "2026-12-06 21:52 UTC",
+  "updated": "2026-12-06 22:17 UTC",
   "totals": {
     "catalogo": 2753,
-    "a_la_vista": 1265,
-    "disenos_a_la_vista": 786,
-    "ocultos": 1488,
+    "a_la_vista": 1191,
+    "disenos_a_la_vista": 720,
+    "ocultos": 1562,
     "ia_revisados": 2687,
     "ia_pendientes": 0,
-    "con_boton_de_pago": 1265,
+    "con_boton_de_pago": 1191,
     "sin_boton_de_pago": 0,
-    "seccion_dudosa": 9,
+    "seccion_dudosa": 0,
     "ventas_30_dias": 0,
     "visitas_30_dias": 2782,
     "fotos_de_campana": 0
   },
   "reasons": {
-    "Oculto": 367,
+    "Oculto": 441,
     "Vigilante": 3,
     "Archivado": 218,
     "Ya no está en el proveedor": 100,
@@ -30,16 +30,16 @@
       "ocultos": 318
     },
     "Printful": {
-      "visibles": 769,
-      "ocultos": 0
+      "visibles": 708,
+      "ocultos": 61
     },
     "InterestPrint": {
-      "visibles": 163,
-      "ocultos": 294
+      "visibles": 157,
+      "ocultos": 300
     },
     "Shopify": {
-      "visibles": 249,
-      "ocultos": 876
+      "visibles": 242,
+      "ocultos": 883
     }
   },
   "guard": [
@@ -237,80 +237,7 @@
       "v": 5
     }
   ],
-  "review": [
-    {
-      "id": "printful-350684556",
-      "n": "Calcetines Crew Step into Art",
-      "s": "Printful",
-      "img": "https://files.cdn.printful.com/files/fdd/fddf3c6600f23e807f4108cdb8167e56_preview.png",
-      "c": "hombre/camiseta",
-      "pr": 23.99
-    },
-    {
-      "id": "printful-350684703",
-      "n": "Calcetines Performance Lady Art",
-      "s": "Printful",
-      "img": "https://files.cdn.printful.com/files/854/8548a941b384704e9923f9fcec23278b_preview.png",
-      "c": "mujer/camisetas-blusas-tops",
-      "pr": 23.99
-    },
-    {
-      "id": "printful-350684788",
-      "n": "Calcetines Polka Emerald",
-      "s": "Printful",
-      "img": "https://files.cdn.printful.com/files/3d1/3d1e8134dc422f1d400d759f77b66405_preview.png",
-      "c": "hombre/camiseta",
-      "pr": 23.99
-    },
-    {
-      "id": "printful-350685348",
-      "n": "Calcetines Celestial Equine",
-      "s": "Printful",
-      "img": "https://files.cdn.printful.com/files/5ca/5ca6e2563e1bb3f0f6e1c6bbe4b437d8_preview.png",
-      "c": "hombre/camiseta",
-      "pr": 23.99
-    },
-    {
-      "id": "printful-350685519",
-      "n": "Calcetines Mosaic Masterpiece",
-      "s": "Printful",
-      "img": "https://files.cdn.printful.com/files/812/8127ee7fea625b99729954f6553540a6_preview.png",
-      "c": "hombre/camiseta",
-      "pr": 23.99
-    },
-    {
-      "id": "printful-350685608",
-      "n": "Calcetines Crimson Heritage Art",
-      "s": "Printful",
-      "img": "https://files.cdn.printful.com/files/1c1/1c11d046efbed7f8578412a366818d43_preview.png",
-      "c": "hombre/camiseta",
-      "pr": 23.99
-    },
-    {
-      "id": "printful-350685758",
-      "n": "Calcetines Zesty Lemon Art Premium",
-      "s": "Printful",
-      "img": "https://files.cdn.printful.com/files/f75/f7569577f70ea702a8f783aba4573816_preview.png",
-      "c": "hombre/camiseta",
-      "pr": 23.99
-    },
-    {
-      "id": "printful-350686245",
-      "n": "Calcetines Emerald Lights",
-      "s": "Printful",
-      "img": "https://files.cdn.printful.com/files/e0d/e0d4002d45bc5f832ca50c788e9383e9_preview.png",
-      "c": "hombre/camiseta",
-      "pr": 23.99
-    },
-    {
-      "id": "printful-350693301",
-      "n": "Calcetines Chocolate Bar Art",
-      "s": "Printful",
-      "img": "https://files.cdn.printful.com/files/def/defb8d75427243e36164fe56d8b1488e_preview.png",
-      "c": "hombre/camiseta",
-      "pr": 23.99
-    }
-  ],
+  "review": [],
   "hidden": [
     {
       "id": "interestprint-design-womens-all-over-print-raglan-t-shirt",
@@ -520,6 +447,15 @@
       "why": "Oculto"
     },
     {
+      "id": "printful-345759651",
+      "n": "Mallas de compresión Titan",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/7d0/7d0f8d25ad65cf2002014e9a0b1199b1_preview.png",
+      "c": "hombre/mallas",
+      "pr": 56.99,
+      "why": "Oculto"
+    },
+    {
       "id": "interestprint-design-all-over-print-cropped-shirt-3",
       "n": "Camiseta Cropped · Blanco",
       "s": "InterestPrint",
@@ -571,6 +507,24 @@
       "img": "assets/products/shop/5eca6968123ae22ae540.jpg",
       "c": "mujer/camisetas-blusas-tops",
       "pr": 22.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "interestprint-design-yoga-pants",
+      "n": "Pantalones de Yoga con Estampado · Blanco",
+      "s": "InterestPrint",
+      "img": "assets/products/shop/8950827beea716a2fd64.jpg",
+      "c": "mujer/pantalones-cortos",
+      "pr": 21.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "interestprint-design-yoga-pants-1",
+      "n": "Pantalones de Yoga con Estampado · Blanco",
+      "s": "InterestPrint",
+      "img": "assets/products/shop/f4ecb07a30fc10785eff.jpg",
+      "c": "mujer/pantalones-cortos",
+      "pr": 21.99,
       "why": "Oculto"
     },
     {
@@ -857,7 +811,7 @@
       "n": "Top de Tirantes con Estampado · Blanco",
       "s": "InterestPrint",
       "img": "assets/products/shop/641bfe79a6806c8076e2.jpg",
-      "c": "hombre/camiseta",
+      "c": "mujer/camisetas-blusas-tops",
       "pr": 22.99,
       "why": "Oculto"
     },
@@ -1888,6 +1842,15 @@
       "why": "Oculto"
     },
     {
+      "id": "interestprint-design-yoga-zipper-vest-1",
+      "n": "Chaleco con Cremallera y Estampado · Blanco",
+      "s": "InterestPrint",
+      "img": "assets/products/shop/eb5ac5b9959cea774551.jpg",
+      "c": "mujer/ropa-interior",
+      "pr": 23.99,
+      "why": "Oculto"
+    },
+    {
       "id": "interestprint-design-yoga-zipper-vest-3",
       "n": "Chaleco con Cremallera y Estampado · Blanco",
       "s": "InterestPrint",
@@ -2419,6 +2382,15 @@
       "why": "Oculto"
     },
     {
+      "id": "shopify-short-dazmond-luxury-para-hombre-mens-casual-shorts-front-printingmade-in-usa",
+      "n": "Pantalón Corto Colección Privada",
+      "s": "Shopify",
+      "img": "assets/products/shop/9774e7cd66aa51f8f2c4.jpg",
+      "c": "hombre/pantalones-cortos",
+      "pr": 26.99,
+      "why": "Oculto"
+    },
+    {
       "id": "interestprint-design-sleeveless-high-low-hem-dress",
       "n": "Vestido Asimétrico Sin Mangas · Blanco",
       "s": "InterestPrint",
@@ -2761,6 +2733,33 @@
       "why": "Oculto"
     },
     {
+      "id": "printful-375123007-heather-white",
+      "n": "Camiseta de tirantes deportiva Heather · Heather White",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/eff/eff472844b9985f03057dd9ec13a349e_preview.png",
+      "c": "mujer/camisetas-blusas-tops",
+      "pr": 32.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "printful-375123007-purple-rush",
+      "n": "Camiseta de tirantes deportiva Heather · Purple Rush",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/94c/94cad1ce90634367e4d35923e148003f_preview.png",
+      "c": "mujer/camisetas-blusas-tops",
+      "pr": 32.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "printful-375123007-vintage-black",
+      "n": "Camiseta de tirantes deportiva Heather · Vintage Black",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/dfd/dfd5c84766774a8bebd0e09d528cb721_preview.png",
+      "c": "mujer/camisetas-blusas-tops",
+      "pr": 32.99,
+      "why": "Oculto"
+    },
+    {
       "id": "interestprint-womens-vest-shorts-pajama-set-model-sets-33-ships-from-usa-1",
       "n": "Conjunto de Pijama Estampado · Multicolor",
       "s": "InterestPrint",
@@ -2959,6 +2958,69 @@
       "why": "Oculto"
     },
     {
+      "id": "printful-350921824",
+      "n": "Mallas Capri Prism Zen",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/6d2/6d24dc50ec1b5486580c5102d45f66bc_preview.png",
+      "c": "mujer/leggings",
+      "pr": 48.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "printful-350922835",
+      "n": "Mallas Capri Geometric Sunrise",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/cf9/cf9f76418094eefbf80ff6907a69e8ac_preview.png",
+      "c": "mujer/leggings",
+      "pr": 48.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "printful-350925543",
+      "n": "Leggings Capri Bohemian Tapestry",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/4c5/4c5763e05dccf0a7f6cfa73a7c9acc28_preview.png",
+      "c": "mujer/leggings",
+      "pr": 48.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "printful-355649830-black",
+      "n": "Camiseta V-Contour Negra · Negro",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/46b/46b7498c28a370e1147b4ebf9d6ccfdc_preview.png",
+      "c": "hombre/camiseta",
+      "pr": 35.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "printful-379234884",
+      "n": "Mallas Estampadas DAZ Luxury",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/582/5824e8420c071c13e57b2b8dfbed3fc1_preview.png",
+      "c": "mujer/leggings",
+      "pr": 41.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "printful-379236736",
+      "n": "Leggings All-Over Print DAZ",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/a90/a90ad9f713c7b741cad752fc08cdb735_preview.png",
+      "c": "mujer/leggings",
+      "pr": 41.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "printful-379325480",
+      "n": "Leggings Capri Estampados DAZ",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/174/174b2071a06dda34bb93b71e396d36e4_preview.png",
+      "c": "mujer/leggings",
+      "pr": 48.99,
+      "why": "Oculto"
+    },
+    {
       "id": "shopify-camiseta-daz-tenida-en-prenda-para-hombre-blanco",
       "n": "Camiseta DAZMOND Summit · Blanco",
       "s": "Shopify",
@@ -3049,12 +3111,228 @@
       "why": "Oculto"
     },
     {
+      "id": "printful-346231972",
+      "n": "Pantalón Corto Deportivo Omni-Sport",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/dbb/dbb39dff67cd9d595dbb47e622294cbd_preview.png",
+      "c": "hombre/pantalones-cortos",
+      "pr": 64.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "printful-351993139",
+      "n": "Leggings Crimson Prestige para Hombre",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/9b6/9b664ddaf0e061df79580f0d87730e19_preview.png",
+      "c": "hombre/mallas",
+      "pr": 56.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "printful-351993507",
+      "n": "Mallas Shadow Eclipse",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/aa7/aa7beaae76d522b715e65c13368f3d43_preview.png",
+      "c": "hombre/mallas",
+      "pr": 56.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "printful-351994215",
+      "n": "Mallas Olive Vanguard",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/592/592d5e294a454fab4dd83dc933ec1a41_preview.png",
+      "c": "hombre/mallas",
+      "pr": 56.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "printful-351994757",
+      "n": "Mallas Cobalt Pulse",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/973/9731c15b648396cf371c2a26948b78f1_preview.png",
+      "c": "hombre/mallas",
+      "pr": 56.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "printful-351995957",
+      "n": "Leggings Emerald Tartan",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/ed7/ed7126949acc62b8a692023a71f51e87_preview.png",
+      "c": "hombre/mallas",
+      "pr": 56.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "printful-351997422",
+      "n": "Mallas Monochrome Splatter",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/04d/04db424795f9bde96f516ab6fed6084f_preview.png",
+      "c": "hombre/mallas",
+      "pr": 56.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "printful-351997890",
+      "n": "Mallas Terracotta Ember",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/256/256f6f6675e8115ea25f71303249ff95_preview.png",
+      "c": "hombre/mallas",
+      "pr": 56.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "printful-351998454",
+      "n": "Leggings Jungle Camo",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/728/7288e478fc80d64737dfad79779bfac7_preview.png",
+      "c": "hombre/mallas",
+      "pr": 56.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "printful-352000081",
+      "n": "Mallas Amber Swirl",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/492/49228606f8dc3c5d1bdc2168a33ee6f1_preview.png",
+      "c": "hombre/mallas",
+      "pr": 56.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "printful-352001765",
+      "n": "Mallas Scripture Calligraphy",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/b48/b4878a77022d66f5635e50e53a2152a3_preview.png",
+      "c": "hombre/mallas",
+      "pr": 56.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "interestprint-design-men-s-long-sleeve-rash-guard-ships-from-usa-black",
+      "n": "Camiseta Rash Guard Logo · Negro",
+      "s": "InterestPrint",
+      "img": "assets/products/shop/1f7a6f05e708d6b86d69.jpg",
+      "c": "hombre/banador",
+      "pr": 37.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "interestprint-design-men-s-long-sleeve-rash-guard-ships-from-usa-flower-grey",
+      "n": "Camiseta Rash Guard Logo · Flower Grey",
+      "s": "InterestPrint",
+      "img": "assets/products/shop/b1a6ab8b0b3bd8de6158.jpg",
+      "c": "hombre/banador",
+      "pr": 37.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "interestprint-design-men-s-long-sleeve-rash-guard-ships-from-usa-sapphire-blue",
+      "n": "Camiseta Rash Guard Logo · Sapphire Blue",
+      "s": "InterestPrint",
+      "img": "assets/products/shop/075729014ce8ec846569.jpg",
+      "c": "hombre/banador",
+      "pr": 37.99,
+      "why": "Oculto"
+    },
+    {
       "id": "interestprint-un-diamante-con-fondo-blanco-y-lineas-negras-arte-3-removebg-preview-womens-cotton-padded-shoes-model-19291",
       "n": "Vaqueros Estilizados de Tiro Alto · Oro",
       "s": "InterestPrint",
       "img": "assets/products/shop/9fb772588ffe058a5f11.jpg",
       "c": "calzado-mujer/botas-botines",
       "pr": 45.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "printful-350684556",
+      "n": "Calcetines Crew Step into Art",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/fdd/fddf3c6600f23e807f4108cdb8167e56_preview.png",
+      "c": "hombre/camiseta",
+      "pr": 23.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "printful-350684703",
+      "n": "Calcetines Performance Lady Art",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/854/8548a941b384704e9923f9fcec23278b_preview.png",
+      "c": "mujer/camisetas-blusas-tops",
+      "pr": 23.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "printful-350684788",
+      "n": "Calcetines Polka Emerald",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/3d1/3d1e8134dc422f1d400d759f77b66405_preview.png",
+      "c": "hombre/camiseta",
+      "pr": 23.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "printful-350685348",
+      "n": "Calcetines Celestial Equine",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/5ca/5ca6e2563e1bb3f0f6e1c6bbe4b437d8_preview.png",
+      "c": "hombre/camiseta",
+      "pr": 23.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "printful-350685519",
+      "n": "Calcetines Mosaic Masterpiece",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/812/8127ee7fea625b99729954f6553540a6_preview.png",
+      "c": "hombre/camiseta",
+      "pr": 23.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "printful-350685608",
+      "n": "Calcetines Crimson Heritage Art",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/1c1/1c11d046efbed7f8578412a366818d43_preview.png",
+      "c": "hombre/camiseta",
+      "pr": 23.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "printful-350685758",
+      "n": "Calcetines Zesty Lemon Art Premium",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/f75/f7569577f70ea702a8f783aba4573816_preview.png",
+      "c": "hombre/camiseta",
+      "pr": 23.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "printful-350686245",
+      "n": "Calcetines Emerald Lights",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/e0d/e0d4002d45bc5f832ca50c788e9383e9_preview.png",
+      "c": "hombre/camiseta",
+      "pr": 23.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "printful-350693301",
+      "n": "Calcetines Chocolate Bar Art",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/def/defb8d75427243e36164fe56d8b1488e_preview.png",
+      "c": "hombre/camiseta",
+      "pr": 23.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "printful-383435466",
+      "n": "Jersey de Punto Recto DAZ Luxury",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/f38/f3859833e629593c3411eecbda867f6d_preview.png",
+      "c": "mujer/camisetas-blusas-tops",
+      "pr": 81.99,
       "why": "Oculto"
     },
     {
@@ -3112,6 +3390,15 @@
       "why": "Oculto"
     },
     {
+      "id": "printful-379325836",
+      "n": "Leggings All-Over Print",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/e73/e73d0abf9de6e8072170eb6fb5d6b244_preview.png",
+      "c": "mujer/leggings",
+      "pr": 49.99,
+      "why": "Oculto"
+    },
+    {
       "id": "interestprint-design-all-over-print-mens-blazer-11",
       "n": "Blazer estructurado de poliéster · Blanco",
       "s": "InterestPrint",
@@ -3136,6 +3423,96 @@
       "img": "assets/products/shop/35da6d04106ec4884ebc.jpg",
       "c": "hombre/abrigo-chaqueta-sueter",
       "pr": 40.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "printful-350700978",
+      "n": "Shorts Deportivos Sunset Gradient",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/6d0/6d08069174edfc323eed4757ff89f5b1_preview.png",
+      "c": "mujer/pantalones-cortos",
+      "pr": 54.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "printful-350701037",
+      "n": "Shorts Deportivos Emerald Core",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/0c7/0c7d8428c1a320ad41567e82f635c667_preview.png",
+      "c": "mujer/pantalones-cortos",
+      "pr": 54.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "printful-351334297",
+      "n": "Shorts Deportivos Royal Sapphire",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/565/56538d129a8813d42bc86ddfbfed2e1c_preview.png",
+      "c": "mujer/pantalones-cortos",
+      "pr": 54.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "printful-351334347",
+      "n": "Shorts Deportivos Neon Emerald",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/a50/a50b6624947b8bdb77ec22fb0e7fed6e_preview.png",
+      "c": "mujer/pantalones-cortos",
+      "pr": 54.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "printful-351334398",
+      "n": "Shorts Deportivos Solar Gold",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/a42/a427db8cfe51e58436680be2f340aa8c_preview.png",
+      "c": "mujer/pantalones-cortos",
+      "pr": 54.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "printful-351334439",
+      "n": "Shorts deportivos Olive Stealth",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/f13/f13235c3a3e5205931ebe26d48515a40_preview.png",
+      "c": "mujer/pantalones-cortos",
+      "pr": 54.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "printful-351334579",
+      "n": "Shorts Deportivos Tropical Emerald",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/4b4/4b4b91337404148d9257acaae72fc963_preview.png",
+      "c": "mujer/pantalones-cortos",
+      "pr": 54.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "printful-351334683",
+      "n": "Shorts deportivos Camo Emerald",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/5d9/5d91649e0e6dc5558a2940509a49daac_preview.png",
+      "c": "mujer/pantalones-cortos",
+      "pr": 54.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "printful-351335038",
+      "n": "Shorts deportivos Night Camo",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/e3f/e3f624c92c0021b7d004147154b922a2_preview.png",
+      "c": "mujer/pantalones-cortos",
+      "pr": 54.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "printful-351335271",
+      "n": "Shorts Deportivos Golden Grain",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/449/44944fc2af1f7c1ae146377065264d14_preview.png",
+      "c": "mujer/pantalones-cortos",
+      "pr": 54.99,
       "why": "Oculto"
     },
     {
@@ -3274,6 +3651,15 @@
       "why": "Oculto"
     },
     {
+      "id": "shopify-mallas-meridian-de-daz-under-armour-para-mujer",
+      "n": "Mallas Meridian Negras",
+      "s": "Shopify",
+      "img": "assets/products/shop/078486f9226ea7a5c7fb.jpg",
+      "c": "mujer/leggings",
+      "pr": 84.99,
+      "why": "Oculto"
+    },
+    {
       "id": "shopify-poppy-pattern-298678835-jpg-mens-blazer-model-h64",
       "n": "Blazer Estampado de Lujo DAZ · Brown And Red",
       "s": "Shopify",
@@ -3355,12 +3741,183 @@
       "why": "Oculto"
     },
     {
+      "id": "printful-346233020",
+      "n": "Camiseta Rash Guard Shield Elite",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/aa1/aa10004d5afebc29543db6414680d1db_preview.png",
+      "c": "hombre/camiseta",
+      "pr": 61.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "printful-351973802",
+      "n": "Camiseta de Baloncesto Neon Velocity",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/192/192d68bf5f5c87ca8c4645c9a8960b44_preview.png",
+      "c": "hombre/abrigo-chaqueta-sueter",
+      "pr": 51.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "printful-351974298",
+      "n": "Camiseta de baloncesto Monochrome Dynasty",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/a31/a31b9f97c51e671b37c41b1a78f332c8_preview.png",
+      "c": "hombre/camiseta",
+      "pr": 51.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "printful-366921393",
+      "n": "Chaqueta deportiva All-Over DAZ",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/61d/61d8e0688ad5952c11942326e1600ce1_preview.png",
+      "c": "hombre/chandal-sudaderas",
+      "pr": 105.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "printful-350934118",
+      "n": "Leggings Acampanados Retro Groove",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/c31/c31b9ada0b0f23ddb7b053c070c4fc69_preview.png",
+      "c": "mujer/leggings",
+      "pr": 62.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "printful-350935068",
+      "n": "Leggings de corte acampanado Infinite Love",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/829/82901f5f35b6f3c1d43980db7274bdd1_preview.png",
+      "c": "mujer/leggings",
+      "pr": 62.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "printful-350935783",
+      "n": "Leggings de corte acampanado Amethyst Bloom",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/9a6/9a62a0e37a499e0941468c45b7fdb7bf_preview.png",
+      "c": "mujer/leggings",
+      "pr": 62.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "printful-350938353",
+      "n": "Sostén Deportivo Abstract Motion",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/d61/d613a7aeea76fd278e47a9a4f9a9286b_preview.png",
+      "c": "mujer/ropa-interior",
+      "pr": 50.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "printful-350938936",
+      "n": "Sujetador Deportivo Equine",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/cd9/cd99f1f24cf65e03de7ea9507addd3ca_preview.png",
+      "c": "mujer/ropa-interior",
+      "pr": 50.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "printful-350939577",
+      "n": "Sujetador Deportivo Celestial Gold",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/ad4/ad47286799eef1789d1a9e1c6ce7b63d_preview.png",
+      "c": "mujer/ropa-interior",
+      "pr": 50.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "printful-350940188",
+      "n": "Sujetador Deportivo Camouflage Art",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/e23/e23c7d788754567d16c6a8648127fea4_preview.png",
+      "c": "mujer/ropa-interior",
+      "pr": 50.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "printful-350941809",
+      "n": "Sujetador Deportivo Girls Rule",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/7e3/7e3a0fa33666c4a03ca2b8b409a669e6_preview.png",
+      "c": "mujer/ropa-interior",
+      "pr": 50.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "printful-350950976",
+      "n": "Sostén Deportivo Aeterna Flow Sovereign",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/ddc/ddc2e2e494c6faa6d8c347e355465e5a_preview.png",
+      "c": "mujer/ropa-interior",
+      "pr": 50.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "printful-365295456",
+      "n": "Jersey de Punto Clásico",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/11b/11baaf7ec33aee2494c8e005c044518d_preview.png",
+      "c": "hombre/abrigo-chaqueta-sueter",
+      "pr": 75.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "printful-383479506",
+      "n": "Jersey de Punto Cuello Redondo",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/6dc/6dc7f7df255aa44efa15598acb2925ef_preview.png",
+      "c": "hombre/abrigo-chaqueta-sueter",
+      "pr": 79.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "shopify-calcetines-daz-de-longitud-media",
+      "n": "Calcetines Signature Essence",
+      "s": "Shopify",
+      "img": "assets/products/shop/14418090b8ca3184b330.jpg",
+      "c": "hombre/ropa-interior",
+      "pr": 32.99,
+      "why": "Oculto"
+    },
+    {
       "id": "interestprint-design-mens-double-breasted-coat-6",
       "n": "Abrigo Doble Botonadura Texturizado · Blanco",
       "s": "InterestPrint",
       "img": "assets/products/shop/6cea08c41ffe36aef85b.jpg",
       "c": "hombre/abrigo-chaqueta-sueter",
       "pr": 49.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "printful-350921166",
+      "n": "Mallas Capri Crimson Plaid",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/888/888924655d3804fbc3fcf1d9ab4f7aef_preview.png",
+      "c": "mujer/leggings",
+      "pr": 39.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "printful-351969651",
+      "n": "Jersey Apex Vanguard",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/86d/86db4e1d70dc121e9d594621082ddbd9_preview.png",
+      "c": "hombre/camiseta",
+      "pr": 66.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "printful-397250241",
+      "n": "Camiseta de Fútbol Boxy",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/d96/d965a17a9839c33e8016637607473a51_preview.png",
+      "c": "hombre/camiseta",
+      "pr": 72.99,
       "why": "Oculto"
     },
     {
@@ -3589,12 +4146,48 @@
       "why": "Oculto"
     },
     {
+      "id": "shopify-zapatillas-daz-luxury-de-baloncesto",
+      "n": "Zapatillas de Baloncesto Luxury",
+      "s": "Shopify",
+      "img": "assets/products/shop/efdf2955a804708d574f.jpg",
+      "c": "calzado-hombre/zapatillas-hombre",
+      "pr": 227.71,
+      "why": "Oculto"
+    },
+    {
+      "id": "shopify-zapatillas-daz-luxury-de-running-con-cordones-para-mujer",
+      "n": "Zapatillas de Running en Malla",
+      "s": "Shopify",
+      "img": "assets/products/shop/ee988b9e44e2c3d642ec.jpg",
+      "c": "calzado-mujer/zapatillas",
+      "pr": 147.99,
+      "why": "Oculto"
+    },
+    {
       "id": "shopify-zapatillas-de-cana-alta-dazmond-luxury-art-blanco",
       "n": "Zapatillas Altas Diamond · Blanco",
       "s": "Shopify",
       "img": "assets/products/shop/9856192786f675b251c2.jpg",
       "c": "calzado-hombre/zapatillas-hombre",
       "pr": 75.0,
+      "why": "Oculto"
+    },
+    {
+      "id": "shopify-zapatillas-deportivas-elasticas-daz-luxury",
+      "n": "Zapatillas Deportivas Elásticas DAZ Luxury · Red And Black",
+      "s": "Shopify",
+      "img": "assets/products/shop/358cc1c0e7603fcbf9f5.jpg",
+      "c": "calzado-hombre/zapatillas-hombre",
+      "pr": 147.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "shopify-zapatillas-deportivas-elasticas-daz-luxury-1",
+      "n": "Zapatillas Deportivas Elásticas DAZ Luxury · White And Black",
+      "s": "Shopify",
+      "img": "assets/products/shop/c6ce109ec5028b918476.jpg",
+      "c": "calzado-hombre/zapatillas-hombre",
+      "pr": 147.99,
       "why": "Oculto"
     },
     {
@@ -3620,7 +4213,7 @@
       "n": "Zapatillas Slip-On de lona",
       "s": "Shopify",
       "img": "assets/products/shop/25d4ca5fefc3f2b6b9b1.jpg",
-      "c": "calzado-mujer/zapatillas",
+      "c": "calzado-hombre/zapatillas-hombre",
       "pr": 39.9,
       "why": "Oculto"
     },
@@ -13712,12 +14305,12 @@
     "CSV leído: telegram.csv",
     "Printify: 164 piezas leídas",
     "Printful: 769 piezas (0 actualizadas ahora)",
-    "⏱ lectura de proveedores: 14 s",
-    "Productos en catálogo: 2753 · a la vista: 1268 · archivados: 1118",
+    "⏱ lectura de proveedores: 17 s",
+    "Productos en catálogo: 2753 · a la vista: 1194 · archivados: 1118",
     "⏱ catálogo, precios y limpieza: 0 s",
     "Stripe: ventas leídas de 0 productos",
     "Firebase: visitas leídas de 2667 piezas",
-    "⏱ ventas, visitas y cupones: 5 s",
+    "⏱ ventas, visitas y cupones: 2 s",
     "Campaña activa: gala-invierno · 582 ofertas · 24 regalos",
     "⏱ revisión con IA: 0 s",
     "⏱ vigilante: 0 s",
