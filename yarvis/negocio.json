@@ -34,7 +34,7 @@
     "mejora_diaria": true,
     "arreglos_automaticos": true,
     "cambios_grandes": "pedir_permiso",
-    "publicar_redes": "pedir_permiso"
+    "publicar_redes": "auto_con_veto"
   },
   "motores_propios": [
     "medico-y-mejora.yml",
