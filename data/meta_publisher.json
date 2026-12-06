@@ -31,7 +31,8 @@
     "2026-12-04-16",
     "2026-12-04-19",
     "2026-12-05-22",
-    "2026-12-06-1"
+    "2026-12-06-1",
+    "2026-12-06-13"
   ],
   "used": [
     "printful-345759651",
@@ -129,7 +130,10 @@
     "printful-383192424-tahiti-blue",
     "printify-6b0a23775345eefc050c934d",
     "printify-6b08d1ecf7ed4c973b05978a",
-    "printful-346240693"
+    "printful-346240693",
+    "printify-6b0a2360aec9e5ff69044e38-oyster",
+    "printify-6b066a6258dd70255e0d357f",
+    "printify-6b066a4aeca3203e09099330"
   ],
   "log": [
     {
@@ -459,8 +463,18 @@
       "reel_error": "Instagram no pudo procesar el vídeo",
       "instagram": "18135103238481030",
       "facebook": "1379434155262838_122112353949552762"
+    },
+    {
+      "slot": "2026-12-06-13",
+      "ids": [
+        "printify-6b0a2360aec9e5ff69044e38-oyster",
+        "printify-6b066a6258dd70255e0d357f",
+        "printify-6b066a4aeca3203e09099330"
+      ],
+      "instagram": "18153684532558148",
+      "facebook": "1379434155262838_122112578769552762"
     }
   ],
-  "last_ts": 1796525062.3783042,
-  "last_err": "reel_error: Instagram no pudo procesar el vídeo"
+  "last_ts": 1796568186.875139,
+  "last_err": ""
 }
