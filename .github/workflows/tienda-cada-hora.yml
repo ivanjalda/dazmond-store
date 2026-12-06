@@ -86,7 +86,7 @@ jobs:
       - name: 3b. Páginas de producto y catálogos para Google, Bing, Pinterest, Meta y TikTok
         run: python scripts/feeds_and_pages.py
 
-      - name: 3c. Publicar en Instagram y Facebook (2 veces al día)
+      - name: 3c. Redes (revisión automática, aviso con botón 🚫 No publicar y publicación sola a las 2 h)
         continue-on-error: true
         run: python scripts/publicar_redes.py
 

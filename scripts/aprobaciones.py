@@ -1,13 +1,20 @@
 #!/usr/bin/env python3
 """
-APROBACIÓN DEL DUEÑO POR TELEGRAM — nada sale a la venta ni a redes sin tu «Sí».
+AVISOS Y BOTONES DEL DUEÑO EN TELEGRAM.
 
+PRODUCTOS (tipo «prod»)
 · Cuando el control de calidad aprueba un producto, NO lo publica: te lo manda por Telegram con su foto,
   nombre y precio y dos botones: ✅ Sí, publicar  /  ❌ No, descartar.
 · Al pulsar, el bot (que lee tus mensajes cada hora) lo publica en la web o lo descarta para siempre,
   y cambia el mensaje para que veas lo que se hizo.
-· Lo mismo sirve para las publicaciones de redes (tipo «post»).
-· Productos: si no contestas en 24 horas, se publican igual (auto_aprobar). Redes: nunca sin tu Sí expreso; si no contestas, quedan pendientes.
+· Si no contestas en 24 horas, se publica igual (auto_aprobar).
+
+PUBLICACIONES DE REDES (tipo «post») — regla nueva
+· Primero las revisa solo el motor de revisión (revision_redes.py). Si algo falla, no salen y te llega
+  un aviso corto con el motivo.
+· Si están bien, te llega la vista previa con un solo botón: 🚫 No publicar.
+· Si en 2 horas no lo pulsas, se publican solas en Instagram y Facebook y te llega el enlace.
+· Si lo pulsas, se cancelan para siempre y el mensaje cambia a «Cancelada».
 """
 
 import json
@@ -31,8 +38,50 @@ def _botones(kind, pid):
         {"text": "❌ No, descartar", "callback_data": f"no:{kind}:{pid}"[:64]}]]})
 
 
+def _boton_veto(pid):
+    return json.dumps({"inline_keyboard": [[
+        {"text": "🚫 No publicar", "callback_data": f"veto:post:{pid}"[:64]}]]})
+
+
+def avisar_veto(pid, foto, texto):
+    """Vista previa de una publicación de redes ya revisada, con el botón 🚫 No publicar.
+    Devuelve el número del mensaje de Telegram (o None si no se pudo enviar)."""
+    me = env("TELEGRAM_CHAT_ID")
+    res = None
+    try:
+        if foto:
+            res = telegram("sendPhoto", {"chat_id": me, "photo": foto, "caption": texto[:1000],
+                                         "reply_markup": _boton_veto(pid)})
+        if not res or not res.get("ok"):
+            res = telegram("sendMessage", {"chat_id": me, "text": texto[:3900], "reply_markup": _boton_veto(pid),
+                                           "disable_web_page_preview": "true"})
+    except Exception as e:
+        log(f"No pude enviar la vista previa de {pid}: {e}")
+        return None
+    if not res or not res.get("ok"):
+        return None
+    return (res.get("result") or {}).get("message_id")
+
+
+def _vetar(pid):
+    """Botón 🚫 No publicar: la publicación se cancela para siempre (si aún no ha salido).
+    Devuelve (texto para ti, si quedó cancelada)."""
+    q = load_json("cola_redes.json", {"posts": {}})
+    v = q.get("posts", {}).get(pid)
+    if not v:
+        return "Esa publicación ya no está en la cola", False
+    if v.get("estado") in ("publicando", "publicado"):
+        return "Ya estaba publicada: no se puede cancelar", False
+    if v.get("estado") != "cancelado":
+        v["estado"] = "cancelado"
+        v["cancelado_ts"] = datetime.now(timezone.utc).isoformat(timespec="minutes")
+        save_json("cola_redes.json", q)
+    return "🚫 Cancelada", True
+
+
 def pedir(kind, pid, foto, texto):
-    """Te manda la propuesta con botones. kind: 'prod' (producto) o 'post' (publicación de redes)."""
+    """Te manda la propuesta de un producto con botones ✅ Sí / ❌ No (kind 'prod').
+    Las publicaciones de redes usan avisar_veto()."""
     st = load_json("aprobaciones.json", {"pendientes": {}, "hechas": {}})
     key = f"{kind}:{pid}"
     if key in st["pendientes"] or key in st["hechas"]:
@@ -55,7 +104,8 @@ def pedir(kind, pid, foto, texto):
 
 
 def _decidir(kind, pid, decision):
-    """Aplica un Sí / No a un producto o a una publicación. Devuelve el texto del resultado."""
+    """Aplica un Sí / No a un producto (o a una publicación de redes de un aviso antiguo con ✅ / ❌).
+    Devuelve el texto del resultado."""
     txt = "Hecho"
     if kind == "prod":
         prods = load_json("products.json", {"products": []})
@@ -94,14 +144,15 @@ def _edad_horas(v):
 
 
 def auto_aprobar(horas=24):
-    """Si no contestas en un día, se publica igual (regla del dueño).
-    Las publicaciones de redes con más de 3 días se descartan por viejas (para no soltar 9 de golpe)."""
+    """Productos: si no contestas en un día, se publican igual (regla del dueño).
+    Las publicaciones de redes no pasan por aquí: salen solas tras la revisión automática y 2 horas
+    sin que pulses «🚫 No publicar» (ver publicar_redes.py)."""
     st = load_json("aprobaciones.json", {"pendientes": {}, "hechas": {}})
     me = env("TELEGRAM_CHAT_ID")
     hechos = []
     for key, v in list(st["pendientes"].items()):
         edad = _edad_horas(v)
-        if edad < horas or key.startswith("post:"):  # redes: solo con tu Sí expreso
+        if edad < horas or key.startswith("post:"):  # redes: tienen su propia regla (publicar_redes.py)
             continue
         kind, pid = key.split(":", 1)
         decision = "no" if (kind == "post" and edad > 72) else "ok"
@@ -141,7 +192,24 @@ def callback(cq, me):
         decision, kind, pid = data.split(":", 2)
     except ValueError:
         return
-    st = load_json("aprobaciones.json", {"pendientes": {}, "hechas": {}})
+    if decision == "veto" and kind == "post":
+        txt, cancelada = _vetar(pid)
+        if cancelada:
+            st = load_json("aprobaciones.json", {"pendientes": {}, "hechas": {}})
+            st.setdefault("hechas", {})[f"post:{pid}"] = {"fecha": TODAY, "decision": "veto"}
+            save_json("aprobaciones.json", st)
+        try:
+            telegram("answerCallbackQuery", {"callback_query_id": cq.get("id"), "text": txt})
+            msg = cq.get("message") or {}
+            method = "editMessageCaption" if msg.get("photo") else "editMessageText"
+            field = "caption" if msg.get("photo") else "text"
+            old = msg.get("caption") or msg.get("text") or ""
+            nuevo = f"🚫 Cancelada: no se publicará.\n\n{old}" if cancelada else f"{old}\n\n{txt}"
+            telegram(method, {"chat_id": me, "message_id": msg.get("message_id"), field: nuevo[:1000],
+                              "reply_markup": json.dumps({"inline_keyboard": []})})
+        except Exception as e:
+            log(f"No pude confirmar en Telegram: {e}")
+        return
     key = f"{kind}:{pid}"
     txt = _decidir(kind, pid, decision)
     st = load_json("aprobaciones.json", {"pendientes": {}, "hechas": {}})
