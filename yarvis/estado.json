@@ -1,7 +1,7 @@
 {
  "negocio": "DAZMOND",
  "director_version": 2,
- "actualizado": "2026-12-05T22:01:51+00:00",
+ "actualizado": "2026-12-06T15:47:07+00:00",
  "tienda": {
   "productos_total": 2753,
   "productos_a_la_venta": 1192,
@@ -24,7 +24,7 @@
    }
   },
   "disenos_repositorio": 77,
-  "bocetos_estudio": 0,
+  "bocetos_estudio": 3,
   "sustitucion_pendiente": 376,
   "interruptores": {
    "estudio_publica_productos": false,
@@ -35,22 +35,22 @@
  "ejecuciones": {
   "tienda-cada-hora.yml": {
    "resultado": "success",
-   "fecha": "2026-12-05T21:44:48Z",
+   "fecha": "2026-12-06T15:44:39Z",
    "fallos_recientes": 0
   },
   "medico-y-mejora.yml": {
    "resultado": "success",
-   "fecha": "2026-12-05T21:46:43Z",
+   "fecha": "2026-12-06T15:46:13Z",
    "fallos_recientes": 0
   },
   "motor-diario.yml": {
    "resultado": "success",
-   "fecha": "2026-12-05T14:24:39Z",
+   "fecha": "2026-12-06T14:28:21Z",
    "fallos_recientes": 0
   },
   "publicar-web.yml": {
    "resultado": "success",
-   "fecha": "2026-12-05T22:00:28Z",
+   "fecha": "2026-12-06T10:08:18Z",
    "fallos_recientes": 0
   }
  },
