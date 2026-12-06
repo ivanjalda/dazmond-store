@@ -1,61 +1,72 @@
 {
-  "actualizado": "2026-12-06 02:44 UTC",
+  "actualizado": "2026-12-06 03:42 UTC",
   "desde": "20261205",
   "hoy": {
-    "visitantes": 2,
-    "visitantes_nuevos": 2,
-    "sesiones": 2,
-    "paginas": 2,
-    "fichas": 0,
+    "visitantes": 9,
+    "visitantes_nuevos": 9,
+    "sesiones": 9,
+    "paginas": 9,
+    "fichas": 7,
     "carritos": 0,
     "pagar_web": 0,
-    "sesiones_con_ficha": 0,
+    "sesiones_con_ficha": 7,
     "sesiones_con_carrito": 0,
     "sesiones_con_pagar": 0,
     "procedencia": {
-      "facebook": 2
+      "facebook": 9
     },
     "dispositivo": {
-      "movil": 2
+      "ordenador": 3,
+      "movil": 6
     },
     "idioma": {
+      "en": 7,
       "es": 2
     },
     "zona_horaria": {
-      "America/Los_Angeles": 2
+      "America/Los_Angeles": 9
     },
-    "productos_mas_vistos": [],
+    "productos_mas_vistos": [
+      [
+        "Sudadera Quiet Power",
+        7
+      ]
+    ],
     "productos_en_carrito": [],
     "productos_a_pagar": []
   },
   "ultimos_7_dias": {
-    "visitantes": 8,
-    "visitantes_nuevos": 8,
-    "sesiones": 8,
-    "paginas": 9,
-    "fichas": 6,
+    "visitantes": 15,
+    "visitantes_nuevos": 15,
+    "sesiones": 15,
+    "paginas": 16,
+    "fichas": 13,
     "carritos": 0,
     "pagar_web": 0,
-    "sesiones_con_ficha": 6,
+    "sesiones_con_ficha": 13,
     "sesiones_con_carrito": 0,
     "sesiones_con_pagar": 0,
     "procedencia": {
-      "facebook": 6,
+      "facebook": 13,
       "directo": 2
     },
     "dispositivo": {
-      "movil": 6,
-      "ordenador": 2
+      "ordenador": 5,
+      "movil": 10
     },
     "idioma": {
-      "en": 6,
+      "en": 13,
       "es": 2
     },
     "zona_horaria": {
-      "America/Los_Angeles": 6,
+      "America/Los_Angeles": 13,
       "America/New_York": 2
     },
     "productos_mas_vistos": [
+      [
+        "Sudadera Quiet Power",
+        7
+      ],
       [
         "Camisa Riviera Deco · Blanco",
         6
