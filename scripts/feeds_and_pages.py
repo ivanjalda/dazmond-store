@@ -372,12 +372,12 @@ def check_feed(xml, lang):
         problems.append(f"{noprice} sin precio")
     dimg = sum(1 for it in items if len(set(_re.findall(r"image_link>(.*?)<", it))) < len(_re.findall(r"image_link>(.*?)<", it)))
     if dimg:
-        problems.append(f"{dimg} con fotos repetidas")
+        problems.append(f"{dimg} productos con la misma foto repetida")
     print(f"[escaparates] catálogo {lang}: {len(items)} artículos · " + ("; ".join(problems) if problems else "sin problemas"))
     if problems:
         try:
             from dz_common import notify
-            notify(f"⚠️ Catálogo {lang} (Google/Pinterest/Bing/Meta): " + "; ".join(problems))
+            notify(f"⚠️ Catálogo de productos para Google y Pinterest ({'inglés' if lang == 'en' else 'español'}): " + "; ".join(problems) + ". Google puede rechazar esos productos hasta que se corrijan.")
         except Exception:
             pass
 

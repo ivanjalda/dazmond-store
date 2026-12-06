@@ -165,9 +165,41 @@ def telegram(method, fields=None, files=None):
         return json.loads(r.read().decode())
 
 
+_AVISOS = os.path.join(DATA, "avisos_enviados.json")
+
+
+def _ya_avisado(text, horas=24):
+    """True si este mismo aviso ya se mandó en las últimas horas (así no llegan repetidos)."""
+    import hashlib
+    clave = hashlib.sha1((text or "").strip().encode("utf-8")).hexdigest()[:16]
+    ahora = time.time()
+    try:
+        with open(_AVISOS, encoding="utf-8") as f:
+            vistos = json.load(f)
+    except Exception:
+        vistos = {}
+    vistos = {k: v for k, v in vistos.items() if ahora - v < 48 * 3600}
+    repetido = clave in vistos and ahora - vistos[clave] < horas * 3600
+    if not repetido:
+        vistos[clave] = ahora
+    try:
+        with open(_AVISOS, "w", encoding="utf-8") as f:
+            json.dump(vistos, f)
+    except Exception:
+        pass
+    return repetido
+
+
 def notify(text):
-    """Mensaje privado para ti en Telegram (puede llevar datos de pedidos: solo lo ves tú)."""
+    """Mensaje privado para ti en Telegram (puede llevar datos de pedidos: solo lo ves tú).
+    Solo sale si aporta algo: no se envían avisos vacíos ni el mismo aviso dos veces en 24 horas."""
     if not tg_ready():
+        return
+    if re.search(r"convertido en 0 productos|en 0 prendas", text or ""):
+        print(f"[telegram] aviso sin contenido, no se envía: {(text or '')[:80]}")
+        return
+    if _ya_avisado(text):
+        print(f"[telegram] aviso repetido en las últimas 24 h, no se envía: {(text or '')[:80]}")
         return
     try:
         for i in range(0, len(text), 3900):
