@@ -77,7 +77,7 @@ def names(catalog):
 
 
 def visible(products):
-    return [p for p in products if p.get("available") and p.get("price_usd", 0) > 0 and p.get("display_images")
+    return [p for p in products if p.get("available") and not p.get("hidden") and p.get("price_usd", 0) > 0 and p.get("display_images")
             and not str(p.get("supplier_id", "")).upper().startswith("DEMO-")]
 
 
