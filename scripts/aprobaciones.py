@@ -7,7 +7,7 @@ APROBACIÓN DEL DUEÑO POR TELEGRAM — nada sale a la venta ni a redes sin tu �
 · Al pulsar, el bot (que lee tus mensajes cada hora) lo publica en la web o lo descarta para siempre,
   y cambia el mensaje para que veas lo que se hizo.
 · Lo mismo sirve para las publicaciones de redes (tipo «post»).
-· Si no contestas en 24 horas, se publica igual (auto_aprobar).
+· Productos: si no contestas en 24 horas, se publican igual (auto_aprobar). Redes: nunca sin tu Sí expreso; si no contestas, quedan pendientes.
 """
 
 import json
@@ -101,7 +101,7 @@ def auto_aprobar(horas=24):
     hechos = []
     for key, v in list(st["pendientes"].items()):
         edad = _edad_horas(v)
-        if edad < horas:
+        if edad < horas or key.startswith("post:"):  # redes: solo con tu Sí expreso
             continue
         kind, pid = key.split(":", 1)
         decision = "no" if (kind == "post" and edad > 72) else "ok"
