@@ -1,7 +1,7 @@
 {
   "key": "",
   "owner": "891c8a9d330d7ced174a2a53929b4b26e365eca63e3fd0649e6c10ab07123735",
-  "updated": "2026-12-06 14:42 UTC",
+  "updated": "2026-12-06 15:42 UTC",
   "totals": {
     "catalogo": 2753,
     "a_la_vista": 1634,
@@ -13,7 +13,7 @@
     "sin_boton_de_pago": 0,
     "seccion_dudosa": 9,
     "ventas_30_dias": 0,
-    "visitas_30_dias": 2773,
+    "visitas_30_dias": 2778,
     "fotos_de_campana": 0
   },
   "reasons": {
@@ -200,6 +200,15 @@
       "v": 6
     },
     {
+      "id": "printify-6b0a2360aec9e5ff69044e38-oyster",
+      "n": "Bolso Tote Diamond Plaque · Oyster",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0a2360aec9e5ff69044e38/119446/109797/diamond-plaque-tote.jpg?camera_label=front",
+      "c": "mujer/bolsos-carteras",
+      "pr": 27.99,
+      "v": 5
+    },
+    {
       "id": "printful-351492575-collegiate-navy",
       "n": "Polo Gold Crest · Collegiate Navy",
       "s": "Printful",
@@ -224,15 +233,6 @@
       "img": "https://images-api.printify.com/mockup/6b0667526db425f6b50b967a/77571/35870/bata-tipo-kimono-daz-luxury-art-de-manga-larga.jpg?camera_label=on-person-front-2",
       "c": "hombre/albornoz-pijama",
       "pr": 56.99,
-      "v": 5
-    },
-    {
-      "id": "printify-6b06756c10baa70da60745ec",
-      "n": "Copa de vino sin tallo",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b06756c10baa70da60745ec/98948/88877/copa-de-vino-sin-tallo-1175-oz.jpg?camera_label=front",
-      "c": "decor",
-      "pr": 23.99,
       "v": 5
     }
   ],
@@ -10390,7 +10390,7 @@
     "CSV leído: telegram.csv",
     "Printify: 164 piezas leídas",
     "Printful: 769 piezas (0 actualizadas ahora)",
-    "⏱ lectura de proveedores: 14 s",
+    "⏱ lectura de proveedores: 21 s",
     "Productos en catálogo: 2753 · a la vista: 1637 · archivados: 1116",
     "⏱ catálogo, precios y limpieza: 0 s",
     "Stripe: ventas leídas de 0 productos",
