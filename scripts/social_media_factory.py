@@ -228,7 +228,7 @@ def captions(lang, items, camp, cfg):
     if lang == "es":
         tiktok = f"{head + ' · ' if head else ''}Piezas confeccionadas bajo demanda: {names}. Descúbrelas en dazmond.com ✦\n\n{tags_es}"
         insta = (f"{head + chr(10) if head else ''}{names}.\nCada pieza se confecciona solo para ti. "
-                 f"Envío a todo el mundo.\n\nCompra en el enlace de la biografía · {site}\n\n{tags_es}")
+                 f"Envío gratis con seguimiento.\n\nCompra en el enlace de la biografía · {site}\n\n{tags_es}")
         thread = [
             f"El lujo de verdad no es pagar más. Es llevar algo que nadie más lleva. ✦ {head}".strip(),
             "En DAZMOND & Co. cada prenda se produce solo cuando alguien la pide. Sin excedentes, sin copias infinitas.",
@@ -239,7 +239,7 @@ def captions(lang, items, camp, cfg):
     else:
         tiktok = f"{head + ' · ' if head else ''}Made-to-order pieces: {names}. Discover them at dazmond.com ✦\n\n{tags_en}"
         insta = (f"{head + chr(10) if head else ''}{names}.\nEach piece is made just for you. "
-                 f"Worldwide shipping.\n\nShop via the link in bio · {site}\n\n{tags_en}")
+                 f"Free tracked shipping.\n\nShop via the link in bio · {site}\n\n{tags_en}")
         thread = [
             f"True luxury isn't paying more. It's wearing what no one else wears. ✦ {head}".strip(),
             "At DAZMOND & Co. every garment is produced only when someone orders it. No overstock, no endless copies.",

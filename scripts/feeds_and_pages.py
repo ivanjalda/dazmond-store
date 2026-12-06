@@ -19,7 +19,13 @@ import sys
 from datetime import timedelta
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from dz_common import NOW, ROOT, TODAY, load_json  # noqa: E402
+from dz_common import NOW, ROOT, TODAY, envio_veraz, load_json  # noqa: E402
+
+# Envío en cada artículo del catálogo (lo que dice la política de envíos de la web): gratis, 2-7 días laborables
+# de confección y 5-15 de entrega. Así Google y Bing no usan las tarifas antiguas de la cuenta.
+ENVIO_PAISES = ("US", "CA", "ES")  # mercados principales (el resto, con la configuración de envíos de Merchant Center)
+ENVIO_CONFECCION = (2, 7)
+ENVIO_ENTREGA = (5, 15)
 
 GENDER = {"hombre": "male", "mujer": "female", "calzado-hombre": "male", "calzado-mujer": "female"}
 GOOGLE_CAT = {"calzado-hombre": "187", "calzado-mujer": "187", "decor": "696"}  # Calzado · Decoración
@@ -110,7 +116,7 @@ def product_page(p, site, cat_names):
     url = f"{site}/p/{p['id']}/"
     ld = {
         "@context": "https://schema.org", "@type": "Product", "name": name_en, "image": imgs[:5],
-        "description": p.get("desc_en", "")[:500], "sku": p["id"], "brand": {"@type": "Brand", "name": "DAZMOND & Co."},
+        "description": envio_veraz(p.get("desc_en", ""))[:500], "sku": p["id"], "brand": {"@type": "Brand", "name": "DAZMOND & Co."},
         "category": cat[1],
         "offers": {"@type": "Offer", "url": url, "priceCurrency": "USD", "price": f"{price:.2f}",
                    "availability": "https://schema.org/InStock", "itemCondition": "https://schema.org/NewCondition"},
@@ -123,11 +129,11 @@ def product_page(p, site, cat_names):
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>{esc(name_es)} — DAZMOND &amp; Co.</title>
-<meta name="description" content="{esc(p.get('desc_es', '')[:155])}">
+<meta name="description" content="{esc(envio_veraz(p.get('desc_es', ''))[:155])}">
 <link rel="canonical" href="{url}">
 <meta property="og:type" content="product">
 <meta property="og:title" content="{esc(name_es)} — DAZMOND &amp; Co.">
-<meta property="og:description" content="{esc(p.get('desc_es', '')[:155])}">
+<meta property="og:description" content="{esc(envio_veraz(p.get('desc_es', ''))[:155])}">
 <meta property="og:image" content="{esc(imgs[0] if imgs else '')}">
 <meta property="og:url" content="{url}">
 <meta property="product:price:amount" content="{price:.2f}">
@@ -157,8 +163,8 @@ def product_page(p, site, cat_names):
   <section class="section"><div class="pdp"><div class="gallery">{''.join(f'<div class="shot"><img src="{esc(u)}" alt="{esc(name_es)}"></div>' for u in imgs[:6])}</div>
   <div class="pdp-info"><p class="crumbs">{esc(cat[0])}</p><h1>{esc(name_es)}</h1><div class="pdp-price">{price:,.0f} $</div>
   <p class="note">{sizes}</p>{f'<a class="btn btn-solid btn-block" href="{esc(buy)}">Comprar ahora</a>' if buy else ''}
-  <p class="muted" style="margin-top:20px;white-space:pre-line">{esc(p.get('desc_es', ''))}</p>
-  <p class="muted" style="margin-top:20px">{esc(name_en)} — {esc(p.get('desc_en', '').split(chr(10))[0])}</p></div></div></section>
+  <p class="muted" style="margin-top:20px;white-space:pre-line">{esc(envio_veraz(p.get('desc_es', '')))}</p>
+  <p class="muted" style="margin-top:20px">{esc(name_en)} — {esc(envio_veraz(p.get('desc_en', '')).split(chr(10))[0])}</p></div></div></section>
 </main>
 <section class="subscribe" id="subscribe"><p class="eyebrow" data-i18n="sub_eyebrow"></p><h2 data-i18n="sub_title"></h2><p class="muted" data-i18n="sub_text"></p>
 <form id="subForm" class="sub-form"><input type="email" name="EMAIL" required autocomplete="email" data-i18n-ph="sub_ph"><button type="submit" class="btn" data-i18n="sub_btn"></button></form>
@@ -186,7 +192,7 @@ def feed(lang, products, site, cat_names, rate):
         name = p.get(f"name_{lang}", p.get("name_en", ""))
         color_txt = p.get("color") or ""
         titulo = name if len(name) >= 40 else (name + (f" - {color_txt}" if color_txt and color_txt.lower() not in name.lower() else "") + " | DAZMOND & Co.")
-        desc = (p.get(f"desc_{lang}") or p.get("desc_en") or name).replace("\n", " ")
+        desc = envio_veraz(p.get(f"desc_{lang}") or p.get("desc_en") or name).replace("\n", " ")
         imgs = list(dict.fromkeys(absolute(site, u) for u in p["display_images"]))  # sin fotos repetidas
         cat = cat_names.get(p["categories"][0], ("", ""))[0 if lang == "es" else 1]
         group = p["categories"][0].split("/")[0]
@@ -210,6 +216,11 @@ def feed(lang, products, site, cat_names, rate):
                 "<g:brand>DAZMOND &amp; Co.</g:brand>", "<g:identifier_exists>no</g:identifier_exists>",
                 f"<g:product_type>{esc(cat)}</g:product_type>", "<g:age_group>adult</g:age_group>",
                 f"<g:gender>{gender}</g:gender>",
+                f"<g:min_handling_time>{ENVIO_CONFECCION[0]}</g:min_handling_time>",
+                f"<g:max_handling_time>{ENVIO_CONFECCION[1]}</g:max_handling_time>",
+                *[f"<g:shipping><g:country>{c}</g:country><g:service>Free tracked shipping</g:service>"
+                  f"<g:price>0.00 USD</g:price><g:min_transit_time>{ENVIO_ENTREGA[0]}</g:min_transit_time>"
+                  f"<g:max_transit_time>{ENVIO_ENTREGA[1]}</g:max_transit_time></g:shipping>" for c in ENVIO_PAISES],
             ]
             parts.append(f"<g:google_product_category>{google_cat(p)}</g:google_product_category>")
             if p.get("color"):
@@ -285,7 +296,7 @@ def policy_pages(cfg, site):
 <p>Esta tienda y la marca DAZMOND &amp; Co. pertenecen a {co}, {addr}. Los precios se muestran en dólares e incluyen el envío. El pago lo procesa Stripe de forma segura. Cada pieza se fabrica tras confirmarse el pago. Ley aplicable: Nuevo México (EE. UU.), sin perjuicio de los derechos que te reconozca la ley de tu país.</p>"""),
         "about": ("About Us · Quiénes somos", f"""
 <h2>About DAZMOND &amp; Co.</h2>
-<p>DAZMOND &amp; Co. is an American fashion house founded in the United States. Every piece is an original design, made to order by our partner workshops and shipped worldwide with tracking.</p>
+<p>DAZMOND &amp; Co. is an American fashion house founded in the United States. Every piece is an original design, made to order by our partner workshops and shipped internationally with tracking.</p>
 <p>DAZMOND &amp; Co. is owned and operated by {co}, a limited liability company registered in the State of New Mexico, USA (EIN on file).</p>
 <p><b>Address:</b> {addr}<br><b>Email:</b> {m}<br><b>Phone:</b> {tel}</p>
 <p>Secure payments by Stripe · Free tracked shipping · 30-day replacement or refund for damaged or wrong items. See our <a href="../policies/">store policies</a>.</p>
@@ -303,7 +314,7 @@ def policy_pages(cfg, site):
 <p>{co} · {addr} · {m} · {tel}</p>"""),
         "contact": ("Contact &amp; About Us · Contacto", f"""
 <h2>About DAZMOND &amp; Co.</h2>
-<p>DAZMOND &amp; Co. is an American fashion house with original designs, made to order and shipped worldwide.</p>
+<p>DAZMOND &amp; Co. is an American fashion house with original designs, made to order and shipped internationally with tracking.</p>
 <h2>Contact us</h2>
 <p><b>Email:</b> {m} — we answer within 24 to 48 hours, Monday to Friday.</p>
 <p><b>Phone:</b> {tel} — Monday to Friday, 9:00 to 17:00 (Mountain Time).</p>

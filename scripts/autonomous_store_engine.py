@@ -41,7 +41,7 @@ import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from dz_common import env, load_json as _lj, printful, printify, printify_shop_id, request, save_json as _sj, stripe  # noqa: E402
+from dz_common import env, envio_veraz, load_json as _lj, printful, printify, printify_shop_id, request, save_json as _sj, stripe  # noqa: E402
 import ai_vision  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -1095,6 +1095,9 @@ def write_web_files(plist):
         name = f"{p['id']}.json"
         wanted.add(name)
         item = {k: v for k, v in p.items() if k not in ITEM_SKIP}
+        for k in ("desc_en", "desc_es"):  # en la web, envío veraz (internacional con seguimiento, no «a todo el mundo»)
+            if item.get(k):
+                item[k] = envio_veraz(item[k])
         path = os.path.join(items_dir, name)
         new = json.dumps(item, ensure_ascii=False, indent=1, sort_keys=True)
         old = open(path, encoding="utf-8").read() if os.path.exists(path) else None
