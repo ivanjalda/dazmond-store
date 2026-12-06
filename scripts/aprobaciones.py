@@ -7,7 +7,7 @@ APROBACIÓN DEL DUEÑO POR TELEGRAM — nada sale a la venta ni a redes sin tu �
 · Al pulsar, el bot (que lee tus mensajes cada hora) lo publica en la web o lo descarta para siempre,
   y cambia el mensaje para que veas lo que se hizo.
 · Lo mismo sirve para las publicaciones de redes (tipo «post»).
-· Si no contestas, se queda PENDIENTE hasta que digas Sí o No (regla del dueño, 06/12/2026).
+· Productos: si no contestas en 24 horas, se publican igual (auto_aprobar). Redes: nunca sin tu Sí expreso; si no contestas, quedan pendientes.
 """
 
 import json
@@ -96,13 +96,12 @@ def _edad_horas(v):
 def auto_aprobar(horas=24):
     """Si no contestas en un día, se publica igual (regla del dueño).
     Las publicaciones de redes con más de 3 días se descartan por viejas (para no soltar 9 de golpe)."""
-    return  # Regla del dueño (06/12/2026): sin su «Sí» expreso nada se publica; lo pendiente espera.
     st = load_json("aprobaciones.json", {"pendientes": {}, "hechas": {}})
     me = env("TELEGRAM_CHAT_ID")
     hechos = []
     for key, v in list(st["pendientes"].items()):
         edad = _edad_horas(v)
-        if edad < horas:
+        if edad < horas or key.startswith("post:"):  # redes: solo con tu Sí expreso
             continue
         kind, pid = key.split(":", 1)
         decision = "no" if (kind == "post" and edad > 72) else "ok"
