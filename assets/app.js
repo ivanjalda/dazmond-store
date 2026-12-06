@@ -47,7 +47,7 @@
       multi_note: 'Cada pieza se paga en su propia página segura de Stripe.',
       fx_note: 'El cobro se realiza en USD. El importe en EUR es orientativo.',
       add: 'Añadir a mi selección', buy: 'Comprar ahora', added: 'Añadido a tu selección',
-      size: 'Talla', choose_size: 'Elige tu talla', soon: 'Disponible muy pronto',
+      size: 'Talla', choose_size: 'Elige tu talla', size_conf: 'En el pago seguro vuelves a marcar la misma talla.', soon: 'Disponible muy pronto',
       look: 'Completa el Look', all: 'Ver todo', availability: 'Disponibilidad', any: 'Todas',
       instock: 'Disponible', price: 'Precio', min: 'Mín.', max: 'Máx.', sort: 'Ordenar por',
       s_featured: 'Destacados', s_low: 'Precio: menor a mayor', s_high: 'Precio: mayor a menor', s_new: 'Novedades',
@@ -103,7 +103,7 @@
       multi_note: 'Each piece is paid on its own secure Stripe page.',
       fx_note: 'You are charged in USD. EUR amounts are approximate.',
       add: 'Add to my selection', buy: 'Buy now', added: 'Added to your selection',
-      size: 'Size', choose_size: 'Choose your size', soon: 'Available very soon',
+      size: 'Size', choose_size: 'Choose your size', size_conf: 'Select the same size again at secure checkout.', soon: 'Available very soon',
       look: 'Complete the Look', all: 'View all', availability: 'Availability', any: 'All',
       instock: 'In stock', price: 'Price', min: 'Min', max: 'Max', sort: 'Sort by',
       s_featured: 'Featured', s_low: 'Price: low to high', s_high: 'Price: high to low', s_new: 'Newest',
@@ -181,7 +181,10 @@
       if (['USD', 'EUR'].includes(q.get('cur'))) S.cur = q.get('cur');
     } catch (e) {}
     if (!S.lang) S.lang = (navigator.language || 'es').toLowerCase().startsWith('es') ? 'es' : (cfg.default_lang || 'en');
-    if (!S.cur) S.cur = S.lang === 'es' && /^es|^fr|^de|^it|^pt|^nl/.test((navigator.language || '').toLowerCase()) ? 'EUR' : (cfg.default_currency || 'USD');
+    if (!S.cur) {  /* euros solo para quien está en Europa; en EE. UU. (también en español, p. ej. Miami) siempre dólares */
+      let tz = ''; try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch (e) {}
+      S.cur = /^Europe\//.test(tz) ? 'EUR' : (cfg.default_currency || 'USD');
+    }
     bindUI(); applyStatic(); renderNav(); route(); updateCounts(); initFirebase(); initAnalytics(); MED.start(); MED.page();
   }
 
@@ -516,7 +519,7 @@
           ${siblings(p).length > 1 ? `<p class="eyebrow" style="margin-top:26px">${t('color')}${p.color ? ' · ' + esc(p.color) : ''}</p>
             <div class="swatches">${siblings(p).map(q => `<a href="${plink(q)}" class="${q.id === p.id ? 'sel' : ''}" title="${esc(q.color || '')}" aria-label="${esc(q.color || q.name_en)}">${q.img ? `<img src="${esc(abs(q.img))}" alt="" loading="lazy">` : '<span>' + esc((q.color || '·').slice(0, 2)) + '</span>'}</a>`).join('')}</div>` : ''}
           ${p.sizes && p.sizes.length ? `<p class="eyebrow" style="margin-top:26px">${t('size')}</p>
-            <div class="options" id="sizes">${p.sizes.map(s => `<button type="button" data-size="${esc(s)}">${esc(s)}</button>`).join('')}</div>` : '<div style="height:22px"></div>'}
+            <div class="options" id="sizes">${p.sizes.map(s => `<button type="button" data-size="${esc(s)}">${esc(s)}</button>`).join('')}</div><p class="note">${t('size_conf')}</p>` : '<div style="height:22px"></div>'}
           <div class="actions">
             ${canBuy ? `<button class="btn btn-solid btn-block" id="buyBtn">${t('buy')}</button>
             <button class="btn btn-block" id="addBtn">${t('add')}</button>` : `<p class="muted">${t('soon')}</p>`}
