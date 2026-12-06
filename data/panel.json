@@ -1,7 +1,7 @@
 {
   "key": "",
   "owner": "891c8a9d330d7ced174a2a53929b4b26e365eca63e3fd0649e6c10ab07123735",
-  "updated": "2026-12-06 16:42 UTC",
+  "updated": "2026-12-06 17:41 UTC",
   "totals": {
     "catalogo": 2753,
     "a_la_vista": 1634,
@@ -13,7 +13,7 @@
     "sin_boton_de_pago": 0,
     "seccion_dudosa": 9,
     "ventas_30_dias": 0,
-    "visitas_30_dias": 2779,
+    "visitas_30_dias": 2780,
     "fotos_de_campana": 0
   },
   "reasons": {
@@ -182,6 +182,15 @@
       "v": 7
     },
     {
+      "id": "printify-6b066744255f2587670ee018",
+      "n": "Conjunto Pijama Corto DAZ Art",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b066744255f2587670ee018/75685/24428/conjunto-de-pijama-corto-daz-art-para-mujer.jpg?camera_label=front",
+      "c": "mujer/batas-pijamas",
+      "pr": 48.99,
+      "v": 7
+    },
+    {
       "id": "printify-6b07806db4135d2dee0d5e27-black",
       "n": "Bolso Tote Placa Dorada · Negro",
       "s": "Printify",
@@ -189,15 +198,6 @@
       "c": "mujer/bolsos-carteras",
       "pr": 27.99,
       "v": 7
-    },
-    {
-      "id": "printify-6b066744255f2587670ee018",
-      "n": "Conjunto Pijama Corto DAZ Art",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b066744255f2587670ee018/75685/24428/conjunto-de-pijama-corto-daz-art-para-mujer.jpg?camera_label=front",
-      "c": "mujer/batas-pijamas",
-      "pr": 48.99,
-      "v": 6
     },
     {
       "id": "printify-6b0a2360aec9e5ff69044e38-oyster",
@@ -10390,7 +10390,7 @@
     "CSV leído: telegram.csv",
     "Printify: 164 piezas leídas",
     "Printful: 769 piezas (0 actualizadas ahora)",
-    "⏱ lectura de proveedores: 19 s",
+    "⏱ lectura de proveedores: 24 s",
     "Productos en catálogo: 2753 · a la vista: 1637 · archivados: 1116",
     "⏱ catálogo, precios y limpieza: 0 s",
     "Stripe: ventas leídas de 0 productos",

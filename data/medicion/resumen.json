@@ -1,36 +1,36 @@
 {
-  "actualizado": "2026-12-06 16:42 UTC",
+  "actualizado": "2026-12-06 17:43 UTC",
   "desde": "20261205",
   "hoy": {
-    "visitantes": 20,
-    "visitantes_nuevos": 20,
-    "sesiones": 20,
-    "paginas": 24,
-    "fichas": 16,
+    "visitantes": 21,
+    "visitantes_nuevos": 21,
+    "sesiones": 21,
+    "paginas": 25,
+    "fichas": 17,
     "carritos": 0,
     "pagar_web": 0,
-    "sesiones_con_ficha": 16,
+    "sesiones_con_ficha": 17,
     "sesiones_con_carrito": 0,
     "sesiones_con_pagar": 0,
     "procedencia": {
       "facebook": 13,
-      "directo": 6,
+      "directo": 7,
       "utm_threads": 1
     },
     "dispositivo": {
-      "movil": 10,
-      "ordenador": 10
+      "ordenador": 11,
+      "movil": 10
     },
     "idioma": {
-      "en": 17,
+      "en": 18,
       "es": 3
     },
     "zona_horaria": {
       "America/Los_Angeles": 13,
-      "Asia/Shanghai": 4,
-      "America/New_York": 1,
+      "Asia/Shanghai": 5,
+      "America/Bogota": 1,
       "America/Toronto": 1,
-      "America/Bogota": 1
+      "America/New_York": 1
     },
     "productos_mas_vistos": [
       [
@@ -42,7 +42,7 @@
         5
       ],
       [
-        "Bolsa térmica de almuerzo",
+        "Conjunto Pijama Corto DAZ Art",
         1
       ],
       [
@@ -54,6 +54,10 @@
         1
       ],
       [
+        "Bolsa térmica de almuerzo",
+        1
+      ],
+      [
         "Bolso cruzado All-Over Print",
         1
       ]
@@ -62,35 +66,35 @@
     "productos_a_pagar": []
   },
   "ultimos_7_dias": {
-    "visitantes": 26,
-    "visitantes_nuevos": 26,
-    "sesiones": 26,
-    "paginas": 31,
-    "fichas": 22,
+    "visitantes": 27,
+    "visitantes_nuevos": 27,
+    "sesiones": 27,
+    "paginas": 32,
+    "fichas": 23,
     "carritos": 0,
     "pagar_web": 0,
-    "sesiones_con_ficha": 22,
+    "sesiones_con_ficha": 23,
     "sesiones_con_carrito": 0,
     "sesiones_con_pagar": 0,
     "procedencia": {
       "facebook": 17,
-      "directo": 8,
+      "directo": 9,
       "utm_threads": 1
     },
     "dispositivo": {
-      "movil": 14,
-      "ordenador": 12
+      "ordenador": 13,
+      "movil": 14
     },
     "idioma": {
-      "en": 23,
+      "en": 24,
       "es": 3
     },
     "zona_horaria": {
       "America/Los_Angeles": 17,
-      "Asia/Shanghai": 4,
+      "Asia/Shanghai": 5,
       "America/New_York": 3,
-      "America/Toronto": 1,
-      "America/Bogota": 1
+      "America/Bogota": 1,
+      "America/Toronto": 1
     },
     "productos_mas_vistos": [
       [
@@ -106,7 +110,7 @@
         5
       ],
       [
-        "Bolsa térmica de almuerzo",
+        "Conjunto Pijama Corto DAZ Art",
         1
       ],
       [
@@ -115,6 +119,10 @@
       ],
       [
         "Vestido Largo Místico",
+        1
+      ],
+      [
+        "Bolsa térmica de almuerzo",
         1
       ],
       [
@@ -127,7 +135,7 @@
   },
   "excluido": {
     "paginas_de_pruebas": 2,
-    "paginas_internas": 4
+    "paginas_internas": 5
   },
   "nota": "Solo clientes reales. Robots, pruebas (?prueba=1) e internas (?interno=1) van aparte. Las cifras de pagos de Stripe no se publican aquí: llegan solo por Telegram."
 }
