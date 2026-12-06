@@ -1,1899 +1,235 @@
 {
  "fecha": "2026-12-06",
- "nota": "Piezas ocultas (archivadas a mano, NO borradas) por orden del dueño hasta verificarlas. Para volver a publicar una: poner su id en manual_flags.json dentro de restore.",
- "total": 378,
- "heredados_shopify": [
-  {
-   "id": "shopify-design-all-over-print-womens-cotton-underwear-6",
-   "nombre": "Braguita de Algodón Neon Diamonds",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-design-all-over-print-womens-cotton-underwear",
-   "nombre": "Braguita Imperial de Algodón",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-design-all-over-print-womens-cotton-underwear-1",
-   "nombre": "Braguita Melting Pink Diamonds",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-design-all-over-print-womens-cotton-underwear-2",
-   "nombre": "Calzones Imperial Wings y Diamantes",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-design-all-over-print-womens-cotton-underwear-4",
-   "nombre": "Briefs Sapphire Kisses & Diamonds",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-design-all-over-print-womens-cotton-underwear-5",
-   "nombre": "Braguita de Algodón Crimson Kisses",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-design-all-over-print-womens-cotton-underwear-7",
-   "nombre": "Braguita Royal Flush de Algodón",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-design-all-over-print-womens-cotton-underwear-8",
-   "nombre": "Braguita Monogram Signature de Algodón",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-design-womens-asymmetrical-neck-button-up-shirt",
-   "nombre": "Blusa Asimétrica Estrellas",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-design-womens-asymmetrical-neck-button-up-shirt-1",
-   "nombre": "Camisa Asimétrica Bohemian Diamond",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-design-womens-asymmetrical-neck-button-up-shirt-2",
-   "nombre": "Camisa Asimétrica Stellar Nexus",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-design-womens-cold-shoulder-sweatshirt",
-   "nombre": "Sudadera Chromatic Splash",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-design-womens-cold-shoulder-sweatshirt-1",
-   "nombre": "Sudadera Silueta Estelar",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-purple-stars-sport-top-high-waisted-bikini-swimsuit-model-s07",
-   "nombre": "Bikini Dark Stellar",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-design-womens-v-neck-zip-top",
-   "nombre": "Túnica Dandelion Breeze Asimétrica",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-gorra-dazmond-luxury-baseball-cap-made-in-usa",
-   "nombre": "Gorra de Béisbol DAZMOND",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-design-cheerleading-uniform-lyq62",
-   "nombre": "Conjunto Crimson Thorns",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-design-cheerleading-uniform-lyq62-1",
-   "nombre": "Conjunto Angel & Demon Fucsia",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-design-cheerleading-uniform-lyq62-2",
-   "nombre": "Conjunto Zen Lines",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-design-cheerleading-uniform-lyq62-3",
-   "nombre": "Conjunto Rainbow Energy",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-design-cheerleading-uniform-lyq62-4",
-   "nombre": "Conjunto Elite Rebel",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-design-cheerleading-uniform-lyq62-5",
-   "nombre": "Conjunto Midnight Blossom",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-design-cheerleading-uniform-lyq62-6",
-   "nombre": "Conjunto Monogram Championship",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-design-womens-drop-shoulder-cardigan",
-   "nombre": "Cárdigan Morado Hombros Caídos",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-design-womens-drop-shoulder-cardigan-1",
-   "nombre": "Cárdigan de punto blanco",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-design-women-long-sleeve-blouse",
-   "nombre": "Blusa de Terciopelo Monograma Dorado",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-design-women-long-sleeve-blouse-1",
-   "nombre": "Blusa de Terciopelo de Seda",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-design-women-long-sleeve-blouse-2",
-   "nombre": "Blusa de Terciopelo de Seda",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-design-women-long-sleeve-blouse-3",
-   "nombre": "Blusa de Terciopelo de Seda",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-design-women-long-sleeve-blouse-4",
-   "nombre": "Blusa de Terciopelo de Seda Golden Heraldry",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-design-all-over-print-womens-shortall-1",
-   "nombre": "Peto Corto Argyle Heritage",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-design-all-over-print-womens-shortall-2",
-   "nombre": "Peto Corto Crimson Kiss",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-design-all-over-print-womens-shortall-3",
-   "nombre": "Peto Corto Amethyst Dot",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-design-all-over-print-womens-shortall-4",
-   "nombre": "Monos cortos Aura Luxe Elixir",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-copa-de-vino-sin-tallo-11-75-oz",
-   "nombre": "Copa de vino Liquid Muse",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-design-womens-long-sleeve-dress-1",
-   "nombre": "Vestido Largo Místico",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-un-diamante-con-fondo-blanco-y-lineas-negras-arte-4-removebg-preview-womens-tank-top-front-printingmade-in-usa",
-   "nombre": "Camiseta Sin Mangas Gráfica",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-vaso-de-chupito-daz-1-5-oz",
-   "nombre": "Vaso de Chupito Shot of Spirit",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-design-mens-hoodie-with-mask",
-   "nombre": "Sudadera Capucha Cuello Alto",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-design-womens-long-sleeve-dress",
-   "nombre": "Vestido de Manga Larga Mármol",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-design-womens-long-sleeve-dress-2",
-   "nombre": "Vestido Largo Segunda Piel Magenta",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-design-womens-long-sleeve-dress-3",
-   "nombre": "Vestido Largo Rayas Segunda Piel",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-vaso-de-whisky",
-   "nombre": "Vaso de Whisky Spirit's Glow",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-design-suspender-jumpsuit",
-   "nombre": "Mono Cami Crimson Nebula",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-design-suspender-jumpsuit-1",
-   "nombre": "Mono Cami Rayas Corazones Dorados",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-design-suspender-jumpsuit-2",
-   "nombre": "Mono Cami Stardust",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-design-long-sleeve-high-neck-long-dress",
-   "nombre": "Vestido Maxi de Cuello Alto",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-design-long-sleeve-high-neck-long-dress-1",
-   "nombre": "Vestido Maxi Golden Feathers",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-design-long-sleeve-high-neck-long-dress-2",
-   "nombre": "Vestido Maxi Cuello Alto",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-design-long-sleeve-high-neck-long-dress-3",
-   "nombre": "Vestido Maxi Geometría Oro Rosa",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-design-long-sleeve-high-neck-long-dress-4",
-   "nombre": "Vestido Largo Nebulosa Carmesí",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-design-women-s-long-sleeve-v-neck-ruffle-mini-dress-10",
-   "nombre": "Vestido Mini Pink Argyle",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-design-women-s-long-sleeve-v-neck-ruffle-mini-dress-11",
-   "nombre": "Vestido Mini Urban Collage",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-design-women-s-long-sleeve-v-neck-ruffle-mini-dress-12",
-   "nombre": "Minivestido Tartán Neón",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-design-women-s-long-sleeve-v-neck-ruffle-mini-dress-13",
-   "nombre": "Vestido Mini Magenta Constellation",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-design-women-s-long-sleeve-v-neck-ruffle-mini-dress-5",
-   "nombre": "Vestido Mini Estrellas Volantes · Blanco",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-design-women-s-long-sleeve-v-neck-ruffle-mini-dress-6",
-   "nombre": "Vestido Mini Striped Hearts",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-design-women-s-long-sleeve-v-neck-ruffle-mini-dress-7",
-   "nombre": "Vestido Mini Crimson Nebula",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-design-women-s-long-sleeve-v-neck-ruffle-mini-dress-8",
-   "nombre": "Vestido Mini Dragon Fruit Reverie",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-design-women-s-long-sleeve-v-neck-ruffle-mini-dress-9",
-   "nombre": "Vestido Mini Monograma Geométrico",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-design-v-neck-three-quarter-sleeve-dress",
-   "nombre": "Vestido Starlight Reverie",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-design-v-neck-three-quarter-sleeve-dress-1",
-   "nombre": "Vestido V-Neck Optical Matrix",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-design-v-neck-three-quarter-sleeve-dress-2",
-   "nombre": "Vestido Imperial Baroque",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-tarjetero-daz",
-   "nombre": "Tarjetero Professional Identity",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-design-baggy-suspender-jumpsuit",
-   "nombre": "Mono Holgado Tartán Verde Azulado",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-design-baggy-suspender-jumpsuit-1",
-   "nombre": "Mono Oversized Aurora Diamond",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-design-baggy-suspender-jumpsuit-2",
-   "nombre": "Mono Holgado Crimson Thorns",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-design-baggy-suspender-jumpsuit-3",
-   "nombre": "Mono Baggy Midnight Strokes",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-design-baggy-suspender-jumpsuit-4",
-   "nombre": "Mono Estampado Canvas Abstracto",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-copa-de-vino-12-oz",
-   "nombre": "Copa de Vino Vintage Soul",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-design-womens-boxer-briefmade-in-usa",
-   "nombre": "Bragas Bóxer Esculturales Negras · Negro",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-design-womens-boxer-briefmade-in-usa-1",
-   "nombre": "Bragas Bóxer Esculturales Negras · Negro",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-design-womens-boxer-briefmade-in-usa-2",
-   "nombre": "Bragas Bóxer Esculturales Negras · Negro",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-design-all-over-print-womens-overall",
-   "nombre": "Mono Ancho Olive Velvet Kiss",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-design-womens-seamless-underwearmade-in-usa",
-   "nombre": "Braguita Bikini Sin Costuras Negra · Negro",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-design-womens-seamless-underwearmade-in-usa-1",
-   "nombre": "Braguita Bikini Sin Costuras Negra · Negro",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-design-womens-seamless-underwearmade-in-usa-2",
-   "nombre": "Calzoncillo Estilo Bikini Negro",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-design-knit-beanie-made-in-usa-negro",
-   "nombre": "Gorro de Punto con Logotipo · Negro",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-braguita-daz",
-   "nombre": "Braguita Emerald Grace",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-tangas-de-mujer-daz",
-   "nombre": "Tanga Hidden Canvas",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-zuecos-de-espuma-daz",
-   "nombre": "Zuecos Cosmic Bliss",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-zuecos-de-espuma-daz-america",
-   "nombre": "Zuecos Cloud Bliss Psychedelic",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-design-all-over-print-womens-overall-1",
-   "nombre": "Mono Ancho Neon Cybergrid",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-design-all-over-print-womens-overall-2",
-   "nombre": "Mono Stardust Monochrome",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-design-all-over-print-womens-overall-3",
-   "nombre": "Mono Amplio Estampado Urban Collage",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-design-all-over-print-womens-overall-4",
-   "nombre": "Mono Ancho Rayas Medianoche",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-design-all-over-print-womens-overall-5",
-   "nombre": "Mono Ancho Prism Triangle",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-design-womens-cropped-fleece-jacket-2",
-   "nombre": "Chaqueta Crop Golden Heart Stripes",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-camiseta-daz-de-moda-ligera-para-hombre-negro",
-   "nombre": "Camiseta Stealth 150 · Negro",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-ropa-interior-femenina-daz",
-   "nombre": "Braguita Sleepy Cats Meow",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-ropa-interior-femenina-daz-art",
-   "nombre": "Braguita Cosmic Nebula",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-ropa-interior-femenina-daz-art-color",
-   "nombre": "Ropa Interior Cyber Gradient Halftone",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-tangas-de-mujer-daz-1",
-   "nombre": "Tanga Cosmic Fox",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-tangas-de-mujer-daz-2",
-   "nombre": "Tanga Sweet Dreams Moon",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-tangas-de-mujer-daz-america",
-   "nombre": "Tanga Estampada Bandera América · Multicolor",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-tangas-de-mujer-daz-america-black",
-   "nombre": "Tanga Estampada Bandera América · Negro Y Blanco",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-abstract-seamless-pattern-seamless-pattern-with-triangles-jpg-lace-low-cut-backless-cami-pajama-dress-model-d72",
-   "nombre": "Vestido de pijama con encaje · Multicolor",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-christmas-seamless-pattern-with-candy-sticks-for-holiday-design-167655107-jpg-lace-low-cut-backless-cami-pajama-dress-model-d72",
-   "nombre": "Vestido de pijama con encaje · Blanco",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-cracked-white-grunge-brick-wall-background-jpg-lace-low-cut-backless-cami-pajama-dress-model-d72",
-   "nombre": "Vestido de pijama con encaje · White And Black",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-doodle-rose-flower-cats-jpg-lace-low-cut-backless-cami-pajama-dress-model-d72",
-   "nombre": "Vestido de pijama con encaje · Blanco",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-leopard-pattern-jpg-lace-low-cut-backless-cami-pajama-dress-model-d72",
-   "nombre": "Vestido de pijama con encaje · Leopard Print And Black",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-short-daz-luxury-para-mujer",
-   "nombre": "Shorts Ceñidos Royal Sapphire",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-short-daz-luxury-para-mujer-1",
-   "nombre": "Shorts Ceñidos Solar Flare",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-short-daz-para-mujer",
-   "nombre": "Shorts Ceñidos Crimson Passion",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-short-daz-premium-para-mujer",
-   "nombre": "Shorts Ceñidos Electric Lime",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-20151008003107934834-jpg-womens-all-over-print-hawaiian-shirt-model-t58-2made-in-queens",
-   "nombre": "Camisa Hawaiana Geométrica Rosa DAZ · Rosa",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-693662953-seamless-background-with-ghosts-4-eps10-vector-illustration-jpg-womens-all-over-print-hawaiian-shirt-model-t58-2made-in-queens",
-   "nombre": "Camisa Hawaiana Geométrica Rosa DAZ · Orange",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-abstract-golden-music-notes-jpg-womens-all-over-print-hawaiian-shirt-model-t58-2made-in-queens",
-   "nombre": "Camisa Hawaiana Geométrica Rosa DAZ · White And Gold",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-blue-notes-jpg-womens-all-over-print-hawaiian-shirt-model-t58-2made-in-queens",
-   "nombre": "Camisa Hawaiana Geométrica Rosa DAZ · Blanco",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-chaqueta-un-diamante-con-fondo-blanco-y-lineas-negras-arte-4-removebg-preview-custom-womens-cardigan-model-h73",
-   "nombre": "Cárdigan de punto con botones · White / Purple",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-chaqueta-un-diamante-con-fondo-blanco-y-lineas-negras-arte-4-removebg-preview-custom-womens-cardigan-model-h73-1",
-   "nombre": "Cárdigan de punto con botones · Blanco",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-chaqueta-un-diamante-con-fondo-blanco-y-lineas-negras-arte-4-removebg-preview-custom-womens-cardigan-model-h73-2",
-   "nombre": "Cárdigan de punto con botones · White And Pink",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-christmas-seamless-pattern-with-candy-sticks-for-holiday-design-167655107-jpg-womens-all-over-print-hawaiian-shirt-model-t58-2made-in-queens",
-   "nombre": "Camisa Hawaiana Geométrica Rosa DAZ · White / Green / Red",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-color-pattern-with-butterfly-jpg-womens-all-over-print-hawaiian-shirt-model-t58-2made-in-queens",
-   "nombre": "Camisa Hawaiana Geométrica Rosa DAZ · Blanco",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-colorful-abstract-geometric-jpg-womens-all-over-print-hawaiian-shirt-model-t58-2made-in-queens",
-   "nombre": "Camisa Hawaiana Geométrica Rosa DAZ · Multi",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-halloween-pampkin-skull-jpg-womens-all-over-print-hawaiian-shirt-model-t58-2made-in-queens",
-   "nombre": "Camisa Hawaiana Geométrica Rosa DAZ · Blanco",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-illustration-of-pizza-123755812-jpg-womens-all-over-print-hawaiian-shirt-model-t58-2made-in-queens",
-   "nombre": "Camisa Hawaiana Geométrica Rosa DAZ · Beige Multi",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-lemon-on-white-field-jpg-womens-all-over-print-hawaiian-shirt-model-t58-2made-in-queens",
-   "nombre": "Camisa Hawaiana Geométrica Rosa DAZ · White / Yellow",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-music-notes-abstract-jpg-womens-all-over-print-hawaiian-shirt-model-t58-2made-in-queens",
-   "nombre": "Camisa Hawaiana Geométrica Rosa DAZ · White And Black",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-pattern-animal-paw-dog-paw-pattern-425380048-jpg-womens-all-over-print-hawaiian-shirt-model-t58-2made-in-queens",
-   "nombre": "Camisa Hawaiana Geométrica Rosa DAZ · Blanco",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-seamless-pattern-based-on-traditional-asian-elements-paisley-107915477-jpg-womens-all-over-print-hawaiian-shirt-model-t58-2made-in-queens",
-   "nombre": "Camisa Hawaiana Geométrica Rosa DAZ · Rosa",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-seamless-pattern-with-funny-starfishes-65203993-jpg-womens-all-over-print-hawaiian-shirt-model-t58-2made-in-queens",
-   "nombre": "Camisa Hawaiana Geométrica Rosa DAZ · Multi",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-seamless-pattern-with-jellyfish-vector-illustration-eps-673941397-jpg-womens-all-over-print-hawaiian-shirt-model-t58-2made-in-queens",
-   "nombre": "Camisa Hawaiana Geométrica Rosa DAZ · Multicolor",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-shutterstock-639812614-jpg-womens-all-over-print-hawaiian-shirt-model-t58-2made-in-queens",
-   "nombre": "Camisa Hawaiana Geométrica Rosa DAZ · Black And White",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-un-diamante-con-fondo-blanco-y-lineas-negras-3-removebg-preview-womens-all-over-print-hawaiian-shirt-model-t58-2made-in-queens",
-   "nombre": "Camisa Hawaiana Geométrica Rosa DAZ · Blanco",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-un-logo-de-diamante-en-negro-y-dorado-lujo-arte-simple-removebg-preview-womens-all-over-print-hawaiian-shirt-model-t58-2made-in-queens",
-   "nombre": "Camisa Hawaiana Geométrica Rosa DAZ · White, Black, Gold",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-watercolor-pineapple-jpg-womens-all-over-print-hawaiian-shirt-model-t58-2made-in-queens",
-   "nombre": "Camisa Hawaiana Geométrica Rosa DAZ · Multi",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-bolsa-daz-luxury-de-almuerzo-de-poliester",
-   "nombre": "Bolsa de Almuerzo Royal Velvet",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-design-womens-seamless-bramade-in-usa-1",
-   "nombre": "Sujetador sin costuras esencial negro · Negro",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-camisa-un-diamante-con-fondo-blanco-y-lineas-negras-1-removebg-preview-mens-crinkle-short-sleeve-shirt",
-   "nombre": "Camisa de manga corta arrugada · Blanco",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-camisa-un-diamante-con-fondo-blanco-y-lineas-negras-1-removebg-preview-mens-crinkle-short-sleeve-shirt-1",
-   "nombre": "Camisa de manga corta arrugada · Blanco",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-camisa-un-diamante-con-fondo-blanco-y-lineas-negras-1-removebg-preview-mens-crinkle-short-sleeve-shirt-2",
-   "nombre": "Camisa de manga corta arrugada · Negro",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-camisa-un-logo-de-diamante-en-negro-y-dorado-lujo-arte-simple-removebg-preview-mens-crinkle-short-sleeve-shirt",
-   "nombre": "Camisa de manga corta arrugada · Verde",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-camisa-un-logo-de-diamante-en-negro-y-dorado-lujo-removebg-preview-mens-crinkle-short-sleeve-shirt",
-   "nombre": "Camisa de manga corta arrugada · Verde",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-camisa-un-logo-de-diamante-en-negro-y-dorado-lujo-removebg-preview-mens-crinkle-short-sleeve-shirt-1",
-   "nombre": "Camisa de manga corta arrugada · Azul",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-camiseta-daz-tenida-en-prenda-para-hombre-marfil",
-   "nombre": "Camiseta DAZMOND Summit · Marfil",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-colorful-pop-art-grenades-seamless-pattern-background-wallpaper-565021177-jpg-mens-blazer-model-h64",
-   "nombre": "Blazer Estampado de Lujo DAZ · Navy Blue",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-sudadera-un-logo-de-diamante-en-negro-y-dorado-lujo-removebg-preview-high-neck-pullover-hoodie-for-men-model-h24",
-   "nombre": "Sudadera con Capucha y Cuello Alto · Orange",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-sudadera-un-logo-de-diamante-en-negro-y-dorado-lujo-removebg-preview-high-neck-pullover-hoodie-for-men-model-h24-1",
-   "nombre": "Sudadera con Capucha y Cuello Alto · Blanco",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-sudaderaun-logo-de-diamante-en-negro-y-dorado-lujo-removebg-preview-high-neck-pullover-hoodie-for-men-model-h24",
-   "nombre": "Sudadera con Capucha y Cuello Alto · Verde",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-design-womens-short-sleeve-dress-made-in-usa",
-   "nombre": "Vestido Corto Diamante DAZMond · Negro",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-design-womens-short-sleeve-dress-made-in-usa-1",
-   "nombre": "Vestido Corto Diamante DAZMond · Negro",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-edredon-daz",
-   "nombre": "Edredón Deep Sleep Canvas",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-sombrero-de-pescador-daz",
-   "nombre": "Sombrero Emerald Horizon",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-reloj-de-pared-daz-art",
-   "nombre": "Reloj de Pared Primal Unity",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-vestido-daz-art-para-mujer",
-   "nombre": "Vestido Geometric Muse",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-falda-daz-art-para-mujer",
-   "nombre": "Falda Skater Botánica Nocturna",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-falda-daz-premium-art-para-mujer",
-   "nombre": "Falda Skater Botánica Jade y Oro",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-abstract-art-jpg-mens-blazer-model-h64-10",
-   "nombre": "Blazer Estampado de Lujo DAZ · Beige",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-abstract-art-jpg-mens-blazer-model-h64-11",
-   "nombre": "Blazer Estampado de Lujo DAZ · White / Black / Yellow",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-abstract-art-jpg-mens-blazer-model-h64-3",
-   "nombre": "Blazer Estampado de Lujo DAZ · Multicolor",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-abstract-art-jpg-mens-blazer-model-h64-4",
-   "nombre": "Blazer Estampado de Lujo DAZ · Blanco",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-abstract-art-jpg-mens-blazer-model-h64-5",
-   "nombre": "Blazer Estampado de Lujo DAZ · Blanco",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-abstract-colorful-art-jpg-mens-blazer-model-h64",
-   "nombre": "Blazer Estampado de Lujo DAZ · Verde",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-abstract-golden-music-notes-jpg-mens-blazer-model-h64",
-   "nombre": "Blazer Estampado de Lujo DAZ · White And Gold",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-abstract-rainbow-art-jpg-mens-blazer-model-h64",
-   "nombre": "Blazer Estampado de Lujo DAZ · Black And Neon",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-abstract-seamless-pattern-seamless-pattern-with-triangles-jpg-mens-blazer-model-h64",
-   "nombre": "Blazer Estampado de Lujo DAZ · Multicolor",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-angry-shark-head-pattern-406007299-jpg-mens-blazer-model-h64",
-   "nombre": "Blazer Estampado de Lujo DAZ · Blanco",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-balon-de-futbol-daz-luxury",
-   "nombre": "Balón de Fútbol Americano DAZ",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-blazer-daz-luxury-para-hombre",
-   "nombre": "Blazer Estampado de Lujo DAZ · Negro",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-blurred-background-of-abstract-pattern-ideal-use-for-background-429238963-jpg-mens-blazer-model-h64",
-   "nombre": "Blazer Estampado de Lujo DAZ · Multi",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-bright-geometric-seamless-pattern-with-grunge-effect-298851920-jpg-mens-blazer-model-h64",
-   "nombre": "Blazer Estampado de Lujo DAZ · Multi",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-camiseta-con-bolsillo-tenido-en-prenda-para-hombre-blanco",
-   "nombre": "Camiseta Signum Pocket · Blanco",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-celebratory-background-with-bright-neon-stripes-of-light-for-christmas-design-713731378-jpg-mens-blazer-model-h64",
-   "nombre": "Blazer Estampado de Lujo DAZ · Azul",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-design-womens-swimsuit-set-made-in-usa-azul-profundo",
-   "nombre": "Conjunto de Baño Halter · Azul Profundo",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-design-womens-swimsuit-set-made-in-usa-negro",
-   "nombre": "Conjunto de Baño Halter · Negro",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-design-womens-swimsuit-set-made-in-usa-rojo-anaranjado",
-   "nombre": "Conjunto de Baño Halter · Rojo Anaranjado",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-design-womens-swimsuit-set-made-in-usa-rosa-fuerte",
-   "nombre": "Conjunto de Baño Halter · Rosa Fuerte",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-design-womens-swimsuit-set-made-in-usa-verde-zhonghu",
-   "nombre": "Conjunto de Baño Halter · Verde Zhonghu",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-keyboard-background-in-black-and-white-7609915-jpg-mens-blazer-model-h64",
-   "nombre": "Blazer Estampado de Lujo DAZ · Black And White",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-music-notes-background-jpg-mens-blazer-model-h64",
-   "nombre": "Blazer Estampado de Lujo DAZ · White And Black",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-physical-formulas-and-phenomenon-hand-drawn-illustration-science-board-with-math-jpg-mens-blazer-model-h64",
-   "nombre": "Blazer Estampado de Lujo DAZ · Multicolor",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-ropa-interior-femenina-daz-2",
-   "nombre": "Braguita Electric Orchid",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-ropa-interior-femenina-daz-3",
-   "nombre": "Braguita Blush Soft Glow",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-ropa-interior-femenina-daz-4",
-   "nombre": "Braguita Liquid Gold",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-seamless-pattern-black-silhouette-of-a-pirate-in-a-hat-and-with-a-sword-1089988487-jpg-mens-blazer-model-h64",
-   "nombre": "Blazer Estampado de Lujo DAZ · Red And Black",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-shark-in-sea-pattern-seamless-vector-background-jpg-mens-blazer-model-h64",
-   "nombre": "Blazer Estampado de Lujo DAZ · Azul",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-shutterstock-629995226-jpg-mens-blazer-model-h64",
-   "nombre": "Blazer Estampado de Lujo DAZ · Azul",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-summer-travel-invitation-advert-background-with-empty-space-199255865-jpg-mens-blazer-model-h64",
-   "nombre": "Blazer Estampado de Lujo DAZ · Blue / Brown",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-tangas-de-mujer-daz-luxury-1",
-   "nombre": "Tanga Crimson Glow",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-tile-sailor-pattern-with-red-anchor-on-black-and-white-polka-dots-background-452709703-jpg-mens-blazer-model-h64",
-   "nombre": "Blazer Estampado de Lujo DAZ · Negro",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-un-diamante-de-lujo-con-fondo-blanco-y-lineas-negras-removebg-preview-mens-blazer-model-h64",
-   "nombre": "Blazer Estampado de Lujo DAZ · Yellow",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-un-diamante-de-lujo-con-fondo-blanco-y-lineas-negras-removebg-preview-mens-blazer-model-h64-1",
-   "nombre": "Blazer Estampado de Lujo DAZ · Negro",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-un-diamante-de-lujo-con-fondo-blanco-y-lineas-negras-removebg-preview-mens-blazer-model-h64-3",
-   "nombre": "Blazer Estampado de Lujo DAZ · Blanco",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-un-logo-de-diamante-en-negro-y-dorado-lujo-arte-simple-complejo-removebg-preview-mens-blazer-model-h64",
-   "nombre": "Blazer Estampado de Lujo DAZ · Black And Neon",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-un-logo-de-diamante-en-negro-y-dorado-lujo-arte-simple-complejo-removebg-preview-mens-blazer-model-h64-1",
-   "nombre": "Blazer Estampado de Lujo DAZ · Púrpura",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-un-logo-de-diamante-en-negro-y-dorado-lujo-arte-simple-complejo-removebg-preview-mens-blazer-model-h64-10",
-   "nombre": "Blazer Estampado de Lujo DAZ · Verde",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-un-logo-de-diamante-en-negro-y-dorado-lujo-arte-simple-complejo-removebg-preview-mens-blazer-model-h64-11",
-   "nombre": "Blazer Estampado de Lujo DAZ · Beige",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-un-logo-de-diamante-en-negro-y-dorado-lujo-arte-simple-complejo-removebg-preview-mens-blazer-model-h64-12",
-   "nombre": "Blazer Estampado de Lujo DAZ · Gris",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-un-logo-de-diamante-en-negro-y-dorado-lujo-arte-simple-complejo-removebg-preview-mens-blazer-model-h64-13",
-   "nombre": "Blazer Estampado de Lujo DAZ · Negro",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-un-logo-de-diamante-en-negro-y-dorado-lujo-arte-simple-complejo-removebg-preview-mens-blazer-model-h64-3",
-   "nombre": "Blazer Estampado de Lujo DAZ · Marrón",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-un-logo-de-diamante-en-negro-y-dorado-lujo-arte-simple-complejo-removebg-preview-mens-blazer-model-h64-5",
-   "nombre": "Blazer Estampado de Lujo DAZ · Mustard",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-un-logo-de-diamante-en-negro-y-dorado-lujo-arte-simple-complejo-removebg-preview-mens-blazer-model-h64-6",
-   "nombre": "Blazer Estampado de Lujo DAZ · Rojo",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-un-logo-de-diamante-en-negro-y-dorado-lujo-arte-simple-complejo-removebg-preview-mens-blazer-model-h64-7",
-   "nombre": "Blazer Estampado de Lujo DAZ · Beige",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-un-logo-de-diamante-en-negro-y-dorado-lujo-arte-simple-complejo-removebg-preview-mens-blazer-model-h64-8",
-   "nombre": "Blazer Estampado de Lujo DAZ · Verde",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-un-logo-de-diamante-en-negro-y-dorado-lujo-arte-simple-complejo-removebg-preview-mens-blazer-model-h64-9",
-   "nombre": "Blazer Estampado de Lujo DAZ · Navy Blue",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-underwater-seahorse-jpg-mens-blazer-model-h64",
-   "nombre": "Blazer Estampado de Lujo DAZ · White / Multicolored",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-vector-seamless-pattern-with-hand-drawn-music-notes-555630850-jpg-mens-blazer-model-h64",
-   "nombre": "Blazer Estampado de Lujo DAZ · Negro",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-vintage-seamless-pattern-of-music-stave-notes-141460258-jpg-mens-blazer-model-h64",
-   "nombre": "Blazer Estampado de Lujo DAZ · Yellow",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-watercolor-pineapple-jpg-mens-blazer-model-h64",
-   "nombre": "Blazer Estampado de Lujo DAZ · Multicolor",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-watercolor-watermelon-pattern-vector-illustration-for-your-design-267343262-jpg-mens-blazer-model-h64",
-   "nombre": "Blazer Estampado de Lujo DAZ · Blanco",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-white-marble-wall-texture-background-jpg-mens-blazer-model-h64",
-   "nombre": "Blazer Estampado de Lujo DAZ · White And Black",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
+ "nota": "Ocultas (archivadas a mano, NO borradas) hasta identificar su taller. Para volver a publicar una: poner su id en manual_flags.json dentro de restore. Siguen a la venta las 206 heredadas que sí se fabrican solas (170 InterestPrint y 36 Printify) y los 134 borradores de InterestPrint.",
+ "total": 38,
+ "piezas": [
   {
    "id": "shopify-collar-de-corazon",
    "nombre": "Collar Corazón Eterno DAZ",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-jarra-de-cerveza-de-vidrio-esmerilado-daz",
-   "nombre": "Jarra de Cerveza Frosted Muse",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-manta-polar-sherpa-daz-con-capucha",
-   "nombre": "Manta con Capucha Cosmic Cocoon",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
+   "referencia": "SO-12972416",
+   "motivo": "El repartidor de pedidos no reconoce su referencia de taller: una venta no se fabricaría sola (solo llegaría un aviso a Telegram)."
   },
   {
    "id": "shopify-daz-under-armor-mens-command-quarter-zip-2-0-jacket-black-white",
    "nombre": "Sudadera Con Cremallera Cuarto · Black/White",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
+   "referencia": "1069132870-P3016A54S2",
+   "motivo": "El repartidor de pedidos no reconoce su referencia de taller: una venta no se fabricaría sola (solo llegaría un aviso a Telegram)."
   },
   {
    "id": "shopify-daz-under-armor-mens-command-quarter-zip-2-0-jacket-light-gray",
    "nombre": "Sudadera Con Cremallera Cuarto · Light Gray",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-design-swimsuit-set-front-side-printingmade-in-usa-azul-medio-profundo",
-   "nombre": "Traje de baño halter Dazmond · Azul Medio Profundo",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
+   "referencia": "1069132870-P3016A1240S2",
+   "motivo": "El repartidor de pedidos no reconoce su referencia de taller: una venta no se fabricaría sola (solo llegaría un aviso a Telegram)."
   },
   {
    "id": "shopify-reloj-calado-daz-luxury-para-hombre",
    "nombre": "Reloj Calado Automático de Cuero",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  },
-  {
-   "id": "shopify-un-logo-de-diamante-en-negro-y-dorado-lujo-arte-simple-removebg-preview-blanket-hoodie-for-men-model-h67",
-   "nombre": "Manta con capucha Diamond",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
+   "referencia": "SO-13135355",
+   "motivo": "El repartidor de pedidos no reconoce su referencia de taller: una venta no se fabricaría sola (solo llegaría un aviso a Telegram)."
   },
   {
    "id": "shopify-botas-daz-luxury-de-piel-sintetica",
    "nombre": "Botas de Piel Sintética DAZ · Amarillo",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
+   "referencia": "210507KDtvl1ehSLvufo7r",
+   "motivo": "El repartidor de pedidos no reconoce su referencia de taller: una venta no se fabricaría sola (solo llegaría un aviso a Telegram)."
   },
   {
    "id": "shopify-zapatillas-de-cana-alta-dazmond-art-negro",
    "nombre": "Zapatillas Altas DAZMOND Art · Negro",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
+   "referencia": "224910l7ALkXMTyNsXZpe2",
+   "motivo": "El repartidor de pedidos no reconoce su referencia de taller: una venta no se fabricaría sola (solo llegaría un aviso a Telegram)."
   },
   {
    "id": "shopify-zapatillas-de-cana-alta-dazmond-luxury-art-negro",
    "nombre": "Zapatillas Altas Diamond · Negro",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
+   "referencia": "224941l7ALkXMTyNsXZpe2",
+   "motivo": "El repartidor de pedidos no reconoce su referencia de taller: una venta no se fabricaría sola (solo llegaría un aviso a Telegram)."
   },
   {
    "id": "shopify-botas-daz-luxury-de-piel-sintetica-1",
    "nombre": "Botas de Piel Sintética DAZ · Negro",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
+   "referencia": "210508KDtvl1ehSLvufo7r",
+   "motivo": "El repartidor de pedidos no reconoce su referencia de taller: una venta no se fabricaría sola (solo llegaría un aviso a Telegram)."
   },
   {
    "id": "shopify-botas-de-cuero-sintetico-daz-luxury",
    "nombre": "Botas de cuero vegano · Yellow",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
+   "referencia": "220878IJLz3t54SbnzM3Ug",
+   "motivo": "El repartidor de pedidos no reconoce su referencia de taller: una venta no se fabricaría sola (solo llegaría un aviso a Telegram)."
   },
   {
    "id": "shopify-botas-de-cuero-sintetico-daz-luxury-6",
    "nombre": "Botas de cuero vegano · Multicolor",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
+   "referencia": "220886NX8DFP3IqIa18MuR",
+   "motivo": "El repartidor de pedidos no reconoce su referencia de taller: una venta no se fabricaría sola (solo llegaría un aviso a Telegram)."
   },
   {
    "id": "shopify-botas-de-piel-sintetica-daz-luxury-1",
    "nombre": "Bota Estampada Diamantes · Azul",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
+   "referencia": "2209303k3aIaqgoUzdAkBU",
+   "motivo": "El repartidor de pedidos no reconoce su referencia de taller: una venta no se fabricaría sola (solo llegaría un aviso a Telegram)."
   },
   {
    "id": "shopify-botas-de-piel-sintetica-daz-luxury-2",
    "nombre": "Bota Estampada Diamantes · Negro",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
+   "referencia": "2209313k3aIaqgoUzdAkBU",
+   "motivo": "El repartidor de pedidos no reconoce su referencia de taller: una venta no se fabricaría sola (solo llegaría un aviso a Telegram)."
   },
   {
    "id": "shopify-cartera-con-cremallera",
    "nombre": "Cartera con Cremallera",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
+   "referencia": "216997T7kDLt9t2UNSmO7i",
+   "motivo": "El repartidor de pedidos no reconoce su referencia de taller: una venta no se fabricaría sola (solo llegaría un aviso a Telegram)."
   },
   {
    "id": "shopify-mocasines-daz-de-lona-sin-cordones",
    "nombre": "Mocasines de lona sin cordones · Yellow",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
+   "referencia": "210049cmkgidiPQSyCE0S6",
+   "motivo": "El repartidor de pedidos no reconoce su referencia de taller: una venta no se fabricaría sola (solo llegaría un aviso a Telegram)."
   },
   {
    "id": "shopify-mocasines-daz-de-lona-white",
    "nombre": "Mocasines de lona DAZ Luxury · Blanco",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
+   "referencia": "210813nOE3Xp6f2dT23PkH",
+   "motivo": "El repartidor de pedidos no reconoce su referencia de taller: una venta no se fabricaría sola (solo llegaría un aviso a Telegram)."
   },
   {
    "id": "shopify-mocasines-daz-luxury-de-lona-1-black",
    "nombre": "Mocasines de lona DAZ Luxury · Negro",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
+   "referencia": "210589UwTSz7xDOJbCbnUE",
+   "motivo": "El repartidor de pedidos no reconoce su referencia de taller: una venta no se fabricaría sola (solo llegaría un aviso a Telegram)."
   },
   {
    "id": "shopify-pijama-de-verano-daz-luxury",
    "nombre": "Conjunto de Pijama en Rojo Carmesí · Rojo",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
+   "referencia": "2164074VtkCHqp9FB97xoW",
+   "motivo": "El repartidor de pedidos no reconoce su referencia de taller: una venta no se fabricaría sola (solo llegaría un aviso a Telegram)."
   },
   {
    "id": "shopify-pijama-de-verano-daz-luxury-1",
    "nombre": "Conjunto de Pijama en Rojo Carmesí · Negro",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
+   "referencia": "2164094VtkCHqp9FB97xoW",
+   "motivo": "El repartidor de pedidos no reconoce su referencia de taller: una venta no se fabricaría sola (solo llegaría un aviso a Telegram)."
   },
   {
    "id": "shopify-sombrero-de-pescador-daz-luxury",
    "nombre": "Sombrero de Pescador Diamond · Negro",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
+   "referencia": "2126467uV2o1Ket0go2RLj",
+   "motivo": "El repartidor de pedidos no reconoce su referencia de taller: una venta no se fabricaría sola (solo llegaría un aviso a Telegram)."
   },
   {
    "id": "shopify-sombrero-de-pescador-daz-luxury-2",
    "nombre": "Sombrero de Pescador Diamond · Blanco",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
+   "referencia": "220297ZI6dqnPodCNr9pYL",
+   "motivo": "El repartidor de pedidos no reconoce su referencia de taller: una venta no se fabricaría sola (solo llegaría un aviso a Telegram)."
   },
   {
    "id": "shopify-sombrero-de-pescador-daz-luxury-6",
    "nombre": "Sombrero de Pescador Diamond · Rosa",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
+   "referencia": "2203010yP21a6d0LoTPLVz",
+   "motivo": "El repartidor de pedidos no reconoce su referencia de taller: una venta no se fabricaría sola (solo llegaría un aviso a Telegram)."
   },
   {
    "id": "shopify-sombrero-de-pescador-reflectante-daz-luxury",
    "nombre": "Sombrero de Pescador Reversible · Blanco",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
+   "referencia": "2202937uV2o1Ket0go2RLj",
+   "motivo": "El repartidor de pedidos no reconoce su referencia de taller: una venta no se fabricaría sola (solo llegaría un aviso a Telegram)."
   },
   {
    "id": "shopify-zapatilla-daz-luxury",
    "nombre": "Zapatillas de Casa Zapatilla Daz",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
+   "referencia": "218020L6mfTxuPXyV6LECB",
+   "motivo": "El repartidor de pedidos no reconoce su referencia de taller: una venta no se fabricaría sola (solo llegaría un aviso a Telegram)."
   },
   {
    "id": "shopify-zapatillas-daz-luxury",
    "nombre": "Pantuflas de Gamuza Premium · Blanco",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
+   "referencia": "218163ZtaTiDnwrsmsckxj",
+   "motivo": "El repartidor de pedidos no reconoce su referencia de taller: una venta no se fabricaría sola (solo llegaría un aviso a Telegram)."
   },
   {
    "id": "shopify-zapatillas-daz-luxury-1",
    "nombre": "Pantuflas de Gamuza Premium · Púrpura",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
+   "referencia": "217633ZtaTiDnwrsmsckxj",
+   "motivo": "El repartidor de pedidos no reconoce su referencia de taller: una venta no se fabricaría sola (solo llegaría un aviso a Telegram)."
   },
   {
    "id": "shopify-zapatillas-daz-luxury-2",
    "nombre": "Pantuflas de Gamuza Premium · Negro",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
+   "referencia": "e7Va2zJeJkrNy1mb0",
+   "motivo": "El repartidor de pedidos no reconoce su referencia de taller: una venta no se fabricaría sola (solo llegaría un aviso a Telegram)."
   },
   {
    "id": "shopify-zapatillas-daz-luxury-4",
    "nombre": "Pantuflas de Gamuza Premium · Azul",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
+   "referencia": "218164L6mfTxuPXyV6LECB",
+   "motivo": "El repartidor de pedidos no reconoce su referencia de taller: una venta no se fabricaría sola (solo llegaría un aviso a Telegram)."
   },
   {
    "id": "shopify-zapatillas-daz-luxury-con-amortiguacion-atmosferica-para-mujer",
    "nombre": "Zapatillas Atmospheric Cushioning · Blanco",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
+   "referencia": "210027zzLFlKNHV4vB42aK",
+   "motivo": "El repartidor de pedidos no reconoce su referencia de taller: una venta no se fabricaría sola (solo llegaría un aviso a Telegram)."
   },
   {
    "id": "shopify-zapatillas-daz-luxury-de-running",
    "nombre": "Zapatillas Luxury",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
+   "referencia": "209997xM2Od07aHrQh6iNx",
+   "motivo": "El repartidor de pedidos no reconoce su referencia de taller: una venta no se fabricaría sola (solo llegaría un aviso a Telegram)."
   },
   {
    "id": "shopify-zapatillas-daz-premium-con-amortiguacion-atmosferica-rainbow-para-mujer",
    "nombre": "Zapatillas Rainbow de Amortiguación Atmosférica",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
+   "referencia": "212556zzLFlKNHV4vB42aK",
+   "motivo": "El repartidor de pedidos no reconoce su referencia de taller: una venta no se fabricaría sola (solo llegaría un aviso a Telegram)."
   },
   {
    "id": "shopify-zapatillas-de-cana-alta-dazmond-art-blanco",
    "nombre": "Zapatillas Altas DAZMOND Art · Blanco",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
+   "referencia": "2249107Qpoei2Rnvwkc9kY",
+   "motivo": "El repartidor de pedidos no reconoce su referencia de taller: una venta no se fabricaría sola (solo llegaría un aviso a Telegram)."
   },
   {
    "id": "shopify-zapatillas-de-running-daz-luxury-con-cordones-para-mujer",
    "nombre": "Zapatillas DAZ Luxury",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
+   "referencia": "210019KeUuMBDS7osbm77a",
+   "motivo": "El repartidor de pedidos no reconoce su referencia de taller: una venta no se fabricaría sola (solo llegaría un aviso a Telegram)."
   },
   {
    "id": "shopify-zapatillas-ligeras-daz-luxury-de-punto-de-malla",
    "nombre": "Zapatillas de Malla Daz Luxury",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
+   "referencia": "2100216ZoTod8gfhHuNhTz",
+   "motivo": "El repartidor de pedidos no reconoce su referencia de taller: una venta no se fabricaría sola (solo llegaría un aviso a Telegram)."
   },
   {
    "id": "shopify-zapato-plano-daz-luxury-2",
    "nombre": "Zapato Casual de Lona · Azul",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
+   "referencia": "219843FXvwA610NjqUgLRy",
+   "motivo": "El repartidor de pedidos no reconoce su referencia de taller: una venta no se fabricaría sola (solo llegaría un aviso a Telegram)."
   },
   {
    "id": "shopify-zapatos-de-skate-sin-cordones-daz-luxury",
    "nombre": "Zapatillas Slip-On de lona · Marrón",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
+   "referencia": "219939XezUHLAgv3cNzvzN",
+   "motivo": "El repartidor de pedidos no reconoce su referencia de taller: una venta no se fabricaría sola (solo llegaría un aviso a Telegram)."
   },
   {
    "id": "shopify-zapatos-sin-cordones-daz-luxury-1",
    "nombre": "Zapatillas Slip-On DAZ Luxury · Beige",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
+   "referencia": "219955rqykH7TWFnPb6rR4",
+   "motivo": "El repartidor de pedidos no reconoce su referencia de taller: una venta no se fabricaría sola (solo llegaría un aviso a Telegram)."
   },
   {
    "id": "shopify-zapatos-sin-cordones-daz-luxury-2",
    "nombre": "Zapatillas Slip-On DAZ Luxury · Red And White",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
+   "referencia": "219957rqykH7TWFnPb6rR4",
+   "motivo": "El repartidor de pedidos no reconoce su referencia de taller: una venta no se fabricaría sola (solo llegaría un aviso a Telegram)."
   },
   {
    "id": "shopify-sombrero-de-pescador-daz-luxury-1",
    "nombre": "Sombrero de Pescador Diamond · Negro",
-   "motivo": "Heredado de Shopify sin referencia de fabricación (sin SKU ni variantes de proveedor): no se puede pedir al taller automáticamente"
-  }
- ],
- "borradores_sin_revisar": [
-  {
-   "id": "interestprint-design-womens-all-over-print-raglan-t-shirt-2",
-   "nombre": "Camiseta Raglán Estampada Dazmond · Blanco",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-long-sleeve-mesh-top",
-   "nombre": "Camiseta Mesh Blanca · DAZMOND & Co.",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-long-sleeve-mesh-top-2",
-   "nombre": "Camiseta Mesh Blanca · Blanco",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-lace-trim-thong",
-   "nombre": "Tanga de encaje estampada · Blanco",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-lace-trim-thong-1",
-   "nombre": "Tanga de encaje estampada · Blanco",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-lace-trim-thong-3",
-   "nombre": "Tanga de encaje estampada · Blanco",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-washed-drop-shoulder-t-shirt",
-   "nombre": "Camiseta Washed Drop · Negro",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-new-sleeveless-polo-tank-top-1",
-   "nombre": "Top Polo Sin Mangas · Blanco",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-lace-trim-camisole-nightgown-4",
-   "nombre": "Camisón de Encaje Minimalista · Blanco",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-women-s-flare-sleeve-top-1",
-   "nombre": "Top de Manga Acampanada · Blanco",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-women-s-flare-sleeve-top-3",
-   "nombre": "Top de Manga Acampanada · Blanco",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-women-s-v-neck-lace-trim-camisole",
-   "nombre": "Camisola de encaje con cuello en V · Blanco",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-all-over-print-cropped-shirt",
-   "nombre": "Camiseta Cropped · Blanco",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-all-over-print-cropped-shirt-1",
-   "nombre": "Camiseta Cropped · Blanco",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-all-over-print-cropped-shirt-2",
-   "nombre": "Camiseta Cropped · Blanco",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-womens-crop-tank-top-1",
-   "nombre": "Top corto monograma en blanco · Blanco",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-womens-crop-tank-top-2",
-   "nombre": "Top corto monograma en blanco · Blanco",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-womens-crop-tank-top-3",
-   "nombre": "Top corto monograma en blanco · Blanco",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-womens-crop-tank-top-4",
-   "nombre": "Top corto monograma en blanco · Blanco",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-women-s-lightweight-ruffle-shoulder-sweatshirt-1",
-   "nombre": "Sudadera Ruffle con Hombros Volados · Blanco",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-all-over-print-tank-top-bkrev1",
-   "nombre": "Camiseta sin mangas All-over Print · Blanco",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-all-over-print-tank-top-bkrev1-2",
-   "nombre": "Camiseta sin mangas All-over Print · Blanco",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-women-s-ruffle-sleeve-dress",
-   "nombre": "Vestido Midi Con Volantes · Blanco",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-men-s-polo-shirt",
-   "nombre": "Polo Clásico Estructurado · Blanco",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-men-s-polo-shirt-2",
-   "nombre": "Polo Clásico Estructurado · Blanco",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-womens-v-neck-short-sleeve-3",
-   "nombre": "Camiseta estampada de corte V · Blanco",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-short-sleeve-ruffle-hem-dress-1",
-   "nombre": "Vestido Corto Con Volantes · Blanco",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-short-sleeve-ruffle-hem-dress-2",
-   "nombre": "Vestido Corto Con Volantes · Blanco",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-mens-long-sleeve-polo-shirt",
-   "nombre": "Polo de Manga Larga · Blanco",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-mens-long-sleeve-polo-shirt-1",
-   "nombre": "Polo de Manga Larga · Blanco",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-spaghetti-strap-tank-top-4",
-   "nombre": "Top de Tirantes con Estampado · Blanco",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-spaghetti-strap-tank-top-5",
-   "nombre": "Top de Tirantes con Estampado · Blanco",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-spaghetti-strap-tank-top-9",
-   "nombre": "Top de Tirantes con Estampado · Blanco",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-women-s-loose-off-shoulder-t-shirt",
-   "nombre": "Camiseta Off-Shoulder con Estampado de Labios · Blanco",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-womens-3-4-sleeve-pleated-tunic-top",
-   "nombre": "Túnica Estampada de Tres Cuartos · Blanco",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-womens-zipper-jacket-1",
-   "nombre": "Chaqueta con Cremallera All Over · Blanco",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-women-s-ruched-one-piece-swimsuit",
-   "nombre": "Bañador Fruncido de Una Pieza",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-women-s-lightweight-cardigan-1",
-   "nombre": "Cardigan ligero minimalista · Blanco",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-women-s-lightweight-cardigan-3",
-   "nombre": "Cardigan ligero minimalista · Blanco",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-women-s-lightweight-cardigan-5",
-   "nombre": "Cardigan ligero minimalista · Blanco",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-women-s-double-breasted-blazer-5",
-   "nombre": "Blazer cruzado de diseño gráfico · Blanco",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-custom-placemat-18x12inch-6-pack-ships-from-usa",
-   "nombre": "Mantel Individual Diamond Black · Negro",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-sleeveless-v-neck-midi-dress-4",
-   "nombre": "Vestido Midi Sin Mangas · Blanco",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-women-s-lace-trim-pajama-shorts",
-   "nombre": "Shorts de pijama con encaje · Blanco",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-women-s-lace-trim-pajama-shorts-1",
-   "nombre": "Shorts de pijama con encaje · Blanco",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-short-sleeve-zip-polo-shirtb470-1",
-   "nombre": "Polo con Cremallera · Blanco",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-women-s-one-shoulder-mesh-swimsuit",
-   "nombre": "Bañador Asimétrico de Malla · Blanco",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-womens-asymmetric-hem-long-sleeve-top-1",
-   "nombre": "Top Asimétrico Estampado · Blanco",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-womens-asymmetric-hem-long-sleeve-top-3",
-   "nombre": "Top Asimétrico Estampado · Blanco",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-long-sleeve-zip-polo-shirt-rl",
-   "nombre": "Polo de Manga Larga con Cremallera · Blanco",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-long-sleeve-zip-polo-shirt-rl-1",
-   "nombre": "Polo de Manga Larga con Cremallera · Blanco",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-long-sleeve-zip-polo-shirt-rl-2",
-   "nombre": "Polo de Manga Larga con Cremallera · Blanco",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-ruffled-plunge-one-piece-swimwear",
-   "nombre": "Bañador Ruffled Plunge Blanco · DAZMOND & Co.",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-ruffled-plunge-one-piece-swimwear-1",
-   "nombre": "Bañador Ruffled Plunge Blanco · Blanco",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-sleeveless-mini-dress",
-   "nombre": "Vestido Mini Sin Mangas · Blanco",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-sleeveless-mini-dress-5",
-   "nombre": "Vestido Mini Sin Mangas · Blanco",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-crew-neck-sleeveless-dress",
-   "nombre": "Vestido sin mangas con cuello redondo · Blanco",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-crew-neck-sleeveless-dress-1",
-   "nombre": "Vestido sin mangas con cuello redondo · Blanco",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-criss-cross-back-one-piece-swimsuit",
-   "nombre": "Bañador Blanco Criss Cross Back · DAZMOND & Co.",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-criss-cross-back-one-piece-swimsuit-1",
-   "nombre": "Bañador Criss Cross Back Blanco DAZMOND & Co.",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-criss-cross-back-one-piece-swimsuit-2",
-   "nombre": "Bañador Blanco Criss Cross Back · Blanco",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-criss-cross-back-one-piece-swimsuit-3",
-   "nombre": "Bañador Blanco Criss Cross Back · DAZMOND & Co.",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-women-s-off-shoulder-ruffle-one-piece-swimsuit",
-   "nombre": "Bañador de una pieza con volantes · Blanco",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-women-s-off-shoulder-ruffle-one-piece-swimsuit-1",
-   "nombre": "Bañador de una pieza con volantes · Blanco",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-womens-sleeveless-midi-dress",
-   "nombre": "Vestido Midi Geométrico Sin Mangas · Blanco",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-mens-casual-long-sleeve-shirt",
-   "nombre": "Camisa de manga larga casual · Blanco",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-mens-casual-long-sleeve-shirt-1",
-   "nombre": "Camisa de manga larga casual · Blanco",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-mens-casual-long-sleeve-shirt-2",
-   "nombre": "Camisa de manga larga casual · Blanco",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-mens-stand-collar-sweatshirt",
-   "nombre": "Sudadera de cuello alto · Blanco",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-women-s-ruffle-pajama-pants-3",
-   "nombre": "Pantalón de Pijama Ruffle · Blanco",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-womens-long-sleeve-baseball-jersey-1",
-   "nombre": "Chaqueta Estampada de Béisbol · Blanco",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-10oz-whiskey-glass-ships-from-usa",
-   "nombre": "Vaso de Whisky de Cristal",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-3-4-sleeve-jumpsuit-1",
-   "nombre": "Mono Jumpsuit · Blanco",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-3-4-sleeve-jumpsuit-4",
-   "nombre": "Mono Jumpsuit · Blanco",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-all-over-print-midi-skirt-14",
-   "nombre": "Falda Midi Estampada Caution · Blanco",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-all-over-print-midi-skirt-8",
-   "nombre": "Falda Midi Estampada Caution · Blanco",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-womens-v-neck-long-sleeve-pajama-set",
-   "nombre": "Conjunto de Pijama Geométrico · Blanco",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-yoga-zipper-vest",
-   "nombre": "Chaleco con Cremallera y Estampado · Blanco",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-yoga-zipper-vest-2",
-   "nombre": "Chaleco con Cremallera y Estampado · Blanco",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-yoga-zipper-vest-4",
-   "nombre": "Chaleco con Cremallera y Estampado · Blanco",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-women-s-long-sleeve-v-neck-ruffle-mini-dress",
-   "nombre": "Vestido Mini Estrellas Volantes · Blanco",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-women-s-long-sleeve-v-neck-ruffle-mini-dress-3",
-   "nombre": "Vestido Mini Estrellas Volantes · Blanco",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-bikini-set-2063",
-   "nombre": "Bikini Estampado Cuerdas de Seda · Blanco",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-bikini-set-2065",
-   "nombre": "Bikini Estampado Cuerdas de Seda · Blanco",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-bikini-set-2067",
-   "nombre": "Bikini Estampado Cuerdas de Seda · Blanco",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-bikini-set-2070",
-   "nombre": "Bikini Estampado Cuerdas de Seda · Blanco",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-womens-long-sleeve-blouse-ay008",
-   "nombre": "Blusa de Manga Larga · Blanco",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-womens-long-sleeve-blouse-ay008-12",
-   "nombre": "Blusa de Manga Larga · Blanco",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-womens-long-sleeve-blouse-ay008-13",
-   "nombre": "Blusa de Manga Larga · Blanco",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-womens-long-sleeve-blouse-ay008-7",
-   "nombre": "Blusa de Manga Larga · Blanco",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-womens-long-sleeve-blouse-ay008-8",
-   "nombre": "Blusa de Manga Larga · Blanco",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-womens-long-sleeve-top-skirt-set-1",
-   "nombre": "Conjunto de Top y Falda · Blanco",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-womens-long-sleeve-top-skirt-set-2",
-   "nombre": "Conjunto de Top y Falda · Blanco",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-womens-ruffled-strap-dress-1",
-   "nombre": "Vestido con Tirantes de Volantes · Blanco",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-womens-ruffled-strap-dress-5",
-   "nombre": "Vestido con Tirantes de Volantes · Blanco",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-women-s-ruffle-sleeve-tiered-midi-dress",
-   "nombre": "Vestido Midi de Volantes · Blanco",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-women-s-ruffle-sleeve-tiered-midi-dress-1",
-   "nombre": "Vestido Midi de Volantes · Blanco",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-womens-ruffled-short-sleeve-pajama-set",
-   "nombre": "Conjunto de Pijama Estampado · Blanco",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-womens-suspender-jumpsuit-13",
-   "nombre": "Mono con Tirantes Caution · Blanco",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-womens-suspender-jumpsuit-6",
-   "nombre": "Mono con Tirantes Caution · Blanco",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-fleece-hooded-cape-for-adults",
-   "nombre": "Capa con Capucha de Felpa · Blanco",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-womens-kaftan-midi-dress",
-   "nombre": "Vestido Caftán Midi Kiss · Blanco",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-sleeveless-high-low-hem-dress-10",
-   "nombre": "Vestido Asimétrico Sin Mangas · Blanco",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-sleeveless-high-low-hem-dress-14",
-   "nombre": "Vestido Asimétrico Sin Mangas · Blanco",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-sleeveless-high-low-hem-dress-5",
-   "nombre": "Vestido Asimétrico Sin Mangas · Blanco",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-womens-long-sleeve-1-4-zip-quick-dry-shirt-2",
-   "nombre": "Camisa con Cremallera Cuarto · Blanco",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-womens-long-sleeve-1-4-zip-quick-dry-shirt-4",
-   "nombre": "Camisa con Cremallera Cuarto · Blanco",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-mens-sleeveless-suit-vest",
-   "nombre": "Chaleco de Sastrería Clásico · Blanco",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-mens-sleeveless-suit-vest-1",
-   "nombre": "Chaleco de Sastrería Clásico · Blanco",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-mens-sleeveless-suit-vest-6",
-   "nombre": "Chaleco de Sastrería Clásico · Blanco",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-womens-cropped-fleece-jacket",
-   "nombre": "Chaqueta corta de felpa · Blanco",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-womens-sleeveless-v-neck-belted-dress-2",
-   "nombre": "Vestido Midi Cinturon Geometrico · Blanco",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-womens-sleeveless-v-neck-belted-dress-4",
-   "nombre": "Vestido Midi Cinturon Geometrico · Blanco",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-womens-vest-shorts-pajama-set-model-sets-33-ships-from-usa",
-   "nombre": "Conjunto de Pijama Estampado · Gold And Black",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-womens-vest-shorts-pajama-set-model-sets-33-ships-from-usa-2",
-   "nombre": "Conjunto de Pijama Estampado · Rojo",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-mens-long-sleeve-pajama-set-model-sets-02",
-   "nombre": "Conjunto de Pijama Monograma",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-un-diamante-rojo-sobre-un-fondo-negro-arte-lujo-simbolo-dibujo-logo-alma-unico-4-removebg-p-womens-mary-jane-shoes-1",
-   "nombre": "Zapatos Mary Jane de malla · Yellow",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-un-logo-de-diamante-en-negro-y-dorado-lujo-arte-simple-removebg-preview-mens-cotton-padded-shoes-model-19291",
-   "nombre": "Botas de Nieve Acolchadas · Verde",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-womens-hooded-puffer-coat",
-   "nombre": "Abrigo Acolchado con Capucha · Blanco",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-womens-hooded-puffer-coat-1",
-   "nombre": "Abrigo Acolchado con Capucha · Blanco",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-womens-hooded-puffer-coat-3",
-   "nombre": "Abrigo Acolchado con Capucha · Blanco",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-womens-pullover-windbreaker",
-   "nombre": "Cortavientos con capucha y medio cierre · Blanco",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-un-diamante-con-fondo-blanco-y-lineas-negras-arte-4-removebg-preview-womens-jeans-front-printing-ships-from-usa",
-   "nombre": "Vaqueros Estilizados de Tiro Alto · Azul",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-womens-jeans-back-printing-ships-from-usa",
-   "nombre": "Vaqueros Estructurados de Algodón · Azul",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-womens-jeans-back-printing-ships-from-usa-1",
-   "nombre": "Vaqueros Estructurados de Algodón · Azul",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-un-diamante-con-fondo-blanco-y-lineas-negras-arte-4-removebg-preview-womens-cotton-padded-shoes-model-19291",
-   "nombre": "Botines Estilizados de Tiro Alto · Multicolor",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-womens-patch-pocket-fleece-jacket",
-   "nombre": "Chaqueta de Vellón con Estampado · Blanco",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-womens-patch-pocket-fleece-jacket-2",
-   "nombre": "Chaqueta de Vellón con Estampado · Blanco",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-womens-stand-collar-fleece-jacket-1",
-   "nombre": "Chaqueta de vellón con cuello alzado · Blanco",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-all-over-print-mens-blazer-13",
-   "nombre": "Blazer estructurado de poliéster · Blanco",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-mens-double-breasted-coat-5",
-   "nombre": "Abrigo Doble Botonadura Texturizado · Blanco",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-design-mens-double-breasted-coat-7",
-   "nombre": "Abrigo Doble Botonadura Texturizado · Blanco",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-mens-belted-sleep-robe-model-sets-30",
-   "nombre": "Bata de Dormir Estampada · Beige / Multi",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
-  },
-  {
-   "id": "interestprint-mens-belted-sleep-robe-model-sets-31",
-   "nombre": "Bata de Dormir Estampada · Beige",
-   "motivo": "Borrador de InterestPrint sin revisión del motor de calidad ni aprobación"
+   "referencia": "220296ZI6dqnPodCNr9pYL",
+   "motivo": "El repartidor de pedidos no reconoce su referencia de taller: una venta no se fabricaría sola (solo llegaría un aviso a Telegram)."
   }
  ]
 }
