@@ -171,7 +171,7 @@ def product_page(p, site, cat_names):
 <p class="sub-msg" id="subMsg" role="status"></p><iframe name="subFrame" id="subFrame" hidden title="subscribe"></iframe></section>
 <footer class="footer"><div class="footer-logo">Dazmond <span>&amp;</span> Co.</div><nav class="social" id="social"></nav>
 <div class="footer-cols"><div><h4 data-i18n="f_house"></h4><a href="../../#/identidad" data-i18n="f_identity"></a><a href="../../#/c/decor" data-i18n="f_decor"></a></div>
-<div><h4 data-i18n="f_help"></h4><a href="../../policies/shipping/" data-i18n="l_envios"></a><a href="../../policies/returns/" data-i18n="l_devoluciones"></a><a href="../../contact/">Contact · Contacto</a></div>
+<div><h4 data-i18n="f_help"></h4><a href="../../policies/shipping/" data-i18n="l_envios"></a><a href="../../policies/returns/" data-i18n="l_devoluciones"></a><a href="../../contact/">Contact · Contacto</a><a href="../../shop/">Shop by collection</a><a href="../../tienda/">Comprar por colección</a></div>
 <div><h4 data-i18n="f_legal"></h4><a href="../../#/legal/aviso" data-i18n="l_aviso"></a><a href="../../policies/privacy/" data-i18n="l_privacidad"></a><a href="../../policies/terms/" data-i18n="l_terminos"></a></div></div>
 <p class="secure" data-i18n="secure"></p><div class="payments"><span title="Visa" aria-label="Visa"><svg viewBox="0 0 50 32" role="img"><rect width="50" height="32" rx="4" fill="#fff"/><text x="25" y="21" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700" font-style="italic" fill="#1A1F71">VISA</text></svg></span><span title="Mastercard" aria-label="Mastercard"><svg viewBox="0 0 50 32" role="img"><rect width="50" height="32" rx="4" fill="#fff"/><circle cx="20" cy="16" r="9" fill="#EB001B"/><circle cx="30" cy="16" r="9" fill="#F79E1B"/><path d="M25 8.5a9 9 0 010 15 9 9 0 010-15z" fill="#FF5F00"/></svg></span><span title="American Express" aria-label="American Express"><svg viewBox="0 0 50 32" role="img"><rect width="50" height="32" rx="4" fill="#2E77BC"/><text x="25" y="20" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="10" font-weight="700" fill="#fff">AMEX</text></svg></span><span title="Apple Pay" aria-label="Apple Pay"><svg viewBox="0 0 50 32" role="img"><rect width="50" height="32" rx="4" fill="#fff"/><text x="25" y="20" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="9" font-weight="700" fill="#000">Apple Pay</text></svg></span><span title="Google Pay" aria-label="Google Pay"><svg viewBox="0 0 50 32" role="img"><rect width="50" height="32" rx="4" fill="#fff"/><text x="25" y="20" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="700"><tspan fill="#4285F4">G</tspan><tspan fill="#5F6368"> Pay</tspan></text></svg></span><span title="Amazon Pay" aria-label="Amazon Pay"><svg viewBox="0 0 50 32" role="img"><rect width="50" height="32" rx="4" fill="#fff"/><text x="25" y="17" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="9" font-weight="700" fill="#232F3E">amazon</text><path d="M14 21q11 5 22 0" stroke="#FF9900" stroke-width="1.8" fill="none"/><text x="25" y="29" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="6" fill="#232F3E">pay</text></svg></span><span title="Klarna" aria-label="Klarna"><svg viewBox="0 0 50 32" role="img"><rect width="50" height="32" rx="4" fill="#FFB3C7"/><text x="25" y="20" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="10" font-weight="700" fill="#17120F">Klarna.</text></svg></span><span title="Affirm" aria-label="Affirm"><svg viewBox="0 0 50 32" role="img"><rect width="50" height="32" rx="4" fill="#fff"/><text x="25" y="20" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="700" fill="#4A4AF4">affirm</text></svg></span><span title="Stripe" aria-label="Stripe"><svg viewBox="0 0 50 32" role="img"><rect width="50" height="32" rx="4" fill="#635BFF"/><text x="25" y="20" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="700" fill="#fff">stripe</text></svg></span></div><p class="copyright" id="copyright"></p></footer>
 <div class="overlay" id="searchOverlay" hidden><div class="overlay-inner"><div class="search-row"><input type="search" id="searchInput" data-i18n-ph="search_ph" autocomplete="off"><button class="icon-btn" data-close="searchOverlay">✕</button></div><div class="grid" id="searchResults"></div></div></div>
@@ -393,6 +393,189 @@ def check_feed(xml, lang):
             pass
 
 
+# ------------------------------------------------------------ páginas de búsqueda por sección (EN /shop/, ES /tienda/)
+LANDING_MIN = 5
+
+
+def slugify(s, y="and"):
+    import unicodedata
+    s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode().lower().replace("&", f" {y} ").replace("'", "")
+    return re.sub(r"[^a-z0-9]+", "-", s).strip("-")
+
+
+def landing_sections(catalog):
+    """Una entrada por sección del menú, con título pensado para lo que se busca en EE. UU."""
+    out = []
+    for m in catalog.get("menus", []):
+        if m.get("direct"):
+            out.append({"key": m["direct"], "en": m["en"], "es": m["es"],
+                        "item_en": m["en"], "item_es": m["es"], "hash": f"#/c/{m['direct']}"})
+            continue
+        for g in m.get("groups", []):
+            gen = "hombre" if g["id"].endswith("hombre") else "mujer" if g["id"].endswith("mujer") else ""
+            for it in g.get("items", []):
+                en, es = it["en"], it["es"]
+                if gen == "hombre" and not en.startswith("Men's"):
+                    en = f"Men's {en}"
+                if gen == "mujer" and not en.startswith("Women's"):
+                    en = f"Women's {en}"
+                if gen and not re.search(r"hombre|mujer", es, re.I):
+                    es = f"{es} de {gen}"
+                out.append({"key": f"{g['id']}/{it['id']}", "en": en, "es": es, "item_en": it["en"], "item_es": it["es"],
+                            "hash": f"#/c/{g['id']}/{it['id']}"})
+    for s in out:
+        s["es"] = s["es"].replace(" & ", " y ")
+        s["slug_en"], s["slug_es"] = slugify(s["en"]), slugify(s["es"], "y")
+    return out
+
+
+def landing_products(sec, show):
+    key = sec["key"]
+    mine = [p for p in show if any(c == key or c.startswith(key + "/") for c in p.get("categories", []))]
+    mine.sort(key=lambda p: (p.get("rank") or 10 ** 6, p["id"]))
+    seen, out = set(), []
+    for p in mine:  # un diseño en varios colores sale una sola vez, como en la tienda
+        k = p.get("cg") or p["id"]
+        if k not in seen:
+            seen.add(k)
+            out.append(p)
+    return out
+
+
+LANDING_TXT = {
+    "en": {"made": "Made to order for you", "ship": "Free tracked shipping · No minimum", "usd": "Prices in US dollars",
+           "intro": "Original DAZMOND & Co. designs, printed and made to order once you buy, so every piece is new and made for you.",
+           "info": "Production takes 2 to 7 business days; tracked delivery usually takes 5 to 15 business days. Free shipping on every order.",
+           "all": "See the full collection", "other": "Other collections", "pieces": "designs", "lang": "Español",
+           "ship_l": "Shipping", "ret_l": "Returns", "contact": "Contact", "hub": "Shop by collection", "from": "from"},
+    "es": {"made": "Hecho por encargo para ti", "ship": "Envío gratis con seguimiento · Sin mínimos", "usd": "Precios en dólares (USD)",
+           "intro": "Diseños originales de DAZMOND & Co., impresos y confeccionados por encargo cuando compras: cada pieza es nueva y hecha para ti.",
+           "info": "La confección tarda de 2 a 7 días laborables y la entrega con seguimiento suele tardar de 5 a 15 días laborables. Envío gratis en todos los pedidos.",
+           "all": "Ver toda la colección", "other": "Otras colecciones", "pieces": "diseños", "lang": "English",
+           "ship_l": "Envíos", "ret_l": "Devoluciones", "contact": "Contacto", "hub": "Comprar por colección", "from": "desde"},
+}
+
+
+def landing_shell(lang, title, desc, canon, alt, body, ld):
+    other = "es" if lang == "en" else "en"
+    return f"""<!DOCTYPE html>
+<html lang="{lang}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{esc(title)}</title>
+<meta name="description" content="{esc(desc[:158])}">
+<link rel="canonical" href="{canon}">
+<link rel="alternate" hreflang="{lang}" href="{canon}">
+<link rel="alternate" hreflang="{other}" href="{alt}">
+<link rel="alternate" hreflang="x-default" href="{canon if lang == 'en' else alt}">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{esc(title)}">
+<meta property="og:description" content="{esc(desc[:158])}">
+<meta property="og:url" content="{canon}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#000000">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/brand/icon-192.png">
+<link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png">
+<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
+<style>.lp-head{{text-align:center;padding:48px 20px 28px}}.lp-head h1{{font-size:clamp(30px,6.5vw,58px);font-weight:300}}
+.lp-trust{{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 22px;margin:18px 0 6px;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}}
+.lp-text{{max-width:760px;margin:14px auto 0}}.lp-more{{text-align:center;padding:36px 20px}}.lp-links{{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 18px;padding:10px 20px 40px}}
+.lp-links a{{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--pearl)}}.lp-lang{{position:absolute;right:16px;top:50%;transform:translateY(-50%);font-size:11px;letter-spacing:.2em;color:var(--pearl)}}
+.lp-grid{{width:100%}}@media(min-width:760px){{.lp-grid{{grid-template-columns:repeat(4,1fr)}}}}</style>
+</head>
+<body>
+<header class="header" style="justify-content:center;position:relative"><a href="/" class="logo">Dazmond <span>&amp;</span> Co.</a><a class="lp-lang" href="{alt}" hreflang="{other}">{LANDING_TXT[lang]['lang']}</a></header>
+<main>{body}</main>
+<footer class="footer"><div class="footer-logo">Dazmond <span>&amp;</span> Co.</div>
+<div class="lp-links"><a href="/policies/shipping/">{LANDING_TXT[lang]['ship_l']}</a><a href="/policies/returns/">{LANDING_TXT[lang]['ret_l']}</a><a href="/contact/">{LANDING_TXT[lang]['contact']}</a></div>
+<p class="copyright">© Community16 LLC · DAZMOND &amp; Co.</p></footer>
+</body>
+</html>
+"""
+
+
+def landing_page(lang, sec, items, site, secs_ok):
+    T = LANDING_TXT[lang]
+    base_en, base_es = f"{site}/shop/{sec['slug_en']}/", f"{site}/tienda/{sec['slug_es']}/"
+    canon, alt = (base_en, base_es) if lang == "en" else (base_es, base_en)
+    name = sec[lang]
+    low = min((p.get("offer") or {}).get("price_usd", p["price_usd"]) for p in items)
+    if lang == "en":
+        title = f"{name} — Original Designs, Made to Order | DAZMOND & Co."
+        desc = f"{name} by DAZMOND & Co.: {len(items)} original designs, made to order. Free tracked shipping to the US, prices in USD from ${low:,.2f}."
+    else:
+        title = f"{name} — Diseños originales por encargo | DAZMOND & Co."
+        desc = f"{name} de DAZMOND & Co.: {len(items)} diseños originales hechos por encargo. Envío gratis con seguimiento a EE. UU., precios en USD desde {low:,.2f} $."
+    cards = []
+    for p in items:
+        nm = p.get(f"name_{lang}") or p.get("name_en", "")
+        price = (p.get("offer") or {}).get("price_usd", p["price_usd"])
+        img = absolute(site, p["display_images"][0])
+        pr = f"${price:,.2f}" if lang == "en" else f"{price:,.2f} $"
+        cards.append(f'<a class="card" href="/p/{esc(p["id"])}/"><div class="img"><img src="{esc(img)}" alt="{esc(nm)}" loading="lazy" decoding="async"></div>'
+                     f'<div class="info"><div class="name">{esc(nm)}</div><div class="price">{pr}</div></div></a>')
+    others = [s for s in secs_ok if s["key"] != sec["key"]]
+    olinks = "".join(f'<a href="/{"shop" if lang == "en" else "tienda"}/{s["slug_" + lang]}/">{esc(s[lang])}</a>' for s in others)
+    body = (f'<section class="lp-head"><p class="eyebrow">DAZMOND &amp; Co.</p><h1>{esc(name)}</h1>'
+            f'<div class="lp-trust"><span>{T["made"]}</span><span>{T["ship"]}</span><span>{T["usd"]}</span></div>'
+            f'<p class="muted lp-text">{T["intro"]} {len(items)} {T["pieces"]}.</p><p class="muted lp-text">{T["info"]}</p></section>'
+            f'<section><div class="grid lp-grid">{"".join(cards)}</div></section>'
+            f'<div class="lp-more"><a class="btn" href="/{sec["hash"]}">{T["all"]}</a></div>'
+            f'<section class="lp-head" style="padding-top:10px"><p class="eyebrow">{T["other"]}</p></section><div class="lp-links">{olinks}</div>')
+    ld = {"@context": "https://schema.org", "@type": "CollectionPage", "name": name, "url": canon, "inLanguage": lang,
+          "mainEntity": {"@type": "ItemList", "numberOfItems": len(items), "itemListElement": [
+              {"@type": "ListItem", "position": i + 1, "url": f"{site}/p/{p['id']}/"} for i, p in enumerate(items[:50])]}}
+    return landing_shell(lang, title, desc, canon, alt, body, ld)
+
+
+def landing_hub(lang, secs_ok, counts, site):
+    T = LANDING_TXT[lang]
+    canon, alt = (f"{site}/shop/", f"{site}/tienda/") if lang == "en" else (f"{site}/tienda/", f"{site}/shop/")
+    folder = "shop" if lang == "en" else "tienda"
+    links = "".join(f'<a href="/{folder}/{s["slug_" + lang]}/">{esc(s[lang])} · {counts[s["key"]]}</a>' for s in secs_ok)
+    if lang == "en":
+        title, desc = "Shop Original Clothing, Shoes & Decor by Collection | DAZMOND & Co.", "Browse every DAZMOND & Co. collection: original designs made to order, free tracked shipping to the US, prices in USD."
+    else:
+        title, desc = "Ropa, calzado y decoración originales por colección | DAZMOND & Co.", "Todas las colecciones de DAZMOND & Co.: diseños originales por encargo, envío gratis con seguimiento a EE. UU., precios en USD."
+    body = (f'<section class="lp-head"><p class="eyebrow">DAZMOND &amp; Co.</p><h1>{T["hub"]}</h1>'
+            f'<div class="lp-trust"><span>{T["made"]}</span><span>{T["ship"]}</span><span>{T["usd"]}</span></div></section><div class="lp-links">{links}</div>')
+    ld = {"@context": "https://schema.org", "@type": "CollectionPage", "name": T["hub"], "url": canon, "inLanguage": lang}
+    return landing_shell(lang, title, desc, canon, alt, body, ld)
+
+
+def write_landings(catalog, show, site):
+    """Escribe /shop/ (inglés) y /tienda/ (español) con las secciones que tienen al menos LANDING_MIN diseños en venta.
+    Solo usa piezas reales a la venta; se regeneran enteras cada hora."""
+    secs = landing_sections(catalog)
+    data, counts = {}, {}
+    for s in secs:
+        items = landing_products(s, show)
+        if len(items) >= LANDING_MIN:
+            data[s["key"]], counts[s["key"]] = items, len(items)
+    secs_ok = [s for s in secs if s["key"] in data]
+    urls = []
+    for lang, folder in (("en", "shop"), ("es", "tienda")):
+        root = os.path.join(ROOT, folder)
+        shutil.rmtree(root, ignore_errors=True)
+        os.makedirs(root, exist_ok=True)
+        with open(os.path.join(root, "index.html"), "w", encoding="utf-8") as f:
+            f.write(landing_hub(lang, secs_ok, counts, site))
+        urls.append(f"{site}/{folder}/")
+        for s in secs_ok:
+            d = os.path.join(root, s["slug_" + lang])
+            os.makedirs(d, exist_ok=True)
+            with open(os.path.join(d, "index.html"), "w", encoding="utf-8") as f:
+                f.write(landing_page(lang, s, data[s["key"]], site, secs_ok))
+            urls.append(f"{site}/{folder}/{s['slug_' + lang]}/")
+    return urls
+
+
 def main():
     cfg = load_json("config.json", {})
     site = "https://" + (cfg.get("domain") or "dazmond.com").replace("https://", "").strip("/")
@@ -430,13 +613,14 @@ def main():
         with open(os.path.join(ROOT, "feeds", f"catalogo-{lang}.xml"), "w", encoding="utf-8") as f:
             f.write(xml)
 
-    urls = [f"{site}/"] + policy_pages(cfg, site) + [f"{site}/p/{p['id']}/" for p in show]
+    landings = write_landings(load_json("catalog.json", {"menus": []}), show, site)
+    urls = [f"{site}/"] + policy_pages(cfg, site) + landings + [f"{site}/p/{p['id']}/" for p in show]
     with open(os.path.join(ROOT, "sitemap.xml"), "w", encoding="utf-8") as f:
         f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
                 + "\n".join(f"<url><loc>{u}</loc><lastmod>{TODAY}</lastmod></url>" for u in urls) + "\n</urlset>\n")
     with open(os.path.join(ROOT, "robots.txt"), "w", encoding="utf-8") as f:
         f.write(f"User-agent: *\nAllow: /\nDisallow: /scripts/\nDisallow: /data/suppliers/\nSitemap: {site}/sitemap.xml\n")
-    print(f"[escaparates] {len(show)} páginas de producto y 2 catálogos listos ({site}/feeds/catalogo-es.xml)")
+    print(f"[escaparates] {len(landings)} páginas de búsqueda, {len(show)} páginas de producto y 2 catálogos listos ({site}/feeds/catalogo-es.xml)")
     return 0
 
 
