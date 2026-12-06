@@ -1,7 +1,7 @@
 {
   "key": "",
   "owner": "891c8a9d330d7ced174a2a53929b4b26e365eca63e3fd0649e6c10ab07123735",
-  "updated": "2026-12-05 23:42 UTC",
+  "updated": "2026-12-06 00:42 UTC",
   "totals": {
     "catalogo": 2753,
     "a_la_vista": 1634,
@@ -13,7 +13,7 @@
     "sin_boton_de_pago": 0,
     "seccion_dudosa": 9,
     "ventas_30_dias": 0,
-    "visitas_30_dias": 2752,
+    "visitas_30_dias": 2758,
     "fotos_de_campana": 0
   },
   "reasons": {
@@ -42,29 +42,6 @@
     }
   },
   "guard": [
-    {
-      "date": "2026-11-29",
-      "n": 17,
-      "fixes": [
-        "Sudadera Core Elite · Navy Blazer: inspección IA: era sweatshirt (unisex) → hombre/chandal-sudaderas, mujer/chaqueta-sudadera-sueter",
-        "Pantalones de chándal estampados: inspección IA: era sweatpants (unisex) → hombre/chandal-sudaderas, mujer/chaqueta-sudadera-sueter",
-        "Pantalón de chándal estampado DAZ: inspección IA: era sweatpants (women) → mujer/chaqueta-sudadera-sueter",
-        "Pantalón de Chándal All-Over Print: inspección IA: era pants (women) → mujer/pantalones",
-        "Pantalón de chándal All-Over Print: inspección IA: era pants (women) → mujer/pantalones",
-        "Pantalones de chándal estampados: sección corregida a hombre/chandal-sudaderas",
-        "Pantalón de chándal estampado DAZ: sección corregida a hombre/chandal-sudaderas",
-        "Pantalón de chándal All-Over DAZ: inspección IA: era pants (unisex) → hombre/pantalones, mujer/pantalones",
-        "Pantalón de chándal All-Over DAZ: sección corregida a mujer/chaqueta-sudadera-sueter",
-        "Pantalón de chándal Art de DAZ: inspección IA: era sweatpants (unisex) → hombre/chandal-sudaderas, mujer/chaqueta-sudadera-sueter",
-        "Pantalón de chándal DAZ All-Over: inspección IA: era sweatpants (unisex) → hombre/chandal-sudaderas, mujer/chaqueta-sudadera-sueter",
-        "Pantalón de chándal All-Over Print: inspección IA: era joggers (unisex) → hombre/chandal-sudaderas, mujer/chaqueta-sudadera-sueter",
-        "Sudadera DAZ Premium en Negro · Navy Blazer: inspección IA: era sweatshirt (unisex) → hombre/chandal-sudaderas, mujer/chaqueta-sudadera-sueter",
-        "Pantalón de chándal Art de DAZ: sección corregida a mujer/chaqueta-sudadera-sueter",
-        "Pantalón de chándal DAZ All-Over: sección corregida a mujer/chaqueta-sudadera-sueter",
-        "Pantalón de chándal All-Over Print: sección corregida a mujer/chaqueta-sudadera-sueter",
-        "Jersey de Punto Recto DAZ Luxury: inspección IA: era long-sleeve t-shirt (women) → mujer/camisetas-blusas-tops"
-      ]
-    },
     {
       "date": "2026-11-30",
       "n": 12,
@@ -159,6 +136,11 @@
       "fixes": [
         "Braguita Rosa Estampada Daz · Blanco: vuelve a la web"
       ]
+    },
+    {
+      "date": "2026-12-06",
+      "n": 0,
+      "fixes": []
     }
   ],
   "top_sales": [],
@@ -180,6 +162,15 @@
       "c": "decor",
       "pr": 52.99,
       "v": 9
+    },
+    {
+      "id": "printify-6b0f646dab3469c58701e652-white",
+      "n": "Camisa Riviera Deco · Blanco",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0f646dab3469c58701e652/77592/34138/riviera-deco-202612023-pattern-resort-shirt.jpg?camera_label=front",
+      "c": "hombre/camisas",
+      "pr": 63.99,
+      "v": 7
     },
     {
       "id": "printify-6b07806db4135d2dee0d5e27-black",
@@ -223,7 +214,7 @@
       "s": "Printify",
       "img": "https://images-api.printify.com/mockup/6b0667526db425f6b50b967a/77571/35870/bata-tipo-kimono-daz-luxury-art-de-manga-larga.jpg?camera_label=on-person-front-2",
       "c": "hombre/albornoz-pijama",
-      "pr": 56.99,
+      "pr": 63.99,
       "v": 5
     },
     {
@@ -242,15 +233,6 @@
       "img": "https://files.cdn.printful.com/files/27c/27cf82d77530322eb7389306d9ffcb6f_preview.png",
       "c": "hombre/abrigo-chaqueta-sueter",
       "pr": 25.0,
-      "v": 4
-    },
-    {
-      "id": "printify-6b07805807194ce1550beb5d",
-      "n": "Camiseta Esencial con Logotipo",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b07805807194ce1550beb5d/18102/102044/essential-logo-jersey-tee.jpg?camera_label=front-2",
-      "c": "hombre/camiseta",
-      "pr": 37.99,
       "v": 4
     }
   ],
@@ -2328,6 +2310,33 @@
       "why": "Ya no está en el proveedor"
     },
     {
+      "id": "printify-669f83a05ae27e8ca40cccd2",
+      "n": "Chanclas Estampadas Daz",
+      "s": "Printify",
+      "img": "https://images.printify.com/mockup/669f83a05ae27e8ca40cccd2/72175/15337/chancletas-daz.jpg?camera_label=front",
+      "c": "calzado-hombre/sandalias-chanclas-hombre",
+      "pr": 35.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-669f91e867655a12810d4933",
+      "n": "Chanclas Daz Luxury Black",
+      "s": "Printify",
+      "img": "https://images.printify.com/mockup/669f91e867655a12810d4933/72175/15337/chancletas-daz-luxury.jpg?camera_label=front",
+      "c": "calzado-hombre/sandalias-chanclas-hombre",
+      "pr": 35.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "shopify-es-package-protection",
+      "n": "Pieza Package Protection",
+      "s": "Shopify",
+      "img": "assets/products/shop/d4bb4fd558c1710d6f0d.jpg",
+      "c": "hombre/camiseta",
+      "pr": 16.99,
+      "why": "No es un producto (venía de Shopify)"
+    },
+    {
       "id": "printify-6b06453cfb3b556d1c04ed30",
       "n": "Sudadera Baroque Mirror Negro",
       "s": "Printify",
@@ -2434,33 +2443,6 @@
       "c": "hombre/bolsos-carteras",
       "pr": 27.99,
       "why": "Ya no está en el proveedor"
-    },
-    {
-      "id": "printify-669f83a05ae27e8ca40cccd2",
-      "n": "Chanclas Estampadas Daz",
-      "s": "Printify",
-      "img": "https://images.printify.com/mockup/669f83a05ae27e8ca40cccd2/72175/15337/chancletas-daz.jpg?camera_label=front",
-      "c": "calzado-hombre/sandalias-chanclas-hombre",
-      "pr": 35.99,
-      "why": "Ya no está en el proveedor"
-    },
-    {
-      "id": "printify-669f91e867655a12810d4933",
-      "n": "Chanclas Daz Luxury Black",
-      "s": "Printify",
-      "img": "https://images.printify.com/mockup/669f91e867655a12810d4933/72175/15337/chancletas-daz-luxury.jpg?camera_label=front",
-      "c": "calzado-hombre/sandalias-chanclas-hombre",
-      "pr": 35.99,
-      "why": "Ya no está en el proveedor"
-    },
-    {
-      "id": "shopify-es-package-protection",
-      "n": "Pieza Package Protection",
-      "s": "Shopify",
-      "img": "assets/products/shop/d4bb4fd558c1710d6f0d.jpg",
-      "c": "hombre/camiseta",
-      "pr": 16.99,
-      "why": "No es un producto (venía de Shopify)"
     },
     {
       "id": "shopify-braguitas-daz-sin-costuras-para-mujer-10",
@@ -10407,8 +10389,8 @@
     "CSV leído: shopify_productos.csv",
     "CSV leído: telegram.csv",
     "Printify: 164 piezas leídas",
-    "Printful: 769 piezas (0 actualizadas ahora)",
-    "⏱ lectura de proveedores: 19 s",
+    "Printful: 769 piezas (459 actualizadas ahora)",
+    "⏱ lectura de proveedores: 391 s",
     "Productos en catálogo: 2753 · a la vista: 1637 · archivados: 1116",
     "⏱ catálogo, precios y limpieza: 0 s",
     "Stripe: ventas leídas de 0 productos",
@@ -10416,9 +10398,14 @@
     "⏱ ventas, visitas y cupones: 3 s",
     "Campaña activa: gala-invierno · 582 ofertas · 24 regalos",
     "⏱ revisión con IA: 0 s",
-    "⏱ vigilante: 0 s",
+    "⏱ vigilante: 1 s",
+    "Estudio de fotos: Google no permite crear imágenes con esta clave gratuita hoy. Se reintenta mañana.",
+    "Estudio de fotos: 0 fotos de campaña nuevas (de 1 intentos)",
     "⏱ estudio de fotos: 0 s",
-    "⏱ enlaces de pago: 0 s",
+    "Stripe: enlace normal listo para printify-6b0667526db425f6b50b967a-black",
+    "Stripe: enlace normal listo para printify-6b066a5d62f038c4f00b0038-black",
+    "Stripe: 2 productos con enlace de pago nuevo en esta hora",
+    "⏱ enlaces de pago: 1 s",
     "Cambio actualizado: 1 USD = 0.9258 EUR",
     "Listo."
   ]
