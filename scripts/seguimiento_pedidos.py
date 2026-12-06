@@ -7,6 +7,8 @@ Cada hora mira los pedidos pagados de los últimos 30 días que ya se mandaron a
     manda al cliente un correo elegante de DAZMOND (español e inglés) con el enlace para seguir
     su paquete, y te avisa por Telegram.
   · Si el taller cancela o tiene un problema con el pedido, te avisa por Telegram al momento.
+  · InterestPrint y pedidos hechos a mano no dan seguimiento automático: a los 7 días sin noticias
+    te llega un recordatorio (una vez) para que mires el número en el panel del taller.
 Nada de datos de clientes se guarda en el repositorio (es público): la marca de «ya avisado»
 se guarda en el propio pago de Stripe.
 """
@@ -23,6 +25,7 @@ from dz_common import NOW, brevo, env, load_json, notify, printify, printify_sho
 
 FLAG = "dazmond_enviado"
 SEG = "dazmond_seguimiento"
+SIN_SEGUIMIENTO_DIAS = 7
 
 
 def log(m):
@@ -89,6 +92,7 @@ def main():
     cfg = load_json("config.json", {})
     products = {p["id"]: p for p in load_json("products.json", {"products": []}).get("products", [])}
     since = int((NOW - timedelta(days=30)).timestamp())
+    por_enlace = {p.get("stripe_link_id"): pid for pid, p in products.items() if p.get("stripe_link_id")}
     sesiones, after = [], None
     for _ in range(10):
         q = f"/checkout/sessions?limit=100&status=complete&created[gte]={since}"
@@ -105,7 +109,21 @@ def main():
         pi = stripe(f"/payment_intents/{pi_id}")
         meta = pi.get("metadata") or {}
         destino = meta.get(FLAG) or ""
-        if not destino or meta.get(SEG) in ("enviado", "cancelado") or destino in ("manual", "error-revisar"):
+        if not destino or meta.get(SEG) in ("enviado", "cancelado", "recordado") or destino in ("error-revisar", "en-curso"):
+            continue
+        pid = (s.get("metadata") or {}).get("dazmond_id") or por_enlace.get(s.get("payment_link") or "")
+        if destino == "manual" or destino.startswith("interestprint:"):
+            dias = (NOW.timestamp() - (s.get("created") or NOW.timestamp())) / 86400
+            if dias >= SIN_SEGUIMIENTO_DIAS:
+                p = products.get(pid) or {}
+                taller = "InterestPrint" if destino.startswith("interestprint:") else (p.get("supplier") or "el taller")
+                notify(f"📦 Recordatorio: el pedido de {p.get('name_es') or 'DAZMOND'} (referencia {s['id'][-12:]}) "
+                       f"lleva {int(dias)} días. {taller} no da seguimiento automático: mira el número de seguimiento "
+                       "en su panel y mándaselo al cliente.")
+                try:
+                    stripe(f"/payment_intents/{pi_id}", {f"metadata[{SEG}]": "recordado"})
+                except Exception:
+                    pass
             continue
         revisados += 1
         try:
@@ -113,7 +131,7 @@ def main():
         except Exception as e:
             log(f"No pude consultar {destino.split(':')[0]}: {e}")
             continue
-        p = products.get((s.get("metadata") or {}).get("dazmond_id")) or {}
+        p = products.get(pid) or {}
         producto = p.get("name_es") or p.get("name_en") or "DAZMOND"
         ref = s["id"][-12:]
         if st in ("canceled", "cancelled", "failed") and meta.get(SEG) != "cancelado":
