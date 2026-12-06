@@ -207,3 +207,34 @@ def notify(text):
                                      "disable_web_page_preview": "true"})
     except Exception as e:
         print(f"[telegram] no se pudo enviar el aviso: {str(e)[:120]}")
+
+
+# ----------------------------------------------------------------- textos de envío veraces
+_VERAZ = [
+    (r"\bworldwide shipping\b", "tracked international shipping"),
+    (r"\b(ship(?:s|ped)?|deliver(?:s|ed)?|send(?:s)?|sent|available) worldwide(?: with tracking)?\b", r"\1 internationally with tracking"),
+    (r"\bshipping worldwide\b", "tracked international shipping"),
+    (r"\bworldwide (delivery|shipment)\b", r"tracked international \1"),
+    (r"\benv[ií]os a todo el mundo\b", "envíos internacionales con seguimiento"),
+    (r"\benv[ií]o a todo el mundo\b", "envío internacional con seguimiento"),
+    (r"\benv[ií]os? disponibles? a todo el mundo\b", "envío internacional con seguimiento"),
+    (r"\b(env[ií]an?|enviad[oa]s?|se env[ií]a|entregamos|enviamos|disponibles?) a todo el mundo\b",
+     r"\1 a nivel internacional con seguimiento"),
+]
+
+
+def envio_veraz(texto):
+    """Quita «a todo el mundo / worldwide» de los textos de envío: la tienda envía a unos 40 países, no a todos
+    (lo que dice la política: envío internacional con seguimiento). Google lo considera información engañosa."""
+    if not texto:
+        return texto
+    import re as _re
+
+    def _sub(pat, rep, t):
+        def f(m):
+            out = m.expand(rep)
+            return out[:1].upper() + out[1:] if m.group(0)[:1].isupper() else out
+        return _re.sub(pat, f, t, flags=_re.I)
+    for pat, rep in _VERAZ:
+        texto = _sub(pat, rep, texto)
+    return texto

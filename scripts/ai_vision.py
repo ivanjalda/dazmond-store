@@ -193,7 +193,7 @@ def build_from_photos(local_paths, pid, context=""):
 
 
 COPY_PROMPT = """You are the head copywriter of DAZMOND & Co., an American luxury fashion house (registered US brand,
-made-to-order pieces, worldwide shipping). Rewrite this product COMPLETELY in the house style, in Spanish and English.
+made-to-order pieces, tracked international shipping). Rewrite this product COMPLETELY in the house style, in Spanish and English.
 
 Product data from the supplier (may be messy, in any language, with supplier names or marketing junk):
 {data}
@@ -202,7 +202,7 @@ Rules:
 - Elegant, sensory, confident, like Saint Laurent or Hugo Boss. Short sentences. No emojis, no exclamation marks.
 - NEVER invent facts: no fabrics, origins ("Italian", "handmade"), certifications or awards that are not in the data.
 - Never mention the supplier, print-on-demand, dropshipping, AliExpress or any other brand.
-- You may say it is made to order (confeccionada bajo demanda) and shipped worldwide.
+- You may say it is made to order (confeccionada bajo demanda) and shipped internationally with tracking. Never say worldwide or "a todo el mundo".
 - "name": max 5 words, refined, no supplier codes (you may add a collection word like Noir, Riviera, Atelier, Monogram).
 - "desc": 60-110 words, about the piece, the silhouette, how and when to wear it.
 - "details": short lines (one per line, each starting with "· ") with ONLY real facts from the data:
@@ -234,7 +234,7 @@ def write_copy(data_text, image_path=None):
 
 ENRICH_PROMPT = """You are the art director, head of visual merchandising and head copywriter of DAZMOND & Co., an American
 luxury fashion house (think Saint Laurent, Hugo Boss, Prada e-commerce standards
-) (registered US brand, made-to-order pieces, worldwide shipping). You receive the photos of ONE product, in order,
+) (registered US brand, made-to-order pieces, tracked international shipping). You receive the photos of ONE product, in order,
 and the messy supplier data. Do everything below in ONE answer.
 
 Supplier data: {data}
@@ -251,7 +251,7 @@ A) Photos: for each photo say what it is: "product" (clean shot, no person), "mo
 B) If a photo is a size guide, READ IT CAREFULLY and copy the table exactly (never invent numbers, use "?" if unreadable).
 C) Rewrite the product in the house style, in Spanish and English: elegant, sensory, confident (Saint Laurent, Hugo Boss).
    Short sentences, no emojis, no exclamation marks. NEVER invent facts (no fabrics, origins, "handmade", awards not in
-   the data). Never mention the supplier, print-on-demand or other brands. You may say made to order and worldwide shipping.
+   the data). Never mention the supplier, print-on-demand or other brands. You may say made to order and tracked international shipping (never "worldwide" or "a todo el mundo").
    name: max 5 words, refined. desc: 60-110 words. details: lines starting with "· " with ONLY real facts
    (composition, fit, closure, care); if none, just the made-to-order line.
 
