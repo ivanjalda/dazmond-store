@@ -1012,6 +1012,9 @@ def unify_names(plist):
 
 
 # ------------------------------------------------------- limpieza automática
+CURADOR_FUERA = ("duplicado", "solo fotos digitales o collage", "deporte: pasa a DAZ Premium Fit")  # ver curador.py
+
+
 def cleanup(plist, cfg):
     """Archiva (oculta, sin borrar) lo que el proveedor ya no tiene, y lo recupera solo si vuelve.
     - Printify / Printful: si el producto (o todas sus tallas) ya no aparece en su catálogo varios días seguidos.
@@ -1055,6 +1058,8 @@ def cleanup(plist, cfg):
                        or (p.get("needs_review") and not p.get("ai_done") and not p.get("locked_category")))
         if p["hidden"]:
             p["available"] = False
+        elif p.get("hidden_reason") in CURADOR_FUERA and not p.get("owner_lock"):
+            p["hidden"] = True  # lo ha sacado el curador: se respeta hasta su próxima revisión (la disponibilidad no cambia)
     if flags.get("archive") or flags.get("restore"):
         _sj("manual_flags.json", {"archive": [], "restore": []})
     if newly:

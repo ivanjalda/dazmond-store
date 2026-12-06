@@ -76,8 +76,28 @@ def names(catalog):
     return out
 
 
+CURADOR_FUERA = ("duplicado", "solo fotos digitales o collage")
+
+
+def curador_excluye(p):
+    """Lo que el curador saca de DAZMOND (duplicados, solo fotos collage y ropa deportiva que pasa a DAZ Premium Fit).
+    El motor de cada hora vuelve a mostrarlo antes de que pase el curador; aquí se aplica el mismo criterio del curador
+    para que los catálogos, las páginas y el mapa del sitio no lo incluyan en ese intervalo."""
+    if p.get("hidden_reason") in CURADOR_FUERA:
+        return True
+    if p.get("moved_to") == "dpf" and not p.get("owner_lock"):
+        try:
+            from curador import DPF, SPORT, base_name
+        except Exception:
+            return False
+        typ = f"{p.get('ai_type') or ''} {base_name(p)}"
+        return (not DPF) and bool(SPORT.search(typ)) and not re.search(r"baseball|b[ée]isbol|hockey", typ, re.I)
+    return False
+
+
 def visible(products):
-    return [p for p in products if p.get("available") and not p.get("hidden") and p.get("price_usd", 0) > 0 and p.get("display_images")
+    return [p for p in products if p.get("available") and not p.get("hidden") and not curador_excluye(p)
+            and p.get("price_usd", 0) > 0 and p.get("display_images")
             and not str(p.get("supplier_id", "")).upper().startswith("DEMO-")]
 
 
