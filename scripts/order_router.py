@@ -9,8 +9,11 @@ DAZMOND & Co. — Pedidos automáticos (solo Python estándar). Se ejecuta cada 
        - InterestPrint → crea el pedido con su API (si están sus 3 llaves), solo.
        - POPCUSTOMS, Inkpod y otros → te manda a Telegram todos los datos
          para que lo pidas tú en su web en 1 minuto.
-  3. Marca la compra en Stripe como "enviada" para no repetirla nunca.
+  3. Antes de pedir al taller, «reserva» la compra en Stripe (en-curso) y después la marca con el pedido:
+     aunque algo falle a mitad, un pago nunca se pide dos veces al taller.
   4. Te avisa de cada venta por Telegram.
+  5. Si está activado (config.json → orders.correo_confirmacion), manda al cliente un correo de
+     «hemos recibido tu pedido» en español e inglés (una sola vez por compra).
 
 PRIVACIDAD: el repositorio es público. Nada de nombres, correos ni direcciones se escribe en
 los registros ni en archivos: solo viajan de Stripe al taller y a tu Telegram privado.
@@ -25,6 +28,8 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from dz_common import NOW, env, load_json, notify, printful, printify, printify_shop_id, save_json, stripe  # noqa: E402
 
 FLAG = "dazmond_enviado"
+CONF = "dazmond_confirmacion"
+EN_CURSO = "en-curso"
 
 
 def log(msg):
@@ -209,6 +214,40 @@ def send_interestprint(p, size, qty, a, ref, amount):
     return f"interestprint:{oid}"
 
 
+def producto_de(sesion, products, por_enlace):
+    """El producto de una compra: por su marca dazmond_id o, si falta, por su enlace de pago."""
+    pid = (sesion.get("metadata") or {}).get("dazmond_id") or por_enlace.get(sesion.get("payment_link") or "")
+    return pid, products.get(pid)
+
+
+def correo_confirmacion(cfg, a, producto, size, qty, ref):
+    """Correo al cliente: hemos recibido tu pedido (español e inglés). Sin promesas inventadas."""
+    if not a.get("email") or not env("BREVO_API_KEY"):
+        return False
+    from dz_common import brevo
+    remitente = (cfg.get("newsletter") or {}).get("sender_email") or "orders@dazmond.com"
+    nombre = a.get("first") or ""
+    talla = f" · Talla / Size: {size}" if size else ""
+    html = f"""<div style="background:#0b0b0b;padding:32px 0;font-family:Georgia,serif">
+<div style="max-width:560px;margin:0 auto;background:#111;color:#eee;padding:32px;border:1px solid #2a2a2a">
+<img src="https://dazmond.com/assets/brand/logo-512.jpg" alt="DAZMOND &amp; Co." style="height:64px;display:block;margin:0 auto 18px">
+<h2 style="text-align:center;letter-spacing:4px;color:#d4b27a;font-weight:normal">HEMOS RECIBIDO TU PEDIDO</h2>
+<p>Hola {nombre},</p>
+<p>Gracias por tu compra: <b>{producto}</b>{talla} · Cantidad: {qty}.</p>
+<p>Tu pieza se fabrica por encargo. Cuando salga del taller te escribiremos con el enlace para seguir el paquete.</p>
+<p>Referencia: {ref[-12:]}</p>
+<hr style="border:none;border-top:1px solid #2a2a2a;margin:24px 0">
+<p style="color:#aaa"><i>We have received your order.</i> Thank you for your purchase: <b>{producto}</b>{talla} · Qty: {qty}.
+Your piece is made to order; we will email you the tracking link as soon as it leaves our atelier.</p>
+<p style="color:#888;font-size:12px;margin-top:24px">¿Dudas? / Questions? support@dazmond.com · dazmond.com/policies/shipping/</p>
+</div></div>"""
+    brevo("/smtp/email", {"sender": {"name": "DAZMOND & Co.", "email": remitente},
+                          "to": [{"email": a["email"], "name": a.get("name") or a["email"]}],
+                          "subject": "Hemos recibido tu pedido DAZMOND · We have received your order",
+                          "htmlContent": html})
+    return True
+
+
 def manual(p, head, size, qty, a, ref):
     sku = (p.get("sku_map") or {}).get(size or "unica") or ""
     notify(f"{head}\n\n👉 Haz este pedido tú en {p.get('supplier')}:\n"
@@ -225,7 +264,8 @@ def main():
         return 0
     cfg = load_json("config.json", {})
     products = {p["id"]: p for p in load_json("products.json", {"products": []}).get("products", [])}
-    since = int((NOW - timedelta(days=3)).timestamp())
+    since = int((NOW - timedelta(days=7)).timestamp())
+    por_enlace = {p.get("stripe_link_id"): pid for pid, p in products.items() if p.get("stripe_link_id")}
     sessions, after = [], None
     for _ in range(10):
         q = f"/checkout/sessions?limit=100&status=complete&created[gte]={since}"
@@ -242,9 +282,13 @@ def main():
         pi = stripe(f"/payment_intents/{pi_id}")
         if (pi.get("metadata") or {}).get(FLAG):
             continue
+        try:  # reserva: si esto no se puede guardar, no se pide nada (se reintenta la hora siguiente)
+            stripe(f"/payment_intents/{pi_id}", {f"metadata[{FLAG}]": EN_CURSO})
+        except Exception as e:
+            log(f"No pude reservar una compra en Stripe; lo intento la próxima hora: {str(e)[:120]}")
+            continue
         full = stripe(f"/checkout/sessions/{s['id']}?expand[]=line_items")
-        pid = (full.get("metadata") or {}).get("dazmond_id")
-        p = products.get(pid)
+        pid, p = producto_de(full, products, por_enlace)
         qty = sum(li.get("quantity", 1) for li in (full.get("line_items") or {}).get("data", [])) or 1
         a = shipping_of(full)
         size = size_of(full, p or {})
@@ -298,8 +342,20 @@ def main():
                                     size, qty, a, ref)
             else:
                 result = manual(p, head, size, qty, a, ref)
-            stripe(f"/payment_intents/{pi_id}", {f"metadata[{FLAG}]": result})
+            try:
+                stripe(f"/payment_intents/{pi_id}", {f"metadata[{FLAG}]": result})
+            except Exception as e:  # el pedido ya está hecho: queda «en-curso» y no se repite nunca
+                log(f"Pedido hecho ({result}) pero no pude anotarlo en Stripe: {str(e)[:120]}")
+                notify(f"ℹ️ Pedido {result} hecho, pero Stripe no guardó la marca (queda «en-curso»; no se repetirá). "
+                       f"Referencia {ref[-12:]}.")
             done += 1
+            if cfg.get("orders", {}).get("correo_confirmacion") and not (pi.get("metadata") or {}).get(CONF):
+                try:
+                    if correo_confirmacion(cfg, a, name if not p else (p.get("name_es") or p.get("name_en") or name),
+                                           size, qty, ref):
+                        stripe(f"/payment_intents/{pi_id}", {f"metadata[{CONF}]": "enviado"})
+                except Exception as e:
+                    log(f"No pude mandar el correo de confirmación: {str(e)[:150]}")
         except Exception as e:
             errors += 1
             if p and any(w in str(e).lower() for w in ("out of stock", "discontinued", "not available", "unavailable", "disabled")):
