@@ -123,8 +123,9 @@ def main():
                 fixes.append(f"foto rota sustituida en «{p.get('name_es') or p['id']}»")
             else:
                 hide(p, "todas las fotos rotas")
-    for p in products:
-        if p.get("hidden"):
+    curador = ("duplicado", "solo fotos digitales o collage", "deporte: pasa a DAZ Premium Fit")
+    for p in products:  # lo que oculta el curador no se marca «no disponible»: él lo revisa en cada pasada
+        if p.get("hidden") and p.get("hidden_reason") not in curador:
             p["available"] = False
     data["products"] = products
     save_json("products.json", data)
