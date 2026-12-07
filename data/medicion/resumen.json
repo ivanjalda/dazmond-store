@@ -1,36 +1,40 @@
 {
-  "actualizado": "2026-12-07 16:43 UTC",
+  "actualizado": "2026-12-07 17:45 UTC",
   "desde": "20261205",
   "hoy": {
-    "visitantes": 17,
-    "visitantes_nuevos": 17,
-    "sesiones": 17,
-    "paginas": 17,
-    "fichas": 12,
+    "visitantes": 22,
+    "visitantes_nuevos": 22,
+    "sesiones": 22,
+    "paginas": 21,
+    "fichas": 17,
     "carritos": 0,
     "pagar_web": 0,
-    "sesiones_con_ficha": 12,
+    "sesiones_con_ficha": 17,
     "sesiones_con_carrito": 0,
     "sesiones_con_pagar": 0,
     "procedencia": {
+      "facebook": 11,
       "directo": 9,
-      "facebook": 6,
       "google": 2
     },
     "dispositivo": {
-      "ordenador": 13,
-      "movil": 4
+      "movil": 7,
+      "ordenador": 15
     },
     "idioma": {
-      "en": 17
+      "en": 22
     },
     "zona_horaria": {
-      "America/Los_Angeles": 6,
+      "America/Los_Angeles": 11,
       "America/New_York": 5,
       "Asia/Shanghai": 5,
       "Asia/Oral": 1
     },
     "productos_mas_vistos": [
+      [
+        "Blusa de Terciopelo Monograma Dorado",
+        5
+      ],
       [
         "Braguita Imperial de Algodón",
         4
@@ -38,10 +42,6 @@
       [
         "Blusa Asimétrica Estrellas",
         3
-      ],
-      [
-        "Vestido Mini Magenta Constellation",
-        1
       ],
       [
         "Vestido Silhouette Cobalt Sketch",
@@ -52,11 +52,15 @@
         1
       ],
       [
-        "Mono Ancho Prism Triangle",
+        "Vestido Mini Magenta Constellation",
         1
       ],
       [
         "Vestido Silueta Midnight Stripe",
+        1
+      ],
+      [
+        "Mono Ancho Prism Triangle",
         1
       ]
     ],
@@ -64,32 +68,32 @@
     "productos_a_pagar": []
   },
   "ultimos_7_dias": {
-    "visitantes": 50,
-    "visitantes_nuevos": 50,
-    "sesiones": 50,
-    "paginas": 57,
-    "fichas": 40,
+    "visitantes": 55,
+    "visitantes_nuevos": 55,
+    "sesiones": 55,
+    "paginas": 61,
+    "fichas": 45,
     "carritos": 0,
     "pagar_web": 0,
-    "sesiones_con_ficha": 40,
+    "sesiones_con_ficha": 45,
     "sesiones_con_carrito": 0,
     "sesiones_con_pagar": 0,
     "procedencia": {
-      "facebook": 25,
+      "facebook": 30,
       "directo": 22,
       "google": 2,
       "utm_threads": 1
     },
     "dispositivo": {
-      "ordenador": 32,
-      "movil": 18
+      "movil": 21,
+      "ordenador": 34
     },
     "idioma": {
-      "en": 46,
+      "en": 51,
       "es": 4
     },
     "zona_horaria": {
-      "America/Los_Angeles": 25,
+      "America/Los_Angeles": 30,
       "Asia/Shanghai": 13,
       "America/New_York": 8,
       "Asia/Oral": 1,
@@ -105,6 +109,10 @@
       [
         "Camisa Riviera Deco · Blanco",
         6
+      ],
+      [
+        "Blusa de Terciopelo Monograma Dorado",
+        5
       ],
       [
         "Bolso Tote Diamond Plaque · Oyster",
@@ -123,10 +131,6 @@
         2
       ],
       [
-        "Vestido Mini Magenta Constellation",
-        1
-      ],
-      [
         "Vestido Silhouette Cobalt Sketch",
         1
       ],
@@ -135,7 +139,7 @@
         1
       ],
       [
-        "Mono Ancho Prism Triangle",
+        "Vestido Mini Magenta Constellation",
         1
       ]
     ],
