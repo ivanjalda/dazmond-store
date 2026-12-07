@@ -75,6 +75,18 @@ def gemini(prompt):
     return None
 
 
+def competencia_ctx(k):
+    """Estudio real de la competencia (solo DAZMOND). Vacío si no hay archivo o falla."""
+    if k != "dazmond":
+        return ""
+    try:
+        import competencia
+        c = competencia.contexto_ia()
+        return f"\n{c}" if c else ""
+    except Exception:
+        return ""
+
+
 def facts(k):
     f = {}
     if k == "valmont":
@@ -149,7 +161,7 @@ def main():
 Asistentes: director creativo, director de marketing, director de ventas y responsable de atención al {b['client']}.
 Objetivo del dueño: crecer sin parar, vender mucho más y ser un referente del sector. Todo debe ser GRATIS.
 Marcas de referencia con las que os comparáis: {b['refs']}.
-Datos reales de esta semana: {json.dumps(data, ensure_ascii=False)[:6000]}
+Datos reales de esta semana: {json.dumps(data, ensure_ascii=False)[:6000]}{competencia_ctx(k)}
 Órdenes del dueño por Telegram (prioridad máxima, incluidlas en las decisiones): {json.dumps((load_json("ordenes_dueno.json", {}).get("ordenes") or [])[-10:], ensure_ascii=False)[:1500]}
 Acta de la reunión anterior (revisad si se cumplió): {json.dumps(prev.get('decisiones', []), ensure_ascii=False)[:2000]}
 Reglas: nada de gastar dinero; no cambiéis precios; no prometáis efectos de salud; español sencillo sin tecnicismos.
