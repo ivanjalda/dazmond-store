@@ -1,9 +1,9 @@
 {
   "fecha": "2026-12-07",
   "totales": {
-    "productos_a_la_venta": 1158,
-    "articulos_catalogo_en": 7647,
-    "articulos_catalogo_es": 7647,
+    "productos_a_la_venta": 1149,
+    "articulos_catalogo_en": 7608,
+    "articulos_catalogo_es": 7608,
     "productos_con_error_grave": 3,
     "excluidos_del_catalogo": 3,
     "tipos_de_error_grave": 1,
@@ -123,14 +123,7 @@
   },
   "redes": {
     "revisadas_en_cola": 1,
-    "problemas": [
-      {
-        "cola": "2026-12-07-22",
-        "tipo": "revision_redes",
-        "detalle": "«Mono Cami Stardust» ya no está a la venta",
-        "gravedad": "grave"
-      }
-    ]
+    "problemas": []
   },
   "excluir_feed": [
     "interestprint-design-women-s-lace-trim-pajama-shorts-1",

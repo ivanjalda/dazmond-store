@@ -1,15 +1,15 @@
 {
   "key": "",
   "owner": "891c8a9d330d7ced174a2a53929b4b26e365eca63e3fd0649e6c10ab07123735",
-  "updated": "2026-12-07 22:47 UTC",
+  "updated": "2026-12-07 23:22 UTC",
   "totals": {
     "catalogo": 2753,
-    "a_la_vista": 1159,
-    "disenos_a_la_vista": 696,
-    "ocultos": 1594,
+    "a_la_vista": 1150,
+    "disenos_a_la_vista": 688,
+    "ocultos": 1603,
     "ia_revisados": 2687,
     "ia_pendientes": 0,
-    "con_boton_de_pago": 1159,
+    "con_boton_de_pago": 1150,
     "sin_boton_de_pago": 0,
     "seccion_dudosa": 0,
     "ventas_30_dias": 0,
@@ -19,23 +19,23 @@
   "reasons": {
     "Oculto": 439,
     "Vigilante": 1,
-    "Archivado": 254,
+    "Archivado": 263,
     "Ya no está en el proveedor": 100,
     "No es un producto (venía de Shopify)": 1,
     "Lo quitaste tú (AGOTADO)": 799
   },
   "suppliers": {
     "Printify": {
-      "visibles": 82,
-      "ocultos": 320
+      "visibles": 76,
+      "ocultos": 326
     },
     "Printful": {
       "visibles": 708,
       "ocultos": 61
     },
     "Shopify": {
-      "visibles": 212,
-      "ocultos": 913
+      "visibles": 209,
+      "ocultos": 916
     },
     "InterestPrint": {
       "visibles": 157,
@@ -6090,15 +6090,6 @@
       "why": "Archivado: calidad"
     },
     {
-      "id": "printify-6b06674fd3c2aadbe1007e0e",
-      "n": "Bata Estilo Kimono Art",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b06674fd3c2aadbe1007e0e/77572/29522/bata-tipo-kimono-daz-luxury-art-de-manga-larga.jpg?camera_label=front",
-      "c": "mujer/batas-pijamas",
-      "pr": 56.99,
-      "why": "Archivado: imagen"
-    },
-    {
       "id": "printify-6b08d1dfedc552ae3508a8e1",
       "n": "Taza Monogram D",
       "s": "Printify",
@@ -10023,6 +10014,15 @@
       "why": "Lo quitaste tú (AGOTADO)"
     },
     {
+      "id": "shopify-design-suspender-jumpsuit",
+      "n": "Mono Cami Crimson Nebula",
+      "s": "Shopify",
+      "img": "assets/products/shop/7ba6c8a4b03148926f88.jpg",
+      "c": "mujer/vestidos-monos-petos",
+      "pr": 25.99,
+      "why": "Archivado: imagen"
+    },
+    {
       "id": "shopify-design-suspender-jumpsuit-2",
       "n": "Mono Cami Stardust",
       "s": "Shopify",
@@ -10083,6 +10083,15 @@
       "img": "assets/products/shop/501d0c964ebf48499149.jpg",
       "c": "mujer/vestidos-monos-petos",
       "pr": 26.99,
+      "why": "Archivado: imagen"
+    },
+    {
+      "id": "shopify-design-women-s-long-sleeve-v-neck-ruffle-mini-dress-6",
+      "n": "Vestido Mini Striped Hearts",
+      "s": "Shopify",
+      "img": "assets/products/shop/7a21f1d2c9f451991690.jpg",
+      "c": "mujer/camisetas-blusas-tops",
+      "pr": 23.99,
       "why": "Archivado: imagen"
     },
     {
@@ -12615,6 +12624,15 @@
       "why": "Ya no está en el proveedor"
     },
     {
+      "id": "printify-6b06674fd3c2aadbe1007e0e",
+      "n": "Bata Estilo Kimono Art",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b06674fd3c2aadbe1007e0e/77572/29522/bata-tipo-kimono-daz-luxury-art-de-manga-larga.jpg?camera_label=front",
+      "c": "mujer/batas-pijamas",
+      "pr": 56.99,
+      "why": "Archivado: imagen"
+    },
+    {
       "id": "shopify-bolso-de-mano-de-cuero-sintetico-daz-luxury-1-beige",
       "n": "Bolso de mano de cuero sintético · Beige",
       "s": "Shopify",
@@ -12885,6 +12903,15 @@
       "why": "Ya no está en el proveedor"
     },
     {
+      "id": "printify-6b06756610baa70da60745e3",
+      "n": "Jarra de vidrio esmerilado DAZ",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b06756610baa70da60745e3/87958/55346/jarra-de-cerveza-de-vidrio-esmerilado-daz.jpg?camera_label=front",
+      "c": "decor",
+      "pr": 48.99,
+      "why": "Archivado: imagen"
+    },
+    {
       "id": "shopify-camiseta-dazmond-de-cuello-redondo-para-mujer-gris",
       "n": "Camiseta de Algodón con Logo · Gris",
       "s": "Shopify",
@@ -13002,6 +13029,15 @@
       "why": "Lo quitaste tú (AGOTADO)"
     },
     {
+      "id": "printify-6b06756110baa70da60745da",
+      "n": "Manta Polar con Capucha Crema",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b06756110baa70da60745da/74535/19934/manta-polar-sherpa-daz-con-capucha.jpg?camera_label=lifestyle-man",
+      "c": "decor",
+      "pr": 102.99,
+      "why": "Archivado: imagen"
+    },
+    {
       "id": "shopify-camisetas-de-manga-larga-y-cuello-redondo-dazmond",
       "n": "Camiseta de Manga Larga",
       "s": "Shopify",
@@ -13027,6 +13063,42 @@
       "c": "calzado-hombre/zapatillas-hombre",
       "pr": 76.99,
       "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-6b0667479a7ef0f8180ceea2",
+      "n": "Conjunto Pijama Corto Blanco",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0667479a7ef0f8180ceea2/75685/24428/conjunto-de-pijama-corto-daz-para-mujer.jpg?camera_label=front",
+      "c": "mujer/batas-pijamas",
+      "pr": 48.99,
+      "why": "Archivado: imagen"
+    },
+    {
+      "id": "printify-6b06674c255f2587670ee022",
+      "n": "Conjunto de Pijama Corto Feline",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b06674c255f2587670ee022/75685/24428/conjunto-de-pijama-corto-daz-para-mujer.jpg?camera_label=front",
+      "c": "mujer/batas-pijamas",
+      "pr": 48.99,
+      "why": "Archivado: imagen"
+    },
+    {
+      "id": "printify-6b066a54eca3203e09099343",
+      "n": "Conjunto de Pijama Corto Diamantes",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b066a54eca3203e09099343/75685/24428/conjunto-de-pijama-corto-daz-para-mujer.jpg?camera_label=front",
+      "c": "mujer/batas-pijamas",
+      "pr": 48.99,
+      "why": "Archivado: imagen"
+    },
+    {
+      "id": "printify-6b066a5862f038c4f00b0031",
+      "n": "Conjunto de Pijama Corto Felino",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b066a5862f038c4f00b0031/75685/24428/conjunto-de-pijama-corto-daz-para-mujer.jpg?camera_label=front",
+      "c": "mujer/batas-pijamas",
+      "pr": 48.99,
+      "why": "Archivado: imagen"
     },
     {
       "id": "printify-6b064539fb3b556d1c04ed2a",
@@ -13929,6 +14001,15 @@
       "why": "Archivado: imagen"
     },
     {
+      "id": "shopify-zapatillas-daz-luxury-1",
+      "n": "Pantuflas de Gamuza Premium · Púrpura",
+      "s": "Shopify",
+      "img": "assets/products/shop/e1985dce4c306b69050a.jpg",
+      "c": "calzado-mujer/pantuflas",
+      "pr": 30.0,
+      "why": "Archivado: imagen"
+    },
+    {
       "id": "shopify-zapatillas-de-cana-alta-dazmond-art-blanco",
       "n": "Zapatillas Altas DAZMOND Art · Blanco",
       "s": "Shopify",
@@ -14584,12 +14665,12 @@
     "CSV leído: telegram.csv",
     "Printify: 164 piezas leídas",
     "Printful: 769 piezas (0 actualizadas ahora)",
-    "⏱ lectura de proveedores: 21 s",
-    "Productos en catálogo: 2753 · a la vista: 1160 · archivados: 1154",
+    "⏱ lectura de proveedores: 20 s",
+    "Productos en catálogo: 2753 · a la vista: 1151 · archivados: 1163",
     "⏱ catálogo, precios y limpieza: 0 s",
     "Stripe: ventas leídas de 0 productos",
     "Firebase: visitas leídas de 2667 piezas",
-    "⏱ ventas, visitas y cupones: 4 s",
+    "⏱ ventas, visitas y cupones: 3 s",
     "Campaña activa: gala-invierno · 582 ofertas · 24 regalos",
     "⏱ revisión con IA: 0 s",
     "⏱ vigilante: 0 s",

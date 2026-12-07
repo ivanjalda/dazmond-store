@@ -1,4 +1,19 @@
 {
+ "_shop_photos": [
+  "assets/products/shop/63f7fc6ed76f5161bd39.jpg",
+  "assets/products/shop/63f7fc6ed76f5161bd39.jpg",
+  "assets/products/shop/63f7fc6ed76f5161bd39.jpg",
+  "assets/products/shop/63f7fc6ed76f5161bd39.jpg",
+  "assets/products/shop/63f7fc6ed76f5161bd39.jpg",
+  "assets/products/shop/63f7fc6ed76f5161bd39.jpg",
+  "assets/products/shop/4a8ea799c098a92e9306.jpg",
+  "assets/products/shop/76a18c2cbafed616ba2d.jpg",
+  "assets/products/shop/bf1f7cf73eb1cc466576.jpg",
+  "assets/products/shop/ec295ded34e85decaedf.jpg",
+  "assets/products/shop/d7c9d9746927b1417f0c.jpg",
+  "assets/products/shop/6999355ae4eda38d5a8c.jpg",
+  "assets/products/shop/a581fd967526845d62b1.jpg"
+ ],
  "ai_cats": [
   "hombre/albornoz-pijama",
   "mujer/batas-pijamas"
@@ -29,7 +44,10 @@
  "details_es": "· 100 % poliéster\n· Tejido ligero de 160 g/m²\n· Cinturón ajustable\n· Mangas acampanadas\n· Hecho a medida\n· Envío a todo el mundo",
  "display_images": [
   "https://images-api.printify.com/mockup/6b0667526db425f6b50b967a/77572/29522/bata-tipo-kimono-daz-luxury-art-de-manga-larga.jpg?camera_label=front",
-  "https://images-api.printify.com/mockup/6b0667526db425f6b50b967a/77572/29856/bata-tipo-kimono-daz-luxury-art-de-manga-larga.jpg?camera_label=back"
+  "https://images-api.printify.com/mockup/6b0667526db425f6b50b967a/77572/29856/bata-tipo-kimono-daz-luxury-art-de-manga-larga.jpg?camera_label=back",
+  "https://images-api.printify.com/mockup/6b0667526db425f6b50b967a/77572/28947/bata-tipo-kimono-daz-luxury-art-de-manga-larga.jpg?camera_label=on-person-front",
+  "https://images-api.printify.com/mockup/6b0667526db425f6b50b967a/77572/29372/bata-tipo-kimono-daz-luxury-art-de-manga-larga.jpg?camera_label=on-person-back",
+  "https://images-api.printify.com/mockup/6b0667526db425f6b50b967a/77572/31467/bata-tipo-kimono-daz-luxury-art-de-manga-larga.jpg?camera_label=on-person-front-2"
  ],
  "draft": false,
  "fam": "bata-tipo-kimono",
@@ -50,11 +68,11 @@
  "needs_studio": true,
  "page": true,
  "price_usd": 56.99,
- "rank": 113,
+ "rank": 36,
  "shipping_usd": 5.89,
  "shipping_worst_usd": 7.09,
- "shop_category": "",
- "shop_verified": false,
+ "shop_category": "Ropa y accesorios > Prendas de vestir > Trajes ceremoniales y tradicionales > Kimonos",
+ "shop_verified": true,
  "size_chart": null,
  "size_guide": [],
  "sizes": [
@@ -77,5 +95,5 @@
  "stripe_payment_link": "https://buy.stripe.com/fZu14objmh1a9eCayG1h82z",
  "supplier": "Printify",
  "supplier_id": "6b0667526db425f6b50b967a-white",
- "visual_verified": false
+ "visual_verified": true
 }
