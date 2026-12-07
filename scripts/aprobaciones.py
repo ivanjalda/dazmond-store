@@ -192,6 +192,22 @@ def callback(cq, me):
         decision, kind, pid = data.split(":", 2)
     except ValueError:
         return
+    if decision == "veto" and kind == "retiro":  # 🚫 No retirar (retirada.py)
+        try:
+            from retirada import vetar
+            txt, ok = vetar(pid)
+        except Exception as e:
+            txt, ok = f"No pude aplicarlo: {e}"[:150], False
+        try:
+            telegram("answerCallbackQuery", {"callback_query_id": cq.get("id"), "text": txt})
+            msg = cq.get("message") or {}
+            old = msg.get("text") or ""
+            telegram("editMessageText", {"chat_id": me, "message_id": msg.get("message_id"),
+                                         "text": (f"{txt}\n\n{old}" if ok else f"{old}\n\n{txt}")[:3900],
+                                         "reply_markup": json.dumps({"inline_keyboard": []})})
+        except Exception as e:
+            log(f"No pude confirmar en Telegram: {e}")
+        return
     if decision == "veto" and kind == "post":
         txt, cancelada = _vetar(pid)
         if cancelada:

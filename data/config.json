@@ -292,7 +292,16 @@
   },
   "cleanup": {
     "archive_after_days": 3,
-    "archive_no_sales_days": 90
+    "archive_no_sales_days": 90,
+    "retirar_antiguo_dias": 180,
+    "retirada_veto_horas": 48
+  },
+  "imagen_lujo": {
+    "activo": true,
+    "minimo": 6.0,
+    "por_vuelta": 40,
+    "dias_repaso": 30,
+    "suelo_catalogo": 0.6
   },
   "guard": {
     "image_checks_per_run": 60,
