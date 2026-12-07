@@ -1,15 +1,15 @@
 {
   "key": "",
   "owner": "891c8a9d330d7ced174a2a53929b4b26e365eca63e3fd0649e6c10ab07123735",
-  "updated": "2026-12-07 17:44 UTC",
+  "updated": "2026-12-07 18:48 UTC",
   "totals": {
     "catalogo": 2753,
-    "a_la_vista": 1191,
-    "disenos_a_la_vista": 720,
-    "ocultos": 1562,
+    "a_la_vista": 1187,
+    "disenos_a_la_vista": 716,
+    "ocultos": 1566,
     "ia_revisados": 2687,
     "ia_pendientes": 0,
-    "con_boton_de_pago": 1191,
+    "con_boton_de_pago": 1187,
     "sin_boton_de_pago": 0,
     "seccion_dudosa": 0,
     "ventas_30_dias": 0,
@@ -19,7 +19,7 @@
   "reasons": {
     "Oculto": 441,
     "Vigilante": 3,
-    "Archivado": 218,
+    "Archivado": 222,
     "Ya no está en el proveedor": 100,
     "No es un producto (venía de Shopify)": 1,
     "Lo quitaste tú (AGOTADO)": 799
@@ -34,8 +34,8 @@
       "ocultos": 61
     },
     "Shopify": {
-      "visibles": 242,
-      "ocultos": 883
+      "visibles": 238,
+      "ocultos": 887
     },
     "InterestPrint": {
       "visibles": 157,
@@ -6716,6 +6716,15 @@
       "why": "Lo quitaste tú (AGOTADO)"
     },
     {
+      "id": "shopify-design-all-over-print-womens-cotton-underwear-1",
+      "n": "Braguita Melting Pink Diamonds",
+      "s": "Shopify",
+      "img": "assets/products/shop/48102c117c38c51a2423.jpg",
+      "c": "mujer/ropa-interior",
+      "pr": 21.99,
+      "why": "Archivado: imagen"
+    },
+    {
       "id": "shopify-braguita-daz-de-mujer",
       "n": "Braguita Rosa Estampada Daz · White / Multi / Black",
       "s": "Shopify",
@@ -9398,6 +9407,15 @@
       "why": "Lo quitaste tú (AGOTADO)"
     },
     {
+      "id": "shopify-design-womens-long-sleeve-dress-2",
+      "n": "Vestido Largo Segunda Piel Magenta",
+      "s": "Shopify",
+      "img": "assets/products/shop/bc55dc85449d24839f69.jpg",
+      "c": "mujer/vestidos-monos-petos",
+      "pr": 24.99,
+      "why": "Archivado: imagen"
+    },
+    {
       "id": "shopify-mens-minimalist-pu-leather-wallet-paper-folded-wallet",
       "n": "Billetera Minimalista de Piel Sintética",
       "s": "Shopify",
@@ -10028,6 +10046,15 @@
       "why": "Lo quitaste tú (AGOTADO)"
     },
     {
+      "id": "shopify-design-long-sleeve-high-neck-long-dress-2",
+      "n": "Vestido Maxi Cuello Alto",
+      "s": "Shopify",
+      "img": "assets/products/shop/501d0c964ebf48499149.jpg",
+      "c": "mujer/vestidos-monos-petos",
+      "pr": 26.99,
+      "why": "Archivado: imagen"
+    },
+    {
       "id": "shopify-chaqueta-bomber-daz-con-cremallera-y-estampado-integral-para-hombre-1",
       "n": "Chaqueta Bomber Estampada DAZ · Verde",
       "s": "Shopify",
@@ -10287,6 +10314,15 @@
       "c": "mujer/vestidos-monos-petos",
       "pr": 25.99,
       "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-design-v-neck-three-quarter-sleeve-dress-2",
+      "n": "Vestido Imperial Baroque",
+      "s": "Shopify",
+      "img": "assets/products/shop/3015484fe4e4e31ad66c.jpg",
+      "c": "mujer/vestidos-monos-petos",
+      "pr": 24.99,
+      "why": "Archivado: imagen"
     },
     {
       "id": "shopify-falda-larga-tipo-pareo-daz-premium-con-volantes-y-lazos-laterales-para-playa-de-mujer",
@@ -14292,8 +14328,8 @@
     "CSV leído: telegram.csv",
     "Printify: 164 piezas leídas",
     "Printful: 769 piezas (0 actualizadas ahora)",
-    "⏱ lectura de proveedores: 19 s",
-    "Productos en catálogo: 2753 · a la vista: 1194 · archivados: 1118",
+    "⏱ lectura de proveedores: 18 s",
+    "Productos en catálogo: 2753 · a la vista: 1190 · archivados: 1122",
     "⏱ catálogo, precios y limpieza: 0 s",
     "Stripe: ventas leídas de 0 productos",
     "Firebase: visitas leídas de 2667 piezas",
