@@ -1,30 +1,38 @@
 {
-  "actualizado": "2026-12-07 00:43 UTC",
+  "actualizado": "2026-12-07 01:42 UTC",
   "desde": "20261205",
   "hoy": {
-    "visitantes": 0,
-    "visitantes_nuevos": 0,
-    "sesiones": 0,
-    "paginas": 0,
+    "visitantes": 1,
+    "visitantes_nuevos": 1,
+    "sesiones": 1,
+    "paginas": 1,
     "fichas": 0,
     "carritos": 0,
     "pagar_web": 0,
     "sesiones_con_ficha": 0,
     "sesiones_con_carrito": 0,
     "sesiones_con_pagar": 0,
-    "procedencia": {},
-    "dispositivo": {},
-    "idioma": {},
-    "zona_horaria": {},
+    "procedencia": {
+      "directo": 1
+    },
+    "dispositivo": {
+      "ordenador": 1
+    },
+    "idioma": {
+      "en": 1
+    },
+    "zona_horaria": {
+      "America/New_York": 1
+    },
     "productos_mas_vistos": [],
     "productos_en_carrito": [],
     "productos_a_pagar": []
   },
   "ultimos_7_dias": {
-    "visitantes": 33,
-    "visitantes_nuevos": 33,
-    "sesiones": 33,
-    "paginas": 40,
+    "visitantes": 34,
+    "visitantes_nuevos": 34,
+    "sesiones": 34,
+    "paginas": 41,
     "fichas": 28,
     "carritos": 0,
     "pagar_web": 0,
@@ -33,24 +41,24 @@
     "sesiones_con_pagar": 0,
     "procedencia": {
       "facebook": 19,
-      "directo": 13,
+      "directo": 14,
       "utm_threads": 1
     },
     "dispositivo": {
-      "ordenador": 19,
+      "ordenador": 20,
       "movil": 14
     },
     "idioma": {
-      "en": 29,
+      "en": 30,
       "es": 4
     },
     "zona_horaria": {
       "America/Los_Angeles": 19,
       "Asia/Shanghai": 8,
-      "America/New_York": 3,
-      "Europe/Madrid": 1,
+      "America/New_York": 4,
       "America/Toronto": 1,
-      "America/Bogota": 1
+      "America/Bogota": 1,
+      "Europe/Madrid": 1
     },
     "productos_mas_vistos": [
       [
@@ -70,15 +78,15 @@
         2
       ],
       [
+        "Bolso Cruzado con Estampado Completo",
+        1
+      ],
+      [
         "Bolso Tote Placa Dorada · Oyster",
         1
       ],
       [
-        "Vestido Rose Quartz Nebula",
-        1
-      ],
-      [
-        "Bolso Cruzado con Estampado Completo",
+        "Conjunto Pijama Corto DAZ Art",
         1
       ],
       [
@@ -86,11 +94,11 @@
         1
       ],
       [
-        "Vestido Largo Místico",
+        "Vestido Rose Quartz Nebula",
         1
       ],
       [
-        "Bolso cruzado All-Over Print",
+        "Vestido Largo Místico",
         1
       ]
     ],
