@@ -86,6 +86,10 @@ jobs:
       - name: 3b. Páginas de producto y catálogos para Google, Bing, Pinterest, Meta y TikTok
         run: python scripts/feeds_and_pages.py
 
+      - name: 3b-bis. Auditoría externa (revisa los catálogos y las redes; deja fuera del catálogo lo que Google rechazaría)
+        continue-on-error: true
+        run: python scripts/auditoria_externa.py
+
       - name: 3c. Redes (revisión automática, aviso con botón 🚫 No publicar y publicación sola a las 2 h)
         continue-on-error: true
         run: python scripts/publicar_redes.py

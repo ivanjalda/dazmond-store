@@ -210,15 +210,24 @@ def color_en(c):
                   lambda m: f"{m.group(2).strip()} {m.group(1)}", out)  # «Azul medio profundo» → Medium Deep Blue
 
 
-def feed(lang, products, site, cat_names, rate):
+def feed(lang, products, site, cat_names, rate, excluir=None):
+    """Catálogo para Google, Bing, Pinterest, Meta y TikTok. `excluir` = ids de producto que la auditoría
+    (auditoria_externa.py) ha marcado como graves: salen del catálogo externo, pero NO de la web."""
     items = []
     seen_ids = set()
+    excluir = set(excluir or ())
     for p in products:
+        if p["id"] in excluir:
+            continue
         name = p.get(f"name_{lang}", p.get("name_en", ""))
+        if lang == "en" and " · " in name:  # «Camiseta X · Blanco» → el color del nombre inglés va en inglés
+            cabeza, cola = name.rsplit(" · ", 1)
+            name = f"{cabeza} · {color_en(cola)}"
         color_txt = color_en(p.get("color") or "") if lang == "en" else (p.get("color") or "")
         titulo = name if len(name) >= 40 else (name + (f" - {color_txt}" if color_txt and color_txt.lower() not in name.lower() else "") + " | DAZMOND & Co.")
         desc = envio_veraz(p.get(f"desc_{lang}") or p.get("desc_en") or name).replace("\n", " ")
         imgs = list(dict.fromkeys(absolute(site, u) for u in p["display_images"]))  # sin fotos repetidas
+        imgs = [imgs[0]] + [u for u in imgs[1:] if u.startswith("https://")]  # Google solo acepta fotos https (la principal la revisa la auditoría)
         cat = cat_names.get(p["categories"][0], ("", ""))[0 if lang == "es" else 1]
         group = p["categories"][0].split("/")[0]
         gender = GENDER.get(group, "unisex")
@@ -406,7 +415,9 @@ def check_feed(xml, lang):
     noprice = sum(1 for it in items if not _re.search(r"<g:price>\d", it))
     if noprice:
         problems.append(f"{noprice} sin precio")
-    dimg = sum(1 for it in items if len(set(_re.findall(r"image_link>(.*?)<", it))) < len(_re.findall(r"image_link>(.*?)<", it)))
+    def _fotos(it):  # solo las direcciones de las fotos (no las etiquetas de cierre)
+        return _re.findall(r"<g:(?:additional_)?image_link>(.+?)</g:(?:additional_)?image_link>", it)
+    dimg = sum(1 for it in items if len(set(_fotos(it))) < len(_fotos(it)))
     if dimg:
         problems.append(f"{dimg} productos con la misma foto repetida")
     print(f"[escaparates] catálogo {lang}: {len(items)} artículos · " + ("; ".join(problems) if problems else "sin problemas"))
@@ -601,6 +612,27 @@ def write_landings(catalog, show, site):
     return urls
 
 
+def excluidos_auditoria():
+    """Productos que la auditoría externa (data/auditoria_externa.json → excluir_feed) deja fuera de los catálogos."""
+    try:
+        return set(load_json("auditoria_externa.json", {}).get("excluir_feed") or [])
+    except Exception:
+        return set()
+
+
+def escribir_catalogos(show, site, cat_names, rate, excluir=None, avisar=False):
+    """Escribe feeds/catalogo-es.xml y feeds/catalogo-en.xml (sin los productos excluidos por la auditoría)."""
+    os.makedirs(os.path.join(ROOT, "feeds"), exist_ok=True)
+    excluir = excluidos_auditoria() if excluir is None else set(excluir)
+    for lang in ("es", "en"):
+        xml = feed(lang, show, site, cat_names, rate, excluir=excluir)
+        if avisar:
+            check_feed(xml, lang)
+        with open(os.path.join(ROOT, "feeds", f"catalogo-{lang}.xml"), "w", encoding="utf-8") as f:
+            f.write(xml)
+    return len(excluir)
+
+
 def main():
     cfg = load_json("config.json", {})
     site = "https://" + (cfg.get("domain") or "dazmond.com").replace("https://", "").strip("/")
@@ -630,13 +662,10 @@ def main():
         with open(os.path.join(d, "index.html"), "w", encoding="utf-8") as f:
             f.write(product_page(p, site, cat_names))
 
-    os.makedirs(os.path.join(ROOT, "feeds"), exist_ok=True)
     rate = cfg.get("fx", {}).get("EUR", 0.92)
-    for lang in ("es", "en"):
-        xml = feed(lang, show, site, cat_names, rate)
-        check_feed(xml, lang)
-        with open(os.path.join(ROOT, "feeds", f"catalogo-{lang}.xml"), "w", encoding="utf-8") as f:
-            f.write(xml)
+    fuera = escribir_catalogos(show, site, cat_names, rate, avisar=True)
+    if fuera:
+        print(f"[escaparates] {fuera} productos fuera de los catálogos externos por la auditoría (siguen en la web)")
 
     landings = write_landings(load_json("catalog.json", {"menus": []}), show, site)
     urls = [f"{site}/"] + policy_pages(cfg, site) + landings + [f"{site}/p/{p['id']}/" for p in show]
