@@ -1,64 +1,74 @@
 {
-  "actualizado": "2026-12-07 01:42 UTC",
+  "actualizado": "2026-12-07 02:43 UTC",
   "desde": "20261205",
   "hoy": {
-    "visitantes": 1,
-    "visitantes_nuevos": 1,
-    "sesiones": 1,
-    "paginas": 1,
-    "fichas": 0,
+    "visitantes": 4,
+    "visitantes_nuevos": 4,
+    "sesiones": 4,
+    "paginas": 4,
+    "fichas": 2,
     "carritos": 0,
     "pagar_web": 0,
-    "sesiones_con_ficha": 0,
+    "sesiones_con_ficha": 2,
     "sesiones_con_carrito": 0,
     "sesiones_con_pagar": 0,
     "procedencia": {
-      "directo": 1
+      "directo": 4
     },
     "dispositivo": {
-      "ordenador": 1
+      "ordenador": 4
     },
     "idioma": {
-      "en": 1
+      "en": 4
     },
     "zona_horaria": {
-      "America/New_York": 1
+      "America/New_York": 2,
+      "Asia/Shanghai": 2
     },
-    "productos_mas_vistos": [],
+    "productos_mas_vistos": [
+      [
+        "Mono Stardust Monochrome",
+        1
+      ],
+      [
+        "Mono Ancho Prism Triangle",
+        1
+      ]
+    ],
     "productos_en_carrito": [],
     "productos_a_pagar": []
   },
   "ultimos_7_dias": {
-    "visitantes": 34,
-    "visitantes_nuevos": 34,
-    "sesiones": 34,
-    "paginas": 41,
-    "fichas": 28,
+    "visitantes": 37,
+    "visitantes_nuevos": 37,
+    "sesiones": 37,
+    "paginas": 44,
+    "fichas": 30,
     "carritos": 0,
     "pagar_web": 0,
-    "sesiones_con_ficha": 28,
+    "sesiones_con_ficha": 30,
     "sesiones_con_carrito": 0,
     "sesiones_con_pagar": 0,
     "procedencia": {
       "facebook": 19,
-      "directo": 14,
+      "directo": 17,
       "utm_threads": 1
     },
     "dispositivo": {
-      "ordenador": 20,
+      "ordenador": 23,
       "movil": 14
     },
     "idioma": {
-      "en": 30,
+      "en": 33,
       "es": 4
     },
     "zona_horaria": {
       "America/Los_Angeles": 19,
-      "Asia/Shanghai": 8,
-      "America/New_York": 4,
+      "Asia/Shanghai": 10,
+      "America/New_York": 5,
+      "Europe/Madrid": 1,
       "America/Toronto": 1,
-      "America/Bogota": 1,
-      "Europe/Madrid": 1
+      "America/Bogota": 1
     },
     "productos_mas_vistos": [
       [
@@ -78,27 +88,27 @@
         2
       ],
       [
-        "Bolso Cruzado con Estampado Completo",
+        "Mono Stardust Monochrome",
         1
       ],
       [
-        "Bolso Tote Placa Dorada · Oyster",
+        "Mono Ancho Prism Triangle",
         1
       ],
       [
-        "Conjunto Pijama Corto DAZ Art",
-        1
-      ],
-      [
-        "Gorro Pom-Pom Chalk",
-        1
-      ],
-      [
-        "Vestido Rose Quartz Nebula",
+        "Bolsa térmica de almuerzo",
         1
       ],
       [
         "Vestido Largo Místico",
+        1
+      ],
+      [
+        "Bolso cruzado All-Over Print",
+        1
+      ],
+      [
+        "Gorro Pom-Pom Chalk",
         1
       ]
     ],
