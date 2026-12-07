@@ -1,15 +1,15 @@
 {
   "key": "",
   "owner": "891c8a9d330d7ced174a2a53929b4b26e365eca63e3fd0649e6c10ab07123735",
-  "updated": "2026-12-07 21:47 UTC",
+  "updated": "2026-12-07 22:47 UTC",
   "totals": {
     "catalogo": 2753,
-    "a_la_vista": 1166,
-    "disenos_a_la_vista": 702,
-    "ocultos": 1587,
+    "a_la_vista": 1159,
+    "disenos_a_la_vista": 696,
+    "ocultos": 1594,
     "ia_revisados": 2687,
     "ia_pendientes": 0,
-    "con_boton_de_pago": 1166,
+    "con_boton_de_pago": 1159,
     "sin_boton_de_pago": 0,
     "seccion_dudosa": 0,
     "ventas_30_dias": 0,
@@ -19,23 +19,23 @@
   "reasons": {
     "Oculto": 439,
     "Vigilante": 1,
-    "Archivado": 247,
+    "Archivado": 254,
     "Ya no está en el proveedor": 100,
     "No es un producto (venía de Shopify)": 1,
     "Lo quitaste tú (AGOTADO)": 799
   },
   "suppliers": {
     "Printify": {
-      "visibles": 84,
-      "ocultos": 318
+      "visibles": 82,
+      "ocultos": 320
     },
     "Printful": {
       "visibles": 708,
       "ocultos": 61
     },
     "Shopify": {
-      "visibles": 217,
-      "ocultos": 908
+      "visibles": 212,
+      "ocultos": 913
     },
     "InterestPrint": {
       "visibles": 157,
@@ -4749,6 +4749,15 @@
       "why": "Archivado: calidad"
     },
     {
+      "id": "printify-6b0e17df52de3f08940de921",
+      "n": "Corbata Crest Medallion",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0e17df52de3f08940de921/63353/99207/crest-medallion-202612012-pattern-necktie.jpg?camera_label=front",
+      "c": "hombre/albornoz-pijama",
+      "pr": 31.99,
+      "why": "Archivado: imagen"
+    },
+    {
       "id": "printify-6b0db07f510fb7756a042b23",
       "n": "Corbata Estampada Royal Check",
       "s": "Printify",
@@ -6081,6 +6090,15 @@
       "why": "Archivado: calidad"
     },
     {
+      "id": "printify-6b06674fd3c2aadbe1007e0e",
+      "n": "Bata Estilo Kimono Art",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b06674fd3c2aadbe1007e0e/77572/29522/bata-tipo-kimono-daz-luxury-art-de-manga-larga.jpg?camera_label=front",
+      "c": "mujer/batas-pijamas",
+      "pr": 56.99,
+      "why": "Archivado: imagen"
+    },
+    {
       "id": "printify-6b08d1dfedc552ae3508a8e1",
       "n": "Taza Monogram D",
       "s": "Printify",
@@ -6688,6 +6706,15 @@
       "n": "Braguita Melting Pink Diamonds",
       "s": "Shopify",
       "img": "assets/products/shop/48102c117c38c51a2423.jpg",
+      "c": "mujer/ropa-interior",
+      "pr": 21.99,
+      "why": "Archivado: imagen"
+    },
+    {
+      "id": "shopify-design-all-over-print-womens-cotton-underwear-5",
+      "n": "Braguita de Algodón Crimson Kisses",
+      "s": "Shopify",
+      "img": "assets/products/shop/aa6cc3e287a75ea2820d.jpg",
       "c": "mujer/ropa-interior",
       "pr": 21.99,
       "why": "Archivado: imagen"
@@ -9402,6 +9429,15 @@
       "why": "Archivado: imagen"
     },
     {
+      "id": "shopify-design-womens-long-sleeve-dress-3",
+      "n": "Vestido Largo Rayas Segunda Piel",
+      "s": "Shopify",
+      "img": "assets/products/shop/116fcc83c69e37886056.jpg",
+      "c": "mujer/vestidos-monos-petos",
+      "pr": 24.99,
+      "why": "Archivado: imagen"
+    },
+    {
       "id": "shopify-mens-minimalist-pu-leather-wallet-paper-folded-wallet",
       "n": "Billetera Minimalista de Piel Sintética",
       "s": "Shopify",
@@ -11139,6 +11175,15 @@
       "why": "Lo quitaste tú (AGOTADO)"
     },
     {
+      "id": "shopify-design-womens-boxer-briefmade-in-usa-1",
+      "n": "Bragas Bóxer Esculturales Negras · Negro",
+      "s": "Shopify",
+      "img": "assets/products/shop/469e174eb55d6760f2a2.jpg",
+      "c": "mujer/ropa-interior",
+      "pr": 28.99,
+      "why": "Archivado: imagen"
+    },
+    {
       "id": "shopify-design-womens-seamless-underwearmade-in-usa",
       "n": "Braguita Bikini Sin Costuras Negra · Negro",
       "s": "Shopify",
@@ -12043,6 +12088,15 @@
       "n": "Sujetador sin costuras esencial negro · Negro",
       "s": "Shopify",
       "img": "assets/products/shop/c905b3722cafeab983e0.jpg",
+      "c": "mujer/ropa-interior",
+      "pr": 30.99,
+      "why": "Archivado: imagen"
+    },
+    {
+      "id": "shopify-design-womens-seamless-bramade-in-usa-2",
+      "n": "Sujetador sin costuras negro",
+      "s": "Shopify",
+      "img": "assets/products/shop/fdb8263d444250a51f15.jpg",
       "c": "mujer/ropa-interior",
       "pr": 30.99,
       "why": "Archivado: imagen"
@@ -13794,6 +13848,15 @@
       "why": "Archivado: imagen"
     },
     {
+      "id": "shopify-design-swimsuit-set-front-side-printingmade-in-usa-verde-medio-intenso",
+      "n": "Traje de baño halter Dazmond · Verde Medio Intenso",
+      "s": "Shopify",
+      "img": "assets/products/shop/37c0656dcd219992c5de.jpg",
+      "c": "mujer/trajes-bano",
+      "pr": 42.99,
+      "why": "Archivado: imagen"
+    },
+    {
       "id": "printify-6682f7eaabc218c5680b99db",
       "n": "Pieza Calcetines Daz Longitud",
       "s": "Printify",
@@ -14522,15 +14585,14 @@
     "Printify: 164 piezas leídas",
     "Printful: 769 piezas (0 actualizadas ahora)",
     "⏱ lectura de proveedores: 21 s",
-    "Productos en catálogo: 2753 · a la vista: 1167 · archivados: 1147",
+    "Productos en catálogo: 2753 · a la vista: 1160 · archivados: 1154",
     "⏱ catálogo, precios y limpieza: 0 s",
     "Stripe: ventas leídas de 0 productos",
     "Firebase: visitas leídas de 2667 piezas",
     "⏱ ventas, visitas y cupones: 4 s",
     "Campaña activa: gala-invierno · 582 ofertas · 24 regalos",
     "⏱ revisión con IA: 0 s",
-    "Vigilante: 1 correcciones en esta hora",
-    "⏱ vigilante: 5 s",
+    "⏱ vigilante: 0 s",
     "⏱ estudio de fotos: 0 s",
     "⏱ enlaces de pago: 0 s",
     "Cambio actualizado: 1 USD = 0.9204 EUR",
