@@ -36,6 +36,8 @@ jobs:
         run: python scripts/curador.py
 
       - name: 1c. Imagen de nivel lujo (nota de atractivo de cada foto; oculta sin borrar lo que no llega al mínimo)
+        timeout-minutes: 10
+        continue-on-error: true
         run: python scripts/imagen_lujo.py
 
       - name: 2. Mejora diaria (fichas con IA, más vendidos arriba, informe con ideas)

@@ -60,7 +60,7 @@ def ajustes(cfg):
     c = cfg.get("imagen_lujo", {})
     return {"activo": c.get("activo", True), "minimo": float(c.get("minimo", 6.0)),
             "por_vuelta": int(c.get("por_vuelta", 40)), "dias_repaso": int(c.get("dias_repaso", 30)),
-            "suelo": float(c.get("suelo_catalogo", 0.60))}
+            "suelo": float(c.get("suelo_catalogo", 0.60)), "minutos": float(c.get("minutos_por_vuelta", 6))}
 
 
 def foto_principal(p):
@@ -95,7 +95,7 @@ def puntuar(img_bytes):
     out = ai_vision.generate_json({"contents": [{"role": "user", "parts": [
         {"text": PROMPT},
         {"inline_data": {"mime_type": "image/jpeg", "data": base64.b64encode(img_bytes).decode()}}]}],
-        "generationConfig": {"responseMimeType": "application/json", "temperature": 0}})
+        "generationConfig": {"responseMimeType": "application/json", "temperature": 0}}, timeout=45)
     if not isinstance(out, dict):
         return None
     nota = nota_total(out)
@@ -159,15 +159,21 @@ def main():
             or (notas.get(p["id"]) or {}).get("fecha", "") < caduca]
     cola = ocultos + pend
     hechos, ocultadas, vueltas, fallos_ia = 0, [], [], 0
+    import time
+    fin = time.time() + a["minutos"] * 60  # nunca retrasa la vuelta de la tienda: tope de tiempo
     for p in cola:
-        if hechos >= a["por_vuelta"]:
+        if hechos >= a["por_vuelta"] or time.time() > fin:
             break
         img = foto_principal(p)
         raw = bajar(img, site) if img else None
         if not raw:
             continue
         hechos += 1
+        t0 = time.time()
         r = puntuar(raw)
+        if time.time() - t0 > 90:  # la IA va muy lenta (límite de uso): se sigue en la próxima vuelta
+            log("La IA va lenta: sigo en la próxima vuelta.")
+            break
         if not r:
             fallos_ia += 1
             if fallos_ia >= 3 or getattr(ai_vision, "DAY_LIMIT_HIT", False):
