@@ -187,12 +187,34 @@ def product_page(p, site, cat_names):
 
 
 # --------------------------------------------------------------- catálogos (feeds)
+COLOR_EN = {"blanco": "White", "blanca": "White", "negro": "Black", "negra": "Black", "morado": "Purple", "morada": "Purple",
+            "rojo": "Red", "roja": "Red", "amarillo": "Yellow", "amarilla": "Yellow", "rosa": "Pink", "gris": "Gray",
+            "verde": "Green", "dorado": "Gold", "dorada": "Gold", "azul": "Blue", "marron": "Brown", "marrón": "Brown",
+            "plateado": "Silver", "plateada": "Silver", "naranja": "Orange", "beis": "Beige", "claro": "Light",
+            "oscuro": "Dark", "marino": "Navy", "celeste": "Sky Blue", "burdeos": "Burgundy", "crema": "Cream", "y": "&",
+            "medio": "Medium", "media": "Medium", "profundo": "Deep", "profunda": "Deep", "intenso": "Deep", "pastel": "Pastel",
+            "fucsia": "Fuchsia", "turquesa": "Turquoise", "lila": "Lilac", "caqui": "Khaki", "granate": "Maroon", "vino": "Wine",
+            "oro": "Gold", "plata": "Silver", "arena": "Sand", "menta": "Mint", "coral": "Coral", "mostaza": "Mustard",
+            "cielo": "Sky", "real": "Royal", "bebe": "Baby", "bebé": "Baby", "oliva": "Olive", "salmon": "Salmon", "salmón": "Salmon",
+            "púrpura": "Purple", "purpura": "Purple", "neón": "Neon", "neon": "Neon", "carmesí": "Crimson", "anaranjado": "Orange",
+            "fuerte": "Hot", "marfil": "Ivory", "vainilla": "Vanilla"}
+
+
+def color_en(c):
+    """El catálogo en inglés no debe llevar colores en español (Google lo trata como dato de otro idioma)."""
+    c = re.sub(r"\(?Dise[ñn]o [ií]ntegramente estampado\)?", "(All-over print)", c)
+    out = re.sub(r"[A-Za-zÁÉÍÓÚáéíóúñÑ]+", lambda m: COLOR_EN.get(m.group(0).lower(), m.group(0)), c)
+    adj = "Light|Dark|Navy|Deep|Medium|Imperial|Pastel|Royal|Baby|Sky|Neon|Crimson|Hot|Orange"
+    return re.sub(rf"\b(Blue|Gray|Green|Red|Pink|Purple|Yellow|Brown|Orange|Gold)((?: (?:{adj}))+)\b",
+                  lambda m: f"{m.group(2).strip()} {m.group(1)}", out)  # «Azul medio profundo» → Medium Deep Blue
+
+
 def feed(lang, products, site, cat_names, rate):
     items = []
     seen_ids = set()
     for p in products:
         name = p.get(f"name_{lang}", p.get("name_en", ""))
-        color_txt = p.get("color") or ""
+        color_txt = color_en(p.get("color") or "") if lang == "en" else (p.get("color") or "")
         titulo = name if len(name) >= 40 else (name + (f" - {color_txt}" if color_txt and color_txt.lower() not in name.lower() else "") + " | DAZMOND & Co.")
         desc = envio_veraz(p.get(f"desc_{lang}") or p.get("desc_en") or name).replace("\n", " ")
         imgs = list(dict.fromkeys(absolute(site, u) for u in p["display_images"]))  # sin fotos repetidas
