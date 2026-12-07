@@ -64,7 +64,27 @@
       back: 'Volver a la tienda',
       b_top1: 'Nº 1 en Ventas', b_bestseller: 'Más vendido', b_lowstock: 'Edición Limitada · Últimas unidades', b_hot: 'Alta demanda', b_new: 'Novedad',
       secure: 'Pago 100 % seguro', more: 'Ver más piezas', sub_gift: 'Únete y recibe un {n} % de regalo en tu primera compra.', cookie_t: 'Usamos analítica para entender qué piezas gustan más y mejorar la tienda. ¿Nos lo permites?', accept: 'Aceptar', reject: 'Rechazar', until: 'Hasta el', gifts: 'Selección de regalos', offers_t: 'La selección de la campaña', view_all: 'Ver toda la selección', men_cta: 'Descubrir Hombre', women_cta: 'Descubrir Mujer',
-      d_make: 'Detalles de confección', d_guide: 'Guía de tallas', d_ship: 'Envío y devoluciones', d_ship_t: 'Confección en 2–7 días laborables y envío internacional con seguimiento en 5–15 días laborables. Devolución o reposición gratuita si la pieza llega defectuosa.', d_material: 'Material', d_color: 'Color', d_made: 'Confeccionada bajo demanda, solo para ti.', zoom: 'Toca la imagen para ampliarla', camp_off: 'Ahora no hay ninguna campaña activa.'
+      d_make: 'Detalles de confección', d_guide: 'Guía de tallas y cómo medirte',
+      g_unit: 'Unidades', g_size: 'Talla', g_both: 'Medidas en centímetros y pulgadas. En piezas hechas a medida es normal una pequeña variación.',
+      g_body: 'Medidas del cuerpo: compáralas con las tuyas.', g_garment: 'Medidas de la prenda. Si prefieres un ajuste holgado, elige la talla mayor.',
+      how_t: 'Cómo medirte', how_tip: 'Usa una cinta métrica flexible, sobre ropa ligera, sin apretar. Si dudas entre dos tallas, elige la mayor para un ajuste cómodo.',
+      how_chest: 'Pecho: rodea con la cinta la parte más ancha del pecho, por debajo de las axilas y por la espalda. Mantenla recta y ajustada, sin apretar.',
+      how_waist: 'Cintura: mide alrededor de tu cintura natural, la parte más estrecha del torso, normalmente justo encima del ombligo. Respira con normalidad.',
+      how_hip: 'Cadera: mide alrededor de la parte más ancha de la cadera y los glúteos, con los pies juntos.',
+      how_length: 'Largo: extiende en plano una prenda parecida que ya tengas y mide desde el punto más alto del hombro (o desde la cintura, en pantalones y faldas) hasta el bajo.',
+      how_foot: 'Pie: apoya el pie en un folio pegado a una pared, marca el dedo más largo y el talón, y mide la distancia entre las dos marcas. Mide los dos pies y usa el mayor.',
+      how_shoulder: 'Hombros: mide de la punta de un hombro a la del otro por la parte alta de la espalda.',
+      how_sleeve: 'Manga: con el brazo ligeramente doblado, mide desde la punta del hombro hasta la muñeca.',
+      how_inseam: 'Entrepierna: mide desde la parte alta del interior del muslo hasta el tobillo.',
+      fit_t: 'Encuentra mi talla', fit_help: 'Escribe tu medida y te marcamos la talla.', fit_calc: 'Calcular mi talla',
+      fit_res: 'Tu talla recomendada', fit_marked: 'Ya está marcada arriba.', fit_nobtn: 'Elígela entre las tallas disponibles.',
+      fit_between: 'Estás entre las tallas {a} y {b}. Mira la guía de tallas: la {a} es más ajustada y la {b} más holgada.',
+      fit_diff: 'Tus medidas apuntan a tallas distintas ({l}). Mira la guía de tallas para decidir.',
+      fit_below: 'Tu medida es menor que la talla más pequeña de la guía. Escríbenos y te ayudamos.',
+      fit_above: 'Tu medida es mayor que la talla más grande de la guía. Escríbenos y te ayudamos.',
+      fit_bad: 'Revisa el número que has escrito.', fit_see: 'Ver la guía de tallas',
+      fit_none_t: '¿Dudas con la talla?', fit_none: 'Todavía no tenemos la tabla de medidas de esta pieza. Mídete como se explica en «Cómo medirte» y escríbenos tu medida: te decimos la talla.',
+      fit_ask: 'Escríbenos tu medida', fit_mail: 'Ayuda con la talla', d_ship: 'Envío y devoluciones', d_ship_t: 'Confección en 2–7 días laborables y envío internacional con seguimiento en 5–15 días laborables. Devolución o reposición gratuita si la pieza llega defectuosa.', d_material: 'Material', d_color: 'Color', d_made: 'Confeccionada bajo demanda, solo para ti.', zoom: 'Toca la imagen para ampliarla', camp_off: 'Ahora no hay ninguna campaña activa.'
     },
     en: {
       topbar: 'Tracked international shipping · Made to order · Secure checkout',
@@ -120,7 +140,27 @@
       back: 'Back to the store',
       b_top1: 'No. 1 Best Seller', b_bestseller: 'Best Seller', b_lowstock: 'Limited Edition · Last pieces', b_hot: 'In high demand', b_new: 'New',
       secure: '100% secure payment', more: 'Show more pieces', sub_gift: 'Join and get {n}% off your first order.', cookie_t: 'We use analytics to understand which pieces you love and improve the store. May we?', accept: 'Accept', reject: 'Decline', until: 'Until', gifts: 'The gift selection', offers_t: 'The campaign selection', view_all: 'View the full selection', men_cta: 'Discover Men', women_cta: 'Discover Women',
-      d_make: 'Tailoring details', d_guide: 'Size guide', d_ship: 'Shipping & returns', d_ship_t: 'Made in 2–7 business days and shipped internationally with tracking in 5–15 business days. Free replacement or refund if your piece arrives defective.', d_material: 'Material', d_color: 'Colour', d_made: 'Made to order, just for you.', zoom: 'Tap the image to zoom in', camp_off: 'There is no active campaign right now.'
+      d_make: 'Tailoring details', d_guide: 'Size guide & how to measure',
+      g_unit: 'Units', g_size: 'Size', g_both: 'Measurements in centimetres and inches. A small variation is normal in made-to-order pieces.',
+      g_body: 'Body measurements: compare them with your own.', g_garment: 'Garment measurements. If you prefer a relaxed fit, choose the larger size.',
+      how_t: 'How to measure', how_tip: 'Use a flexible measuring tape over light clothing, snug but not tight. If you are between two sizes, choose the larger one for a comfortable fit.',
+      how_chest: 'Chest: wrap the tape around the fullest part of your chest, under your armpits and across your shoulder blades. Keep it level and snug, not tight.',
+      how_waist: 'Waist: measure around your natural waistline, the narrowest part of your torso, usually just above the belly button. Breathe normally.',
+      how_hip: 'Hips: measure around the fullest part of your hips and seat, keeping your feet together.',
+      how_length: 'Length: lay a similar piece you already own flat and measure from the highest point of the shoulder (or the waistband, for pants and skirts) down to the hem.',
+      how_foot: 'Foot: stand on a sheet of paper against a wall, mark your longest toe and your heel, and measure the distance between the marks. Measure both feet and use the larger.',
+      how_shoulder: 'Shoulders: measure from the tip of one shoulder to the other across the upper back.',
+      how_sleeve: 'Sleeve: with your arm slightly bent, measure from the tip of the shoulder to the wrist.',
+      how_inseam: 'Inseam: measure from the top of your inner thigh down to the ankle.',
+      fit_t: 'Find my size', fit_help: 'Enter your measurement and we will select your size.', fit_calc: 'Find my size',
+      fit_res: 'Your recommended size', fit_marked: 'It is already selected above.', fit_nobtn: 'Pick it from the available sizes.',
+      fit_between: 'You are between sizes {a} and {b}. Check the size guide: {a} is closer-fitting and {b} is roomier.',
+      fit_diff: 'Your measurements point to different sizes ({l}). Check the size guide to decide.',
+      fit_below: 'Your measurement is below our smallest size in the guide. Write to us and we will help.',
+      fit_above: 'Your measurement is above our largest size in the guide. Write to us and we will help.',
+      fit_bad: 'Please check the number you entered.', fit_see: 'See the size guide',
+      fit_none_t: 'Unsure about your size?', fit_none: 'We do not have a measurement chart for this piece yet. Measure yourself as shown in "How to measure" and send us your measurement: we will tell you your size.',
+      fit_ask: 'Send us your measurement', fit_mail: 'Size help', d_ship: 'Shipping & returns', d_ship_t: 'Made in 2–7 business days and shipped internationally with tracking in 5–15 business days. Free replacement or refund if your piece arrives defective.', d_material: 'Material', d_color: 'Colour', d_made: 'Made to order, just for you.', zoom: 'Tap the image to zoom in', camp_off: 'There is no active campaign right now.'
     }
   };
 
@@ -480,6 +520,154 @@
     return p;
   }
 
+  /* ---------- Guía de tallas: cm y pulgadas, cómo medirte y recomendador ---------- */
+  const SIZE_ALIAS = { XXS: '2XS', XXL: '2XL', XXXL: '3XL', XXXXL: '4XL', XXXXXL: '5XL', XXXXXXL: '6XL' };
+  const sizeTok = x => { const s = String(x == null ? '' : x).replace(/\s+/g, '').toUpperCase(); return SIZE_ALIAS[s] || s; };
+  function sizeTokens(label) {  /* XL, 2XL, US7, EU40... para casar una fila de la guía con un botón de talla */
+    const set = new Set([sizeTok(label)]);
+    String(label || '').replace(/(US|UK|EUR?|CN)\s*([0-9]+(?:\.[0-9])?)/gi, (m, a, n) => { set.add((/^EU/i.test(a) ? 'EU' : a.toUpperCase()) + n); return m; });
+    return set;
+  }
+  const UNIT_KEY = 'dz_unit';
+  function defaultUnit() {
+    const sv = store.get(UNIT_KEY, null);
+    if (sv === 'cm' || sv === 'in') return sv;
+    const nav = (navigator.language || '').toLowerCase();
+    return (/-(us|lr|mm)$/.test(nav) || (S.lang === 'en' && !/-(gb|au|ie|nz|za|in|ca)$/.test(nav) && nav.indexOf('-') < 0)) ? 'in' : 'cm';
+  }
+  const fmtN = n => { const r = Math.round(n * 10) / 10; return (r % 1 ? r.toFixed(1) : String(r)); };
+  const fmtR = a => !a ? '—' : (a[0] === a[1] ? fmtN(a[0]) : fmtN(a[0]) + '–' + fmtN(a[1]));
+  const normOK = sc => !!(sc && sc.norm && sc.norm.cols && sc.norm.cols.length && sc.norm.sizes && sc.norm.sizes.length);
+  const colName = c => (S.lang === 'es' ? c.es : c.en) || c.en || c.es || '';
+  const REC_KEYS = ['chest', 'waist', 'hip', 'foot'];
+
+  function guideTableNorm(norm, unit) {  /* la medida principal en la unidad elegida y la otra debajo, siempre las dos */
+    const o = unit === 'cm' ? 'in' : 'cm';
+    return `<table><thead><tr><th>${t('g_size')}</th>${norm.cols.map(c => `<th>${esc(colName(c))}</th>`).join('')}</tr></thead><tbody>${norm.sizes.map((s, i) =>
+      `<tr><td>${esc(s)}</td>${norm.cols.map(c => `<td><b>${fmtR(c[unit][i])}</b> ${unit}<small>${fmtR(c[o][i])} ${o}</small></td>`).join('')}</tr>`).join('')}</tbody></table>`;
+  }
+  function howKeys(p, sc) {  /* qué medidas explicar: las de la tabla; si no hay tabla, las de la prenda */
+    if (normOK(sc)) { const ks = sc.norm.cols.map(c => c.k).filter(k => k !== 'other'); if (ks.length) return Array.from(new Set(ks)); }
+    const cat = ((p.categories || [''])[0] || '').toLowerCase();
+    if (/^calzado/.test(cat)) return ['foot'];
+    if (/pantalon|falda|banador|bañador|short/.test(cat)) return ['waist', 'hip', 'inseam'];
+    if (/vestido|mono|conjunto/.test(cat)) return ['chest', 'waist', 'hip', 'length'];
+    return ['chest', 'waist', 'hip', 'length', 'shoulder', 'sleeve'];
+  }
+  const isApparel = p => (p.sizes || []).some(s => !/one ?size|talla [uú]nica|^unica$|oz\b|[″"]|×|\d\s*x\s*\d|\bml\b/i.test(s));
+
+  function guideBlock(p) {
+    const sc = p.size_chart, has = sc && sc.rows && sc.rows.length, nrm = normOK(sc);
+    const imgs = (has ? [] : (p.size_guide || [])).map(u => `<img src="${esc(abs(u))}" alt="${t('d_guide')}" loading="lazy" class="guide-img">`).join('');
+    let table = '';
+    if (nrm) {
+      const note = (S.lang === 'es' ? sc.notes_es : sc.notes_en);
+      table = `<div class="unit-row"><span class="eyebrow">${t('g_unit')}</span>${unitSeg()}</div><div class="size-table" id="sizeTable">${guideTableNorm(sc.norm, defaultUnit())}</div>
+        <p class="note">${t('g_both')} ${sc.norm.body ? t('g_body') : t('g_garment')}</p>${note && !/^(Body|Garment|Medidas)/.test(note) ? `<p class="note">${esc(note)}</p>` : ''}`;
+    } else if (has) {  /* tabla que no se pudo ordenar en columnas: se enseña tal cual */
+      table = `<div class="size-table"><table><thead><tr>${((S.lang === 'es' && sc.headers_es) || sc.headers || []).map(h => `<th>${esc(h)}</th>`).join('')}</tr></thead>
+        <tbody>${sc.rows.map(r => `<tr>${r.map(c => `<td>${esc(c)}</td>`).join('')}</tr>`).join('')}</tbody></table>${sc.unit ? `<p class="note">${esc(sc.unit)}</p>` : ''}</div>`;
+    }
+    const how = isApparel(p) ? `<div class="how"><p class="eyebrow">${t('how_t')}</p><ol>${howKeys(p, sc).map(k => `<li>${t('how_' + k)}</li>`).join('')}</ol><p class="note">${t('how_tip')}</p></div>` : '';
+    if (!table && !imgs && !how) return '';
+    return `<details id="guideBox"><summary>${t('d_guide')}</summary><div class="body" style="white-space:normal">${table}${imgs}${how}</div></details>`;
+  }
+  function unitSeg() {
+    const u = defaultUnit();
+    return `<span class="seg" role="group" aria-label="${t('g_unit')}"><button type="button" data-unit="cm" class="${u === 'cm' ? 'sel' : ''}">cm</button><button type="button" data-unit="in" class="${u === 'in' ? 'sel' : ''}">in</button></span>`;
+  }
+  /* El recomendador solo existe si hay medidas reales del cuerpo o de la prenda en la tabla */
+  function fitBlock(p) {
+    if (!isApparel(p)) return '';
+    const sc = p.size_chart, cols = normOK(sc) ? sc.norm.cols.filter(c => REC_KEYS.includes(c.k)) : [];
+    if (!cols.length) {
+      return `<details class="fit" id="fit"><summary>${t('fit_none_t')}</summary><div class="fit-body"><p>${t('fit_none')}</p>
+        <a class="btn btn-block" id="fitAsk" href="mailto:support@dazmond.com?subject=${encodeURIComponent(t('fit_mail') + ': ' + (p['name_' + S.lang] || p.name_en) + ' (' + p.id + ')')}">${t('fit_ask')}</a></div></details>`;
+    }
+    const u = defaultUnit();
+    return `<details class="fit" id="fit"><summary>${t('fit_t')}</summary><div class="fit-body"><p class="note" style="margin-top:0">${t('fit_help')}</p>
+      <div class="unit-row">${unitSeg()}</div>
+      <div class="fit-fields">${cols.map(c => `<label><span>${esc(colName(c))}</span><span class="inp"><input type="text" inputmode="decimal" autocomplete="off" data-fit="${c.k}" aria-label="${esc(colName(c))}"><em class="u">${u}</em></span></label>`).join('')}</div>
+      <p class="fit-out" id="fitOut" aria-live="polite"></p></div></details>`;
+  }
+
+  /* Busca la talla de una columna para un valor v (en la unidad `unit`). Devuelve {ok:i} | {between:[i,j]} | {below} | {above} */
+  function pickSize(col, unit, v) {
+    const arr = col[unit], ent = [];
+    arr.forEach((a, i) => { if (a) ent.push({ i, lo: a[0], hi: a[1] }); });
+    if (!ent.length) return null;
+    ent.sort((a, b) => a.lo - b.lo);
+    const minTol = unit === 'cm' ? 0.15 : 0.06;  /* solo redondeo: lo demás lo marca la distancia entre tallas */
+    const hits = ent.filter((e, k) => {
+      if (e.hi > e.lo) return v >= e.lo && v <= e.hi;  /* intervalo del proveedor: dentro o fuera */
+      const gaps = [k > 0 ? e.lo - ent[k - 1].hi : Infinity, k < ent.length - 1 ? ent[k + 1].lo - e.hi : Infinity].filter(isFinite);
+      const tol = Math.max(minTol, (gaps.length ? Math.min.apply(null, gaps) : 2) * 0.25);  /* hasta un cuarto de la distancia a la talla vecina */
+      return Math.abs(v - e.lo) <= tol;
+    });
+    if (hits.length === 1) return { ok: hits[0].i };
+    if (hits.length > 1) return { between: [hits[0].i, hits[hits.length - 1].i] };
+    if (v < ent[0].lo) return { below: true };
+    if (v > ent[ent.length - 1].hi) return { above: true };
+    const lower = ent.filter(e => e.hi < v).pop(), upper = ent.find(e => e.lo > v);
+    return { between: [lower.i, upper.i] };
+  }
+
+  function bindGuide(p, pickBtn) {
+    const sc = p.size_chart, nrm = normOK(sc);
+    const fields = $$('#fit [data-fit]');
+    let unit = defaultUnit();
+    const out = $('#fitOut');
+    const hint = idxs => { $$('#sizes button').forEach(b => b.classList.remove('hint')); idxs.forEach(i => { const b = btnFor(i); if (b) b.classList.add('hint'); }); };
+    const btnFor = i => { const want = new Set(); [sc.norm.sizes[i]].concat((sc.norm.alias || [])[i] || []).forEach(x => sizeTokens(x).forEach(y => want.add(y)));
+      return $$('#sizes button').find(b => Array.from(sizeTokens(b.dataset.size)).some(x => want.has(x))); };
+    const say = (html, cls) => { out.className = 'fit-out ' + (cls || ''); out.innerHTML = html; };
+    const calc = () => {
+      hint([]);
+      const vals = fields.map(f => ({ k: f.dataset.fit, raw: f.value.trim().replace(',', '.') })).filter(x => x.raw !== '');
+      if (!vals.length) { say(''); return; }
+      const res = [];
+      for (const x of vals) {
+        const v = parseFloat(x.raw);
+        if (!isFinite(v) || v < 5 || v > 250) { say(t('fit_bad'), 'bad'); return; }
+        const r = pickSize(sc.norm.cols.find(c => c.k === x.k), unit, v);
+        if (r) res.push(r);
+      }
+      if (res.some(r => r.below)) { say(t('fit_below') + ' ' + askLink(), 'warn'); return; }
+      if (res.some(r => r.above)) { say(t('fit_above') + ' ' + askLink(), 'warn'); return; }
+      const label = i => sc.norm.sizes[i];
+      const oks = Array.from(new Set(res.filter(r => r.ok !== undefined).map(r => r.ok)));
+      const bet = res.filter(r => r.between);
+      if (oks.length === 1 && !bet.length) {
+        const b = btnFor(oks[0]);
+        if (b) { b.click(); say(`<span class="fit-size">${esc(label(oks[0]))}</span> ${t('fit_res')} · ${t('fit_marked')}`, 'good'); }
+        else say(`<span class="fit-size">${esc(label(oks[0]))}</span> ${t('fit_res')} · ${t('fit_nobtn')}`, 'good');
+        return;
+      }
+      const idx = Array.from(new Set(oks.concat.apply(oks, bet.map(r => r.between)))).sort((a, b) => a - b);
+      hint(idx);
+      if (bet.length === 1 && !oks.length) say(t('fit_between').replace(/\{a\}/g, `<b>${esc(label(bet[0].between[0]))}</b>`).replace(/\{b\}/g, `<b>${esc(label(bet[0].between[1]))}</b>`) + ' ' + seeGuide(), 'warn');
+      else say(t('fit_diff').replace('{l}', idx.map(i => esc(label(i))).join(' / ')) + ' ' + seeGuide(), 'warn');
+    };
+    const askLink = () => `<a href="mailto:support@dazmond.com?subject=${encodeURIComponent(t('fit_mail') + ': ' + (p['name_' + S.lang] || p.name_en) + ' (' + p.id + ')')}">${t('fit_ask')}</a>`;
+    const seeGuide = () => `<a href="#guideBox" data-openguide>${t('fit_see')}</a>`;
+    if (nrm && fields.length) {
+      fields.forEach(f => { f.addEventListener('input', calc); });
+      out.addEventListener('click', e => { if (e.target.closest('[data-openguide]')) { e.preventDefault(); const g = $('#guideBox'); if (g) { g.open = true; g.scrollIntoView({ behavior: 'smooth', block: 'start' }); } } });
+    }
+    const ask = $('#fitAsk');
+    if (ask) ask.onclick = e => { const btn = document.getElementById('dzc-btn'), box = document.getElementById('dzc'); if (btn && box) { e.preventDefault(); if (box.hasAttribute('hidden')) btn.click(); } };
+    $$('.seg button').forEach(b => b.onclick = () => {
+      const to = b.dataset.unit;
+      if (to === unit) return;
+      fields.forEach(f => { const v = parseFloat(f.value.replace(',', '.')); if (isFinite(v) && f.value.trim() !== '') f.value = fmtN(to === 'in' ? v / 2.54 : v * 2.54); });
+      unit = to; store.set(UNIT_KEY, unit);
+      $$('.seg button').forEach(x => x.classList.toggle('sel', x.dataset.unit === unit));
+      $$('#fit .u').forEach(x => { x.textContent = unit; });
+      const tb = $('#sizeTable'); if (tb && nrm) tb.innerHTML = guideTableNorm(sc.norm, unit);
+      if (nrm && fields.length) calc();
+    });
+  }
+
   /* ---------- Ficha de producto ---------- */
   async function productView(id) {
     if (!S.byId[id]) { homeView(); return; }
@@ -500,13 +688,7 @@
     const info = (S.catalog.menus.find(m => m.groups.some(g => g.id === (p.categories || [''])[0].split('/')[0])) || {});
     const aiDet = p['details_' + S.lang];
     const details = aiDet ? aiDet : [p.material ? `${t('d_material')}: ${p.material}` : '', p.color ? `${t('d_color')}: ${p.color}` : '', t('d_made')].filter(Boolean).join('\n');
-    const sc = p.size_chart;
-    const guideTable = sc && sc.rows && sc.rows.length ? `<div class="size-table"><table><thead><tr>${((S.lang === 'es' && sc.headers_es) || sc.headers || []).map(h => `<th>${esc(h)}</th>`).join('')}</tr></thead>
-      <tbody>${sc.rows.map(r => `<tr>${r.map(c => `<td>${esc(c)}</td>`).join('')}</tr>`).join('')}</tbody></table>
-      ${sc.unit ? `<p class="note">${esc(sc.unit)}</p>` : ''}${(S.lang === 'es' ? sc.notes_es : sc.notes_en) ? `<p class="note">${esc(S.lang === 'es' ? sc.notes_es : sc.notes_en)}</p>` : ''}</div>` : '';
-    /* la tabla propia, con el estilo de la casa; la imagen del proveedor solo si no se pudo leer */
-    const guideImgs = (sc && sc.rows && sc.rows.length ? [] : (p.size_guide || [])).map(u => `<img src="${esc(abs(u))}" alt="${t('d_guide')}" loading="lazy" class="guide-img">`).join('');
-    const guide = guideTable || guideImgs ? `<details><summary>${t('d_guide')}</summary><div class="body" style="white-space:normal">${guideTable}${guideImgs}</div></details>` : '';
+    const guide = guideBlock(p);
     app.innerHTML = `<section>
       <div class="pdp">
         <div><div class="gallery" id="gallery">${shots}</div>
@@ -521,7 +703,8 @@
           ${siblings(p).length > 1 ? `<p class="eyebrow" style="margin-top:26px">${t('color')}${p.color ? ' · ' + esc(p.color) : ''}</p>
             <div class="swatches">${siblings(p).map(q => `<a href="${plink(q)}" class="${q.id === p.id ? 'sel' : ''}" title="${esc(q.color || '')}" aria-label="${esc(q.color || q.name_en)}">${q.img ? `<img src="${esc(abs(q.img))}" alt="" loading="lazy">` : '<span>' + esc((q.color || '·').slice(0, 2)) + '</span>'}</a>`).join('')}</div>` : ''}
           ${p.sizes && p.sizes.length ? `<p class="eyebrow" style="margin-top:26px">${t('size')}</p>
-            <div class="options" id="sizes">${p.sizes.map(s => `<button type="button" data-size="${esc(s)}">${esc(s)}</button>`).join('')}</div><p class="note">${t('size_conf')}</p>` : '<div style="height:22px"></div>'}
+            <div class="options" id="sizes">${p.sizes.map(s => `<button type="button" data-size="${esc(s)}">${esc(s)}</button>`).join('')}</div><p class="note">${t('size_conf')}</p>
+            ${fitBlock(p)}` : '<div style="height:22px"></div>'}
           <div class="actions">
             ${canBuy ? `<button class="btn btn-solid btn-block" id="buyBtn">${t('buy')}</button>
             <button class="btn btn-block" id="addBtn">${t('add')}</button>` : `<p class="muted">${t('soon')}</p>`}
@@ -541,7 +724,8 @@
     </section>`;
     bindZoom();
     track('views', p.id); MED.step('ficha', p.id);
-    $$('#sizes button').forEach(b => { b.onclick = () => { size = b.dataset.size; $$('#sizes button').forEach(x => x.classList.toggle('sel', x === b)); }; });
+    $$('#sizes button').forEach(b => { b.onclick = () => { size = b.dataset.size; $$('#sizes button').forEach(x => x.classList.toggle('sel', x === b)); $$('#sizes button').forEach(x => x.classList.remove('hint')); }; });
+    bindGuide(p);
     try {  /* visita desde Google Shopping con la talla del anuncio (?size=M): queda ya marcada */
       const qs = new URLSearchParams(location.search).get('size');
       const b = qs && $$('#sizes button').find(x => x.dataset.size === qs);

@@ -35,6 +35,11 @@ jobs:
       - name: 1. Motor autónomo (productos, precios, campañas, cupones, orden, etiquetas)
         run: python scripts/autonomous_store_engine.py
 
+      - name: 1a. Guías de tallas en cm y pulgadas (solo medidas reales: tablas de proveedores, catálogo de Printful y fotos de guía)
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python scripts/guias_tallas.py || echo "Guías de tallas: sin cambios esta vez"
+
       - name: 1b. Páginas de producto y catálogos para Google, Bing, Pinterest, Meta y TikTok
         run: python scripts/feeds_and_pages.py
 
