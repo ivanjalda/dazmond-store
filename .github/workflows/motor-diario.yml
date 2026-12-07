@@ -43,6 +43,11 @@ jobs:
       - name: 1b. Páginas de producto y catálogos para Google, Bing, Pinterest, Meta y TikTok
         run: python scripts/feeds_and_pages.py
 
+      - name: 1c. Aviso diario a Bing con IndexNow (páginas nuevas o cambiadas)
+        continue-on-error: true
+        timeout-minutes: 3
+        run: python scripts/indexnow.py
+
       - name: 2. Informe diario por Telegram
         run: python scripts/daily_report.py
 
