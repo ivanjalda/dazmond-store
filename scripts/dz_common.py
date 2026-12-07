@@ -220,6 +220,13 @@ _VERAZ = [
     (r"\benv[ií]os? disponibles? a todo el mundo\b", "envío internacional con seguimiento"),
     (r"\b(env[ií]an?|enviad[oa]s?|se env[ií]a|entregamos|enviamos|disponibles?) a todo el mundo\b",
      r"\1 a nivel internacional con seguimiento"),
+    # «exclusividad worldwide», «y disponibilidad mundial»: también son promesas de alcance mundial (auditoría externa)
+    (r"\s+and worldwide (?:availability|shipping|delivery)\b", ""),
+    (r"\bworldwide (?:availability|reach)\b", ""),
+    (r"\b(exclusivity|availability|delivery|reach|clients|customers|buyers|collectors|audience) worldwide\b", r"\1"),
+    (r"\benv[ií]os? (?:internacionales? )?(?:a|en|por) (?:todo el mundo|el mundo entero)\b", "envío internacional con seguimiento"),
+    (r"\s+(?:en|de) (?:todo el mundo|el mundo entero|nivel mundial)\b", ""),   # «exclusividad en todo el mundo»; «para todo el mundo» (= para todos) se respeta
+    (r"\b(clients|customers|collectors|buyers) globally\b", r"\1"),
 ]
 
 
