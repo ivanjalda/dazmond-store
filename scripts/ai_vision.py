@@ -62,8 +62,8 @@ def _models():
     return [first] + [m for m in FALLBACK_MODELS if m != first]
 
 
-def generate(body, timeout=150):
-    """Devuelve el texto de la respuesta, o None (motivo en LAST_ERROR).
+def generate(body, timeout=150, raw=False):
+    """Devuelve el texto de la respuesta, o None (motivo en LAST_ERROR). Con raw=True devuelve la respuesta entera.
     DAY_LIMIT_HIT = True cuando TODOS los modelos de TODAS las claves están agotados."""
     global LAST_ERROR, DAY_LIMIT_HIT
     LAST_ERROR = ""
@@ -75,6 +75,8 @@ def generate(body, timeout=150):
             for attempt in range(2):
                 try:
                     res = request(url, "POST", body=body, timeout=timeout, retries=0)
+                    if raw:
+                        return res
                     return res["candidates"][0]["content"]["parts"][0]["text"]
                 except Exception as e:
                     err = str(e)
@@ -112,6 +114,32 @@ def generate_json(body, timeout=150):
         except ValueError:
             out = None
     return out if isinstance(out, dict) else None
+
+
+def generate_search(body, timeout=180):
+    """Como generate(), pero con la búsqueda de Google del propio Gemini (herramienta google_search).
+    Si el modelo o la clave no la admiten, sigue sin ella. Devuelve (texto, fuentes, con_busqueda);
+    fuentes = [{"title", "url"}] citadas por Gemini (solo referencia interna). Sin respuesta: (None, [], False)."""
+    con = dict(body)
+    con["tools"] = [{"google_search": {}}]
+    res = generate(con, timeout, raw=True)
+    buscada = res is not None
+    if res is None and not DAY_LIMIT_HIT:
+        res = generate(body, timeout, raw=True)  # sin búsqueda
+    if not isinstance(res, dict):
+        return None, [], False
+    try:
+        cand = res["candidates"][0]
+        texto = "".join(p.get("text", "") for p in cand["content"]["parts"])
+    except (KeyError, IndexError, TypeError):
+        return None, [], False
+    fuentes, vistos = [], set()
+    for ch in (cand.get("groundingMetadata") or {}).get("groundingChunks") or []:
+        w = ch.get("web") or {}
+        if w.get("uri") and w["uri"] not in vistos:
+            vistos.add(w["uri"])
+            fuentes.append({"title": str(w.get("title", ""))[:120], "url": w["uri"]})
+    return texto, fuentes[:12], buscada
 
 
 def ready():

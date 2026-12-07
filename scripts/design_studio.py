@@ -99,8 +99,22 @@ def load(path, default):
         return default
 
 
-def gold_fill(mask, rng):
-    """Convierte una máscara blanca en oro con degradado suave y brillo."""
+def tono_de_tendencia(tend, rng):
+    """(color base, color claro) sacados de la paleta de la tendencia, tirando a claros para que se vean sobre
+    prendas negras. None si ninguno es lo bastante claro (entonces se queda el oro de siempre)."""
+    import tendencias
+    cols = [tendencias.hex_a_rgb(c) for c in tend["palette"]]
+    claros = sorted((c for c in cols if tendencias.luminancia(c) > 0.30), key=tendencias.luminancia)
+    if not claros:
+        return None
+    luz = claros[-1]
+    base = claros[0] if len(claros) > 1 else tuple(int(x * 0.78) for x in luz)
+    return base, luz
+
+
+def gold_fill(mask, rng, tono=None):
+    """Convierte una máscara blanca en oro (o en el tono de la tendencia) con degradado suave y brillo."""
+    base, luz = tono if tono else (GOLD, GOLD_L)
     w, h = mask.size
     grad = Image.new("RGB", (w, h))
     gd = ImageDraw.Draw(grad)
@@ -108,12 +122,12 @@ def gold_fill(mask, rng):
     for y in range(0, h, 4):
         t = y / h
         k = 0.5 + 0.5 * math.sin((t + angle_shift) * math.pi * 2.2)
-        c = tuple(int(GOLD[i] + (GOLD_L[i] - GOLD[i]) * k) for i in range(3))
+        c = tuple(int(base[i] + (luz[i] - base[i]) * k) for i in range(3))
         gd.rectangle([0, y, w, y + 4], fill=c)
     out = Image.new("RGBA", (w, h), (0, 0, 0, 0))
     out.paste(grad, (0, 0), mask)
     glow = mask.filter(ImageFilter.GaussianBlur(18)).point(lambda p: int(p * 0.25))
-    halo = Image.new("RGBA", (w, h), GOLD + (0,))
+    halo = Image.new("RGBA", (w, h), tuple(base) + (0,))
     halo.putalpha(glow)
     return Image.alpha_composite(halo, out)
 
@@ -331,6 +345,15 @@ def style_plaque(rng, name):
     return m
 
 
+def tendencias_del_dia():
+    """Tendencias genéricas del día (data/tendencias.json), o [] si no hay o están viejas."""
+    try:
+        import tendencias
+        return tendencias.cargar_vigentes()
+    except Exception:
+        return []
+
+
 def make(style, rng, used):
     if style == "frase":
         free = [s for s in SLOGANS if " ".join(s) not in used] or SLOGANS
@@ -368,14 +391,27 @@ def main():
     styles = conf.get("styles") or ["emblema", "wordmark", "monogram", "minimal", "plaque", "frase"]
     used = {x["name"] for x in state["made"]}
     made = 0
+    tend = tendencias_del_dia()  # [] si no hay archivo o está viejo (>3 días): todo igual que siempre
     while done_today + made < per_day:
         n = len(state["made"])
         style = styles[n % len(styles)]
+        tono, tnd = None, None
+        if tend:
+            tnd = tend[(done_today + made) % len(tend)]
+            tono = tono_de_tendencia(tnd, random.Random(f"tono-{n}-{today}"))
+            if done_today + made == 0:  # el primer diseño del día usa un motivo geométrico de la tendencia
+                import tendencias
+                for cand in tend:  # la primera tendencia con motivo geométrico que tengamos como estilo
+                    est = tendencias.estilo_de(cand, 1, TEMPLATES)
+                    if est:
+                        style, tnd = est, cand
+                        tono = tono_de_tendencia(tnd, random.Random(f"tono-{n}-{today}")) or tono
+                        break
         rng = random.Random(f"dazmond-{n}-{today}")
         name, mask = make(style, rng, used)
         edition = sum(1 for x in state["made"] if x["name"].startswith(name)) + 1
         title = f"{name}" if edition == 1 else f"{name} {['', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X'][min(edition, 10)]}"
-        art = gold_fill(mask, rng)
+        art = gold_fill(mask, rng, tono)
         fname = f"{slug(title)}__{TEMPLATES[style]}.png"
         v = 2  # nunca sobrescribir: si el nombre ya existe, se guarda como versión nueva
         while os.path.exists(os.path.join(out, fname)) or os.path.exists(os.path.join(OUT, fname)):
@@ -383,7 +419,8 @@ def main():
             v += 1
         art.save(os.path.join(out, fname), optimize=True)
         state["made"].append({"name": title, "style": style, "file": fname, "date": today,
-                              "carpeta": "disenos" if publicar else "data/bocetos/estudio", "publicable": publicar})
+                              "carpeta": "disenos" if publicar else "data/bocetos/estudio", "publicable": publicar,
+                              **({"tendencia": tnd["name_en"]} if tnd and tono else {})})
         used.add(title)
         made += 1
         print(f"[estudio] Nuevo diseño: {title} ({style}) → " + (f"disenos/{fname}" if publicar else f"data/bocetos/estudio/{fname} (boceto: no se fabrica ni se publica)"))
