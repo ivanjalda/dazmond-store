@@ -1,15 +1,15 @@
 {
   "key": "",
   "owner": "891c8a9d330d7ced174a2a53929b4b26e365eca63e3fd0649e6c10ab07123735",
-  "updated": "2026-12-07 23:22 UTC",
+  "updated": "2026-12-07 23:47 UTC",
   "totals": {
     "catalogo": 2753,
-    "a_la_vista": 1150,
-    "disenos_a_la_vista": 688,
-    "ocultos": 1603,
+    "a_la_vista": 1134,
+    "disenos_a_la_vista": 682,
+    "ocultos": 1619,
     "ia_revisados": 2687,
     "ia_pendientes": 0,
-    "con_boton_de_pago": 1150,
+    "con_boton_de_pago": 1134,
     "sin_boton_de_pago": 0,
     "seccion_dudosa": 0,
     "ventas_30_dias": 0,
@@ -17,29 +17,29 @@
     "fotos_de_campana": 0
   },
   "reasons": {
-    "Oculto": 439,
+    "Oculto": 438,
     "Vigilante": 1,
-    "Archivado": 263,
+    "Archivado": 280,
     "Ya no está en el proveedor": 100,
     "No es un producto (venía de Shopify)": 1,
     "Lo quitaste tú (AGOTADO)": 799
   },
   "suppliers": {
     "Printify": {
-      "visibles": 76,
-      "ocultos": 326
+      "visibles": 74,
+      "ocultos": 328
     },
     "Printful": {
-      "visibles": 708,
-      "ocultos": 61
+      "visibles": 695,
+      "ocultos": 74
     },
     "Shopify": {
       "visibles": 209,
       "ocultos": 916
     },
     "InterestPrint": {
-      "visibles": 157,
-      "ocultos": 300
+      "visibles": 156,
+      "ocultos": 301
     }
   },
   "guard": [
@@ -4089,15 +4089,6 @@
       "img": "assets/products/shop/35fa674f8fa7be5c1e04.jpg",
       "c": "hombre/gorro-bufanda",
       "pr": 59.0,
-      "why": "Oculto"
-    },
-    {
-      "id": "shopify-zapatillas-daz-luxury-3",
-      "n": "Pantuflas de Gamuza Premium · Rosa",
-      "s": "Shopify",
-      "img": "assets/products/shop/1423ab01af5d8dd2fecf.jpg",
-      "c": "calzado-mujer/pantuflas",
-      "pr": 35.0,
       "why": "Oculto"
     },
     {
@@ -9429,6 +9420,15 @@
       "why": "Archivado: imagen"
     },
     {
+      "id": "printify-6b066a6beca3203e09099358",
+      "n": "Bolsa térmica de almuerzo",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b066a6beca3203e09099358/80176/47003/bolsa-daz-luxury-de-almuerzo-de-poliester.jpg?camera_label=front",
+      "c": "mujer/bolsos-carteras",
+      "pr": 44.99,
+      "why": "Archivado: imagen"
+    },
+    {
       "id": "shopify-mens-minimalist-pu-leather-wallet-paper-folded-wallet",
       "n": "Billetera Minimalista de Piel Sintética",
       "s": "Shopify",
@@ -10221,6 +10221,15 @@
       "why": "Lo quitaste tú (AGOTADO)"
     },
     {
+      "id": "interestprint-design-bikini-set-2065",
+      "n": "Bikini Estampado Cuerdas de Seda · Blanco",
+      "s": "InterestPrint",
+      "img": "assets/products/shop/622e023b892bc2646fdf.jpg",
+      "c": "mujer/conjuntos",
+      "pr": 25.99,
+      "why": "Archivado: imagen"
+    },
+    {
       "id": "shopify-vestido-daz-luxury-cruzado-con-hombros-descubiertos-para-mujer",
       "n": "Vestido cruzado de hombros descubiertos · Negro",
       "s": "Shopify",
@@ -10507,6 +10516,15 @@
       "c": "hombre/polos",
       "pr": 26.99,
       "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "printify-6b06756c10baa70da60745ec",
+      "n": "Copa de vino sin tallo",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b06756c10baa70da60745ec/98948/88877/copa-de-vino-sin-tallo-1175-oz.jpg?camera_label=front",
+      "c": "decor",
+      "pr": 23.99,
+      "why": "Archivado: imagen"
     },
     {
       "id": "shopify-bolso-bandolera-daz-luxury-con-cadena-de-pu-para-mujer",
@@ -12012,6 +12030,24 @@
       "why": "Lo quitaste tú (AGOTADO)"
     },
     {
+      "id": "printful-351975513-pine",
+      "n": "Camiseta Sovereign Essence · Pine",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/4dc/4dc90b89bfe4439551a8020015f73f76_preview.png",
+      "c": "mujer/camisetas-blusas-tops",
+      "pr": 29.99,
+      "why": "Archivado: imagen"
+    },
+    {
+      "id": "printful-351975513-red-sorbet",
+      "n": "Camiseta Sovereign Essence · Red Sorbet",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/a99/a992a6625a7e37d09ba505b8de56533a_preview.png",
+      "c": "mujer/camisetas-blusas-tops",
+      "pr": 29.99,
+      "why": "Archivado: imagen"
+    },
+    {
       "id": "shopify-cartera-de-mano-larga-de-cuero-triple-daz-luxury",
       "n": "Cartera Tríptica Larga · Púrpura",
       "s": "Shopify",
@@ -12145,6 +12181,15 @@
       "c": "decor",
       "pr": 32.99,
       "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "printful-351226941",
+      "n": "Bikini de Cuerdas Terracotta Coral",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/ff1/ff1197a299d2b80710254baf5274c1a3_preview.png",
+      "c": "mujer/trajes-bano",
+      "pr": 60.99,
+      "why": "Archivado: imagen"
     },
     {
       "id": "shopify-bolso-bandolera-boston-pequeno-de-cuero-daz-luxury-1",
@@ -12975,6 +13020,15 @@
       "why": "Archivado: imagen"
     },
     {
+      "id": "printful-351736483",
+      "n": "Pantalón de Chándal Urban Love",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/5aa/5aa10853b71d5017359f855cc705ec2f_preview.png",
+      "c": "hombre/chandal-sudaderas",
+      "pr": 55.99,
+      "why": "Archivado: imagen"
+    },
+    {
       "id": "printify-6b06455efb3b556d1c04ed5f",
       "n": "Sudadera House Seal Negra",
       "s": "Printify",
@@ -13098,6 +13152,24 @@
       "img": "https://images-api.printify.com/mockup/6b066a5862f038c4f00b0031/75685/24428/conjunto-de-pijama-corto-daz-para-mujer.jpg?camera_label=front",
       "c": "mujer/batas-pijamas",
       "pr": 48.99,
+      "why": "Archivado: imagen"
+    },
+    {
+      "id": "printful-345437603-navy",
+      "n": "Polo Elite Piqué · Azul Marino",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/4ee/4eef8164e8483141bfaca09af7e96049_preview.png",
+      "c": "hombre/polos",
+      "pr": 47.99,
+      "why": "Archivado: imagen"
+    },
+    {
+      "id": "printful-345437603-stone",
+      "n": "Polo Elite Piqué · Stone",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/4ad/4ad9224afa70e81e91dae51ccdb2f0e9_preview.png",
+      "c": "hombre/polos",
+      "pr": 47.99,
       "why": "Archivado: imagen"
     },
     {
@@ -13785,6 +13857,69 @@
       "why": "Lo quitaste tú (AGOTADO)"
     },
     {
+      "id": "printful-345578536-graphite",
+      "n": "Chaqueta Empacable Vanguard · Graphite",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/575/5750f9c6d10432f4e458f101915df0a1_preview.png",
+      "c": "hombre/abrigo-chaqueta-sueter",
+      "pr": 69.99,
+      "why": "Archivado: imagen"
+    },
+    {
+      "id": "printful-345578536-navy",
+      "n": "Chaqueta Empacable Vanguard · Azul Marino",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/413/413736780283677a1de01cdffed6698b_preview.png",
+      "c": "hombre/abrigo-chaqueta-sueter",
+      "pr": 69.99,
+      "why": "Archivado: imagen"
+    },
+    {
+      "id": "printful-345578536-royal-blue",
+      "n": "Chaqueta Empacable Vanguard · Royal Blue",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/33f/33f8fe8840c8224f27335317b1ca4c78_preview.png",
+      "c": "hombre/abrigo-chaqueta-sueter",
+      "pr": 69.99,
+      "why": "Archivado: imagen"
+    },
+    {
+      "id": "printful-369131790-black",
+      "n": "Gorra Desgastada DAZ Premium · Negro",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/00d/00d77cb8a094835c97f4ded6e10e772f_preview.png",
+      "c": "hombre/gorro-bufanda",
+      "pr": 30.99,
+      "why": "Archivado: imagen"
+    },
+    {
+      "id": "printful-369131790-charcoal-grey",
+      "n": "Gorra Desgastada DAZ Premium · Charcoal Grey",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/485/485062352236d57333c097614a97acc1_preview.png",
+      "c": "hombre/camisas",
+      "pr": 30.99,
+      "why": "Archivado: imagen"
+    },
+    {
+      "id": "printful-369131790-navy",
+      "n": "Gorra Desgastada DAZ Premium · Azul Marino",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/dc7/dc76da169c7d0e61ec8785ada0f9d5bd_preview.png",
+      "c": "hombre/gorro-bufanda",
+      "pr": 30.99,
+      "why": "Archivado: imagen"
+    },
+    {
+      "id": "printful-384449487",
+      "n": "Braguita de Bikini Corte en V",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/597/597d8df7c9dbf36f74bce9f4431eab67_preview.png",
+      "c": "mujer/trajes-bano",
+      "pr": 49.99,
+      "why": "Archivado: imagen"
+    },
+    {
       "id": "printify-66ce0992d02dceb72c028348",
       "n": "Pijama Pantalones Pijama Daz · Blanco",
       "s": "Printify",
@@ -13998,6 +14133,15 @@
       "img": "assets/products/shop/0a7c7c4e0932b1bdff4a.jpg",
       "c": "calzado-hombre/botas-botines-hombre",
       "pr": 109.0,
+      "why": "Archivado: imagen"
+    },
+    {
+      "id": "shopify-mocasines-daz-de-lona-sin-cordones",
+      "n": "Mocasines de lona sin cordones · Yellow",
+      "s": "Shopify",
+      "img": "assets/products/shop/09768d5b0239720fd8b9.jpg",
+      "c": "calzado-hombre/zapatillas-hombre",
+      "pr": 177.99,
       "why": "Archivado: imagen"
     },
     {
@@ -14665,17 +14809,18 @@
     "CSV leído: telegram.csv",
     "Printify: 164 piezas leídas",
     "Printful: 769 piezas (0 actualizadas ahora)",
-    "⏱ lectura de proveedores: 20 s",
-    "Productos en catálogo: 2753 · a la vista: 1151 · archivados: 1163",
+    "⏱ lectura de proveedores: 22 s",
+    "Productos en catálogo: 2753 · a la vista: 1135 · archivados: 1180",
     "⏱ catálogo, precios y limpieza: 0 s",
     "Stripe: ventas leídas de 0 productos",
     "Firebase: visitas leídas de 2667 piezas",
-    "⏱ ventas, visitas y cupones: 3 s",
-    "Campaña activa: gala-invierno · 582 ofertas · 24 regalos",
+    "⏱ ventas, visitas y cupones: 4 s",
+    "Campaña activa: gala-invierno · 573 ofertas · 24 regalos",
     "⏱ revisión con IA: 0 s",
     "⏱ vigilante: 0 s",
     "⏱ estudio de fotos: 0 s",
-    "⏱ enlaces de pago: 0 s",
+    "Stripe: 9 productos con enlace de pago nuevo en esta hora",
+    "⏱ enlaces de pago: 2 s",
     "Cambio actualizado: 1 USD = 0.9204 EUR",
     "Listo."
   ]
