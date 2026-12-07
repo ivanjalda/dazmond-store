@@ -1,25 +1,25 @@
 {
   "key": "",
   "owner": "891c8a9d330d7ced174a2a53929b4b26e365eca63e3fd0649e6c10ab07123735",
-  "updated": "2026-12-07 18:48 UTC",
+  "updated": "2026-12-07 19:47 UTC",
   "totals": {
     "catalogo": 2753,
-    "a_la_vista": 1187,
+    "a_la_vista": 1186,
     "disenos_a_la_vista": 716,
-    "ocultos": 1566,
+    "ocultos": 1567,
     "ia_revisados": 2687,
     "ia_pendientes": 0,
-    "con_boton_de_pago": 1187,
+    "con_boton_de_pago": 1186,
     "sin_boton_de_pago": 0,
     "seccion_dudosa": 0,
     "ventas_30_dias": 0,
-    "visitas_30_dias": 2800,
+    "visitas_30_dias": 2801,
     "fotos_de_campana": 0
   },
   "reasons": {
     "Oculto": 441,
     "Vigilante": 3,
-    "Archivado": 222,
+    "Archivado": 223,
     "Ya no está en el proveedor": 100,
     "No es un producto (venía de Shopify)": 1,
     "Lo quitaste tú (AGOTADO)": 799
@@ -34,8 +34,8 @@
       "ocultos": 61
     },
     "Shopify": {
-      "visibles": 238,
-      "ocultos": 887
+      "visibles": 237,
+      "ocultos": 888
     },
     "InterestPrint": {
       "visibles": 157,
@@ -13133,6 +13133,15 @@
       "why": "Lo quitaste tú (AGOTADO)"
     },
     {
+      "id": "shopify-shutterstock-629995226-jpg-mens-blazer-model-h64",
+      "n": "Blazer Estampado de Lujo DAZ · Azul",
+      "s": "Shopify",
+      "img": "assets/products/shop/5395ad8647a44c643d82.jpg",
+      "c": "hombre/americana-blazer",
+      "pr": 46.99,
+      "why": "Archivado: imagen"
+    },
+    {
       "id": "shopify-zapatillas-altas-daz-luxury-de-piel-sintetica-de-primera-calidad-1-black",
       "n": "Zapatillas Altas DAZ Luxury · Negro",
       "s": "Shopify",
@@ -14328,8 +14337,8 @@
     "CSV leído: telegram.csv",
     "Printify: 164 piezas leídas",
     "Printful: 769 piezas (0 actualizadas ahora)",
-    "⏱ lectura de proveedores: 18 s",
-    "Productos en catálogo: 2753 · a la vista: 1190 · archivados: 1122",
+    "⏱ lectura de proveedores: 22 s",
+    "Productos en catálogo: 2753 · a la vista: 1189 · archivados: 1123",
     "⏱ catálogo, precios y limpieza: 0 s",
     "Stripe: ventas leídas de 0 productos",
     "Firebase: visitas leídas de 2667 piezas",
