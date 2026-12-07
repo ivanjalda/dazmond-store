@@ -19,6 +19,7 @@ from datetime import datetime, timezone
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from dz_common import ROOT, load_json, save_json  # noqa: E402
+import tendencias  # noqa: E402
 
 TODAY = datetime.now(timezone.utc).strftime("%Y-%m-%d")
 OUT = os.path.join(ROOT, "disenos")
@@ -153,12 +154,21 @@ ESTILOS = {"monograma": estilo_monograma, "celosia": estilo_celosia, "deco": est
            "rayas": estilo_rayas, "damero": estilo_damero, "medallon": estilo_medallon}
 
 
-def crear_estampado(rng, estilo):
+def crear_estampado(rng, estilo, paleta=None):
+    """paleta = (fondo, motivo, acento) de la tendencia del día; sin ella, una de la casa como siempre."""
     from PIL import Image, ImageDraw
-    bg, fg, ac = rng.choice(PALETAS)
+    bg, fg, ac = paleta or rng.choice(PALETAS)
     im = Image.new("RGB", (W, W), bg)
     ESTILOS[estilo](ImageDraw.Draw(im), rng, bg, fg, ac)
     return im
+
+
+def tendencias_del_dia():
+    """Tendencias genéricas del día (data/tendencias.json), o [] si no hay o están viejas."""
+    try:
+        return tendencias.cargar_vigentes()
+    except Exception:
+        return []
 
 
 def familias_por_debilidad(products, known):
@@ -196,16 +206,28 @@ def main():
     hechos = []
     estilos = list(ESTILOS)
     rng.shuffle(estilos)
+    tend = tendencias_del_dia()  # [] si no hay archivo o tiene más de 3 días: todo sigue igual que siempre
+    if tend:
+        pedidas = [f for f in tendencias.familias_sugeridas(tend) if f in fams]
+        fams = pedidas + [f for f in fams if f not in pedidas]  # primero las familias que piden las tendencias
+        print(f"[colección] tendencias del día: {', '.join(t['name_en'] for t in tend[:3])}")
     for i in range(n):
         fam = fams[i % len(fams)]
         keys = [k for k in FAMILIAS[fam] if k in known]
         if not keys:
             continue
         estilo = estilos[i % len(estilos)]
+        paleta, tnd = None, None
+        if tend:
+            tnd = tend[i % len(tend)]
+            paleta = tendencias.paleta_estampado(tnd, rng)
+            estilo = tendencias.estilo_de(tnd, 0, ESTILOS) or estilo  # motivo genérico de la tendencia
         nombre = rng.choice(NOMBRES[estilo])
         slug = f"{nombre.lower().replace(' ', '-')}-{TODAY.replace('-', '')}{i}-pattern"
-        crear_estampado(rng, estilo).save(os.path.join(OUT, f"{slug}__{'-'.join(keys)}.png"), optimize=True)
+        crear_estampado(rng, estilo, paleta).save(os.path.join(OUT, f"{slug}__{'-'.join(keys)}.png"), optimize=True)
         hechos.append({"diseno": nombre, "familia": fam, "productos": keys})
+        if tnd:
+            hechos[-1]["tendencia"] = tnd["name_en"]
         print(f"[colección] {nombre} → {fam}: {', '.join(keys)}")
     st.setdefault("days", {})[TODAY] = hechos
     st["days"] = dict(list(st["days"].items())[-60:])

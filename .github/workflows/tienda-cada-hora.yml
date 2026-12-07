@@ -58,6 +58,10 @@ jobs:
       - name: 1c. Copiar a la web las fotos que siguen en Shopify (por tandas)
         run: python scripts/mirror_shopify_images.py
 
+      - name: 1c-bis. Tendencias del día (Gemini + búsqueda de Google; solo ingredientes genéricos, sin marcas)
+        continue-on-error: true
+        run: python scripts/tendencias.py
+
       - name: 1d. Estudio de diseño (crea diseños propios nuevos cada día)
         run: python scripts/design_studio.py
 
