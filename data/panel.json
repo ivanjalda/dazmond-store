@@ -1,25 +1,25 @@
 {
   "key": "",
   "owner": "891c8a9d330d7ced174a2a53929b4b26e365eca63e3fd0649e6c10ab07123735",
-  "updated": "2026-12-07 19:47 UTC",
+  "updated": "2026-12-07 20:47 UTC",
   "totals": {
     "catalogo": 2753,
-    "a_la_vista": 1186,
-    "disenos_a_la_vista": 716,
-    "ocultos": 1567,
+    "a_la_vista": 1174,
+    "disenos_a_la_vista": 708,
+    "ocultos": 1579,
     "ia_revisados": 2687,
     "ia_pendientes": 0,
-    "con_boton_de_pago": 1186,
+    "con_boton_de_pago": 1174,
     "sin_boton_de_pago": 0,
     "seccion_dudosa": 0,
     "ventas_30_dias": 0,
-    "visitas_30_dias": 2801,
+    "visitas_30_dias": 2805,
     "fotos_de_campana": 0
   },
   "reasons": {
     "Oculto": 441,
-    "Vigilante": 3,
-    "Archivado": 223,
+    "Vigilante": 2,
+    "Archivado": 236,
     "Ya no está en el proveedor": 100,
     "No es un producto (venía de Shopify)": 1,
     "Lo quitaste tú (AGOTADO)": 799
@@ -34,8 +34,8 @@
       "ocultos": 61
     },
     "Shopify": {
-      "visibles": 237,
-      "ocultos": 888
+      "visibles": 225,
+      "ocultos": 900
     },
     "InterestPrint": {
       "visibles": 157,
@@ -127,8 +127,11 @@
     },
     {
       "date": "2026-12-07",
-      "n": 0,
-      "fixes": []
+      "n": 2,
+      "fixes": [
+        "Traje de baño halter Dazmond · Negro: vuelve a la web",
+        "Traje de baño halter Dazmond · Verde Medio Intenso: oculto: repetido de shopify-design-swimsuit-set-front-side-printingmade-in-usa-negro"
+      ]
     }
   ],
   "top_sales": [],
@@ -3917,22 +3920,13 @@
       "why": "Oculto"
     },
     {
-      "id": "shopify-design-swimsuit-set-front-side-printingmade-in-usa-negro",
-      "n": "Traje de baño halter Dazmond · Negro",
-      "s": "Shopify",
-      "img": "assets/products/shop/37c0656dcd219992c5de.jpg",
-      "c": "mujer/trajes-bano",
-      "pr": 42.99,
-      "why": "Vigilante: repetido de shopify-design-swimsuit-set-front-side-printingmade-in-usa-azul-medio-profundo"
-    },
-    {
       "id": "shopify-design-swimsuit-set-front-side-printingmade-in-usa-verde-medio-intenso",
       "n": "Traje de baño halter Dazmond · Verde Medio Intenso",
       "s": "Shopify",
       "img": "assets/products/shop/37c0656dcd219992c5de.jpg",
       "c": "mujer/trajes-bano",
       "pr": 42.99,
-      "why": "Vigilante: repetido de shopify-design-swimsuit-set-front-side-printingmade-in-usa-azul-medio-profundo"
+      "why": "Vigilante: repetido de shopify-design-swimsuit-set-front-side-printingmade-in-usa-negro"
     },
     {
       "id": "shopify-mocasines-daz-de-lona-black",
@@ -6779,6 +6773,15 @@
       "why": "Lo quitaste tú (AGOTADO)"
     },
     {
+      "id": "shopify-design-womens-asymmetrical-neck-button-up-shirt-1",
+      "n": "Camisa Asimétrica Bohemian Diamond",
+      "s": "Shopify",
+      "img": "assets/products/shop/92e62d5f711c6b65ca27.jpg",
+      "c": "mujer/camisas",
+      "pr": 22.99,
+      "why": "Archivado: imagen"
+    },
+    {
       "id": "shopify-camiseta-corta-daz-premium",
       "n": "Top Corto Estampado Arquitectónico",
       "s": "Shopify",
@@ -7776,6 +7779,15 @@
       "c": "hombre/gorro-bufanda",
       "pr": 23.99,
       "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-gorra-dazmond-luxury-baseball-cap-made-in-usa",
+      "n": "Gorra de Béisbol DAZMOND",
+      "s": "Shopify",
+      "img": "assets/products/shop/a46ce4c8b9272bf89fb4.jpg",
+      "c": "hombre/camisas",
+      "pr": 23.99,
+      "why": "Archivado: imagen"
     },
     {
       "id": "shopify-polo-daz-premium-de-algodon-con-estampado-medio-black",
@@ -10316,6 +10328,15 @@
       "why": "Lo quitaste tú (AGOTADO)"
     },
     {
+      "id": "shopify-design-v-neck-three-quarter-sleeve-dress-1",
+      "n": "Vestido V-Neck Optical Matrix",
+      "s": "Shopify",
+      "img": "assets/products/shop/867ed46afdc7bd79599e.jpg",
+      "c": "mujer/vestidos-monos-petos",
+      "pr": 24.99,
+      "why": "Archivado: imagen"
+    },
+    {
       "id": "shopify-design-v-neck-three-quarter-sleeve-dress-2",
       "n": "Vestido Imperial Baroque",
       "s": "Shopify",
@@ -11126,6 +11147,15 @@
       "why": "Lo quitaste tú (AGOTADO)"
     },
     {
+      "id": "shopify-design-womens-seamless-underwearmade-in-usa",
+      "n": "Braguita Bikini Sin Costuras Negra · Negro",
+      "s": "Shopify",
+      "img": "assets/products/shop/35290101fd06476a0cdb.jpg",
+      "c": "mujer/ropa-interior",
+      "pr": 28.99,
+      "why": "Archivado: imagen"
+    },
+    {
       "id": "shopify-chaleco-acolchado-unisex-ligero-con-cuello-alto-y-estampado-integral-con-cremallera",
       "n": "Chaleco acolchado de cuello alto · Negro",
       "s": "Shopify",
@@ -11259,6 +11289,24 @@
       "c": "hombre/abrigo-chaqueta-sueter",
       "pr": 27.99,
       "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-zuecos-de-espuma-daz",
+      "n": "Zuecos Cosmic Bliss",
+      "s": "Shopify",
+      "img": "assets/products/shop/5ad8c7e4da0a9e4cf45f.jpg",
+      "c": "calzado-mujer/zuecos",
+      "pr": 29.99,
+      "why": "Archivado: imagen"
+    },
+    {
+      "id": "shopify-zuecos-de-espuma-daz-america",
+      "n": "Zuecos Cloud Bliss Psychedelic",
+      "s": "Shopify",
+      "img": "assets/products/shop/481744b9b4b96d790bf2.jpg",
+      "c": "calzado-hombre/zuecos-hombre",
+      "pr": 29.99,
+      "why": "Archivado: imagen"
     },
     {
       "id": "shopify-sudadera-daz-unisex-de-algodon-black",
@@ -11970,6 +12018,15 @@
       "c": "mujer/bolsos-carteras",
       "pr": 35.99,
       "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-design-womens-seamless-bramade-in-usa-1",
+      "n": "Sujetador sin costuras esencial negro · Negro",
+      "s": "Shopify",
+      "img": "assets/products/shop/c905b3722cafeab983e0.jpg",
+      "c": "mujer/ropa-interior",
+      "pr": 30.99,
+      "why": "Archivado: imagen"
     },
     {
       "id": "printify-6b06453cfb3b556d1c04ed30",
@@ -12809,6 +12866,15 @@
       "why": "Lo quitaste tú (AGOTADO)"
     },
     {
+      "id": "shopify-sombrero-de-pescador-daz",
+      "n": "Sombrero Emerald Horizon",
+      "s": "Shopify",
+      "img": "assets/products/shop/44ee14305a3934a7d2e2.jpg",
+      "c": "hombre/gorro-bufanda",
+      "pr": 30.99,
+      "why": "Archivado: imagen"
+    },
+    {
       "id": "printify-6b06455efb3b556d1c04ed5f",
       "n": "Sudadera House Seal Negra",
       "s": "Printify",
@@ -13137,6 +13203,15 @@
       "n": "Blazer Estampado de Lujo DAZ · Azul",
       "s": "Shopify",
       "img": "assets/products/shop/5395ad8647a44c643d82.jpg",
+      "c": "hombre/americana-blazer",
+      "pr": 46.99,
+      "why": "Archivado: imagen"
+    },
+    {
+      "id": "shopify-un-logo-de-diamante-en-negro-y-dorado-lujo-arte-simple-complejo-removebg-preview-mens-blazer-model-h64-13",
+      "n": "Blazer Estampado de Lujo DAZ · Negro",
+      "s": "Shopify",
+      "img": "assets/products/shop/dc46ff7d6803827fb940.jpg",
       "c": "hombre/americana-blazer",
       "pr": 46.99,
       "why": "Archivado: imagen"
@@ -13646,6 +13721,15 @@
       "why": "Lo quitaste tú (AGOTADO)"
     },
     {
+      "id": "shopify-design-swimsuit-set-front-side-printingmade-in-usa-azul-medio-profundo",
+      "n": "Traje de baño halter Dazmond · Azul Medio Profundo",
+      "s": "Shopify",
+      "img": "assets/products/shop/37c0656dcd219992c5de.jpg",
+      "c": "mujer/trajes-bano",
+      "pr": 42.99,
+      "why": "Archivado: imagen"
+    },
+    {
       "id": "shopify-reloj-calado-daz-luxury-para-hombre",
       "n": "Reloj Calado Automático de Cuero",
       "s": "Shopify",
@@ -13691,6 +13775,15 @@
       "why": "Ya no está en el proveedor"
     },
     {
+      "id": "shopify-zapatillas-de-cana-alta-dazmond-art-negro",
+      "n": "Zapatillas Altas DAZMOND Art · Negro",
+      "s": "Shopify",
+      "img": "assets/products/shop/052a718c5075560c800a.jpg",
+      "c": "calzado-hombre/zapatillas-hombre",
+      "pr": 70.0,
+      "why": "Archivado: imagen"
+    },
+    {
       "id": "printify-667eda9f755ceaeb6f0cbb56",
       "n": "Vestido Daz Art",
       "s": "Printify",
@@ -13698,6 +13791,24 @@
       "c": "mujer/vestidos-monos-petos",
       "pr": 67.99,
       "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "shopify-botas-de-cuero-sintetico-daz-luxury-6",
+      "n": "Botas de cuero vegano · Multicolor",
+      "s": "Shopify",
+      "img": "assets/products/shop/0a7c7c4e0932b1bdff4a.jpg",
+      "c": "calzado-hombre/botas-botines-hombre",
+      "pr": 109.0,
+      "why": "Archivado: imagen"
+    },
+    {
+      "id": "shopify-zapatillas-de-cana-alta-dazmond-art-blanco",
+      "n": "Zapatillas Altas DAZMOND Art · Blanco",
+      "s": "Shopify",
+      "img": "assets/products/shop/6f96bdcda0055ff0b145.jpg",
+      "c": "calzado-hombre/zapatillas-hombre",
+      "pr": 70.0,
+      "why": "Archivado: imagen"
     },
     {
       "id": "printify-667f166751b029587d086730",
@@ -14337,15 +14448,16 @@
     "CSV leído: telegram.csv",
     "Printify: 164 piezas leídas",
     "Printful: 769 piezas (0 actualizadas ahora)",
-    "⏱ lectura de proveedores: 22 s",
-    "Productos en catálogo: 2753 · a la vista: 1189 · archivados: 1123",
+    "⏱ lectura de proveedores: 19 s",
+    "Productos en catálogo: 2753 · a la vista: 1176 · archivados: 1136",
     "⏱ catálogo, precios y limpieza: 0 s",
     "Stripe: ventas leídas de 0 productos",
     "Firebase: visitas leídas de 2667 piezas",
     "⏱ ventas, visitas y cupones: 3 s",
     "Campaña activa: gala-invierno · 582 ofertas · 24 regalos",
     "⏱ revisión con IA: 0 s",
-    "⏱ vigilante: 0 s",
+    "Vigilante: 2 correcciones en esta hora",
+    "⏱ vigilante: 5 s",
     "⏱ estudio de fotos: 0 s",
     "⏱ enlaces de pago: 0 s",
     "Cambio actualizado: 1 USD = 0.9204 EUR",
