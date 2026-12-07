@@ -176,6 +176,15 @@ def main():
                 res = {"ok": True, "sin_ia": True}  # tras 4 intentos decide el dueño mirando la foto
             if not res.get("ok"):
                 motivo = str(res.get("motivo") or "no pasa la revisión de la foto")[:120]
+            elif not res.get("sin_ia"):  # mínimo para publicar: nota de atractivo de nivel lujo
+                try:
+                    from imagen_lujo import ajustes, nota_de
+                    nota = nota_de(p, site)
+                    if nota and nota["nota"] < ajustes(cfg)["minimo"]:
+                        motivo = (f"foto por debajo del nivel lujo (nota {nota['nota']:.1f}/10"
+                                  + (": " + "; ".join(nota["defectos"][:2]) if nota.get("defectos") else "") + ")")[:120]
+                except Exception as e:
+                    log(f"Nota de imagen en la próxima vuelta: {e}")
         if motivo:
             p["hidden"], p["hidden_reason"], p["archived"], p["available"] = True, "calidad: " + motivo, "calidad", False
             p["owner_lock"] = "2099-12-31"

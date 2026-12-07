@@ -1045,13 +1045,7 @@ def cleanup(plist, cfg):
         elif p.get("missing_days", 0) >= days and not p.get("archived"):
             p["archived"] = "proveedor"
             newly.append(p)
-        nosale = cfg.get("cleanup", {}).get("archive_no_sales_days", 90)
-        age = (NOW.date() - datetime.strptime(p.get("created", TODAY), "%Y-%m-%d").date()).days
-        st = _STATS.get(p["id"], {})
-        if (nosale and age >= nosale and not p.get("archived") and not st.get("sales_30d")
-                and not p.get("ever_sold") and not str(p.get("supplier_id", "")).upper().startswith("DEMO-")):
-            p["archived"] = "sin ventas"
-            newly.append(p)
+        st = _STATS.get(p["id"], {})  # lo que no vende se retira con aviso y veto: ver retirada.py (abajo)
         if st.get("sales_30d"):
             p["ever_sold"] = True
         p["hidden"] = (bool(p.get("archived")) or (p.get("draft") and not p.get("ai_done"))
@@ -1060,6 +1054,12 @@ def cleanup(plist, cfg):
             p["available"] = False
         elif p.get("hidden_reason") in CURADOR_FUERA and not p.get("owner_lock"):
             p["hidden"] = True  # lo ha sacado el curador: se respeta hasta su próxima revisión (la disponibilidad no cambia)
+    try:  # lo que no vende: aviso con botón «🚫 No retirar» y retirada a las 48 h si no lo pulsas
+        from retirada import proponer_y_retirar
+        for p in proponer_y_retirar(plist, _STATS, cfg):
+            newly.append(p)
+    except Exception as e:
+        print(f"[limpieza] Retirada en la próxima vuelta: {e}")
     if flags.get("archive") or flags.get("restore"):
         _sj("manual_flags.json", {"archive": [], "restore": []})
     if newly:
