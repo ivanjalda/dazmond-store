@@ -12,6 +12,7 @@ Genera solo, cada hora:
 """
 
 import re, html
+from urllib.parse import quote
 import json
 import os
 import shutil
@@ -233,7 +234,7 @@ def feed(lang, products, site, cat_names, rate):
             parts = [
                 f"<g:id>{esc(iid)}</g:id>", f"<g:item_group_id>{esc((p.get('cg') or p['id'])[:50])}</g:item_group_id>",
                 f"<title>{esc(titulo[:150])}</title>", f"<description>{esc(desc[:4900])}</description>",
-                f"<link>{site}/p/{p['id']}/?lang={lang}&amp;cur=USD</link>", f"<g:image_link>{esc(imgs[0])}</g:image_link>",
+                f"<link>{site}/p/{p['id']}/?lang={lang}&amp;cur=USD{('&amp;size=' + quote(s)) if s else ''}</link>", f"<g:image_link>{esc(imgs[0])}</g:image_link>",
                 *[f"<g:additional_image_link>{esc(u)}</g:additional_image_link>" for u in imgs[1:10]],
                 "<g:availability>in_stock</g:availability>", "<g:condition>new</g:condition>",
                 f"<g:price>{p['price_usd']:.2f} USD</g:price>",

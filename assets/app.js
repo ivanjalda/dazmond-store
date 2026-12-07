@@ -146,7 +146,9 @@
   function money(usd) {
     const v = usd * rate();
     return new Intl.NumberFormat(S.cur === 'USD' ? 'en-US' : (S.lang === 'es' ? 'es-ES' : 'en-IE'),
-      { style: 'currency', currency: S.cur, maximumFractionDigits: 0 }).format(Math.round(v));
+      S.cur === 'USD'  /* en dólares, el precio exacto que cobra Stripe y que ve Google ($63.99) */
+        ? { style: 'currency', currency: 'USD', minimumFractionDigits: 2, maximumFractionDigits: 2 }
+        : { style: 'currency', currency: S.cur, maximumFractionDigits: 0 }).format(S.cur === 'USD' ? v : Math.round(v));
   }
 
   const imgs = p => (p.display_images || p.images || (p.img ? [p.img] : [])).map(abs);
@@ -540,6 +542,11 @@
     bindZoom();
     track('views', p.id); MED.step('ficha', p.id);
     $$('#sizes button').forEach(b => { b.onclick = () => { size = b.dataset.size; $$('#sizes button').forEach(x => x.classList.toggle('sel', x === b)); }; });
+    try {  /* visita desde Google Shopping con la talla del anuncio (?size=M): queda ya marcada */
+      const qs = new URLSearchParams(location.search).get('size');
+      const b = qs && $$('#sizes button').find(x => x.dataset.size === qs);
+      if (b && window.DZ_PRODUCT === p.id) b.click();
+    } catch (e) {}
     const needSize = () => p.sizes && p.sizes.length && !size;
     if ($('#addBtn')) $('#addBtn').onclick = () => { if (needSize()) { toast(t('choose_size')); return; } addToCart(p.id, size); };
     if ($('#buyBtn')) $('#buyBtn').onclick = () => { if (needSize()) { toast(t('choose_size')); return; } pay(p); };
