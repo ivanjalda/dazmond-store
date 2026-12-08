@@ -692,6 +692,11 @@ def main():
         landings = landings + write_guias(show, site)
     except Exception as e:
         print(f"[escaparates] guías de regalo no generadas: {type(e).__name__}")
+    try:  # colecciones por color, estilo y ocasión (collections/ y colecciones/); si falla, no se paran las demás páginas
+        from colecciones import write_colecciones
+        landings = landings + write_colecciones(show, site)
+    except Exception as e:
+        print(f"[escaparates] colecciones no generadas: {type(e).__name__}")
     urls = [f"{site}/"] + policy_pages(cfg, site) + landings + [f"{site}/p/{p['id']}/" for p in show]
     with open(os.path.join(ROOT, "sitemap.xml"), "w", encoding="utf-8") as f:
         f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
