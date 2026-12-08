@@ -79,12 +79,22 @@ def main():
     corte = (NOW - timedelta(days=30)).strftime("%Y-%m-%d")
     hist = [h for h in st.get("historico", []) if h.get("fecha", "") >= corte and h.get("fecha") != TODAY] + [resumen]
     save_json("margen.json", {"resumen": resumen, "en_perdida": perdida[:300], "margen_bajo": bajo[:300], "historico": hist})
+    # mismo formato que la propuesta de precios ya apuntada en autorizaciones (la leen otros motores)
     os.makedirs(os.path.join(ROOT, "yarvis", "propuestas"), exist_ok=True)
-    with open(os.path.join(ROOT, "yarvis", "propuestas", "precios_suelo.csv"), "w", newline="", encoding="utf-8") as fh:
-        w = csv.writer(fh)
-        w.writerow(["id", "nombre", "precio_actual", "beneficio_actual", "margen_pct", "precio_suelo_10pct", "en_campana"])
-        for f in sorted(filas, key=lambda x: x["margen_pct"]):
-            w.writerow([f["id"], f["nombre"], f["precio"], f["beneficio"], f["margen_pct"], f["suelo"], "sí" if f["campana"] else "no"])
+    por_id = {p["id"]: p for p in venta}
+    with open(os.path.join(ROOT, "yarvis", "propuestas", "precios_suelo.csv"), "w", newline="", encoding="utf-8-sig") as fh:
+        w = csv.writer(fh, delimiter=";")
+        w.writerow(["id", "producto", "proveedor", "precio_actual", "coste", "envio_peor", "suelo", "precio_propuesto",
+                    "cambio", "beneficio_neto_propuesto", "nota"])
+        for f in filas:
+            p = por_id[f["id"]]
+            coste = float(p.get("cost_usd") or 0)
+            envio = float(p.get("shipping_worst_usd") or p.get("shipping_usd") or 0)
+            crudo = (coste + envio + STRIPE_FIJO) / (1 - STRIPE_PCT - DEVOL - OBJETIVO)
+            prop = f["suelo"]
+            nota = "baja" if prop < f["precio"] - 0.005 else "sube" if prop > f["precio"] + 0.005 else "igual"
+            w.writerow([f["id"], f["nombre"], p.get("supplier", ""), f["precio"], round(coste, 2), round(envio, 2),
+                        round(crudo, 2), prop, round(prop - f["precio"], 2), round(beneficio(p, prop), 2), nota])
     log(f"{len(filas)} piezas medidas · en pérdida {len(perdida)} · margen bajo {len(bajo)} · sanas {sano} · "
         f"margen mediano {resumen['margen_mediano_pct']} %")
     if nuevas:
