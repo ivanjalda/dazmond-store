@@ -1,15 +1,15 @@
 {
   "key": "",
   "owner": "891c8a9d330d7ced174a2a53929b4b26e365eca63e3fd0649e6c10ab07123735",
-  "updated": "2026-12-08 15:47 UTC",
+  "updated": "2026-12-08 16:47 UTC",
   "totals": {
     "catalogo": 2759,
-    "a_la_vista": 1046,
-    "disenos_a_la_vista": 656,
-    "ocultos": 1713,
+    "a_la_vista": 1047,
+    "disenos_a_la_vista": 658,
+    "ocultos": 1712,
     "ia_revisados": 2693,
     "ia_pendientes": 0,
-    "con_boton_de_pago": 1046,
+    "con_boton_de_pago": 1047,
     "sin_boton_de_pago": 0,
     "seccion_dudosa": 0,
     "ventas_30_dias": 0,
@@ -17,9 +17,9 @@
     "fotos_de_campana": 0
   },
   "reasons": {
-    "Oculto": 368,
+    "Oculto": 364,
     "Vigilante": 1,
-    "Archivado": 444,
+    "Archivado": 447,
     "Ya no está en el proveedor": 100,
     "No es un producto (venía de Shopify)": 1,
     "Lo quitaste tú (AGOTADO)": 799
@@ -30,16 +30,16 @@
       "ocultos": 335
     },
     "Printful": {
-      "visibles": 657,
-      "ocultos": 112
+      "visibles": 656,
+      "ocultos": 113
     },
     "Shopify": {
       "visibles": 186,
       "ocultos": 939
     },
     "InterestPrint": {
-      "visibles": 130,
-      "ocultos": 327
+      "visibles": 132,
+      "ocultos": 325
     }
   },
   "guard": [
@@ -1434,15 +1434,6 @@
       "why": "Oculto"
     },
     {
-      "id": "interestprint-design-all-over-print-midi-skirt",
-      "n": "Falda Midi Estampada Caution · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/30c51ff038058c5feeef.jpg",
-      "c": "mujer/falda",
-      "pr": 23.99,
-      "why": "Oculto"
-    },
-    {
       "id": "interestprint-design-all-over-print-midi-skirt-10",
       "n": "Falda Midi Estampada Caution · Blanco",
       "s": "InterestPrint",
@@ -1668,15 +1659,6 @@
       "why": "Oculto"
     },
     {
-      "id": "interestprint-design-womens-long-sleeve-blouse-ay008-4",
-      "n": "Blusa de Manga Larga · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/4d2406d12e0fa2009584.jpg",
-      "c": "mujer/camisetas-blusas-tops",
-      "pr": 25.99,
-      "why": "Oculto"
-    },
-    {
       "id": "interestprint-design-womens-long-sleeve-blouse-ay008-5",
       "n": "Blusa de Manga Larga · Blanco",
       "s": "InterestPrint",
@@ -1897,15 +1879,6 @@
       "n": "Mono con Tirantes Caution · Blanco",
       "s": "InterestPrint",
       "img": "assets/products/shop/f2103e676ba83cd0c8cd.jpg",
-      "c": "mujer/vestidos-monos-petos",
-      "pr": 24.99,
-      "why": "Oculto"
-    },
-    {
-      "id": "interestprint-design-womens-suspender-jumpsuit-7",
-      "n": "Mono con Tirantes Caution · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/8be9df7ad9e882b9edf8.jpg",
       "c": "mujer/vestidos-monos-petos",
       "pr": 24.99,
       "why": "Oculto"
@@ -2511,15 +2484,6 @@
       "img": "assets/products/shop/a6ef8db8b002b0de71ec.jpg",
       "c": "hombre/americana-blazer",
       "pr": 40.99,
-      "why": "Oculto"
-    },
-    {
-      "id": "interestprint-womens-jeans-front-printing-ships-from-usa",
-      "n": "Vaqueros de corte estructurado",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/53f422ed6ddc13c7b88a.jpg",
-      "c": "mujer/pantalones",
-      "pr": 37.99,
       "why": "Oculto"
     },
     {
@@ -10110,6 +10074,15 @@
       "why": "Archivado: imagen"
     },
     {
+      "id": "interestprint-design-womens-long-sleeve-blouse-ay008-4",
+      "n": "Blusa de Manga Larga · Blanco",
+      "s": "InterestPrint",
+      "img": "assets/products/shop/4d2406d12e0fa2009584.jpg",
+      "c": "mujer/camisetas-blusas-tops",
+      "pr": 25.99,
+      "why": "Archivado: imagen"
+    },
+    {
       "id": "interestprint-design-womens-long-sleeve-top-skirt-set-1",
       "n": "Conjunto de Top y Falda · Blanco",
       "s": "InterestPrint",
@@ -10339,6 +10312,15 @@
       "n": "Mono con Tirantes Caution · Blanco",
       "s": "InterestPrint",
       "img": "assets/products/shop/1eb975339d9ac511d076.jpg",
+      "c": "mujer/vestidos-monos-petos",
+      "pr": 24.99,
+      "why": "Archivado: imagen"
+    },
+    {
+      "id": "interestprint-design-womens-suspender-jumpsuit-7",
+      "n": "Mono con Tirantes Caution · Blanco",
+      "s": "InterestPrint",
+      "img": "assets/products/shop/8be9df7ad9e882b9edf8.jpg",
       "c": "mujer/vestidos-monos-petos",
       "pr": 24.99,
       "why": "Archivado: imagen"
@@ -13575,6 +13557,15 @@
       "why": "Lo quitaste tú (AGOTADO)"
     },
     {
+      "id": "printful-383200450-red",
+      "n": "Sudadera DAZ Luxury Gold · Rojo",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/dd5/dd509a486c3a11db7efed07167ce8d1a_preview.png",
+      "c": "hombre/chandal-sudaderas",
+      "pr": 37.99,
+      "why": "Archivado: imagen"
+    },
+    {
       "id": "shopify-camisetas-de-manga-larga-y-cuello-redondo-dazmond",
       "n": "Camiseta de Manga Larga",
       "s": "Shopify",
@@ -15634,17 +15625,17 @@
     "CSV leído: telegram.csv",
     "Printify: 170 piezas leídas",
     "Printful: 769 piezas (0 actualizadas ahora)",
-    "⏱ lectura de proveedores: 20 s",
-    "Productos en catálogo: 2759 · a la vista: 1047 · archivados: 1344",
+    "⏱ lectura de proveedores: 19 s",
+    "Productos en catálogo: 2759 · a la vista: 1048 · archivados: 1347",
     "⏱ catálogo, precios y limpieza: 0 s",
     "Stripe: ventas leídas de 0 productos",
     "Firebase: visitas leídas de 2667 piezas",
     "⏱ ventas, visitas y cupones: 4 s",
-    "Campaña activa: gala-invierno · 554 ofertas · 24 regalos",
+    "Campaña activa: gala-invierno · 553 ofertas · 24 regalos",
     "⏱ revisión con IA: 0 s",
     "⏱ vigilante: 0 s",
     "⏱ estudio de fotos: 0 s",
-    "Stripe: 2 productos con enlace de pago nuevo en esta hora",
+    "Stripe: 1 productos con enlace de pago nuevo en esta hora",
     "⏱ enlaces de pago: 0 s",
     "Cambio actualizado: 1 USD = 0.922 EUR",
     "Listo."

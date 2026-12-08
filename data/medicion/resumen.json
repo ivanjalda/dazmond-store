@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-08 15:48 UTC",
+  "actualizado": "2026-12-08 16:48 UTC",
   "desde": "20261205",
   "hoy": {
     "visitantes": 12,
@@ -17,16 +17,16 @@
       "facebook": 5
     },
     "dispositivo": {
-      "ordenador": 6,
-      "movil": 6
+      "movil": 6,
+      "ordenador": 6
     },
     "idioma": {
       "en": 12
     },
     "zona_horaria": {
       "America/Los_Angeles": 5,
-      "America/New_York": 3,
       "Asia/Shanghai": 3,
+      "America/New_York": 3,
       "UTC": 1
     },
     "productos_mas_vistos": [
@@ -60,8 +60,8 @@
       "utm_threads": 1
     },
     "dispositivo": {
-      "ordenador": 49,
-      "movil": 27
+      "movil": 27,
+      "ordenador": 49
     },
     "idioma": {
       "en": 72,
@@ -74,9 +74,9 @@
       "UTC": 3,
       "Etc/Unknown": 2,
       "Asia/Oral": 1,
-      "America/Toronto": 1,
+      "America/Bogota": 1,
       "Europe/Madrid": 1,
-      "America/Bogota": 1
+      "America/Toronto": 1
     },
     "productos_mas_vistos": [
       [
@@ -104,11 +104,11 @@
         4
       ],
       [
-        "Blusa Asimétrica Estrellas",
+        "Camiseta Maison Logo",
         3
       ],
       [
-        "Camiseta Maison Logo",
+        "Blusa Asimétrica Estrellas",
         3
       ],
       [
@@ -125,7 +125,7 @@
   },
   "excluido": {
     "paginas_de_pruebas": 2,
-    "paginas_internas": 10
+    "paginas_internas": 11
   },
   "nota": "Solo clientes reales. Robots, pruebas (?prueba=1) e internas (?interno=1) van aparte. Las cifras de pagos de Stripe no se publican aquí: llegan solo por Telegram."
 }
