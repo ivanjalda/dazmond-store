@@ -392,5 +392,294 @@
         "tipo": "portada"
       }
     ]
+  },
+  "precios_competencia": {
+    "activo": true,
+    "dia_semana": 0,
+    "factor_min": 0.45,
+    "factor_max": 0.6,
+    "aviso_cambio_pct": 10,
+    "categorias": {
+      "camisetas": {
+        "nombre": "Camisetas",
+        "grupos": [
+          "hombre/camiseta",
+          "mujer/camisetas-blusas-tops"
+        ],
+        "nota": "Referencia: camisetas de hombre (RL y Fear of God ESSENTIALS)."
+      },
+      "sudaderas": {
+        "nombre": "Sudaderas y chándal",
+        "grupos": [
+          "hombre/chandal-sudaderas",
+          "mujer/chaqueta-sudadera-sueter"
+        ],
+        "nota": "Referencia: sudaderas con capucha; el pantalón de chándal de RL ronda 130 USD."
+      },
+      "gorros": {
+        "nombre": "Gorros y gorras",
+        "grupos": [
+          "hombre/gorro-bufanda"
+        ],
+        "nota": "Pocos datos y muy mezclados (cachemir 118 USD frente a Kith 55-70 USD): confianza media-baja."
+      },
+      "vestidos": {
+        "nombre": "Vestidos",
+        "grupos": [
+          "mujer/vestidos-monos-petos"
+        ],
+        "nota": "Marcas de mujer de gama alta accesible (Reformation, Faithfull, RL)."
+      },
+      "banadores": {
+        "nombre": "Bañadores y trajes de baño",
+        "grupos": [
+          "mujer/trajes-bano",
+          "hombre/banador"
+        ],
+        "nota": "Solo se encontró gama alta (Vilebrequin, Faithfull): no hay dato de gama accesible, confianza baja."
+      },
+      "camisas": {
+        "nombre": "Camisas",
+        "grupos": [
+          "hombre/camisas",
+          "mujer/camisas"
+        ],
+        "nota": "Solo una marca (Todd Snyder): confianza baja hasta añadir más marcas."
+      }
+    },
+    "urls": [
+      {
+        "categoria": "camisetas",
+        "marca": "Ralph Lauren",
+        "nombre": "Classic Fit Logo Jersey T-Shirt",
+        "url": "https://www.ralphlauren.com/men-clothing-t-shirts/classic-fit-logo-jersey-t-shirt/100101194.html",
+        "precio_inicial": 69.5,
+        "fecha_inicial": "2026-12-08"
+      },
+      {
+        "categoria": "camisetas",
+        "marca": "Ralph Lauren",
+        "nombre": "Classic Fit Polo Bear Jersey T-Shirt",
+        "url": "https://www.ralphlauren.com/men-clothing-t-shirts/classic-fit-polo-bear-jersey-t-shirt/100103492.html",
+        "precio_inicial": 69.5,
+        "fecha_inicial": "2026-12-08"
+      },
+      {
+        "categoria": "camisetas",
+        "marca": "Ralph Lauren",
+        "nombre": "Relaxed Fit Polo Bear Jersey T-Shirt",
+        "url": "https://www.ralphlauren.com/men-clothing-t-shirts/relaxed-fit-polo-bear-jersey-t-shirt/100105952.html",
+        "precio_inicial": 85.0,
+        "fecha_inicial": "2026-12-08"
+      },
+      {
+        "categoria": "camisetas",
+        "marca": "Fear of God ESSENTIALS",
+        "nombre": "Varsity 90s Short Sleeve Tee",
+        "url": "https://fearofgod.com/products/essentials-90s-short-sleeve-tee-125as254481f-vintage-black",
+        "precio_inicial": 75.0,
+        "fecha_inicial": "2026-12-08"
+      },
+      {
+        "categoria": "camisetas",
+        "marca": "Fear of God ESSENTIALS",
+        "nombre": "FAMU 90s Fit T-Shirt",
+        "url": "https://fearofgod.com/products/essentials-famu-90s-fit-t-shirt-125fa252001f-homestead-heather",
+        "precio_inicial": 90.0,
+        "fecha_inicial": "2026-12-08"
+      },
+      {
+        "categoria": "sudaderas",
+        "marca": "Ralph Lauren",
+        "nombre": "Loopback Fleece Hoodie",
+        "url": "https://www.ralphlauren.com/men-clothing-sweatshirts/loopback-fleece-hoodie/100103467.html",
+        "precio_inicial": 150.0,
+        "fecha_inicial": "2026-12-08"
+      },
+      {
+        "categoria": "sudaderas",
+        "marca": "Ralph Lauren",
+        "nombre": "Logo Fleece Hoodie",
+        "url": "https://www.ralphlauren.com/men-clothing-sweatshirts/logo-fleece-hoodie/100100214.html",
+        "precio_inicial": 165.0,
+        "fecha_inicial": "2026-12-08"
+      },
+      {
+        "categoria": "sudaderas",
+        "marca": "Ralph Lauren",
+        "nombre": "Double-Knit Full-Zip Hoodie",
+        "url": "https://www.ralphlauren.com/men-clothing-sweatshirts/double-knit-full-zip-hoodie/624763.html",
+        "precio_inicial": 145.0,
+        "fecha_inicial": "2026-12-08"
+      },
+      {
+        "categoria": "sudaderas",
+        "marca": "Fear of God ESSENTIALS",
+        "nombre": "Signature Classic Zip Up Hoodie",
+        "url": "https://fearofgod.com/products/essentials-signature-classic-zip-up-hoodie-rw01429-ash-heather",
+        "precio_inicial": 180.0,
+        "fecha_inicial": "2026-12-08"
+      },
+      {
+        "categoria": "sudaderas",
+        "marca": "Fear of God ESSENTIALS",
+        "nombre": "FAMU Sport Fit Hoodie",
+        "url": "https://fearofgod.com/products/essentials-famu-sport-fit-hoodie-192fa256401f-homestead-heather-balsam-green",
+        "precio_inicial": 165.0,
+        "fecha_inicial": "2026-12-08"
+      },
+      {
+        "categoria": "gorros",
+        "marca": "Todd Snyder",
+        "nombre": "Cashmere Beanie",
+        "url": "https://www.toddsnyder.com/collections/mens-hats/products/cashmere-beanieoatmeal",
+        "precio_inicial": 118.0,
+        "fecha_inicial": "2026-12-08"
+      },
+      {
+        "categoria": "gorros",
+        "marca": "Todd Snyder",
+        "nombre": "Cord Dad Cap",
+        "url": "https://www.toddsnyder.com/collections/mens-hats/products/todd-snyder-cord-dad-capblack",
+        "precio_inicial": 148.0,
+        "fecha_inicial": "2026-12-08"
+      },
+      {
+        "categoria": "gorros",
+        "marca": "Kith",
+        "nombre": "Kith for Coca-Cola Mia Beanie",
+        "url": "https://kith.com/collections/mens-accessories-hats/products/khma050210-413",
+        "precio_inicial": 70.0,
+        "fecha_inicial": "2026-12-08"
+      },
+      {
+        "categoria": "gorros",
+        "marca": "Kith",
+        "nombre": "Gorra/gorro ref. khma050231-001",
+        "url": "https://kith.com/collections/mens-accessories-hats/products/khma050231-001",
+        "precio_inicial": 70.0,
+        "fecha_inicial": "2026-12-08"
+      },
+      {
+        "categoria": "gorros",
+        "marca": "Kith",
+        "nombre": "Gorra/gorro ref. khma050229-001",
+        "url": "https://kith.com/collections/mens-accessories-hats/products/khma050229-001",
+        "precio_inicial": 55.0,
+        "fecha_inicial": "2026-12-08"
+      },
+      {
+        "categoria": "vestidos",
+        "marca": "Reformation",
+        "nombre": "Maven Dress",
+        "url": "https://www.thereformation.com/products/maven-dress/1316476MEK.html",
+        "precio_inicial": 278.0,
+        "fecha_inicial": "2026-12-08"
+      },
+      {
+        "categoria": "vestidos",
+        "marca": "Reformation",
+        "nombre": "Rune Dress",
+        "url": "https://www.thereformation.com/products/rune-dress/1321025AUB.html",
+        "precio_inicial": 218.0,
+        "fecha_inicial": "2026-12-08"
+      },
+      {
+        "categoria": "vestidos",
+        "marca": "Faithfull the Brand",
+        "nombre": "Pau Mini Dress Peony Stamp",
+        "url": "https://faithfullthebrand.com/products/pau-mini-dress-peony-stamp-garnet",
+        "precio_inicial": 170.0,
+        "fecha_inicial": "2026-12-08"
+      },
+      {
+        "categoria": "vestidos",
+        "marca": "Faithfull the Brand",
+        "nombre": "Sanne Mini Dress Colette Floral",
+        "url": "https://faithfullthebrand.com/products/sanne-mini-dress-colette-floral-multi",
+        "precio_inicial": 280.0,
+        "fecha_inicial": "2026-12-08"
+      },
+      {
+        "categoria": "vestidos",
+        "marca": "Ralph Lauren",
+        "nombre": "Belted Striped Cotton Shirtdress",
+        "url": "https://www.ralphlauren.com/women-clothing-dresses/belted-striped-cotton-shirtdress/638600.html",
+        "precio_inicial": 248.0,
+        "fecha_inicial": "2026-12-08"
+      },
+      {
+        "categoria": "banadores",
+        "marca": "Vilebrequin",
+        "nombre": "Men Swim Trunks Solid",
+        "url": "https://www.vilebrequin.com/us/en/product/MANH9E00-005",
+        "precio_inicial": 210.0,
+        "fecha_inicial": "2026-12-08"
+      },
+      {
+        "categoria": "banadores",
+        "marca": "Faithfull the Brand",
+        "nombre": "Valdir One Piece Black Milk",
+        "url": "https://faithfullthebrand.com/products/valdir-one-piece-black-milk",
+        "precio_inicial": 180.0,
+        "fecha_inicial": "2026-12-08"
+      },
+      {
+        "categoria": "banadores",
+        "marca": "Faithfull the Brand",
+        "nombre": "Ceres One Piece Carob",
+        "url": "https://faithfullthebrand.com/products/ceres-one-piece-carob",
+        "precio_inicial": 180.0,
+        "fecha_inicial": "2026-12-08"
+      },
+      {
+        "categoria": "banadores",
+        "marca": "Faithfull the Brand",
+        "nombre": "Dinard One Piece Lola Polka Dot",
+        "url": "https://faithfullthebrand.com/products/dinard-one-piece-lola-polka-dot-black-cream",
+        "precio_inicial": 210.0,
+        "fecha_inicial": "2026-12-08"
+      },
+      {
+        "categoria": "camisas",
+        "marca": "Todd Snyder",
+        "nombre": "Brushed Flannel Camp Shirt",
+        "url": "https://www.toddsnyder.com/collections/mens-shirts/products/brushed-flannel-camp-shirt-contrast-plaidcaviar",
+        "precio_inicial": 178.0,
+        "fecha_inicial": "2026-12-08"
+      },
+      {
+        "categoria": "camisas",
+        "marca": "Todd Snyder",
+        "nombre": "Cotton-Linen Slub Sport Shirt Shadow Plaid",
+        "url": "https://www.toddsnyder.com/collections/mens-shirts/products/cotton-linen-slub-sport-shirt-shadow-plaidcharcoal",
+        "precio_inicial": 178.0,
+        "fecha_inicial": "2026-12-08"
+      },
+      {
+        "categoria": "camisas",
+        "marca": "Todd Snyder",
+        "nombre": "Gingham Two Pocket Linen Shirt",
+        "url": "https://www.toddsnyder.com/collections/mens-shirts/products/gingham-two-pocket-linen-shirttan",
+        "precio_inicial": 248.0,
+        "fecha_inicial": "2026-12-08"
+      },
+      {
+        "categoria": "camisas",
+        "marca": "Todd Snyder",
+        "nombre": "Slim Fit Linen Point Collar LS Shirt",
+        "url": "https://www.toddsnyder.com/collections/mens-shirts/products/slim-fit-linen-point-collar-ls-shirtnavy",
+        "precio_inicial": 158.0,
+        "fecha_inicial": "2026-12-08"
+      },
+      {
+        "categoria": "camisas",
+        "marca": "Todd Snyder",
+        "nombre": "LS Gold Floral Boxy Shirt",
+        "url": "https://www.toddsnyder.com/collections/mens-shirts/products/ls-gold-floral-boxy-shirtblack",
+        "precio_inicial": 298.0,
+        "fecha_inicial": "2026-12-08"
+      }
+    ]
   }
 }
