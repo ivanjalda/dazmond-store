@@ -94,6 +94,11 @@ jobs:
         continue-on-error: true
         run: python scripts/auditoria_externa.py
 
+      - name: 3b-ter. Enlaces rotos (revisa enlaces y fotos locales de todas las páginas; quita del sitemap lo que no existe)
+        continue-on-error: true
+        timeout-minutes: 5
+        run: python scripts/enlaces_rotos.py
+
       - name: 3c. Redes (revisión automática, aviso con botón 🚫 No publicar y publicación sola a las 2 h)
         continue-on-error: true
         run: python scripts/publicar_redes.py
