@@ -1,15 +1,15 @@
 {
   "key": "",
   "owner": "891c8a9d330d7ced174a2a53929b4b26e365eca63e3fd0649e6c10ab07123735",
-  "updated": "2026-12-08 04:47 UTC",
+  "updated": "2026-12-08 05:47 UTC",
   "totals": {
     "catalogo": 2759,
-    "a_la_vista": 1107,
-    "disenos_a_la_vista": 673,
-    "ocultos": 1652,
+    "a_la_vista": 1106,
+    "disenos_a_la_vista": 672,
+    "ocultos": 1653,
     "ia_revisados": 2693,
     "ia_pendientes": 0,
-    "con_boton_de_pago": 1107,
+    "con_boton_de_pago": 1106,
     "sin_boton_de_pago": 0,
     "seccion_dudosa": 0,
     "ventas_30_dias": 0,
@@ -19,7 +19,7 @@
   "reasons": {
     "Oculto": 429,
     "Vigilante": 1,
-    "Archivado": 322,
+    "Archivado": 323,
     "Ya no está en el proveedor": 100,
     "No es un producto (venía de Shopify)": 1,
     "Lo quitaste tú (AGOTADO)": 799
@@ -30,8 +30,8 @@
       "ocultos": 334
     },
     "Printful": {
-      "visibles": 679,
-      "ocultos": 90
+      "visibles": 678,
+      "ocultos": 91
     },
     "Shopify": {
       "visibles": 201,
@@ -13143,6 +13143,15 @@
       "why": "Archivado: imagen"
     },
     {
+      "id": "printful-353259083",
+      "n": "Mochila Love Passion Script",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/14d/14d8f3f088c2fe03a2685b9432e900c7_preview.png",
+      "c": "hombre/bolsos-carteras",
+      "pr": 59.99,
+      "why": "Archivado: imagen"
+    },
+    {
       "id": "shopify-cartera-de-cuero-de-grano-superior-daz-luxury-para-hombre",
       "n": "Cartera plegable de cuero sintético · Marrón",
       "s": "Shopify",
@@ -15086,11 +15095,11 @@
     "Printify: 170 piezas leídas",
     "Printful: 769 piezas (0 actualizadas ahora)",
     "⏱ lectura de proveedores: 18 s",
-    "Productos en catálogo: 2759 · a la vista: 1108 · archivados: 1222",
+    "Productos en catálogo: 2759 · a la vista: 1107 · archivados: 1223",
     "⏱ catálogo, precios y limpieza: 0 s",
     "Stripe: ventas leídas de 0 productos",
     "Firebase: visitas leídas de 2667 piezas",
-    "⏱ ventas, visitas y cupones: 3 s",
+    "⏱ ventas, visitas y cupones: 2 s",
     "Campaña activa: gala-invierno · 568 ofertas · 24 regalos",
     "⏱ revisión con IA: 0 s",
     "⏱ vigilante: 5 s",
