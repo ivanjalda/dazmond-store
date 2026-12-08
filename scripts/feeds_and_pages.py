@@ -684,6 +684,11 @@ def main():
         print(f"[escaparates] {fuera} productos fuera de los catálogos externos por la auditoría (siguen en la web)")
 
     landings = write_landings(load_json("catalog.json", {"menus": []}), show, site)
+    try:  # guías de regalo y temporadas (gifts/ y regalos/); si falla, no se paran las demás páginas
+        from guias_regalo import write_guias
+        landings = landings + write_guias(show, site)
+    except Exception as e:
+        print(f"[escaparates] guías de regalo no generadas: {type(e).__name__}")
     urls = [f"{site}/"] + policy_pages(cfg, site) + landings + [f"{site}/p/{p['id']}/" for p in show]
     with open(os.path.join(ROOT, "sitemap.xml"), "w", encoding="utf-8") as f:
         f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
