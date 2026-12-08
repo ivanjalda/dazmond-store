@@ -1,15 +1,15 @@
 {
   "key": "",
   "owner": "891c8a9d330d7ced174a2a53929b4b26e365eca63e3fd0649e6c10ab07123735",
-  "updated": "2026-12-08 17:48 UTC",
+  "updated": "2026-12-08 18:47 UTC",
   "totals": {
     "catalogo": 2759,
-    "a_la_vista": 1047,
+    "a_la_vista": 1049,
     "disenos_a_la_vista": 658,
-    "ocultos": 1712,
+    "ocultos": 1710,
     "ia_revisados": 2693,
     "ia_pendientes": 0,
-    "con_boton_de_pago": 1047,
+    "con_boton_de_pago": 1049,
     "sin_boton_de_pago": 0,
     "seccion_dudosa": 0,
     "ventas_30_dias": 0,
@@ -17,7 +17,7 @@
     "fotos_de_campana": 0
   },
   "reasons": {
-    "Oculto": 364,
+    "Oculto": 362,
     "Vigilante": 1,
     "Archivado": 447,
     "Ya no está en el proveedor": 100,
@@ -38,8 +38,8 @@
       "ocultos": 939
     },
     "InterestPrint": {
-      "visibles": 132,
-      "ocultos": 325
+      "visibles": 134,
+      "ocultos": 323
     }
   },
   "guard": [
@@ -1668,15 +1668,6 @@
       "why": "Oculto"
     },
     {
-      "id": "interestprint-design-womens-long-sleeve-blouse-ay008-6",
-      "n": "Blusa de Manga Larga · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/41d50bdb40135a4d418a.jpg",
-      "c": "mujer/camisetas-blusas-tops",
-      "pr": 25.99,
-      "why": "Oculto"
-    },
-    {
       "id": "interestprint-design-womens-long-sleeve-blouse-ay008-9",
       "n": "Blusa de Manga Larga · Blanco",
       "s": "InterestPrint",
@@ -1879,15 +1870,6 @@
       "n": "Mono con Tirantes Caution · Blanco",
       "s": "InterestPrint",
       "img": "assets/products/shop/f2103e676ba83cd0c8cd.jpg",
-      "c": "mujer/vestidos-monos-petos",
-      "pr": 24.99,
-      "why": "Oculto"
-    },
-    {
-      "id": "interestprint-design-womens-suspender-jumpsuit-9",
-      "n": "Mono con Tirantes Caution · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/911ad03dd582c58f49e1.jpg",
       "c": "mujer/vestidos-monos-petos",
       "pr": 24.99,
       "why": "Oculto"
@@ -15625,12 +15607,12 @@
     "CSV leído: telegram.csv",
     "Printify: 170 piezas leídas",
     "Printful: 769 piezas (0 actualizadas ahora)",
-    "⏱ lectura de proveedores: 19 s",
-    "Productos en catálogo: 2759 · a la vista: 1048 · archivados: 1347",
+    "⏱ lectura de proveedores: 21 s",
+    "Productos en catálogo: 2759 · a la vista: 1050 · archivados: 1347",
     "⏱ catálogo, precios y limpieza: 0 s",
     "Stripe: ventas leídas de 0 productos",
     "Firebase: visitas leídas de 2667 piezas",
-    "⏱ ventas, visitas y cupones: 4 s",
+    "⏱ ventas, visitas y cupones: 5 s",
     "Campaña activa: gala-invierno · 553 ofertas · 24 regalos",
     "⏱ revisión con IA: 0 s",
     "⏱ vigilante: 0 s",
