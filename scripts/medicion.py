@@ -111,6 +111,14 @@ def pct(a, b):
     return f"{(100.0 * a / b):.1f} %" if b else "—"
 
 
+def nombre_de(productos, k):
+    """La web guarda el id en minúsculas y cortado a 40 letras: se busca el producto que encaja."""
+    if k in productos:
+        return productos[k].get("name_es", k)
+    c = [p for pid, p in productos.items() if pid.lower()[:40] == str(k).lower()[:40]]
+    return c[0].get("name_es", k) if len(c) == 1 else k
+
+
 def top(d, n=5):
     return sorted(d.items(), key=lambda x: -x[1])[:n]
 
@@ -136,9 +144,9 @@ def main():
                 "sesiones_con_pagar": tt.get("ses_pagar", 0),
                 "procedencia": dict(top(t["src"], 20)), "dispositivo": t["dev"], "idioma": dict(top(t["lang"], 10)),
                 "zona_horaria": dict(top(t["tz"], 15)),
-                "productos_mas_vistos": [[productos.get(k, {}).get("name_es", k), v] for k, v in top(t["item_ficha"], 10)],
-                "productos_en_carrito": [[productos.get(k, {}).get("name_es", k), v] for k, v in top(t["item_carrito"], 10)],
-                "productos_a_pagar": [[productos.get(k, {}).get("name_es", k), v] for k, v in top(t["item_pagar"], 10)]}
+                "productos_mas_vistos": [[nombre_de(productos, k), v] for k, v in top(t["item_ficha"], 10)],
+                "productos_en_carrito": [[nombre_de(productos, k), v] for k, v in top(t["item_carrito"], 10)],
+                "productos_a_pagar": [[nombre_de(productos, k), v] for k, v in top(t["item_pagar"], 10)]}
 
     resumen = {"actualizado": NOW.strftime("%Y-%m-%d %H:%M UTC"), "desde": INICIO,
                "hoy": bloque(real_hoy), "ultimos_7_dias": bloque(real_7),
