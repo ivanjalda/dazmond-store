@@ -12,6 +12,7 @@ Genera solo, cada hora:
 """
 
 import re, html
+import html as html_mod
 from urllib.parse import quote
 import json
 import os
@@ -661,6 +662,44 @@ def escribir_catalogos(show, site, cat_names, rate, excluir=None, avisar=False):
     return len(excluir)
 
 
+def portada_estatica(site, landings):
+    """La portada la pinta app.js; para Google y para quien llega sin JavaScript deja dentro de <main id="app">
+    un bloque en inglés con lo que vende la tienda y enlaces a las colecciones reales (app.js lo sustituye al cargar)."""
+    path = os.path.join(ROOT, "index.html")
+    try:
+        html = open(path, encoding="utf-8").read()
+    except OSError:
+        return
+    def titulo(u):
+        rel = u.replace(site, "").strip("/")
+        try:
+            t = re.search(r"<h1>([^<]+)</h1>", open(os.path.join(ROOT, rel, "index.html"), encoding="utf-8").read())
+            return html_mod.unescape(t.group(1)) if t else None
+        except OSError:
+            return None
+    grupos = [("Shop by collection", [u for u in landings if "/shop/" in u]),
+              ("Gift guides", [u for u in landings if "/gifts/" in u]),
+              ("Collections by color & style", [u for u in landings if "/collections/" in u])]
+    partes = ['<section class="section" style="max-width:1100px;margin:0 auto;text-align:center">',
+              '<p class="eyebrow">DAZMOND &amp; Co.</p><h1>American luxury fashion, made to order for you</h1>',
+              '<p class="muted">Original designs for women and men, footwear and decor. Every piece is made to order. '
+              'Free tracked shipping in the US, prices in USD and secure checkout. '
+              '<a href="/?lang=es" hreflang="es">Ver en español</a></p>']
+    for nombre, us in grupos:
+        enlaces = [(u, titulo(u)) for u in us if u.rstrip("/").count("/") > 3]
+        enlaces = [(u, t) for u, t in enlaces if t][:40]
+        if enlaces:
+            partes.append(f"<h2>{nombre}</h2><p>" + " · ".join(
+                f'<a href="{esc(u.replace(site, ""))}">{esc(t)}</a>' for u, t in enlaces) + "</p>")
+    partes.append("</section>")
+    bloque = "".join(partes)
+    nuevo = re.sub(r'(<main id="app" tabindex="-1">).*?(</main>)', lambda m: m.group(1) + bloque + m.group(2), html, count=1, flags=re.S)
+    nuevo = nuevo.replace('<html lang="es">', '<html lang="en">', 1)
+    if nuevo != html:
+        with open(path, "w", encoding="utf-8") as fh:
+            fh.write(nuevo)
+
+
 def main():
     cfg = load_json("config.json", {})
     site = "https://" + (cfg.get("domain") or "dazmond.com").replace("https://", "").strip("/")
@@ -706,6 +745,10 @@ def main():
         landings = landings + write_colecciones(show, site)
     except Exception as e:
         print(f"[escaparates] colecciones no generadas: {type(e).__name__}")
+    try:
+        portada_estatica(site, landings)
+    except Exception as e:
+        print(f"[escaparates] portada estática en la próxima vuelta: {e}")
     urls = [f"{site}/"] + policy_pages(cfg, site) + landings + [f"{site}/p/{p['id']}/" for p in show]
     with open(os.path.join(ROOT, "sitemap.xml"), "w", encoding="utf-8") as f:
         f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
