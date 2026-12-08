@@ -1,15 +1,15 @@
 {
   "key": "",
   "owner": "891c8a9d330d7ced174a2a53929b4b26e365eca63e3fd0649e6c10ab07123735",
-  "updated": "2026-12-08 21:47 UTC",
+  "updated": "2026-12-08 22:47 UTC",
   "totals": {
     "catalogo": 2759,
-    "a_la_vista": 1032,
-    "disenos_a_la_vista": 652,
-    "ocultos": 1727,
+    "a_la_vista": 1026,
+    "disenos_a_la_vista": 646,
+    "ocultos": 1733,
     "ia_revisados": 2693,
     "ia_pendientes": 0,
-    "con_boton_de_pago": 1032,
+    "con_boton_de_pago": 1026,
     "sin_boton_de_pago": 0,
     "seccion_dudosa": 0,
     "ventas_30_dias": 0,
@@ -19,7 +19,7 @@
   "reasons": {
     "Oculto": 359,
     "Vigilante": 1,
-    "Archivado": 467,
+    "Archivado": 473,
     "Ya no está en el proveedor": 100,
     "No es un producto (venía de Shopify)": 1,
     "Lo quitaste tú (AGOTADO)": 799
@@ -30,8 +30,8 @@
       "ocultos": 335
     },
     "Printful": {
-      "visibles": 647,
-      "ocultos": 122
+      "visibles": 641,
+      "ocultos": 128
     },
     "Shopify": {
       "visibles": 183,
@@ -13314,6 +13314,15 @@
       "why": "Archivado: imagen"
     },
     {
+      "id": "printful-351240942",
+      "n": "Bañador Indigo Tie-Dye",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/6e5/6e5eaeaa2da7239c7d746622910f7347_preview.png",
+      "c": "hombre/banador",
+      "pr": 75.99,
+      "why": "Archivado: imagen"
+    },
+    {
       "id": "printful-351333681",
       "n": "Taza de Viaje Monochrome Jewel",
       "s": "Printful",
@@ -13440,12 +13449,57 @@
       "why": "Lo quitaste tú (AGOTADO)"
     },
     {
+      "id": "printful-338163690",
+      "n": "Vestido Skater Polka Aura",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/390/3902aa593e33b259813c1a5cb92df5ea_preview.png",
+      "c": "mujer/vestidos-monos-petos",
+      "pr": 60.99,
+      "why": "Archivado: imagen"
+    },
+    {
       "id": "printful-348012249",
       "n": "Taza Obsidian Gloss",
       "s": "Printful",
       "img": "https://files.cdn.printful.com/files/dcf/dcfef60ed8f70733331587c8b8006fe1_preview.png",
       "c": "decor",
       "pr": 21.99,
+      "why": "Archivado: imagen"
+    },
+    {
+      "id": "printful-351512008",
+      "n": "Vestido Amber Geometry",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/57c/57c35f37072f73f7702b96a6e230eecb_preview.png",
+      "c": "mujer/vestidos-monos-petos",
+      "pr": 60.99,
+      "why": "Archivado: imagen"
+    },
+    {
+      "id": "printful-358054481",
+      "n": "Pantalones de chándal estampados",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/c32/c320183b96ee12defe60514ca061d596_preview.png",
+      "c": "hombre/chandal-sudaderas",
+      "pr": 67.99,
+      "why": "Archivado: imagen"
+    },
+    {
+      "id": "printful-358056799",
+      "n": "Pantalón de chándal estampado DAZ",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/933/93335a9c2f126366613a2a60c16bac61_preview.png",
+      "c": "mujer/pantalones",
+      "pr": 67.99,
+      "why": "Archivado: imagen"
+    },
+    {
+      "id": "printful-358058041",
+      "n": "Pantalón Jogger All-Over DAZ",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/5d8/5d866c4a67d786fc840414b7d6422872_preview.png",
+      "c": "hombre/chandal-sudaderas",
+      "pr": 67.99,
       "why": "Archivado: imagen"
     },
     {
@@ -15760,18 +15814,18 @@
     "CSV leído: telegram.csv",
     "Printify: 170 piezas leídas",
     "Printful: 769 piezas (0 actualizadas ahora)",
-    "⏱ lectura de proveedores: 21 s",
-    "Productos en catálogo: 2759 · a la vista: 1033 · archivados: 1367",
+    "⏱ lectura de proveedores: 19 s",
+    "Productos en catálogo: 2759 · a la vista: 1027 · archivados: 1373",
     "⏱ catálogo, precios y limpieza: 0 s",
     "Stripe: ventas leídas de 0 productos",
     "Firebase: visitas leídas de 2667 piezas",
-    "⏱ ventas, visitas y cupones: 7 s",
-    "Campaña activa: gala-invierno · 549 ofertas · 24 regalos",
+    "⏱ ventas, visitas y cupones: 3 s",
+    "Campaña activa: gala-invierno · 543 ofertas · 24 regalos",
     "⏱ revisión con IA: 0 s",
     "⏱ vigilante: 0 s",
     "⏱ estudio de fotos: 0 s",
-    "Stripe: 3 productos con enlace de pago nuevo en esta hora",
-    "⏱ enlaces de pago: 0 s",
+    "Stripe: 6 productos con enlace de pago nuevo en esta hora",
+    "⏱ enlaces de pago: 1 s",
     "Cambio actualizado: 1 USD = 0.922 EUR",
     "Listo."
   ]
