@@ -228,6 +228,8 @@
       S.cur = /^Europe\//.test(tz) ? 'EUR' : (cfg.default_currency || 'USD');
     }
     bindUI(); applyStatic(); renderNav(); route(); updateCounts(); initFirebase(); initAnalytics(); MED.start(); MED.page();
+    /* Las fichas generadas no traen chat.js: se carga aquí el Concierge si todavía no está */
+    if (!window.__dzConcierge) loadScript(BASE + 'assets/chat.js').catch(() => {});
   }
 
   /* ---------- Textos fijos y botones ---------- */
