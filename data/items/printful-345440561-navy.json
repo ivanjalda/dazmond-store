@@ -70,12 +70,228 @@
  },
  "page": true,
  "price_usd": 81.99,
- "rank": 377,
+ "rank": 856,
  "shipping_usd": 7.0,
  "shipping_worst_usd": 7.0,
  "shop_category": "Ropa y accesorios > Prendas de vestir > Prendas de ropa superiores > Polos",
  "shop_verified": true,
- "size_chart": null,
+ "size_chart": {
+  "headers": [
+   "Size",
+   "A (laid flat)",
+   "B (laid flat)",
+   "C (laid flat)"
+  ],
+  "headers_es": [
+   "Talla",
+   "A (en plano)",
+   "B (en plano)",
+   "C (en plano)"
+  ],
+  "norm": {
+   "alias": [
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "body": false,
+   "cols": [
+    {
+     "cm": [
+      [
+       73.7,
+       73.7
+      ],
+      [
+       74.9,
+       74.9
+      ],
+      [
+       76.2,
+       76.2
+      ],
+      [
+       78.7,
+       78.7
+      ],
+      [
+       81.3,
+       81.3
+      ]
+     ],
+     "en": "A (laid flat)",
+     "es": "A (en plano)",
+     "in": [
+      [
+       29.0,
+       29.0
+      ],
+      [
+       29.5,
+       29.5
+      ],
+      [
+       30.0,
+       30.0
+      ],
+      [
+       31.0,
+       31.0
+      ],
+      [
+       32.0,
+       32.0
+      ]
+     ],
+     "k": "other"
+    },
+    {
+     "cm": [
+      [
+       51.4,
+       51.4
+      ],
+      [
+       55.2,
+       55.2
+      ],
+      [
+       59.1,
+       59.1
+      ],
+      [
+       62.9,
+       62.9
+      ],
+      [
+       66.7,
+       66.7
+      ]
+     ],
+     "en": "B (laid flat)",
+     "es": "B (en plano)",
+     "in": [
+      [
+       20.3,
+       20.3
+      ],
+      [
+       21.8,
+       21.8
+      ],
+      [
+       23.3,
+       23.3
+      ],
+      [
+       24.8,
+       24.8
+      ],
+      [
+       26.3,
+       26.3
+      ]
+     ],
+     "k": "other"
+    },
+    {
+     "cm": [
+      [
+       24.1,
+       24.1
+      ],
+      [
+       24.8,
+       24.8
+      ],
+      [
+       25.4,
+       25.4
+      ],
+      [
+       26.0,
+       26.0
+      ],
+      [
+       26.0,
+       26.0
+      ]
+     ],
+     "en": "C (laid flat)",
+     "es": "C (en plano)",
+     "in": [
+      [
+       9.5,
+       9.5
+      ],
+      [
+       9.8,
+       9.8
+      ],
+      [
+       10.0,
+       10.0
+      ],
+      [
+       10.3,
+       10.3
+      ],
+      [
+       10.3,
+       10.3
+      ]
+     ],
+     "k": "other"
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "v": 1
+  },
+  "notes_en": "Garment measurements of the product.",
+  "notes_es": "Medidas de la prenda.",
+  "rows": [
+   [
+    "S",
+    "73.7 cm / 29 in",
+    "51.4 cm / 20.3 in",
+    "24.1 cm / 9.5 in"
+   ],
+   [
+    "M",
+    "74.9 cm / 29.5 in",
+    "55.2 cm / 21.8 in",
+    "24.8 cm / 9.8 in"
+   ],
+   [
+    "L",
+    "76.2 cm / 30 in",
+    "59.1 cm / 23.3 in",
+    "25.4 cm / 10 in"
+   ],
+   [
+    "XL",
+    "78.7 cm / 31 in",
+    "62.9 cm / 24.8 in",
+    "26 cm / 10.3 in"
+   ],
+   [
+    "2XL",
+    "81.3 cm / 32 in",
+    "66.7 cm / 26.3 in",
+    "26 cm / 10.3 in"
+   ]
+  ],
+  "source": "printful",
+  "unit": "cm / in"
+ },
  "size_guide": [],
  "sizes": [
   "S",

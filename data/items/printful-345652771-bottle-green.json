@@ -52,7 +52,7 @@
   "hombre/chandal-sudaderas",
   "mujer/chaqueta-sudadera-sueter"
  ],
- "gender": "men",
+ "gender": "unisex",
  "hidden": false,
  "id": "printful-345652771-bottle-green",
  "img_checked": "2026-12-08",
@@ -77,12 +77,218 @@
  },
  "page": true,
  "price_usd": 63.99,
- "rank": 685,
+ "rank": 771,
  "shipping_usd": 7.0,
  "shipping_worst_usd": 7.29,
  "shop_category": "Ropa y accesorios > Prendas de vestir > Prendas de ropa superiores > Sudaderas con capucha",
  "shop_verified": true,
- "size_chart": null,
+ "size_chart": {
+  "headers": [
+   "Size",
+   "Length",
+   "Chest"
+  ],
+  "headers_es": [
+   "Talla",
+   "Largo",
+   "Pecho"
+  ],
+  "norm": {
+   "alias": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "body": true,
+   "cols": [
+    {
+     "cm": [
+      [
+       65.0,
+       65.0
+      ],
+      [
+       68.1,
+       68.1
+      ],
+      [
+       69.1,
+       69.1
+      ],
+      [
+       70.1,
+       70.1
+      ],
+      [
+       71.1,
+       71.1
+      ],
+      [
+       71.9,
+       71.9
+      ],
+      [
+       72.9,
+       72.9
+      ]
+     ],
+     "en": "Length",
+     "es": "Largo",
+     "in": [
+      [
+       25.6,
+       25.6
+      ],
+      [
+       26.8,
+       26.8
+      ],
+      [
+       27.2,
+       27.2
+      ],
+      [
+       27.6,
+       27.6
+      ],
+      [
+       28.0,
+       28.0
+      ],
+      [
+       28.3,
+       28.3
+      ],
+      [
+       28.7,
+       28.7
+      ]
+     ],
+     "k": "length"
+    },
+    {
+     "cm": [
+      [
+       78.7,
+       83.8
+      ],
+      [
+       83.8,
+       88.9
+      ],
+      [
+       91.4,
+       96.5
+      ],
+      [
+       99.1,
+       104.1
+      ],
+      [
+       106.7,
+       111.8
+      ],
+      [
+       114.3,
+       119.4
+      ],
+      [
+       121.9,
+       127.0
+      ]
+     ],
+     "en": "Chest",
+     "es": "Pecho",
+     "in": [
+      [
+       31.0,
+       33.0
+      ],
+      [
+       33.0,
+       35.0
+      ],
+      [
+       36.0,
+       38.0
+      ],
+      [
+       39.0,
+       41.0
+      ],
+      [
+       42.0,
+       44.0
+      ],
+      [
+       45.0,
+       47.0
+      ],
+      [
+       48.0,
+       50.0
+      ]
+     ],
+     "k": "chest"
+    }
+   ],
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL"
+   ],
+   "v": 1
+  },
+  "notes_en": "Body measurements: measure yourself and compare.",
+  "notes_es": "Medidas del cuerpo: mídete y compara.",
+  "rows": [
+   [
+    "XS",
+    "65 cm / 25.6 in",
+    "78.7–83.8 cm / 31–33 in"
+   ],
+   [
+    "S",
+    "68.1 cm / 26.8 in",
+    "83.8–88.9 cm / 33–35 in"
+   ],
+   [
+    "M",
+    "69.1 cm / 27.2 in",
+    "91.4–96.5 cm / 36–38 in"
+   ],
+   [
+    "L",
+    "70.1 cm / 27.6 in",
+    "99.1–104.1 cm / 39–41 in"
+   ],
+   [
+    "XL",
+    "71.1 cm / 28 in",
+    "106.7–111.8 cm / 42–44 in"
+   ],
+   [
+    "2XL",
+    "71.9 cm / 28.3 in",
+    "114.3–119.4 cm / 45–47 in"
+   ],
+   [
+    "3XL",
+    "72.9 cm / 28.7 in",
+    "121.9–127 cm / 48–50 in"
+   ]
+  ],
+  "source": "printful",
+  "unit": "cm / in"
+ },
  "size_guide": [],
  "sizes": [
   "XS",

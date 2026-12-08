@@ -69,12 +69,195 @@
  },
  "page": true,
  "price_usd": 33.99,
- "rank": 939,
+ "rank": 962,
  "shipping_usd": 7.0,
  "shipping_worst_usd": 7.0,
  "shop_category": "Ropa y accesorios > Prendas de vestir > Prendas de ropa superiores > Camisetas sin mangas",
  "shop_verified": true,
- "size_chart": null,
+ "size_chart": {
+  "headers": [
+   "Size",
+   "Length",
+   "Chest"
+  ],
+  "headers_es": [
+   "Talla",
+   "Largo",
+   "Pecho"
+  ],
+  "norm": {
+   "alias": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "body": true,
+   "cols": [
+    {
+     "cm": [
+      [
+       31.1,
+       31.1
+      ],
+      [
+       32.1,
+       32.1
+      ],
+      [
+       33.0,
+       33.0
+      ],
+      [
+       34.0,
+       34.0
+      ],
+      [
+       34.9,
+       34.9
+      ],
+      [
+       36.2,
+       36.2
+      ]
+     ],
+     "en": "Length",
+     "es": "Largo",
+     "in": [
+      [
+       12.3,
+       12.3
+      ],
+      [
+       12.6,
+       12.6
+      ],
+      [
+       13.0,
+       13.0
+      ],
+      [
+       13.4,
+       13.4
+      ],
+      [
+       13.8,
+       13.8
+      ],
+      [
+       14.3,
+       14.3
+      ]
+     ],
+     "k": "length"
+    },
+    {
+     "cm": [
+      [
+       73.7,
+       78.7
+      ],
+      [
+       81.3,
+       83.8
+      ],
+      [
+       86.4,
+       88.9
+      ],
+      [
+       88.9,
+       94.0
+      ],
+      [
+       96.5,
+       99.1
+      ],
+      [
+       101.6,
+       106.7
+      ]
+     ],
+     "en": "Chest",
+     "es": "Pecho",
+     "in": [
+      [
+       29.0,
+       31.0
+      ],
+      [
+       32.0,
+       33.0
+      ],
+      [
+       34.0,
+       35.0
+      ],
+      [
+       35.0,
+       37.0
+      ],
+      [
+       38.0,
+       39.0
+      ],
+      [
+       40.0,
+       42.0
+      ]
+     ],
+     "k": "chest"
+    }
+   ],
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "v": 1
+  },
+  "notes_en": "Body measurements: measure yourself and compare.",
+  "notes_es": "Medidas del cuerpo: mídete y compara.",
+  "rows": [
+   [
+    "XS",
+    "31.1 cm / 12.3 in",
+    "73.7–78.7 cm / 29–31 in"
+   ],
+   [
+    "S",
+    "32.1 cm / 12.6 in",
+    "81.3–83.8 cm / 32–33 in"
+   ],
+   [
+    "M",
+    "33 cm / 13 in",
+    "86.4–88.9 cm / 34–35 in"
+   ],
+   [
+    "L",
+    "34 cm / 13.4 in",
+    "88.9–94 cm / 35–37 in"
+   ],
+   [
+    "XL",
+    "34.9 cm / 13.8 in",
+    "96.5–99.1 cm / 38–39 in"
+   ],
+   [
+    "2XL",
+    "36.2 cm / 14.3 in",
+    "101.6–106.7 cm / 40–42 in"
+   ]
+  ],
+  "source": "printful",
+  "unit": "cm / in"
+ },
  "size_guide": [],
  "sizes": [
   "XS",

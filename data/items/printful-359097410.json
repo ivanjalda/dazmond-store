@@ -50,12 +50,218 @@
  "needs_studio": true,
  "page": true,
  "price_usd": 55.99,
- "rank": 933,
+ "rank": 949,
  "shipping_usd": 7.0,
  "shipping_worst_usd": 9.29,
  "shop_category": "Ropa y accesorios > Prendas de vestir > Pantalones",
  "shop_verified": true,
- "size_chart": null,
+ "size_chart": {
+  "headers": [
+   "Size",
+   "Waistband (laid flat)",
+   "Inseam (laid flat)"
+  ],
+  "headers_es": [
+   "Talla",
+   "Waistband (en plano)",
+   "Inseam (en plano)"
+  ],
+  "norm": {
+   "alias": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "body": false,
+   "cols": [
+    {
+     "cm": [
+      [
+       63.5,
+       63.5
+      ],
+      [
+       68.6,
+       68.6
+      ],
+      [
+       74.9,
+       74.9
+      ],
+      [
+       81.3,
+       81.3
+      ],
+      [
+       88.9,
+       88.9
+      ],
+      [
+       92.7,
+       92.7
+      ],
+      [
+       99.1,
+       99.1
+      ]
+     ],
+     "en": "Waistband (laid flat)",
+     "es": "Waistband (en plano)",
+     "in": [
+      [
+       25.0,
+       25.0
+      ],
+      [
+       27.0,
+       27.0
+      ],
+      [
+       29.5,
+       29.5
+      ],
+      [
+       32.0,
+       32.0
+      ],
+      [
+       35.0,
+       35.0
+      ],
+      [
+       36.5,
+       36.5
+      ],
+      [
+       39.0,
+       39.0
+      ]
+     ],
+     "k": "other"
+    },
+    {
+     "cm": [
+      [
+       71.1,
+       71.1
+      ],
+      [
+       72.4,
+       72.4
+      ],
+      [
+       73.0,
+       73.0
+      ],
+      [
+       74.3,
+       74.3
+      ],
+      [
+       74.9,
+       74.9
+      ],
+      [
+       76.2,
+       76.2
+      ],
+      [
+       76.8,
+       76.8
+      ]
+     ],
+     "en": "Inseam (laid flat)",
+     "es": "Inseam (en plano)",
+     "in": [
+      [
+       28.0,
+       28.0
+      ],
+      [
+       28.5,
+       28.5
+      ],
+      [
+       28.8,
+       28.8
+      ],
+      [
+       29.3,
+       29.3
+      ],
+      [
+       29.5,
+       29.5
+      ],
+      [
+       30.0,
+       30.0
+      ],
+      [
+       30.3,
+       30.3
+      ]
+     ],
+     "k": "other"
+    }
+   ],
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL"
+   ],
+   "v": 1
+  },
+  "notes_en": "Garment measurements of the product.",
+  "notes_es": "Medidas de la prenda.",
+  "rows": [
+   [
+    "XS",
+    "63.5 cm / 25 in",
+    "71.1 cm / 28 in"
+   ],
+   [
+    "S",
+    "68.6 cm / 27 in",
+    "72.4 cm / 28.5 in"
+   ],
+   [
+    "M",
+    "74.9 cm / 29.5 in",
+    "73 cm / 28.8 in"
+   ],
+   [
+    "L",
+    "81.3 cm / 32 in",
+    "74.3 cm / 29.3 in"
+   ],
+   [
+    "XL",
+    "88.9 cm / 35 in",
+    "74.9 cm / 29.5 in"
+   ],
+   [
+    "2XL",
+    "92.7 cm / 36.5 in",
+    "76.2 cm / 30 in"
+   ],
+   [
+    "3XL",
+    "99.1 cm / 39 in",
+    "76.8 cm / 30.3 in"
+   ]
+  ],
+  "source": "printful",
+  "unit": "cm / in"
+ },
  "size_guide": [],
  "sizes": [
   "XS",

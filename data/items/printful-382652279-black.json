@@ -63,12 +63,228 @@
  },
  "page": true,
  "price_usd": 32.99,
- "rank": 843,
+ "rank": 676,
  "shipping_usd": 7.0,
  "shipping_worst_usd": 7.0,
  "shop_category": "Ropa y accesorios > Prendas de vestir > Prendas de ropa superiores > Camisetas de manga corta",
  "shop_verified": true,
- "size_chart": null,
+ "size_chart": {
+  "headers": [
+   "Size",
+   "Length",
+   "Chest",
+   "Sleeve"
+  ],
+  "headers_es": [
+   "Talla",
+   "Largo",
+   "Pecho",
+   "Manga"
+  ],
+  "norm": {
+   "alias": [
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "body": true,
+   "cols": [
+    {
+     "cm": [
+      [
+       50.8,
+       50.8
+      ],
+      [
+       53.3,
+       53.3
+      ],
+      [
+       55.9,
+       55.9
+      ],
+      [
+       58.4,
+       58.4
+      ],
+      [
+       61.0,
+       61.0
+      ]
+     ],
+     "en": "Length",
+     "es": "Largo",
+     "in": [
+      [
+       20.0,
+       20.0
+      ],
+      [
+       21.0,
+       21.0
+      ],
+      [
+       22.0,
+       22.0
+      ],
+      [
+       23.0,
+       23.0
+      ],
+      [
+       24.0,
+       24.0
+      ]
+     ],
+     "k": "length"
+    },
+    {
+     "cm": [
+      [
+       92.0,
+       95.0
+      ],
+      [
+       96.0,
+       100.0
+      ],
+      [
+       101.0,
+       105.0
+      ],
+      [
+       106.0,
+       110.0
+      ],
+      [
+       111.0,
+       115.0
+      ]
+     ],
+     "en": "Chest",
+     "es": "Pecho",
+     "in": [
+      [
+       36.2,
+       37.4
+      ],
+      [
+       37.8,
+       39.4
+      ],
+      [
+       39.8,
+       41.3
+      ],
+      [
+       41.7,
+       43.3
+      ],
+      [
+       43.7,
+       45.3
+      ]
+     ],
+     "k": "chest"
+    },
+    {
+     "cm": [
+      [
+       39.7,
+       39.7
+      ],
+      [
+       41.9,
+       41.9
+      ],
+      [
+       44.1,
+       44.1
+      ],
+      [
+       46.7,
+       46.7
+      ],
+      [
+       48.9,
+       48.9
+      ]
+     ],
+     "en": "Sleeve",
+     "es": "Manga",
+     "in": [
+      [
+       15.6,
+       15.6
+      ],
+      [
+       16.5,
+       16.5
+      ],
+      [
+       17.4,
+       17.4
+      ],
+      [
+       18.4,
+       18.4
+      ],
+      [
+       19.3,
+       19.3
+      ]
+     ],
+     "k": "sleeve"
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "v": 1
+  },
+  "notes_en": "Body measurements: measure yourself and compare.",
+  "notes_es": "Medidas del cuerpo: mídete y compara.",
+  "rows": [
+   [
+    "S",
+    "50.8 cm / 20 in",
+    "92–95 cm / 36.2–37.4 in",
+    "39.7 cm / 15.6 in"
+   ],
+   [
+    "M",
+    "53.3 cm / 21 in",
+    "96–100 cm / 37.8–39.4 in",
+    "41.9 cm / 16.5 in"
+   ],
+   [
+    "L",
+    "55.9 cm / 22 in",
+    "101–105 cm / 39.8–41.3 in",
+    "44.1 cm / 17.4 in"
+   ],
+   [
+    "XL",
+    "58.4 cm / 23 in",
+    "106–110 cm / 41.7–43.3 in",
+    "46.7 cm / 18.4 in"
+   ],
+   [
+    "2XL",
+    "61 cm / 24 in",
+    "111–115 cm / 43.7–45.3 in",
+    "48.9 cm / 19.3 in"
+   ]
+  ],
+  "source": "printful",
+  "unit": "cm / in"
+ },
  "size_guide": [],
  "sizes": [
   "S",
