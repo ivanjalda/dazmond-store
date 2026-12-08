@@ -53,7 +53,7 @@
   "hombre/camiseta",
   "mujer/camisetas-blusas-tops"
  ],
- "gender": "women",
+ "gender": "unisex",
  "hidden": false,
  "id": "printful-374546151-lavender",
  "img_checked": "2026-12-01",
@@ -70,12 +70,228 @@
  "needs_studio": true,
  "page": true,
  "price_usd": 29.99,
- "rank": 472,
+ "rank": 1193,
  "shipping_usd": 7.0,
  "shipping_worst_usd": 7.0,
  "shop_category": "Ropa y accesorios > Prendas de vestir > Prendas de ropa superiores > Camisetas de manga corta",
  "shop_verified": true,
- "size_chart": null,
+ "size_chart": {
+  "headers": [
+   "Size",
+   "Length",
+   "Chest",
+   "Sleeve"
+  ],
+  "headers_es": [
+   "Talla",
+   "Largo",
+   "Pecho",
+   "Manga"
+  ],
+  "norm": {
+   "alias": [
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "body": true,
+   "cols": [
+    {
+     "cm": [
+      [
+       69.0,
+       69.0
+      ],
+      [
+       73.0,
+       73.0
+      ],
+      [
+       75.0,
+       75.0
+      ],
+      [
+       77.0,
+       77.0
+      ],
+      [
+       79.0,
+       79.0
+      ]
+     ],
+     "en": "Length",
+     "es": "Largo",
+     "in": [
+      [
+       27.2,
+       27.2
+      ],
+      [
+       28.7,
+       28.7
+      ],
+      [
+       29.5,
+       29.5
+      ],
+      [
+       30.3,
+       30.3
+      ],
+      [
+       31.1,
+       31.1
+      ]
+     ],
+     "k": "length"
+    },
+    {
+     "cm": [
+      [
+       78.7,
+       86.4
+      ],
+      [
+       88.9,
+       96.5
+      ],
+      [
+       99.1,
+       104.1
+      ],
+      [
+       106.7,
+       114.3
+      ],
+      [
+       116.8,
+       121.9
+      ]
+     ],
+     "en": "Chest",
+     "es": "Pecho",
+     "in": [
+      [
+       31.0,
+       34.0
+      ],
+      [
+       35.0,
+       38.0
+      ],
+      [
+       39.0,
+       41.0
+      ],
+      [
+       42.0,
+       45.0
+      ],
+      [
+       46.0,
+       48.0
+      ]
+     ],
+     "k": "chest"
+    },
+    {
+     "cm": [
+      [
+       22.5,
+       22.5
+      ],
+      [
+       24.0,
+       24.0
+      ],
+      [
+       24.5,
+       24.5
+      ],
+      [
+       25.0,
+       25.0
+      ],
+      [
+       25.5,
+       25.5
+      ]
+     ],
+     "en": "Sleeve",
+     "es": "Manga",
+     "in": [
+      [
+       8.9,
+       8.9
+      ],
+      [
+       9.5,
+       9.5
+      ],
+      [
+       9.7,
+       9.7
+      ],
+      [
+       9.8,
+       9.8
+      ],
+      [
+       10.0,
+       10.0
+      ]
+     ],
+     "k": "sleeve"
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "v": 1
+  },
+  "notes_en": "Body measurements: measure yourself and compare.",
+  "notes_es": "Medidas del cuerpo: mídete y compara.",
+  "rows": [
+   [
+    "S",
+    "69 cm / 27.2 in",
+    "78.7–86.4 cm / 31–34 in",
+    "22.5 cm / 8.9 in"
+   ],
+   [
+    "M",
+    "73 cm / 28.7 in",
+    "88.9–96.5 cm / 35–38 in",
+    "24 cm / 9.5 in"
+   ],
+   [
+    "L",
+    "75 cm / 29.5 in",
+    "99.1–104.1 cm / 39–41 in",
+    "24.5 cm / 9.7 in"
+   ],
+   [
+    "XL",
+    "77 cm / 30.3 in",
+    "106.7–114.3 cm / 42–45 in",
+    "25 cm / 9.8 in"
+   ],
+   [
+    "2XL",
+    "79 cm / 31.1 in",
+    "116.8–121.9 cm / 46–48 in",
+    "25.5 cm / 10 in"
+   ]
+  ],
+  "source": "printful",
+  "unit": "cm / in"
+ },
  "size_guide": [],
  "sizes": [
   "S",

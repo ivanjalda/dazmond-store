@@ -59,12 +59,200 @@
  },
  "page": true,
  "price_usd": 49.99,
- "rank": 969,
+ "rank": 1237,
  "shipping_usd": 7.0,
  "shipping_worst_usd": 7.0,
  "shop_category": "Ropa y accesorios > Prendas de vestir > Trajes de baño > Bikinis clásicos",
  "shop_verified": true,
- "size_chart": null,
+ "size_chart": {
+  "headers": [
+   "Size",
+   "Hips"
+  ],
+  "headers_es": [
+   "Talla",
+   "Cadera"
+  ],
+  "norm": {
+   "alias": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "body": true,
+   "cols": [
+    {
+     "cm": [
+      [
+       86.0,
+       86.0
+      ],
+      [
+       90.0,
+       90.0
+      ],
+      [
+       94.0,
+       94.0
+      ],
+      [
+       98.0,
+       98.0
+      ],
+      [
+       106.0,
+       106.0
+      ],
+      [
+       114.0,
+       114.0
+      ],
+      [
+       122.0,
+       122.0
+      ],
+      [
+       130.0,
+       130.0
+      ],
+      [
+       138.0,
+       138.0
+      ],
+      [
+       146.0,
+       146.0
+      ],
+      [
+       154.0,
+       154.0
+      ]
+     ],
+     "en": "Hips",
+     "es": "Cadera",
+     "in": [
+      [
+       33.9,
+       33.9
+      ],
+      [
+       35.4,
+       35.4
+      ],
+      [
+       37.0,
+       37.0
+      ],
+      [
+       38.6,
+       38.6
+      ],
+      [
+       41.7,
+       41.7
+      ],
+      [
+       44.9,
+       44.9
+      ],
+      [
+       48.0,
+       48.0
+      ],
+      [
+       51.2,
+       51.2
+      ],
+      [
+       54.3,
+       54.3
+      ],
+      [
+       57.5,
+       57.5
+      ],
+      [
+       60.6,
+       60.6
+      ]
+     ],
+     "k": "hip"
+    }
+   ],
+   "sizes": [
+    "2XS",
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL",
+    "6XL"
+   ],
+   "v": 1
+  },
+  "notes_en": "Body measurements: measure yourself and compare.",
+  "notes_es": "Medidas del cuerpo: mídete y compara.",
+  "rows": [
+   [
+    "2XS",
+    "86 cm / 33.9 in"
+   ],
+   [
+    "XS",
+    "90 cm / 35.4 in"
+   ],
+   [
+    "S",
+    "94 cm / 37 in"
+   ],
+   [
+    "M",
+    "98 cm / 38.6 in"
+   ],
+   [
+    "L",
+    "106 cm / 41.7 in"
+   ],
+   [
+    "XL",
+    "114 cm / 44.9 in"
+   ],
+   [
+    "2XL",
+    "122 cm / 48 in"
+   ],
+   [
+    "3XL",
+    "130 cm / 51.2 in"
+   ],
+   [
+    "4XL",
+    "138 cm / 54.3 in"
+   ],
+   [
+    "5XL",
+    "146 cm / 57.5 in"
+   ],
+   [
+    "6XL",
+    "154 cm / 60.6 in"
+   ]
+  ],
+  "source": "printful",
+  "unit": "cm / in"
+ },
  "size_guide": [],
  "sizes": [
   "2XS",

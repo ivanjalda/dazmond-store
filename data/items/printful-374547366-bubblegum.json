@@ -69,12 +69,172 @@
  },
  "page": true,
  "price_usd": 34.99,
- "rank": 440,
+ "rank": 1007,
  "shipping_usd": 7.0,
  "shipping_worst_usd": 7.0,
  "shop_category": "Ropa y accesorios > Prendas de vestir > Prendas de ropa superiores > Camisetas de manga corta",
  "shop_verified": true,
- "size_chart": null,
+ "size_chart": {
+  "headers": [
+   "Size",
+   "Length",
+   "Chest"
+  ],
+  "headers_es": [
+   "Talla",
+   "Largo",
+   "Pecho"
+  ],
+  "norm": {
+   "alias": [
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "body": true,
+   "cols": [
+    {
+     "cm": [
+      [
+       44.0,
+       44.0
+      ],
+      [
+       45.0,
+       45.0
+      ],
+      [
+       46.5,
+       46.5
+      ],
+      [
+       47.5,
+       47.5
+      ],
+      [
+       48.5,
+       48.5
+      ]
+     ],
+     "en": "Length",
+     "es": "Largo",
+     "in": [
+      [
+       17.3,
+       17.3
+      ],
+      [
+       17.7,
+       17.7
+      ],
+      [
+       18.3,
+       18.3
+      ],
+      [
+       18.7,
+       18.7
+      ],
+      [
+       19.1,
+       19.1
+      ]
+     ],
+     "k": "length"
+    },
+    {
+     "cm": [
+      [
+       92.0,
+       95.0
+      ],
+      [
+       96.0,
+       100.0
+      ],
+      [
+       101.0,
+       105.0
+      ],
+      [
+       106.0,
+       110.0
+      ],
+      [
+       111.0,
+       115.0
+      ]
+     ],
+     "en": "Chest",
+     "es": "Pecho",
+     "in": [
+      [
+       36.2,
+       37.4
+      ],
+      [
+       37.8,
+       39.4
+      ],
+      [
+       39.8,
+       41.3
+      ],
+      [
+       41.7,
+       43.3
+      ],
+      [
+       43.7,
+       45.3
+      ]
+     ],
+     "k": "chest"
+    }
+   ],
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "v": 1
+  },
+  "notes_en": "Body measurements: measure yourself and compare.",
+  "notes_es": "Medidas del cuerpo: mídete y compara.",
+  "rows": [
+   [
+    "XS",
+    "44 cm / 17.3 in",
+    "92–95 cm / 36.2–37.4 in"
+   ],
+   [
+    "S",
+    "45 cm / 17.7 in",
+    "96–100 cm / 37.8–39.4 in"
+   ],
+   [
+    "M",
+    "46.5 cm / 18.3 in",
+    "101–105 cm / 39.8–41.3 in"
+   ],
+   [
+    "L",
+    "47.5 cm / 18.7 in",
+    "106–110 cm / 41.7–43.3 in"
+   ],
+   [
+    "XL",
+    "48.5 cm / 19.1 in",
+    "111–115 cm / 43.7–45.3 in"
+   ]
+  ],
+  "source": "printful",
+  "unit": "cm / in"
+ },
  "size_guide": [],
  "sizes": [
   "XS",

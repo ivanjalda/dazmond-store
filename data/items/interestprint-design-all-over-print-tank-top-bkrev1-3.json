@@ -51,7 +51,7 @@
  "needs_studio": true,
  "page": true,
  "price_usd": 21.99,
- "rank": 738,
+ "rank": 94,
  "shipping_usd": 8.0,
  "shipping_worst_usd": 12.8,
  "shop_category": "",
@@ -67,6 +67,178 @@
    "PECHO",
    "LARGO"
   ],
+  "norm": {
+   "alias": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "body": false,
+   "cols": [
+    {
+     "cm": [
+      [
+       104.0,
+       104.0
+      ],
+      [
+       110.0,
+       110.0
+      ],
+      [
+       116.0,
+       116.0
+      ],
+      [
+       124.0,
+       124.0
+      ],
+      [
+       132.0,
+       132.0
+      ],
+      [
+       140.0,
+       140.0
+      ],
+      [
+       148.0,
+       148.0
+      ],
+      [
+       156.0,
+       156.0
+      ]
+     ],
+     "en": "Chest",
+     "es": "Pecho",
+     "in": [
+      [
+       40.9,
+       40.9
+      ],
+      [
+       43.3,
+       43.3
+      ],
+      [
+       45.7,
+       45.7
+      ],
+      [
+       48.8,
+       48.8
+      ],
+      [
+       52.0,
+       52.0
+      ],
+      [
+       55.1,
+       55.1
+      ],
+      [
+       58.3,
+       58.3
+      ],
+      [
+       61.4,
+       61.4
+      ]
+     ],
+     "k": "chest"
+    },
+    {
+     "cm": [
+      [
+       71.0,
+       71.0
+      ],
+      [
+       73.0,
+       73.0
+      ],
+      [
+       75.0,
+       75.0
+      ],
+      [
+       77.0,
+       77.0
+      ],
+      [
+       79.0,
+       79.0
+      ],
+      [
+       81.0,
+       81.0
+      ],
+      [
+       83.0,
+       83.0
+      ],
+      [
+       85.0,
+       85.0
+      ]
+     ],
+     "en": "Length",
+     "es": "Largo",
+     "in": [
+      [
+       28.0,
+       28.0
+      ],
+      [
+       28.7,
+       28.7
+      ],
+      [
+       29.5,
+       29.5
+      ],
+      [
+       30.3,
+       30.3
+      ],
+      [
+       31.1,
+       31.1
+      ],
+      [
+       31.9,
+       31.9
+      ],
+      [
+       32.7,
+       32.7
+      ],
+      [
+       33.5,
+       33.5
+      ]
+     ],
+     "k": "length"
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "v": 1
+  },
   "notes_en": "Manual measurement may exist 1-2cm difference. Please check and compare the size carefully before buying!",
   "notes_es": "La medición manual puede presentar una diferencia de 1-2 cm. ¡Compruebe y compare la talla cuidadosamente antes de comprar!",
   "rows": [
@@ -111,6 +283,7 @@
     "85cm / 33.5in"
    ]
   ],
+  "source": "proveedor",
   "unit": "cm / in"
  },
  "size_guide": [

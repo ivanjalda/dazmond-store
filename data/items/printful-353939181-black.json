@@ -68,12 +68,195 @@
  },
  "page": true,
  "price_usd": 36.99,
- "rank": 193,
+ "rank": 1002,
  "shipping_usd": 7.0,
  "shipping_worst_usd": 7.0,
  "shop_category": "Ropa y accesorios > Prendas de vestir > Prendas de ropa superiores > Camisetas de manga corta",
  "shop_verified": true,
- "size_chart": null,
+ "size_chart": {
+  "headers": [
+   "Size",
+   "Length",
+   "Width"
+  ],
+  "headers_es": [
+   "Talla",
+   "Largo",
+   "Width"
+  ],
+  "norm": {
+   "alias": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "body": true,
+   "cols": [
+    {
+     "cm": [
+      [
+       71.1,
+       71.1
+      ],
+      [
+       74.9,
+       74.9
+      ],
+      [
+       78.7,
+       78.7
+      ],
+      [
+       79.4,
+       79.4
+      ],
+      [
+       83.8,
+       83.8
+      ],
+      [
+       85.1,
+       85.1
+      ]
+     ],
+     "en": "Length",
+     "es": "Largo",
+     "in": [
+      [
+       28.0,
+       28.0
+      ],
+      [
+       29.5,
+       29.5
+      ],
+      [
+       31.0,
+       31.0
+      ],
+      [
+       31.3,
+       31.3
+      ],
+      [
+       33.0,
+       33.0
+      ],
+      [
+       33.5,
+       33.5
+      ]
+     ],
+     "k": "length"
+    },
+    {
+     "cm": [
+      [
+       47.0,
+       47.0
+      ],
+      [
+       52.1,
+       52.1
+      ],
+      [
+       56.5,
+       56.5
+      ],
+      [
+       61.0,
+       61.0
+      ],
+      [
+       64.1,
+       64.1
+      ],
+      [
+       67.9,
+       67.9
+      ]
+     ],
+     "en": "Width",
+     "es": "Width",
+     "in": [
+      [
+       18.5,
+       18.5
+      ],
+      [
+       20.5,
+       20.5
+      ],
+      [
+       22.3,
+       22.3
+      ],
+      [
+       24.0,
+       24.0
+      ],
+      [
+       25.3,
+       25.3
+      ],
+      [
+       26.8,
+       26.8
+      ]
+     ],
+     "k": "other"
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL"
+   ],
+   "v": 1
+  },
+  "notes_en": "Body measurements: measure yourself and compare.",
+  "notes_es": "Medidas del cuerpo: mídete y compara.",
+  "rows": [
+   [
+    "S",
+    "71.1 cm / 28 in",
+    "47 cm / 18.5 in"
+   ],
+   [
+    "M",
+    "74.9 cm / 29.5 in",
+    "52.1 cm / 20.5 in"
+   ],
+   [
+    "L",
+    "78.7 cm / 31 in",
+    "56.5 cm / 22.3 in"
+   ],
+   [
+    "XL",
+    "79.4 cm / 31.3 in",
+    "61 cm / 24 in"
+   ],
+   [
+    "2XL",
+    "83.8 cm / 33 in",
+    "64.1 cm / 25.3 in"
+   ],
+   [
+    "3XL",
+    "85.1 cm / 33.5 in",
+    "67.9 cm / 26.8 in"
+   ]
+  ],
+  "source": "printful",
+  "unit": "cm / in"
+ },
  "size_guide": [],
  "sizes": [
   "S",

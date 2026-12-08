@@ -51,12 +51,144 @@
  "needs_studio": true,
  "page": true,
  "price_usd": 43.99,
- "rank": 952,
+ "rank": 1174,
  "shipping_usd": 7.0,
  "shipping_worst_usd": 7.0,
  "shop_category": "Ropa y accesorios > Prendas de vestir > Prendas de ropa superiores",
  "shop_verified": true,
- "size_chart": null,
+ "size_chart": {
+  "headers": [
+   "Size",
+   "Chest"
+  ],
+  "headers_es": [
+   "Talla",
+   "Pecho"
+  ],
+  "norm": {
+   "alias": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "body": true,
+   "cols": [
+    {
+     "cm": [
+      [
+       84.0,
+       84.0
+      ],
+      [
+       88.0,
+       88.0
+      ],
+      [
+       92.0,
+       92.0
+      ],
+      [
+       100.0,
+       100.0
+      ],
+      [
+       108.0,
+       108.0
+      ],
+      [
+       116.0,
+       116.0
+      ],
+      [
+       124.0,
+       124.0
+      ]
+     ],
+     "en": "Chest",
+     "es": "Pecho",
+     "in": [
+      [
+       33.1,
+       33.1
+      ],
+      [
+       34.7,
+       34.7
+      ],
+      [
+       36.2,
+       36.2
+      ],
+      [
+       39.4,
+       39.4
+      ],
+      [
+       42.5,
+       42.5
+      ],
+      [
+       45.7,
+       45.7
+      ],
+      [
+       48.8,
+       48.8
+      ]
+     ],
+     "k": "chest"
+    }
+   ],
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL"
+   ],
+   "v": 1
+  },
+  "notes_en": "Body measurements: measure yourself and compare.",
+  "notes_es": "Medidas del cuerpo: mídete y compara.",
+  "rows": [
+   [
+    "XS",
+    "84 cm / 33.1 in"
+   ],
+   [
+    "S",
+    "88 cm / 34.7 in"
+   ],
+   [
+    "M",
+    "92 cm / 36.2 in"
+   ],
+   [
+    "L",
+    "100 cm / 39.4 in"
+   ],
+   [
+    "XL",
+    "108 cm / 42.5 in"
+   ],
+   [
+    "2XL",
+    "116 cm / 45.7 in"
+   ],
+   [
+    "3XL",
+    "124 cm / 48.8 in"
+   ]
+  ],
+  "source": "printful",
+  "unit": "cm / in"
+ },
  "size_guide": [],
  "sizes": [
   "XS",

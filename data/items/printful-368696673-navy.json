@@ -74,12 +74,204 @@
  },
  "page": true,
  "price_usd": 97.99,
- "rank": 470,
+ "rank": 1188,
  "shipping_usd": 7.0,
  "shipping_worst_usd": 7.0,
  "shop_category": "Ropa y accesorios > Prendas de vestir > Prendas de ropa superiores > Sudaderas con capucha",
  "shop_verified": true,
- "size_chart": null,
+ "size_chart": {
+  "headers": [
+   "Size",
+   "Length",
+   "Chest",
+   "Sleeve"
+  ],
+  "headers_es": [
+   "Talla",
+   "Largo",
+   "Pecho",
+   "Manga"
+  ],
+  "norm": {
+   "alias": [
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "body": true,
+   "cols": [
+    {
+     "cm": [
+      [
+       66.0,
+       66.0
+      ],
+      [
+       68.6,
+       68.6
+      ],
+      [
+       71.1,
+       71.1
+      ],
+      [
+       73.7,
+       73.7
+      ],
+      [
+       76.2,
+       76.2
+      ]
+     ],
+     "en": "Length",
+     "es": "Largo",
+     "in": [
+      [
+       26.0,
+       26.0
+      ],
+      [
+       27.0,
+       27.0
+      ],
+      [
+       28.0,
+       28.0
+      ],
+      [
+       29.0,
+       29.0
+      ],
+      [
+       30.0,
+       30.0
+      ]
+     ],
+     "k": "length"
+    },
+    {
+     "cm": [
+      [
+       86.4,
+       91.4
+      ],
+      [
+       96.5,
+       101.6
+      ],
+      [
+       106.7,
+       111.8
+      ],
+      [
+       116.8,
+       121.9
+      ],
+      [
+       127.0,
+       132.1
+      ]
+     ],
+     "en": "Chest",
+     "es": "Pecho",
+     "in": [
+      [
+       34.0,
+       36.0
+      ],
+      [
+       38.0,
+       40.0
+      ],
+      [
+       42.0,
+       44.0
+      ],
+      [
+       46.0,
+       48.0
+      ],
+      [
+       50.0,
+       52.0
+      ]
+     ],
+     "k": "chest"
+    },
+    {
+     "cm": [
+      null,
+      null,
+      [
+       91.4,
+       91.4
+      ],
+      null,
+      null
+     ],
+     "en": "Sleeve",
+     "es": "Manga",
+     "in": [
+      null,
+      null,
+      [
+       36.0,
+       36.0
+      ],
+      null,
+      null
+     ],
+     "k": "sleeve"
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "v": 1
+  },
+  "notes_en": "Body measurements: measure yourself and compare.",
+  "notes_es": "Medidas del cuerpo: mídete y compara.",
+  "rows": [
+   [
+    "S",
+    "66 cm / 26 in",
+    "86.4–91.4 cm / 34–36 in",
+    "—"
+   ],
+   [
+    "M",
+    "68.6 cm / 27 in",
+    "96.5–101.6 cm / 38–40 in",
+    "—"
+   ],
+   [
+    "L",
+    "71.1 cm / 28 in",
+    "106.7–111.8 cm / 42–44 in",
+    "91.4 cm / 36 in"
+   ],
+   [
+    "XL",
+    "73.7 cm / 29 in",
+    "116.8–121.9 cm / 46–48 in",
+    "—"
+   ],
+   [
+    "2XL",
+    "76.2 cm / 30 in",
+    "127–132.1 cm / 50–52 in",
+    "—"
+   ]
+  ],
+  "source": "printful",
+  "unit": "cm / in"
+ },
  "size_guide": [],
  "sizes": [
   "S",

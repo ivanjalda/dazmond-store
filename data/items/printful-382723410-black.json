@@ -59,12 +59,228 @@
  "needs_studio": true,
  "page": true,
  "price_usd": 39.99,
- "rank": 962,
+ "rank": 1196,
  "shipping_usd": 7.0,
  "shipping_worst_usd": 7.29,
  "shop_category": "Ropa y accesorios > Prendas de vestir > Ropa de abrigo > Chaquetas y abrigos > Chaquetas impermeables",
  "shop_verified": true,
- "size_chart": null,
+ "size_chart": {
+  "headers": [
+   "Size",
+   "Length",
+   "WIDTH",
+   "Sleeve"
+  ],
+  "headers_es": [
+   "Talla",
+   "Largo",
+   "WIDTH",
+   "Manga"
+  ],
+  "norm": {
+   "alias": [
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "body": true,
+   "cols": [
+    {
+     "cm": [
+      [
+       71.0,
+       71.0
+      ],
+      [
+       74.0,
+       74.0
+      ],
+      [
+       78.0,
+       78.0
+      ],
+      [
+       81.0,
+       81.0
+      ],
+      [
+       84.0,
+       84.0
+      ]
+     ],
+     "en": "Length",
+     "es": "Largo",
+     "in": [
+      [
+       28.0,
+       28.0
+      ],
+      [
+       29.1,
+       29.1
+      ],
+      [
+       30.7,
+       30.7
+      ],
+      [
+       31.9,
+       31.9
+      ],
+      [
+       33.1,
+       33.1
+      ]
+     ],
+     "k": "length"
+    },
+    {
+     "cm": [
+      [
+       60.0,
+       60.0
+      ],
+      [
+       64.0,
+       64.0
+      ],
+      [
+       68.0,
+       68.0
+      ],
+      [
+       73.0,
+       73.0
+      ],
+      [
+       79.0,
+       79.0
+      ]
+     ],
+     "en": "WIDTH",
+     "es": "WIDTH",
+     "in": [
+      [
+       23.6,
+       23.6
+      ],
+      [
+       25.2,
+       25.2
+      ],
+      [
+       26.8,
+       26.8
+      ],
+      [
+       28.7,
+       28.7
+      ],
+      [
+       31.1,
+       31.1
+      ]
+     ],
+     "k": "other"
+    },
+    {
+     "cm": [
+      [
+       83.0,
+       83.0
+      ],
+      [
+       85.0,
+       85.0
+      ],
+      [
+       87.0,
+       87.0
+      ],
+      [
+       92.0,
+       92.0
+      ],
+      [
+       94.0,
+       94.0
+      ]
+     ],
+     "en": "Sleeve",
+     "es": "Manga",
+     "in": [
+      [
+       32.7,
+       32.7
+      ],
+      [
+       33.5,
+       33.5
+      ],
+      [
+       34.3,
+       34.3
+      ],
+      [
+       36.2,
+       36.2
+      ],
+      [
+       37.0,
+       37.0
+      ]
+     ],
+     "k": "sleeve"
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "v": 1
+  },
+  "notes_en": "Body measurements: measure yourself and compare.",
+  "notes_es": "Medidas del cuerpo: mídete y compara.",
+  "rows": [
+   [
+    "S",
+    "71 cm / 28 in",
+    "60 cm / 23.6 in",
+    "83 cm / 32.7 in"
+   ],
+   [
+    "M",
+    "74 cm / 29.1 in",
+    "64 cm / 25.2 in",
+    "85 cm / 33.5 in"
+   ],
+   [
+    "L",
+    "78 cm / 30.7 in",
+    "68 cm / 26.8 in",
+    "87 cm / 34.3 in"
+   ],
+   [
+    "XL",
+    "81 cm / 31.9 in",
+    "73 cm / 28.7 in",
+    "92 cm / 36.2 in"
+   ],
+   [
+    "2XL",
+    "84 cm / 33.1 in",
+    "79 cm / 31.1 in",
+    "94 cm / 37 in"
+   ]
+  ],
+  "source": "printful",
+  "unit": "cm / in"
+ },
  "size_guide": [],
  "sizes": [
   "S",

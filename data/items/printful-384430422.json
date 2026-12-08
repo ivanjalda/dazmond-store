@@ -53,12 +53,200 @@
  "needs_studio": true,
  "page": true,
  "price_usd": 41.99,
- "rank": 712,
+ "rank": 1082,
  "shipping_usd": 7.0,
  "shipping_worst_usd": 7.0,
  "shop_category": "Ropa y accesorios > Prendas de vestir > Trajes de baño > Parte superior de traje de baño",
  "shop_verified": true,
- "size_chart": null,
+ "size_chart": {
+  "headers": [
+   "Size",
+   "Chest"
+  ],
+  "headers_es": [
+   "Talla",
+   "Pecho"
+  ],
+  "norm": {
+   "alias": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "body": true,
+   "cols": [
+    {
+     "cm": [
+      [
+       80.0,
+       80.0
+      ],
+      [
+       84.0,
+       84.0
+      ],
+      [
+       88.0,
+       88.0
+      ],
+      [
+       92.0,
+       92.0
+      ],
+      [
+       100.0,
+       100.0
+      ],
+      [
+       108.0,
+       108.0
+      ],
+      [
+       116.0,
+       116.0
+      ],
+      [
+       124.0,
+       124.0
+      ],
+      [
+       132.0,
+       132.0
+      ],
+      [
+       140.0,
+       140.0
+      ],
+      [
+       148.0,
+       148.0
+      ]
+     ],
+     "en": "Chest",
+     "es": "Pecho",
+     "in": [
+      [
+       31.5,
+       31.5
+      ],
+      [
+       33.1,
+       33.1
+      ],
+      [
+       34.7,
+       34.7
+      ],
+      [
+       36.2,
+       36.2
+      ],
+      [
+       39.4,
+       39.4
+      ],
+      [
+       42.5,
+       42.5
+      ],
+      [
+       45.7,
+       45.7
+      ],
+      [
+       48.8,
+       48.8
+      ],
+      [
+       52.0,
+       52.0
+      ],
+      [
+       55.1,
+       55.1
+      ],
+      [
+       58.3,
+       58.3
+      ]
+     ],
+     "k": "chest"
+    }
+   ],
+   "sizes": [
+    "2XS",
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL",
+    "6XL"
+   ],
+   "v": 1
+  },
+  "notes_en": "Body measurements: measure yourself and compare.",
+  "notes_es": "Medidas del cuerpo: mídete y compara.",
+  "rows": [
+   [
+    "2XS",
+    "80 cm / 31.5 in"
+   ],
+   [
+    "XS",
+    "84 cm / 33.1 in"
+   ],
+   [
+    "S",
+    "88 cm / 34.7 in"
+   ],
+   [
+    "M",
+    "92 cm / 36.2 in"
+   ],
+   [
+    "L",
+    "100 cm / 39.4 in"
+   ],
+   [
+    "XL",
+    "108 cm / 42.5 in"
+   ],
+   [
+    "2XL",
+    "116 cm / 45.7 in"
+   ],
+   [
+    "3XL",
+    "124 cm / 48.8 in"
+   ],
+   [
+    "4XL",
+    "132 cm / 52 in"
+   ],
+   [
+    "5XL",
+    "140 cm / 55.1 in"
+   ],
+   [
+    "6XL",
+    "148 cm / 58.3 in"
+   ]
+  ],
+  "source": "printful",
+  "unit": "cm / in"
+ },
  "size_guide": [],
  "sizes": [
   "2XS",

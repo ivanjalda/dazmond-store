@@ -51,12 +51,260 @@
  "needs_studio": true,
  "page": true,
  "price_usd": 60.99,
- "rank": 723,
+ "rank": 1250,
  "shipping_usd": 7.0,
  "shipping_worst_usd": 9.29,
  "shop_category": "Ropa y accesorios > Prendas de vestir > Ropa de abrigo > Chaquetas y abrigos > Chaquetas impermeables",
  "shop_verified": true,
- "size_chart": null,
+ "size_chart": {
+  "headers": [
+   "Size",
+   "A (laid flat)",
+   "B (laid flat)",
+   "C (laid flat)"
+  ],
+  "headers_es": [
+   "Talla",
+   "A (en plano)",
+   "B (en plano)",
+   "C (en plano)"
+  ],
+  "norm": {
+   "alias": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "body": false,
+   "cols": [
+    {
+     "cm": [
+      [
+       48.9,
+       48.9
+      ],
+      [
+       50.8,
+       50.8
+      ],
+      [
+       52.7,
+       52.7
+      ],
+      [
+       54.6,
+       54.6
+      ],
+      [
+       56.5,
+       56.5
+      ],
+      [
+       58.4,
+       58.4
+      ]
+     ],
+     "en": "A (laid flat)",
+     "es": "A (en plano)",
+     "in": [
+      [
+       19.3,
+       19.3
+      ],
+      [
+       20.0,
+       20.0
+      ],
+      [
+       20.8,
+       20.8
+      ],
+      [
+       21.5,
+       21.5
+      ],
+      [
+       22.3,
+       22.3
+      ],
+      [
+       23.0,
+       23.0
+      ]
+     ],
+     "k": "other"
+    },
+    {
+     "cm": [
+      [
+       55.9,
+       55.9
+      ],
+      [
+       58.4,
+       58.4
+      ],
+      [
+       61.0,
+       61.0
+      ],
+      [
+       63.5,
+       63.5
+      ],
+      [
+       66.0,
+       66.0
+      ],
+      [
+       68.6,
+       68.6
+      ]
+     ],
+     "en": "B (laid flat)",
+     "es": "B (en plano)",
+     "in": [
+      [
+       22.0,
+       22.0
+      ],
+      [
+       23.0,
+       23.0
+      ],
+      [
+       24.0,
+       24.0
+      ],
+      [
+       25.0,
+       25.0
+      ],
+      [
+       26.0,
+       26.0
+      ],
+      [
+       27.0,
+       27.0
+      ]
+     ],
+     "k": "other"
+    },
+    {
+     "cm": [
+      [
+       73.0,
+       73.0
+      ],
+      [
+       74.9,
+       74.9
+      ],
+      [
+       76.8,
+       76.8
+      ],
+      [
+       78.7,
+       78.7
+      ],
+      [
+       80.6,
+       80.6
+      ],
+      [
+       82.6,
+       82.6
+      ]
+     ],
+     "en": "C (laid flat)",
+     "es": "C (en plano)",
+     "in": [
+      [
+       28.8,
+       28.8
+      ],
+      [
+       29.5,
+       29.5
+      ],
+      [
+       30.3,
+       30.3
+      ],
+      [
+       31.0,
+       31.0
+      ],
+      [
+       31.8,
+       31.8
+      ],
+      [
+       32.5,
+       32.5
+      ]
+     ],
+     "k": "other"
+    }
+   ],
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "v": 1
+  },
+  "notes_en": "Garment measurements of the product.",
+  "notes_es": "Medidas de la prenda.",
+  "rows": [
+   [
+    "XS",
+    "48.9 cm / 19.3 in",
+    "55.9 cm / 22 in",
+    "73 cm / 28.8 in"
+   ],
+   [
+    "S",
+    "50.8 cm / 20 in",
+    "58.4 cm / 23 in",
+    "74.9 cm / 29.5 in"
+   ],
+   [
+    "M",
+    "52.7 cm / 20.8 in",
+    "61 cm / 24 in",
+    "76.8 cm / 30.3 in"
+   ],
+   [
+    "L",
+    "54.6 cm / 21.5 in",
+    "63.5 cm / 25 in",
+    "78.7 cm / 31 in"
+   ],
+   [
+    "XL",
+    "56.5 cm / 22.3 in",
+    "66 cm / 26 in",
+    "80.6 cm / 31.8 in"
+   ],
+   [
+    "2XL",
+    "58.4 cm / 23 in",
+    "68.6 cm / 27 in",
+    "82.6 cm / 32.5 in"
+   ]
+  ],
+  "source": "printful",
+  "unit": "cm / in"
+ },
  "size_guide": [],
  "sizes": [
   "XS",
