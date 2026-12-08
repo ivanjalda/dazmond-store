@@ -1,15 +1,15 @@
 {
   "key": "",
   "owner": "891c8a9d330d7ced174a2a53929b4b26e365eca63e3fd0649e6c10ab07123735",
-  "updated": "2026-12-08 14:47 UTC",
+  "updated": "2026-12-08 15:47 UTC",
   "totals": {
     "catalogo": 2759,
-    "a_la_vista": 1048,
-    "disenos_a_la_vista": 657,
-    "ocultos": 1711,
+    "a_la_vista": 1046,
+    "disenos_a_la_vista": 656,
+    "ocultos": 1713,
     "ia_revisados": 2693,
     "ia_pendientes": 0,
-    "con_boton_de_pago": 1048,
+    "con_boton_de_pago": 1046,
     "sin_boton_de_pago": 0,
     "seccion_dudosa": 0,
     "ventas_30_dias": 0,
@@ -17,9 +17,9 @@
     "fotos_de_campana": 0
   },
   "reasons": {
-    "Oculto": 372,
+    "Oculto": 368,
     "Vigilante": 1,
-    "Archivado": 438,
+    "Archivado": 444,
     "Ya no está en el proveedor": 100,
     "No es un producto (venía de Shopify)": 1,
     "Lo quitaste tú (AGOTADO)": 799
@@ -30,8 +30,8 @@
       "ocultos": 335
     },
     "Printful": {
-      "visibles": 659,
-      "ocultos": 110
+      "visibles": 657,
+      "ocultos": 112
     },
     "Shopify": {
       "visibles": 186,
@@ -1596,15 +1596,6 @@
       "why": "Oculto"
     },
     {
-      "id": "interestprint-design-all-over-print-midi-skirt-11",
-      "n": "Falda Midi Estampada Caution · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/273406989b6305da4cd5.jpg",
-      "c": "mujer/falda",
-      "pr": 23.99,
-      "why": "Oculto"
-    },
-    {
       "id": "interestprint-design-bikini-set-2064",
       "n": "Bikini Estampado Cuerdas de Seda · Blanco",
       "s": "InterestPrint",
@@ -1654,15 +1645,6 @@
       "n": "Blusa de Manga Larga · Blanco",
       "s": "InterestPrint",
       "img": "assets/products/shop/00686b90cf018f3c5d74.jpg",
-      "c": "mujer/camisetas-blusas-tops",
-      "pr": 25.99,
-      "why": "Oculto"
-    },
-    {
-      "id": "interestprint-design-womens-long-sleeve-blouse-ay008-11",
-      "n": "Blusa de Manga Larga · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/1b28ee182d7ad3192079.jpg",
       "c": "mujer/camisetas-blusas-tops",
       "pr": 25.99,
       "why": "Oculto"
@@ -1893,15 +1875,6 @@
       "why": "Oculto"
     },
     {
-      "id": "interestprint-design-womens-suspender-jumpsuit-2",
-      "n": "Mono con Tirantes Caution · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/1eb975339d9ac511d076.jpg",
-      "c": "mujer/vestidos-monos-petos",
-      "pr": 24.99,
-      "why": "Oculto"
-    },
-    {
       "id": "interestprint-design-womens-suspender-jumpsuit-3",
       "n": "Mono con Tirantes Caution · Blanco",
       "s": "InterestPrint",
@@ -1971,15 +1944,6 @@
       "img": "assets/products/shop/9774e7cd66aa51f8f2c4.jpg",
       "c": "hombre/pantalones-cortos",
       "pr": 26.99,
-      "why": "Oculto"
-    },
-    {
-      "id": "interestprint-design-sleeveless-high-low-hem-dress",
-      "n": "Vestido Asimétrico Sin Mangas · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/1fa8d0067935ee4413ee.jpg",
-      "c": "mujer/vestidos-monos-petos",
-      "pr": 25.99,
       "why": "Oculto"
     },
     {
@@ -10074,6 +10038,15 @@
       "why": "Lo quitaste tú (AGOTADO)"
     },
     {
+      "id": "interestprint-design-all-over-print-midi-skirt-11",
+      "n": "Falda Midi Estampada Caution · Blanco",
+      "s": "InterestPrint",
+      "img": "assets/products/shop/273406989b6305da4cd5.jpg",
+      "c": "mujer/falda",
+      "pr": 23.99,
+      "why": "Archivado: imagen"
+    },
+    {
       "id": "interestprint-design-bikini-set-2063",
       "n": "Bikini Estampado Cuerdas de Seda · Blanco",
       "s": "InterestPrint",
@@ -10114,6 +10087,15 @@
       "n": "Blusa de Manga Larga · Blanco",
       "s": "InterestPrint",
       "img": "assets/products/shop/16cdf3536a448528528d.jpg",
+      "c": "mujer/camisetas-blusas-tops",
+      "pr": 25.99,
+      "why": "Archivado: imagen"
+    },
+    {
+      "id": "interestprint-design-womens-long-sleeve-blouse-ay008-11",
+      "n": "Blusa de Manga Larga · Blanco",
+      "s": "InterestPrint",
+      "img": "assets/products/shop/1b28ee182d7ad3192079.jpg",
       "c": "mujer/camisetas-blusas-tops",
       "pr": 25.99,
       "why": "Archivado: imagen"
@@ -10348,6 +10330,15 @@
       "n": "Mono con Tirantes Caution · Blanco",
       "s": "InterestPrint",
       "img": "assets/products/shop/65e7f0189c1a38067a05.jpg",
+      "c": "mujer/vestidos-monos-petos",
+      "pr": 24.99,
+      "why": "Archivado: imagen"
+    },
+    {
+      "id": "interestprint-design-womens-suspender-jumpsuit-2",
+      "n": "Mono con Tirantes Caution · Blanco",
+      "s": "InterestPrint",
+      "img": "assets/products/shop/1eb975339d9ac511d076.jpg",
       "c": "mujer/vestidos-monos-petos",
       "pr": 24.99,
       "why": "Archivado: imagen"
@@ -13071,12 +13062,39 @@
       "why": "Archivado: imagen"
     },
     {
+      "id": "interestprint-un-diamante-rojo-sobre-un-fondo-negro-arte-lujo-simbolo-dibujo-logo-alma-unico-4-removebg-p-womens-jeans-front-printing-ships-from-usa",
+      "n": "Zapatos Mary Jane de malla · Azul",
+      "s": "InterestPrint",
+      "img": "assets/products/shop/e7824d1b3a0b63fb5d71.jpg",
+      "c": "mujer/pantalones",
+      "pr": 37.99,
+      "why": "Archivado: imagen"
+    },
+    {
       "id": "interestprint-womens-jeans-back-printing-ships-from-usa",
       "n": "Vaqueros Estructurados de Algodón · Azul",
       "s": "InterestPrint",
       "img": "assets/products/shop/ccab3f8e30a5b261e63e.jpg",
       "c": "mujer/pantalones",
       "pr": 37.99,
+      "why": "Archivado: imagen"
+    },
+    {
+      "id": "printful-345761844-black",
+      "n": "Pantalón corto de felpa Lounge Elite · Negro",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/409/4094c49da9a5c0b9650b81b6bdbf46a3_preview.png",
+      "c": "hombre/pantalones-cortos",
+      "pr": 47.99,
+      "why": "Archivado: imagen"
+    },
+    {
+      "id": "printful-345761844-white",
+      "n": "Pantalón corto de felpa Lounge Elite · Blanco",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/f65/f658f0a2fdc399be9b738eaf50c79a41_preview.png",
+      "c": "hombre/pantalones-cortos",
+      "pr": 47.99,
       "why": "Archivado: imagen"
     },
     {
@@ -15616,19 +15634,19 @@
     "CSV leído: telegram.csv",
     "Printify: 170 piezas leídas",
     "Printful: 769 piezas (0 actualizadas ahora)",
-    "⏱ lectura de proveedores: 22 s",
-    "Productos en catálogo: 2759 · a la vista: 1049 · archivados: 1338",
+    "⏱ lectura de proveedores: 20 s",
+    "Productos en catálogo: 2759 · a la vista: 1047 · archivados: 1344",
     "⏱ catálogo, precios y limpieza: 0 s",
     "Stripe: ventas leídas de 0 productos",
     "Firebase: visitas leídas de 2667 piezas",
     "⏱ ventas, visitas y cupones: 4 s",
-    "Campaña activa: gala-invierno · 556 ofertas · 24 regalos",
+    "Campaña activa: gala-invierno · 554 ofertas · 24 regalos",
     "⏱ revisión con IA: 0 s",
     "⏱ vigilante: 0 s",
     "⏱ estudio de fotos: 0 s",
     "Stripe: 2 productos con enlace de pago nuevo en esta hora",
     "⏱ enlaces de pago: 0 s",
-    "Cambio actualizado: 1 USD = 0.9204 EUR",
+    "Cambio actualizado: 1 USD = 0.922 EUR",
     "Listo."
   ]
 }
