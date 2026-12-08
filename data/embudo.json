@@ -1,0 +1,509 @@
+{
+  "confianza": "pocos_datos",
+  "mensaje": "Pocos datos (67 fichas vistas; hacen falta 100): muestro las cifras pero no saco conclusiones todavía.",
+  "umbrales": {
+    "min_fichas_global": 100,
+    "min_vistas_pieza": 30,
+    "min_clics_sin_venta": 5,
+    "min_vistas_seccion": 60,
+    "min_vistas_reforzar": 30,
+    "min_clics_reforzar": 2
+  },
+  "global_30d": {
+    "visitantes": 88,
+    "sesiones": 88,
+    "fichas": 67,
+    "carritos": 0,
+    "clics_comprar": 0,
+    "ventas_30d": 0,
+    "tasa_ficha_a_clic": 0.0,
+    "tasa_clic_a_venta": null,
+    "dias_con_datos": 4
+  },
+  "global_hoy": {
+    "visitantes": 24,
+    "sesiones": 24,
+    "fichas": 17,
+    "carritos": 0,
+    "pagar": 0
+  },
+  "a_reforzar": [],
+  "a_revisar": [],
+  "revisar_pago": [],
+  "secciones_sin_ventas": [],
+  "secciones": {
+    "hombre/camisas": {
+      "vistas": 6,
+      "clics_comprar": 0,
+      "ventas_30d": 0,
+      "tasa_clic": 0.0
+    },
+    "hombre/camiseta": {
+      "vistas": 3,
+      "clics_comprar": 0,
+      "ventas_30d": 0,
+      "tasa_clic": 0.0
+    },
+    "hombre/chandal-sudaderas": {
+      "vistas": 7,
+      "clics_comprar": 0,
+      "ventas_30d": 0,
+      "tasa_clic": 0.0
+    },
+    "mujer/bolsos-carteras": {
+      "vistas": 10,
+      "clics_comprar": 0,
+      "ventas_30d": 0,
+      "tasa_clic": 0.0
+    },
+    "mujer/batas-pijamas": {
+      "vistas": 1,
+      "clics_comprar": 0,
+      "ventas_30d": 0,
+      "tasa_clic": 0.0
+    },
+    "mujer/camisetas-blusas-tops": {
+      "vistas": 9,
+      "clics_comprar": 0,
+      "ventas_30d": 0,
+      "tasa_clic": 0.0
+    },
+    "calzado-hombre/sandalias-chanclas-hombre": {
+      "vistas": 2,
+      "clics_comprar": 0,
+      "ventas_30d": 0,
+      "tasa_clic": 0.0
+    },
+    "mujer/pantalones": {
+      "vistas": 1,
+      "clics_comprar": 0,
+      "ventas_30d": 0,
+      "tasa_clic": 0.0
+    },
+    "mujer/vestidos-monos-petos": {
+      "vistas": 3,
+      "clics_comprar": 0,
+      "ventas_30d": 0,
+      "tasa_clic": 0.0
+    },
+    "hombre/gorro-bufanda": {
+      "vistas": 1,
+      "clics_comprar": 0,
+      "ventas_30d": 0,
+      "tasa_clic": 0.0
+    }
+  },
+  "productos": {
+    "printify-6b0f646dab3469c58701e652-white": {
+      "nombre": "Camisa Riviera Deco · Blanco",
+      "seccion": "hombre/camisas",
+      "vistas": 6,
+      "carritos": 0,
+      "clics_comprar": 0,
+      "ventas_30d": 0,
+      "vistas_7d": 6,
+      "clics_7d": 0,
+      "tasa_clic": 0.0,
+      "tasa_compra": null
+    },
+    "printify-6b0e1826509affb3c900219b": {
+      "nombre": "Camiseta Maison Logo",
+      "seccion": "hombre/camiseta",
+      "vistas": 3,
+      "carritos": 0,
+      "clics_comprar": 0,
+      "ventas_30d": 0,
+      "vistas_7d": 3,
+      "clics_7d": 0,
+      "tasa_clic": 0.0,
+      "tasa_compra": null
+    },
+    "printify-6b0a23775345eefc050c934d": {
+      "nombre": "Sudadera Quiet Power",
+      "seccion": "hombre/chandal-sudaderas",
+      "vistas": 7,
+      "carritos": 0,
+      "clics_comprar": 0,
+      "ventas_30d": 0,
+      "vistas_7d": 7,
+      "clics_7d": 0,
+      "tasa_clic": 0.0,
+      "tasa_compra": null
+    },
+    "printify-6b0a2360aec9e5ff69044e38-oyster": {
+      "nombre": "Bolso Tote Diamond Plaque · Oyster",
+      "seccion": "mujer/bolsos-carteras",
+      "vistas": 5,
+      "carritos": 0,
+      "clics_comprar": 0,
+      "ventas_30d": 0,
+      "vistas_7d": 5,
+      "clics_7d": 0,
+      "tasa_clic": 0.0,
+      "tasa_compra": null
+    },
+    "printify-6b066744255f2587670ee018": {
+      "nombre": "Conjunto Pijama Corto DAZ Art",
+      "seccion": "mujer/batas-pijamas",
+      "vistas": 1,
+      "carritos": 0,
+      "clics_comprar": 0,
+      "ventas_30d": 0,
+      "vistas_7d": 1,
+      "clics_7d": 0,
+      "tasa_clic": 0.0,
+      "tasa_compra": null
+    },
+    "shopify-design-womens-v-neck-zip-top": {
+      "nombre": "Túnica Dandelion Breeze Asimétrica",
+      "seccion": "mujer/camisetas-blusas-tops",
+      "vistas": 4,
+      "carritos": 0,
+      "clics_comprar": 0,
+      "ventas_30d": 0,
+      "vistas_7d": 4,
+      "clics_7d": 0,
+      "tasa_clic": 0.0,
+      "tasa_compra": null
+    },
+    "shopify-design-women-long-sleeve-blouse": {
+      "nombre": "Blusa de Terciopelo Monograma Dorado",
+      "seccion": "mujer/camisetas-blusas-tops",
+      "vistas": 5,
+      "carritos": 0,
+      "clics_comprar": 0,
+      "ventas_30d": 0,
+      "vistas_7d": 5,
+      "clics_7d": 0,
+      "tasa_clic": 0.0,
+      "tasa_compra": null
+    },
+    "printify-6b06675de33616fd220895f7": {
+      "nombre": "Chanclas DAZ Black Sole",
+      "seccion": "calzado-hombre/sandalias-chanclas-hombre",
+      "vistas": 2,
+      "carritos": 0,
+      "clics_comprar": 0,
+      "ventas_30d": 0,
+      "vistas_7d": 2,
+      "clics_7d": 0,
+      "tasa_clic": 0.0,
+      "tasa_compra": null
+    },
+    "shopify-short-daz-luxury-para-mujer-1": {
+      "nombre": "Shorts Ceñidos Solar Flare",
+      "seccion": "mujer/pantalones",
+      "vistas": 1,
+      "carritos": 0,
+      "clics_comprar": 0,
+      "ventas_30d": 0,
+      "vistas_7d": 1,
+      "clics_7d": 0,
+      "tasa_clic": 0.0,
+      "tasa_compra": null
+    },
+    "printful-351511771": {
+      "nombre": "Vestido Silhouette Cobalt Sketch",
+      "seccion": "mujer/vestidos-monos-petos",
+      "vistas": 1,
+      "carritos": 0,
+      "clics_comprar": 0,
+      "ventas_30d": 0,
+      "vistas_7d": 1,
+      "clics_7d": 0,
+      "tasa_clic": 0.0,
+      "tasa_compra": null
+    },
+    "printful-351512708": {
+      "nombre": "Vestido Rose Quartz Nebula",
+      "seccion": "mujer/vestidos-monos-petos",
+      "vistas": 1,
+      "carritos": 0,
+      "clics_comprar": 0,
+      "ventas_30d": 0,
+      "vistas_7d": 1,
+      "clics_7d": 0,
+      "tasa_clic": 0.0,
+      "tasa_compra": null
+    },
+    "printful-351513069": {
+      "nombre": "Vestido Silueta Midnight Stripe",
+      "seccion": "mujer/vestidos-monos-petos",
+      "vistas": 1,
+      "carritos": 0,
+      "clics_comprar": 0,
+      "ventas_30d": 0,
+      "vistas_7d": 1,
+      "clics_7d": 0,
+      "tasa_clic": 0.0,
+      "tasa_compra": null
+    },
+    "printify-6b07806db4135d2dee0d5e27-oyster": {
+      "nombre": "Bolso Tote Placa Dorada · Oyster",
+      "seccion": "mujer/bolsos-carteras",
+      "vistas": 1,
+      "carritos": 0,
+      "clics_comprar": 0,
+      "ventas_30d": 0,
+      "vistas_7d": 1,
+      "clics_7d": 0,
+      "tasa_clic": 0.0,
+      "tasa_compra": null
+    },
+    "printful-353285840": {
+      "nombre": "Bolso cruzado All-Over Print",
+      "seccion": "mujer/bolsos-carteras",
+      "vistas": 1,
+      "carritos": 0,
+      "clics_comprar": 0,
+      "ventas_30d": 0,
+      "vistas_7d": 1,
+      "clics_7d": 0,
+      "tasa_clic": 0.0,
+      "tasa_compra": null
+    },
+    "printful-353285926": {
+      "nombre": "Bolso Cruzado Con Estampado All-Over",
+      "seccion": "mujer/bolsos-carteras",
+      "vistas": 1,
+      "carritos": 0,
+      "clics_comprar": 0,
+      "ventas_30d": 0,
+      "vistas_7d": 1,
+      "clics_7d": 0,
+      "tasa_clic": 0.0,
+      "tasa_compra": null
+    },
+    "printful-353286013": {
+      "nombre": "Bolso Cruzado con Estampado Completo",
+      "seccion": "mujer/bolsos-carteras",
+      "vistas": 1,
+      "carritos": 0,
+      "clics_comprar": 0,
+      "ventas_30d": 0,
+      "vistas_7d": 1,
+      "clics_7d": 0,
+      "tasa_clic": 0.0,
+      "tasa_compra": null
+    },
+    "printful-361906822": {
+      "nombre": "Gorro Pom-Pom Chalk",
+      "seccion": "hombre/gorro-bufanda",
+      "vistas": 1,
+      "carritos": 0,
+      "clics_comprar": 0,
+      "ventas_30d": 0,
+      "vistas_7d": 1,
+      "clics_7d": 0,
+      "tasa_clic": 0.0,
+      "tasa_compra": null
+    },
+    "printify-6b066a6beca3203e09099358": {
+      "nombre": "Bolsa térmica de almuerzo",
+      "seccion": "mujer/bolsos-carteras",
+      "vistas": 1,
+      "carritos": 0,
+      "clics_comprar": 0,
+      "ventas_30d": 0,
+      "vistas_7d": 1,
+      "clics_7d": 0,
+      "tasa_clic": 0.0,
+      "tasa_compra": null
+    }
+  },
+  "claves_ambiguas": 201,
+  "actualizado": "2026-12-08 22:54 UTC",
+  "fecha": "2026-12-08",
+  "alerta_pago": {
+    "ultimo_aviso": "",
+    "activa_hoy": false,
+    "detalle": null
+  },
+  "nota": "Solo cifras de la web de clientes reales y ventas ya registradas; sin datos de personas. Nunca se cambian precios ni pagos desde aquí.",
+  "historial": [
+    {
+      "fecha": "2026-12-05",
+      "visitantes": 6,
+      "sesiones": 6,
+      "paginas": 7,
+      "fichas": 6,
+      "carritos": 0,
+      "pagar": 0,
+      "prod": {
+        "printify-6b0f646dab3469c58701e652-white": [
+          6,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "fecha": "2026-12-06",
+      "visitantes": 27,
+      "sesiones": 27,
+      "paginas": 33,
+      "fichas": 22,
+      "carritos": 0,
+      "pagar": 0,
+      "prod": {
+        "printify-6b066744255f2587670ee018": [
+          1,
+          0,
+          0
+        ],
+        "printify-6b06675de33616fd220895f7": [
+          2,
+          0,
+          0
+        ],
+        "printify-6b0a23775345eefc050c934d": [
+          7,
+          0,
+          0
+        ],
+        "printify-6b07806db4135d2dee0d5e27-oyster": [
+          1,
+          0,
+          0
+        ],
+        "printful-361906822": [
+          1,
+          0,
+          0
+        ],
+        "printful-351512708": [
+          1,
+          0,
+          0
+        ],
+        "printify-6b0a2360aec9e5ff69044e38-oyster": [
+          5,
+          0,
+          0
+        ],
+        "printful-353286013": [
+          1,
+          0,
+          0
+        ],
+        "printful-353285840": [
+          1,
+          0,
+          0
+        ],
+        "shopify-design-womens-long-sleeve-dress-1": [
+          1,
+          0,
+          0
+        ],
+        "printify-6b066a6beca3203e09099358": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "fecha": "2026-12-07",
+      "visitantes": 31,
+      "sesiones": 31,
+      "paginas": 30,
+      "fichas": 22,
+      "carritos": 0,
+      "pagar": 0,
+      "prod": {
+        "shopify-design-womens-asymmetrical-neck-button-up-shirt": [
+          3,
+          0,
+          0
+        ],
+        "shopify-design-all-over-print-womens-overall-2": [
+          1,
+          0,
+          0
+        ],
+        "shopify-design-all-over-print-womens-overall-5": [
+          1,
+          0,
+          0
+        ],
+        "printify-6b0e1826509affb3c900219b": [
+          3,
+          0,
+          0
+        ],
+        "printful-351513069": [
+          1,
+          0,
+          0
+        ],
+        "shopify-design-all-over-print-womens-cotton-underwear": [
+          4,
+          0,
+          0
+        ],
+        "shopify-design-women-s-long-sleeve-v-neck-ruffle-mini-dress-13": [
+          1,
+          0,
+          0
+        ],
+        "printful-351511771": [
+          1,
+          0,
+          0
+        ],
+        "shopify-short-daz-luxury-para-mujer-1": [
+          1,
+          0,
+          0
+        ],
+        "shopify-design-women-long-sleeve-blouse": [
+          5,
+          0,
+          0
+        ],
+        "printful-353285926": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "fecha": "2026-12-08",
+      "visitantes": 24,
+      "sesiones": 24,
+      "paginas": 24,
+      "fichas": 17,
+      "carritos": 0,
+      "pagar": 0,
+      "prod": {
+        "shopify-design-womens-v-neck-zip-top": [
+          4,
+          0,
+          0
+        ],
+        "shopify-design-women-long-sleeve-blouse-1": [
+          1,
+          0,
+          0
+        ],
+        "shopify-un-diamante-con-fondo-blanco-y-lineas-negras-arte-4-removebg-preview-womens-tank-top-front-printingmade-in-usa": [
+          4,
+          0,
+          0
+        ],
+        "shopify-design-women-s-long-sleeve-v-neck-ruffle-mini-dress-7": [
+          4,
+          0,
+          0
+        ],
+        "shopify-design-women-long-sleeve-blouse-4": [
+          4,
+          0,
+          0
+        ]
+      }
+    }
+  ]
+}
