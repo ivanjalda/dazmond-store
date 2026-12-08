@@ -1,15 +1,15 @@
 {
   "key": "",
   "owner": "891c8a9d330d7ced174a2a53929b4b26e365eca63e3fd0649e6c10ab07123735",
-  "updated": "2026-12-08 01:47 UTC",
+  "updated": "2026-12-08 02:47 UTC",
   "totals": {
     "catalogo": 2759,
-    "a_la_vista": 1111,
-    "disenos_a_la_vista": 672,
-    "ocultos": 1648,
+    "a_la_vista": 1108,
+    "disenos_a_la_vista": 674,
+    "ocultos": 1651,
     "ia_revisados": 2693,
     "ia_pendientes": 0,
-    "con_boton_de_pago": 1111,
+    "con_boton_de_pago": 1108,
     "sin_boton_de_pago": 0,
     "seccion_dudosa": 0,
     "ventas_30_dias": 0,
@@ -17,9 +17,9 @@
     "fotos_de_campana": 0
   },
   "reasons": {
-    "Oculto": 433,
+    "Oculto": 429,
     "Vigilante": 1,
-    "Archivado": 314,
+    "Archivado": 321,
     "Ya no está en el proveedor": 100,
     "No es un producto (venía de Shopify)": 1,
     "Lo quitaste tú (AGOTADO)": 799
@@ -30,16 +30,16 @@
       "ocultos": 334
     },
     "Printful": {
-      "visibles": 687,
-      "ocultos": 82
+      "visibles": 680,
+      "ocultos": 89
     },
     "Shopify": {
-      "visibles": 199,
-      "ocultos": 926
+      "visibles": 201,
+      "ocultos": 924
     },
     "InterestPrint": {
-      "visibles": 151,
-      "ocultos": 306
+      "visibles": 153,
+      "ocultos": 304
     }
   },
   "guard": [
@@ -750,15 +750,6 @@
       "why": "Oculto"
     },
     {
-      "id": "interestprint-design-spaghetti-strap-tank-top-3",
-      "n": "Top de Tirantes con Estampado · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/b21a617920ee63ad6eb1.jpg",
-      "c": "mujer/camisetas-blusas-tops",
-      "pr": 22.99,
-      "why": "Oculto"
-    },
-    {
       "id": "interestprint-design-spaghetti-strap-tank-top-6",
       "n": "Top de Tirantes con Estampado · Blanco",
       "s": "InterestPrint",
@@ -1268,15 +1259,6 @@
       "s": "InterestPrint",
       "img": "assets/products/shop/abdadd6b455db879d06f.jpg",
       "c": "mujer/trajes-bano",
-      "pr": 24.99,
-      "why": "Oculto"
-    },
-    {
-      "id": "interestprint-design-womens-asymmetric-hem-long-sleeve-top-2",
-      "n": "Top Asimétrico Estampado · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/a31343a39388e6fb733a.jpg",
-      "c": "mujer/camisetas-blusas-tops",
       "pr": 24.99,
       "why": "Oculto"
     },
@@ -3936,15 +3918,6 @@
       "why": "Oculto"
     },
     {
-      "id": "shopify-mocasines-daz-de-lona-sin-cordones-2",
-      "n": "Mocasines de lona sin cordones · Verde",
-      "s": "Shopify",
-      "img": "assets/products/shop/189b09601e2538acde5e.jpg",
-      "c": "calzado-hombre/zapatillas-hombre",
-      "pr": 177.99,
-      "why": "Oculto"
-    },
-    {
       "id": "shopify-mocasines-daz-luxury-de-lona-1-white",
       "n": "Mocasines de lona DAZ Luxury · Blanco",
       "s": "Shopify",
@@ -4102,15 +4075,6 @@
       "n": "Zapatillas Slip-On de lona · Azul",
       "s": "Shopify",
       "img": "assets/products/shop/b48096f2a3edae8d143e.jpg",
-      "c": "calzado-mujer/zapatillas",
-      "pr": 39.9,
-      "why": "Oculto"
-    },
-    {
-      "id": "shopify-zapatos-sin-cordones-daz-luxury",
-      "n": "Zapatillas Slip-On DAZ Luxury · Teal And White",
-      "s": "Shopify",
-      "img": "assets/products/shop/98129a75629205aea980.jpg",
       "c": "calzado-mujer/zapatillas",
       "pr": 39.9,
       "why": "Oculto"
@@ -12252,6 +12216,24 @@
       "why": "Lo quitaste tú (AGOTADO)"
     },
     {
+      "id": "printful-374546510-berry-triblend",
+      "n": "Camiseta Triblend Gris Athletic · Berry Triblend",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/2c2/2c2d596f9c8cd5483a40d8d3985135ae_preview.png",
+      "c": "mujer/camisetas-blusas-tops",
+      "pr": 39.99,
+      "why": "Archivado: imagen"
+    },
+    {
+      "id": "printful-374546510-olive-triblend",
+      "n": "Camiseta Triblend Gris Athletic · Olive Triblend",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/d3c/d3cee5df3c4c3e9071953b0cd80f393d_preview.png",
+      "c": "hombre/camiseta",
+      "pr": 39.99,
+      "why": "Archivado: imagen"
+    },
+    {
       "id": "shopify-design-womens-seamless-bramade-in-usa-1",
       "n": "Sujetador sin costuras esencial negro · Negro",
       "s": "Shopify",
@@ -12270,6 +12252,24 @@
       "why": "Archivado: imagen"
     },
     {
+      "id": "printful-368164279-charcoal-black-triblend",
+      "n": "Sudadera Ligera de Manga Larga · Charcoal-Black Triblend",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/8d3/8d330196278edc0d8d855cf089637060_preview.png",
+      "c": "hombre/camiseta",
+      "pr": 40.99,
+      "why": "Archivado: imagen"
+    },
+    {
+      "id": "printful-368164279-white",
+      "n": "Sudadera Ligera de Manga Larga · Blanco",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/8ce/8ce552e7af752811fe69629b7dfafc8c_preview.png",
+      "c": "hombre/camiseta",
+      "pr": 40.99,
+      "why": "Archivado: imagen"
+    },
+    {
       "id": "shopify-taza-de-cafe-negra-daz-luxury-11-oz",
       "n": "Taza DAZ Luxury Negra",
       "s": "Shopify",
@@ -12277,6 +12277,33 @@
       "c": "decor",
       "pr": 32.99,
       "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "printful-345378939-red",
+      "n": "Camiseta Esencial Icónica · Rojo",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/db8/db8df75a8bf9e067fc70c90bfac800fc_preview.png",
+      "c": "hombre/camiseta",
+      "pr": 37.99,
+      "why": "Archivado: imagen"
+    },
+    {
+      "id": "printful-345663286-black",
+      "n": "Sudadera Cuartos de Cierre Zenith · Negro",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/27c/27c56acad90c66ee8474e3568f641bfa_preview.png",
+      "c": "hombre/chandal-sudaderas",
+      "pr": 46.99,
+      "why": "Archivado: imagen"
+    },
+    {
+      "id": "printful-345663286-carbon-grey",
+      "n": "Sudadera Cuartos de Cierre Zenith · Carbon Grey",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/e4b/e4b0a59bd22b3a7abf2c97fe886e5c03_preview.png",
+      "c": "hombre/chandal-sudaderas",
+      "pr": 46.99,
+      "why": "Archivado: imagen"
     },
     {
       "id": "printful-351226941",
@@ -15048,18 +15075,18 @@
     "CSV leído: shopify_productos.csv",
     "CSV leído: telegram.csv",
     "Printify: 170 piezas leídas",
-    "Printful: 769 piezas (114 actualizadas ahora)",
-    "⏱ lectura de proveedores: 152 s",
-    "Productos en catálogo: 2759 · a la vista: 1112 · archivados: 1214",
+    "Printful: 769 piezas (0 actualizadas ahora)",
+    "⏱ lectura de proveedores: 17 s",
+    "Productos en catálogo: 2759 · a la vista: 1109 · archivados: 1221",
     "⏱ catálogo, precios y limpieza: 0 s",
     "Stripe: ventas leídas de 0 productos",
     "Firebase: visitas leídas de 2667 piezas",
-    "⏱ ventas, visitas y cupones: 4 s",
-    "Campaña activa: gala-invierno · 575 ofertas · 24 regalos",
+    "⏱ ventas, visitas y cupones: 2 s",
+    "Campaña activa: gala-invierno · 568 ofertas · 24 regalos",
     "⏱ revisión con IA: 0 s",
-    "⏱ vigilante: 5 s",
+    "⏱ vigilante: 2 s",
     "⏱ estudio de fotos: 0 s",
-    "Stripe: 6 productos con enlace de pago nuevo en esta hora",
+    "Stripe: 7 productos con enlace de pago nuevo en esta hora",
     "⏱ enlaces de pago: 1 s",
     "Cambio actualizado: 1 USD = 0.9204 EUR",
     "Listo."
