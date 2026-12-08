@@ -53,6 +53,21 @@ jobs:
         timeout-minutes: 3
         run: python scripts/margen.py
 
+      - name: 1e. SEO de fichas y páginas de búsqueda (títulos, descripciones, datos de producto; solo revisa y avisa)
+        continue-on-error: true
+        timeout-minutes: 5
+        run: python scripts/seo_fichas.py
+
+      - name: 1f. Velocidad de la web (pesos cada día; PageSpeed gratuito los lunes)
+        continue-on-error: true
+        timeout-minutes: 10
+        run: python scripts/velocidad_web.py
+
+      - name: 1g. Accesibilidad (contraste, nombres de botones y campos, idioma, letra mínima; solo propone)
+        continue-on-error: true
+        timeout-minutes: 3
+        run: python scripts/accesibilidad.py
+
       - name: 2. Informe diario por Telegram
         run: python scripts/daily_report.py
 

@@ -109,6 +109,19 @@ def visible(products):
 
 
 # ------------------------------------------------------------ página de cada pieza
+TITULO_MAX = 65  # Google corta los títulos más largos en los resultados de búsqueda
+
+
+def titulo_seo(*candidatos):
+    """Primer título que cabe en TITULO_MAX letras (de más completo a más corto). Si ninguno cabe,
+    recorta el último por una palabra entera y añade «…». Solo toca la etiqueta <title>, nunca el nombre del producto."""
+    for c in candidatos:
+        if len(c) <= TITULO_MAX:
+            return c
+    ult = candidatos[-1]
+    return ult[:TITULO_MAX - 1].rsplit(" ", 1)[0].rstrip(" ,;:·—-|") + "…"
+
+
 def product_page(p, site, cat_names):
     name_es, name_en = p.get("name_es", ""), p.get("name_en", "")
     price = (p.get("offer") or {}).get("price_usd", p["price_usd"])
@@ -123,17 +136,18 @@ def product_page(p, site, cat_names):
                    "availability": "https://schema.org/InStock", "itemCondition": "https://schema.org/NewCondition"},
     }
     sizes = " · ".join(esc(s) for s in p.get("sizes", []))
+    titulo = esc(titulo_seo(f"{name_en} — DAZMOND & Co.", f"{name_en} — DAZMOND", f"{name_en} | DAZMOND", name_en))
     buy = (p.get("offer") or {}).get("payment_link") or p.get("stripe_payment_link") or ""
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>{esc(name_en)} — DAZMOND &amp; Co.</title>
+<title>{titulo}</title>
 <meta name="description" content="{esc(envio_veraz(p.get('desc_en', ''))[:155])}">
 <link rel="canonical" href="{url}">
 <meta property="og:type" content="product">
-<meta property="og:title" content="{esc(name_en)} — DAZMOND &amp; Co.">
+<meta property="og:title" content="{titulo}">
 <meta property="og:description" content="{esc(envio_veraz(p.get('desc_en', ''))[:155])}">
 <meta property="og:locale" content="en_US">
 <meta property="og:locale:alternate" content="es_US">
@@ -170,17 +184,17 @@ def product_page(p, site, cat_names):
   <p class="muted" style="margin-top:20px" lang="es">{esc(name_es)} — {esc(envio_veraz(p.get('desc_es', '')).split(chr(10))[0])}</p></div></div></section>
 </main>
 <section class="subscribe" id="subscribe"><p class="eyebrow" data-i18n="sub_eyebrow"></p><h2 data-i18n="sub_title"></h2><p class="muted" data-i18n="sub_text"></p>
-<form id="subForm" class="sub-form"><input type="email" name="EMAIL" required autocomplete="email" data-i18n-ph="sub_ph"><button type="submit" class="btn" data-i18n="sub_btn"></button></form>
+<form id="subForm" class="sub-form"><input type="email" name="EMAIL" required autocomplete="email" aria-label="Email" data-i18n-ph="sub_ph"><button type="submit" class="btn" data-i18n="sub_btn"></button></form>
 <p class="sub-msg" id="subMsg" role="status"></p><iframe name="subFrame" id="subFrame" hidden title="subscribe"></iframe></section>
 <footer class="footer"><div class="footer-logo">Dazmond <span>&amp;</span> Co.</div><nav class="social" id="social"></nav>
 <div class="footer-cols"><div><h4 data-i18n="f_house"></h4><a href="../../#/identidad" data-i18n="f_identity"></a><a href="../../#/c/decor" data-i18n="f_decor"></a></div>
 <div><h4 data-i18n="f_help"></h4><a href="../../policies/shipping/" data-i18n="l_envios"></a><a href="../../policies/returns/" data-i18n="l_devoluciones"></a><a href="../../contact/">Contact · Contacto</a><a href="../../shop/">Shop by collection</a><a href="../../tienda/">Comprar por colección</a></div>
 <div><h4 data-i18n="f_legal"></h4><a href="../../#/legal/aviso" data-i18n="l_aviso"></a><a href="../../policies/privacy/" data-i18n="l_privacidad"></a><a href="../../policies/terms/" data-i18n="l_terminos"></a></div></div>
 <p class="secure" data-i18n="secure"></p><div class="payments"><span title="Visa" aria-label="Visa"><svg viewBox="0 0 50 32" role="img"><rect width="50" height="32" rx="4" fill="#fff"/><text x="25" y="21" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700" font-style="italic" fill="#1A1F71">VISA</text></svg></span><span title="Mastercard" aria-label="Mastercard"><svg viewBox="0 0 50 32" role="img"><rect width="50" height="32" rx="4" fill="#fff"/><circle cx="20" cy="16" r="9" fill="#EB001B"/><circle cx="30" cy="16" r="9" fill="#F79E1B"/><path d="M25 8.5a9 9 0 010 15 9 9 0 010-15z" fill="#FF5F00"/></svg></span><span title="American Express" aria-label="American Express"><svg viewBox="0 0 50 32" role="img"><rect width="50" height="32" rx="4" fill="#2E77BC"/><text x="25" y="20" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="10" font-weight="700" fill="#fff">AMEX</text></svg></span><span title="Apple Pay" aria-label="Apple Pay"><svg viewBox="0 0 50 32" role="img"><rect width="50" height="32" rx="4" fill="#fff"/><text x="25" y="20" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="9" font-weight="700" fill="#000">Apple Pay</text></svg></span><span title="Google Pay" aria-label="Google Pay"><svg viewBox="0 0 50 32" role="img"><rect width="50" height="32" rx="4" fill="#fff"/><text x="25" y="20" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="700"><tspan fill="#4285F4">G</tspan><tspan fill="#5F6368"> Pay</tspan></text></svg></span><span title="Amazon Pay" aria-label="Amazon Pay"><svg viewBox="0 0 50 32" role="img"><rect width="50" height="32" rx="4" fill="#fff"/><text x="25" y="17" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="9" font-weight="700" fill="#232F3E">amazon</text><path d="M14 21q11 5 22 0" stroke="#FF9900" stroke-width="1.8" fill="none"/><text x="25" y="29" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="6" fill="#232F3E">pay</text></svg></span><span title="Stripe" aria-label="Stripe"><svg viewBox="0 0 50 32" role="img"><rect width="50" height="32" rx="4" fill="#635BFF"/><text x="25" y="20" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="700" fill="#fff">stripe</text></svg></span></div><p class="copyright" id="copyright"></p></footer>
-<div class="overlay" id="searchOverlay" hidden><div class="overlay-inner"><div class="search-row"><input type="search" id="searchInput" data-i18n-ph="search_ph" autocomplete="off"><button class="icon-btn" data-close="searchOverlay">✕</button></div><div class="grid" id="searchResults"></div></div></div>
-<aside class="drawer" id="cartDrawer" hidden><div class="drawer-head"><h3 data-i18n="cart"></h3><button class="icon-btn" data-close="cartDrawer">✕</button></div><div id="cartItems" class="drawer-body"></div><div class="drawer-foot" id="cartFoot"></div></aside>
+<div class="overlay" id="searchOverlay" hidden><div class="overlay-inner"><div class="search-row"><input type="search" id="searchInput" aria-label="Search · Buscar" data-i18n-ph="search_ph" autocomplete="off"><button class="icon-btn" data-close="searchOverlay" aria-label="Close · Cerrar">✕</button></div><div class="grid" id="searchResults"></div></div></div>
+<aside class="drawer" id="cartDrawer" hidden><div class="drawer-head"><h3 data-i18n="cart"></h3><button class="icon-btn" data-close="cartDrawer" aria-label="Close · Cerrar">✕</button></div><div id="cartItems" class="drawer-body"></div><div class="drawer-foot" id="cartFoot"></div></aside>
 <div class="backdrop" id="backdrop" hidden></div>
-<div class="lightbox" id="lightbox" hidden><button class="close" id="lbClose">✕</button><img id="lbImg" alt=""></div>
+<div class="lightbox" id="lightbox" hidden><button class="close" id="lbClose" aria-label="Close · Cerrar">✕</button><img id="lbImg" alt=""></div>
 <script src="../../assets/app.js" defer></script>
 </body>
 </html>
@@ -543,10 +557,12 @@ def landing_page(lang, sec, items, site, secs_ok):
     name = sec[lang]
     low = min((p.get("offer") or {}).get("price_usd", p["price_usd"]) for p in items)
     if lang == "en":
-        title = f"{name} — Original Designs, Made to Order | DAZMOND & Co."
+        title = titulo_seo(f"{name} — Original Designs, Made to Order | DAZMOND & Co.", f"{name} — Made to Order | DAZMOND & Co.",
+                           f"{name} | DAZMOND & Co.", f"{name} | DAZMOND")
         desc = f"{name} by DAZMOND & Co.: {len(items)} original designs, made to order. Free tracked shipping to the US, prices in USD from ${low:,.2f}."
     else:
-        title = f"{name} — Diseños originales por encargo | DAZMOND & Co."
+        title = titulo_seo(f"{name} — Diseños originales por encargo | DAZMOND & Co.", f"{name} — Por encargo | DAZMOND & Co.",
+                           f"{name} | DAZMOND & Co.", f"{name} | DAZMOND")
         desc = f"{name} de DAZMOND & Co.: {len(items)} diseños originales hechos por encargo. Envío gratis con seguimiento a EE. UU., precios en USD desde {low:,.2f} $."
     cards = []
     for p in items:
@@ -576,9 +592,9 @@ def landing_hub(lang, secs_ok, counts, site):
     folder = "shop" if lang == "en" else "tienda"
     links = "".join(f'<a href="/{folder}/{s["slug_" + lang]}/">{esc(s[lang])} · {counts[s["key"]]}</a>' for s in secs_ok)
     if lang == "en":
-        title, desc = "Shop Original Clothing, Shoes & Decor by Collection | DAZMOND & Co.", "Browse every DAZMOND & Co. collection: original designs made to order, free tracked shipping to the US, prices in USD."
+        title, desc = titulo_seo("Shop Original Clothing, Shoes & Decor by Collection | DAZMOND & Co.", "Shop Original Clothing, Shoes & Decor | DAZMOND & Co."), "Browse every DAZMOND & Co. collection: original designs made to order, free tracked shipping to the US, prices in USD."
     else:
-        title, desc = "Ropa, calzado y decoración originales por colección | DAZMOND & Co.", "Todas las colecciones de DAZMOND & Co.: diseños originales por encargo, envío gratis con seguimiento a EE. UU., precios en USD."
+        title, desc = titulo_seo("Ropa, calzado y decoración originales por colección | DAZMOND & Co.", "Ropa, calzado y decoración originales | DAZMOND & Co."), "Todas las colecciones de DAZMOND & Co.: diseños originales por encargo, envío gratis con seguimiento a EE. UU., precios en USD."
     body = (f'<section class="lp-head"><p class="eyebrow">DAZMOND &amp; Co.</p><h1>{T["hub"]}</h1>'
             f'<div class="lp-trust"><span>{T["made"]}</span><span>{T["ship"]}</span><span>{T["usd"]}</span></div></section><div class="lp-links">{links}</div>')
     ld = {"@context": "https://schema.org", "@type": "CollectionPage", "name": T["hub"], "url": canon, "inLanguage": lang}
