@@ -138,6 +138,23 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: gh workflow run medico-y-mejora.yml --ref main -R ${{ github.repository }}
 
+      - name: 7. Guardián de los motores diarios (si GitHub se salta su hora, los lanza)
+        if: always()
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          # GitHub a veces retrasa o se salta las tareas programadas: si el motor diario o el director
+          # no han terminado bien en las últimas 26 horas (y no están en marcha), se lanzan ahora.
+          for w in motor-diario.yml director.yml; do
+            last=$(gh run list -R ${{ github.repository }} -w "$w" -L 5 --json conclusion,status,createdAt \
+                   --jq '[.[] | select(.status != "completed" or .conclusion == "success")][0].createdAt // ""')
+            if [ -z "$last" ] || [ $(( $(date +%s) - $(date -d "$last" +%s) )) -gt 93600 ]; then
+              echo "Lanzo $w (última correcta: ${last:-nunca})"
+              gh workflow run "$w" --ref main -R ${{ github.repository }}
+            fi
+          done
+
   publicar:
     needs: tienda
     uses: ./.github/workflows/publicar-web.yml
