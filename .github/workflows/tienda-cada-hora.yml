@@ -114,6 +114,11 @@ jobs:
         continue-on-error: true
         run: python scripts/medicion.py
 
+      - name: 4d. Vigía de la web (mira dazmond.com desde fuera, responde, rapidez, contenido y certificado)
+        continue-on-error: true
+        timeout-minutes: 3
+        run: python scripts/vigia_web.py
+
       - name: 5. Guardar cambios
         run: |
           git config user.name "dazmond-bot"
