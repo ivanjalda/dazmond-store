@@ -1,48 +1,47 @@
 {
   "fecha": "2026-12-08",
   "totales": {
-    "productos_a_la_venta": 1066,
-    "articulos_catalogo_en": 7051,
-    "articulos_catalogo_es": 7051,
-    "productos_con_error_grave": 2,
-    "excluidos_del_catalogo": 2,
+    "productos_a_la_venta": 1064,
+    "articulos_catalogo_en": 7065,
+    "articulos_catalogo_es": 7065,
+    "productos_con_error_grave": 1,
+    "excluidos_del_catalogo": 1,
     "tipos_de_error_grave": 1,
     "tipos_de_aviso": 1
   },
   "errores": {
     "descripcion_idioma": {
       "gravedad": "grave",
-      "articulos": 17,
-      "productos": 2,
+      "articulos": 9,
+      "productos": 1,
       "ids": [
-        "interestprint-design-women-s-lace-trim-pajama-shorts-1",
         "shopify-un-logo-de-diamante-en-negro-y-dorado-lujo-arte-simple-complejo-removebg-preview-mens-blazer-model-h64-1"
       ],
       "ejemplos": [
         {
-          "id": "interestprint-design-women-s-lace-trim--5fbf8743da",
+          "id": "shopify-un-logo-de-diamante-en-negro-y--3e755b2587",
           "catalogo": "es",
-          "detalle": "ES con mucho inglés: your, with, with, and, and"
+          "detalle": "ES con mucho inglés: your, with, the, for, the"
         },
         {
-          "id": "interestprint-design-women-s-lace-trim--cc610a661c",
+          "id": "shopify-un-logo-de-diamante-en-negro-y--1dd7f96a3b",
           "catalogo": "es",
-          "detalle": "ES con mucho inglés: your, with, with, and, and"
+          "detalle": "ES con mucho inglés: your, with, the, for, the"
         },
         {
-          "id": "interestprint-design-women-s-lace-trim--cc9ca10c82",
+          "id": "shopify-un-logo-de-diamante-en-negro-y--aff79e5048",
           "catalogo": "es",
-          "detalle": "ES con mucho inglés: your, with, with, and, and"
+          "detalle": "ES con mucho inglés: your, with, the, for, the"
         },
         {
-          "id": "interestprint-design-women-s-lace-trim--d421a2affc",
+          "id": "shopify-un-logo-de-diamante-en-negro-y--c8636749a7",
           "catalogo": "es",
-          "detalle": "ES con mucho inglés: your, with, with, and, and"
+          "detalle": "ES con mucho inglés: your, with, the, for, the"
         },
         {
-          "id": "interestprint-design-women-s-lace-trim--250565911f",
+          "id": "shopify-un-logo-de-diamante-en-negro-y--f4ded29968",
           "catalogo": "es",
-          "detalle": "ES con mucho inglés: your, with, with, and, and"
+          "detalle": "ES con mucho inglés: your, with, the, for, the"
         }
       ]
     },
@@ -123,7 +122,6 @@
     "problemas": []
   },
   "excluir_feed": [
-    "interestprint-design-women-s-lace-trim-pajama-shorts-1",
     "shopify-un-logo-de-diamante-en-negro-y-dorado-lujo-arte-simple-complejo-removebg-preview-mens-blazer-model-h64-1"
   ],
   "nota": ""
