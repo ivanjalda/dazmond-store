@@ -78,6 +78,16 @@ def sales():
         return {}
 
 
+def embudo_ctx():
+    """Embudo real de data/embudo.json (vacío si no existe o hay pocos datos)."""
+    try:
+        import embudo
+        c = embudo.contexto_ia()
+        return f" {c}" if c else ""
+    except Exception:
+        return ""
+
+
 def main():
     st = load_json("mejora.json", {"day": "", "history": []})
     if st.get("day") == TODAY:
@@ -135,7 +145,7 @@ def main():
             c = (p.get("categories") or ["?"])[0].split("/")[0]
             cats[c] = cats.get(c, 0) + 1
         q = (f"Eres el director de crecimiento de la tienda online {bname} ({style}). Datos de hoy: {json.dumps(row)}; "
-             f"productos por sección: {json.dumps(cats)}; ayer: {json.dumps(prev)}. Da 3 ideas concretas y gratuitas "
+             f"productos por sección: {json.dumps(cats)}; ayer: {json.dumps(prev)}.{embudo_ctx()} Da 3 ideas concretas y gratuitas "
              "para vender más esta semana (promos, redes, secciones, productos). En español sencillo, sin tecnicismos, "
              "una línea cada una, empezando por un verbo.")
         ideas = ai_vision.generate({"contents": [{"role": "user", "parts": [{"text": q}]}]}) or ""

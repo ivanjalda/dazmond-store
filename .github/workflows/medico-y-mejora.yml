@@ -40,6 +40,11 @@ jobs:
         continue-on-error: true
         run: python scripts/imagen_lujo.py
 
+      - name: 1d. Embudo y conversión (visitas → fichas → clic en comprar → pago; avisa solo si falla el pago)
+        timeout-minutes: 5
+        continue-on-error: true
+        run: python scripts/embudo.py
+
       - name: 2. Mejora diaria (fichas con IA, más vendidos arriba, informe con ideas)
         run: python scripts/mejora_diaria.py
 
