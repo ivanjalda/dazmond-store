@@ -1,15 +1,15 @@
 {
   "key": "",
   "owner": "891c8a9d330d7ced174a2a53929b4b26e365eca63e3fd0649e6c10ab07123735",
-  "updated": "2026-12-08 07:46 UTC",
+  "updated": "2026-12-08 08:40 UTC",
   "totals": {
     "catalogo": 2759,
-    "a_la_vista": 1100,
-    "disenos_a_la_vista": 671,
-    "ocultos": 1659,
+    "a_la_vista": 1091,
+    "disenos_a_la_vista": 668,
+    "ocultos": 1668,
     "ia_revisados": 2693,
     "ia_pendientes": 0,
-    "con_boton_de_pago": 1100,
+    "con_boton_de_pago": 1091,
     "sin_boton_de_pago": 0,
     "seccion_dudosa": 0,
     "ventas_30_dias": 0,
@@ -19,27 +19,27 @@
   "reasons": {
     "Oculto": 429,
     "Vigilante": 1,
-    "Archivado": 329,
+    "Archivado": 338,
     "Ya no está en el proveedor": 100,
     "No es un producto (venía de Shopify)": 1,
     "Lo quitaste tú (AGOTADO)": 799
   },
   "suppliers": {
     "Printify": {
-      "visibles": 74,
-      "ocultos": 334
+      "visibles": 73,
+      "ocultos": 335
     },
     "Printful": {
-      "visibles": 672,
-      "ocultos": 97
+      "visibles": 670,
+      "ocultos": 99
     },
     "Shopify": {
-      "visibles": 201,
-      "ocultos": 924
+      "visibles": 198,
+      "ocultos": 927
     },
     "InterestPrint": {
-      "visibles": 153,
-      "ocultos": 304
+      "visibles": 150,
+      "ocultos": 307
     }
   },
   "guard": [
@@ -4701,6 +4701,15 @@
       "why": "Archivado: imagen"
     },
     {
+      "id": "printify-6b0f6452ce19445fe00c3c5d",
+      "n": "Polo clásico con logotipo negro",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0f6452ce19445fe00c3c5d/403971/147924/classic-logo-polo.jpg?camera_label=left-chest",
+      "c": "hombre/polos",
+      "pr": 52.99,
+      "why": "Archivado: imagen"
+    },
+    {
       "id": "printify-6b0db07f510fb7756a042b23",
       "n": "Corbata Estampada Royal Check",
       "s": "Printify",
@@ -6517,6 +6526,15 @@
       "c": "hombre/ropa-interior",
       "pr": 18.99,
       "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "interestprint-design-lace-trim-thong-1",
+      "n": "Tanga de encaje estampada · Blanco",
+      "s": "InterestPrint",
+      "img": "assets/products/shop/b35a8120e3553ecd688d.jpg",
+      "c": "mujer/ropa-interior",
+      "pr": 19.99,
+      "why": "Archivado: imagen"
     },
     {
       "id": "shopify-vestido-daz-de-manga-corta-para-mujer",
@@ -12216,6 +12234,15 @@
       "why": "Lo quitaste tú (AGOTADO)"
     },
     {
+      "id": "interestprint-un-diamante-rojo-sobre-un-fondo-negro-arte-lujo-simbolo-dibujo-logo-alma-unico-4-removebg-p-womens-mary-jane-shoes-1",
+      "n": "Zapatos Mary Jane de malla · Yellow",
+      "s": "InterestPrint",
+      "img": "assets/products/shop/22ce77b85aa0d8b1b130.jpg",
+      "c": "calzado-mujer/zapatillas",
+      "pr": 33.99,
+      "why": "Archivado: imagen"
+    },
+    {
       "id": "printful-374546510-berry-triblend",
       "n": "Camiseta Triblend Gris Athletic · Berry Triblend",
       "s": "Printful",
@@ -12943,6 +12970,15 @@
       "c": "calzado-hombre/zapatillas-hombre",
       "pr": 37.99,
       "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "interestprint-un-diamante-con-fondo-blanco-y-lineas-negras-arte-4-removebg-preview-womens-cotton-padded-shoes-model-19291",
+      "n": "Vaqueros Estilizados de Tiro Alto · Multicolor",
+      "s": "InterestPrint",
+      "img": "assets/products/shop/0b0deb543d3e75afc6f3.jpg",
+      "c": "calzado-mujer/botas-botines",
+      "pr": 45.99,
+      "why": "Archivado: imagen"
     },
     {
       "id": "printful-351334169",
@@ -14061,6 +14097,24 @@
       "why": "Lo quitaste tú (AGOTADO)"
     },
     {
+      "id": "printful-355216133-white",
+      "n": "Polo Piqué Heritage · Blanco",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/b0e/b0ed059ddafdc7901d8799a629d21634_preview.png",
+      "c": "hombre/polos",
+      "pr": 40.99,
+      "why": "Archivado: imagen"
+    },
+    {
+      "id": "printful-355247274-white",
+      "n": "Sudadera Meridiano Dazmond · Blanco",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/504/5045ecf5191037a7dab14d16262934eb_preview.png",
+      "c": "mujer/chaqueta-sudadera-sueter",
+      "pr": 47.99,
+      "why": "Archivado: imagen"
+    },
+    {
       "id": "printify-66c77521952a7b43690bcfdd-black",
       "n": "Bata Kimono Minimalista · Negro",
       "s": "Printify",
@@ -14358,6 +14412,15 @@
       "why": "Ya no está en el proveedor"
     },
     {
+      "id": "shopify-botas-daz-luxury-de-piel-sintetica",
+      "n": "Botas de Piel Sintética DAZ · Amarillo",
+      "s": "Shopify",
+      "img": "assets/products/shop/5a3f418dcee7a65e4b41.jpg",
+      "c": "calzado-hombre/botas-botines-hombre",
+      "pr": 227.99,
+      "why": "Archivado: imagen"
+    },
+    {
       "id": "shopify-zapatillas-de-cana-alta-dazmond-art-negro",
       "n": "Zapatillas Altas DAZMOND Art · Negro",
       "s": "Shopify",
@@ -14418,6 +14481,24 @@
       "img": "assets/products/shop/db444ec3eef0d4bd19b1.jpg",
       "c": "calzado-hombre/zapatillas-hombre",
       "pr": 177.99,
+      "why": "Archivado: imagen"
+    },
+    {
+      "id": "shopify-mocasines-daz-de-lona-white",
+      "n": "Mocasines de lona DAZ Luxury · Blanco",
+      "s": "Shopify",
+      "img": "assets/products/shop/c99b6d26f82a67b46f10.jpg",
+      "c": "calzado-mujer/zapatillas",
+      "pr": 207.89,
+      "why": "Archivado: imagen"
+    },
+    {
+      "id": "shopify-mocasines-daz-luxury-de-lona-1-black",
+      "n": "Mocasines de lona DAZ Luxury · Negro",
+      "s": "Shopify",
+      "img": "assets/products/shop/1525e0df648235e82137.jpg",
+      "c": "calzado-hombre/zapatillas-hombre",
+      "pr": 197.89,
       "why": "Archivado: imagen"
     },
     {
@@ -15149,17 +15230,16 @@
     "Printify: 170 piezas leídas",
     "Printful: 769 piezas (0 actualizadas ahora)",
     "⏱ lectura de proveedores: 20 s",
-    "Productos en catálogo: 2759 · a la vista: 1101 · archivados: 1229",
+    "Productos en catálogo: 2759 · a la vista: 1092 · archivados: 1238",
     "⏱ catálogo, precios y limpieza: 0 s",
     "Stripe: ventas leídas de 0 productos",
     "Firebase: visitas leídas de 2667 piezas",
-    "⏱ ventas, visitas y cupones: 3 s",
+    "⏱ ventas, visitas y cupones: 5 s",
     "Campaña activa: gala-invierno · 563 ofertas · 24 regalos",
     "⏱ revisión con IA: 0 s",
     "⏱ vigilante: 0 s",
     "⏱ estudio de fotos: 0 s",
-    "Stripe: 5 productos con enlace de pago nuevo en esta hora",
-    "⏱ enlaces de pago: 1 s",
+    "⏱ enlaces de pago: 0 s",
     "Cambio actualizado: 1 USD = 0.9204 EUR",
     "Listo."
   ]
