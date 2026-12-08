@@ -316,6 +316,7 @@ def casar_tallas(chart, sizes):
 API = {
     "sync_product": lambda sid: printful(f"/store/products/{sid}"),
     "sizes": lambda cid: printful(f"/products/{cid}/sizes"),
+    "variant": lambda vid: printful(f"/products/variant/{vid}"),  # catálogo público: vale para cualquier tienda
     "leer_guia": None,  # se rellena con la IA más abajo
 }
 
@@ -384,6 +385,23 @@ def procesar(products, cache, seco=False):
         # 2. Printful: tabla del catálogo público
         if p.get("supplier") == "Printful" and p.get("supplier_product_id"):
             sid = str(p["supplier_product_id"])
+            # la referencia de cada talla (sku «8079290_20207») lleva al final el número de la variante del
+            # catálogo de Printful; con él se sabe el modelo sin la API de tienda (que no vale para tiendas
+            # conectadas a otra plataforma)
+            vid = next((str(k).rsplit("_", 1)[-1] for k in (p.get("skus") or []) if "_" in str(k)
+                        and str(k).rsplit("_", 1)[-1].isdigit()), None)
+            if sid not in cat and vid and lookups < MAX_PRINTFUL_LOOKUPS and not reciente(cache.get("fallo_v_" + sid)):
+                lookups += 1
+                try:
+                    v = ((API["variant"](vid) or {}).get("result") or {}).get("variant") or {}
+                    if v.get("product_id"):
+                        cat[sid] = str(v["product_id"])
+                    else:
+                        cache["fallo_v_" + sid] = TODAY
+                except Exception as e:
+                    cache["fallo_v_" + sid] = TODAY
+                    log(f"Printful variante {vid}: {str(e)[:100]}")
+                time.sleep(0.4 if not seco else 0)
             if sid not in cat and lookups < MAX_PRINTFUL_LOOKUPS and not reciente(cache.get("fallo_" + sid)):
                 lookups += 1
                 try:

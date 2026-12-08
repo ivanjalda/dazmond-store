@@ -65,9 +65,22 @@ jobs:
           git config user.email "dazmond-bot@users.noreply.github.com"
           git add -A data assets disenos p shop tienda feeds policies contact sitemap.xml robots.txt yarvis/propuestas
           git diff --cached --quiet && exit 0
-          git commit -m "Motor diario: catálogo actualizado"
-          git pull --rebase -q || true
-          git push
+          git commit -q -m "Motor diario: catálogo actualizado"
+          CHANGED=$(git diff --name-only HEAD~1 HEAD)
+          # la tienda horaria también guarda: si alguien guardó antes, se junta sin perder el trabajo del día
+          for i in 1 2 3 4 5; do
+            git push -q && break
+            echo "Otro motor guardó antes: junto los cambios y reintento ($i)"
+            git fetch -q origin main
+            rm -rf /tmp/keep && mkdir -p /tmp/keep
+            for f in $CHANGED; do if [ -f "$f" ]; then mkdir -p "/tmp/keep/$(dirname "$f")"; cp "$f" "/tmp/keep/$f"; fi; done
+            git reset -q --hard FETCH_HEAD
+            cp -r /tmp/keep/. .
+            git add -A data assets disenos p shop tienda feeds policies contact sitemap.xml robots.txt yarvis/propuestas
+            git diff --cached --quiet && break
+            git commit -q -m "Motor diario: catálogo actualizado"
+            sleep $((i * 4))
+          done
 
       - name: 5. Preparar FFmpeg y tipografía de la marca
         run: |
