@@ -1,15 +1,15 @@
 {
   "key": "",
   "owner": "891c8a9d330d7ced174a2a53929b4b26e365eca63e3fd0649e6c10ab07123735",
-  "updated": "2026-12-08 18:47 UTC",
+  "updated": "2026-12-08 19:48 UTC",
   "totals": {
     "catalogo": 2759,
-    "a_la_vista": 1049,
-    "disenos_a_la_vista": 658,
-    "ocultos": 1710,
+    "a_la_vista": 1032,
+    "disenos_a_la_vista": 651,
+    "ocultos": 1727,
     "ia_revisados": 2693,
     "ia_pendientes": 0,
-    "con_boton_de_pago": 1049,
+    "con_boton_de_pago": 1032,
     "sin_boton_de_pago": 0,
     "seccion_dudosa": 0,
     "ventas_30_dias": 0,
@@ -19,7 +19,7 @@
   "reasons": {
     "Oculto": 362,
     "Vigilante": 1,
-    "Archivado": 447,
+    "Archivado": 464,
     "Ya no está en el proveedor": 100,
     "No es un producto (venía de Shopify)": 1,
     "Lo quitaste tú (AGOTADO)": 799
@@ -30,16 +30,16 @@
       "ocultos": 335
     },
     "Printful": {
-      "visibles": 656,
-      "ocultos": 113
+      "visibles": 650,
+      "ocultos": 119
     },
     "Shopify": {
-      "visibles": 186,
-      "ocultos": 939
+      "visibles": 183,
+      "ocultos": 942
     },
     "InterestPrint": {
-      "visibles": 134,
-      "ocultos": 323
+      "visibles": 126,
+      "ocultos": 331
     }
   },
   "guard": [
@@ -1075,7 +1075,7 @@
     },
     {
       "id": "interestprint-design-short-sleeve-zip-polo-shirtb470-2",
-      "n": "Polo con Cremallera · Blanco",
+      "n": "Polo Madison · Blanco",
       "s": "InterestPrint",
       "img": "assets/products/shop/aa5a57a0ccd272809620.jpg",
       "c": "hombre/polos",
@@ -5943,6 +5943,15 @@
       "why": "Archivado: imagen"
     },
     {
+      "id": "interestprint-design-lace-trim-thong-3",
+      "n": "Tanga de encaje estampada · Blanco",
+      "s": "InterestPrint",
+      "img": "assets/products/shop/cb8928dbcb9b8e36b793.jpg",
+      "c": "mujer/ropa-interior",
+      "pr": 19.99,
+      "why": "Archivado: imagen"
+    },
+    {
       "id": "interestprint-design-lace-trim-thong-5",
       "n": "Tanga de encaje estampada · Blanco",
       "s": "InterestPrint",
@@ -6510,6 +6519,15 @@
       "why": "Lo quitaste tú (AGOTADO)"
     },
     {
+      "id": "interestprint-design-women-s-flare-sleeve-top-2",
+      "n": "Top de Manga Acampanada · Blanco",
+      "s": "InterestPrint",
+      "img": "assets/products/shop/883cf080084ad7673c5f.jpg",
+      "c": "mujer/camisetas-blusas-tops",
+      "pr": 20.99,
+      "why": "Archivado: imagen"
+    },
+    {
       "id": "interestprint-design-women-s-flare-sleeve-top-3",
       "n": "Top de Manga Acampanada · Blanco",
       "s": "InterestPrint",
@@ -6877,6 +6895,15 @@
       "c": "decor",
       "pr": 21.99,
       "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "interestprint-design-all-over-print-tank-top-bkrev1-2",
+      "n": "Camiseta sin mangas All-over Print · Blanco",
+      "s": "InterestPrint",
+      "img": "assets/products/shop/cf834c79cddba6452afb.jpg",
+      "c": "hombre/camiseta",
+      "pr": 21.99,
+      "why": "Archivado: imagen"
     },
     {
       "id": "interestprint-design-women-s-ruffle-sleeve-dress",
@@ -7491,6 +7518,15 @@
       "why": "Lo quitaste tú (AGOTADO)"
     },
     {
+      "id": "interestprint-design-womens-v-neck-short-sleeve-1",
+      "n": "Camiseta estampada de corte V · Blanco",
+      "s": "InterestPrint",
+      "img": "assets/products/shop/de6f99f41259c6775e77.jpg",
+      "c": "mujer/camisetas-blusas-tops",
+      "pr": 21.99,
+      "why": "Archivado: imagen"
+    },
+    {
       "id": "interestprint-design-womens-v-neck-short-sleeve-3",
       "n": "Camiseta estampada de corte V · Blanco",
       "s": "InterestPrint",
@@ -7941,6 +7977,15 @@
       "why": "Archivado: imagen"
     },
     {
+      "id": "interestprint-design-mens-long-sleeve-polo-shirt-1",
+      "n": "Polo de Manga Larga · Blanco",
+      "s": "InterestPrint",
+      "img": "assets/products/shop/076864471b75ab5930a0.jpg",
+      "c": "hombre/polos",
+      "pr": 24.99,
+      "why": "Archivado: imagen"
+    },
+    {
       "id": "interestprint-design-mens-long-sleeve-polo-shirt-2",
       "n": "Polo de Manga Larga · Blanco",
       "s": "InterestPrint",
@@ -7972,6 +8017,15 @@
       "n": "Túnica Estampada de Tres Cuartos · Blanco",
       "s": "InterestPrint",
       "img": "assets/products/shop/a27f4b637df1da9ee677.jpg",
+      "c": "mujer/camisetas-blusas-tops",
+      "pr": 23.99,
+      "why": "Archivado: imagen"
+    },
+    {
+      "id": "interestprint-design-womens-3-4-sleeve-pleated-tunic-top-2",
+      "n": "Túnica Estampada de Tres Cuartos · Blanco",
+      "s": "InterestPrint",
+      "img": "assets/products/shop/bd00a3b2e34bcb7a5db3.jpg",
       "c": "mujer/camisetas-blusas-tops",
       "pr": 23.99,
       "why": "Archivado: imagen"
@@ -8625,8 +8679,17 @@
       "why": "Archivado: imagen"
     },
     {
+      "id": "interestprint-design-short-sleeve-zip-polo-shirtb470",
+      "n": "Polo Madison · Blanco",
+      "s": "InterestPrint",
+      "img": "assets/products/shop/2213d80dc813d54922da.jpg",
+      "c": "hombre/polos",
+      "pr": 23.99,
+      "why": "Archivado: imagen"
+    },
+    {
       "id": "interestprint-design-short-sleeve-zip-polo-shirtb470-1",
-      "n": "Polo con Cremallera · Blanco",
+      "n": "Polo Madison · Blanco",
       "s": "InterestPrint",
       "img": "assets/products/shop/d71f0ec53d8b8e018d5e.jpg",
       "c": "hombre/polos",
@@ -14385,6 +14448,15 @@
       "why": "Archivado: imagen"
     },
     {
+      "id": "printful-384449913",
+      "n": "Braguita de Bikini Corte en V",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/8c2/8c228ee82e229416ff794f8840810a38_preview.png",
+      "c": "mujer/trajes-bano",
+      "pr": 49.99,
+      "why": "Archivado: imagen"
+    },
+    {
       "id": "printify-66ce0992d02dceb72c028348",
       "n": "Pijama Pantalones Pijama Daz · Blanco",
       "s": "Printify",
@@ -14430,6 +14502,15 @@
       "why": "Lo quitaste tú (AGOTADO)"
     },
     {
+      "id": "interestprint-design-mens-double-breasted-coat-6",
+      "n": "Abrigo Doble Botonadura Texturizado · Blanco",
+      "s": "InterestPrint",
+      "img": "assets/products/shop/6cea08c41ffe36aef85b.jpg",
+      "c": "hombre/abrigo-chaqueta-sueter",
+      "pr": 49.99,
+      "why": "Archivado: imagen"
+    },
+    {
       "id": "interestprint-design-mens-double-breasted-coat-7",
       "n": "Abrigo Doble Botonadura Texturizado · Blanco",
       "s": "InterestPrint",
@@ -14448,6 +14529,33 @@
       "why": "Archivado: imagen"
     },
     {
+      "id": "printful-348135955-brown",
+      "n": "Gorro Cuffed Urban Shield · Marrón",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/717/71784e9a57c4d6f3a146a632b865eaa3_preview.png",
+      "c": "hombre/gorro-bufanda",
+      "pr": 26.99,
+      "why": "Archivado: imagen"
+    },
+    {
+      "id": "printful-348135955-red",
+      "n": "Gorro Cuffed Urban Shield · Rojo",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/7c7/7c76c75077eb7add452dde710aa0e2a6_preview.png",
+      "c": "hombre/gorro-bufanda",
+      "pr": 26.99,
+      "why": "Archivado: imagen"
+    },
+    {
+      "id": "printful-348135955-royal",
+      "n": "Gorro Cuffed Urban Shield · Royal",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/f31/f3169affd66e832bc0ba25591f64823d_preview.png",
+      "c": "hombre/gorro-bufanda",
+      "pr": 26.99,
+      "why": "Archivado: imagen"
+    },
+    {
       "id": "shopify-polo-negro-de-hombre-dazmond-luxury-con-estampado",
       "n": "Polo Estampado Edición Limitada",
       "s": "Shopify",
@@ -14457,12 +14565,30 @@
       "why": "Lo quitaste tú (AGOTADO)"
     },
     {
+      "id": "printful-345450415-black",
+      "n": "Polo Grace Piqué · Negro",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/f7c/f7cb929d9c6053645a75f8df375957e8_preview.png",
+      "c": "mujer/polo",
+      "pr": 40.99,
+      "why": "Archivado: imagen"
+    },
+    {
       "id": "printful-355216133-white",
       "n": "Polo Piqué Heritage · Blanco",
       "s": "Printful",
       "img": "https://files.cdn.printful.com/files/b0e/b0ed059ddafdc7901d8799a629d21634_preview.png",
       "c": "hombre/polos",
       "pr": 40.99,
+      "why": "Archivado: imagen"
+    },
+    {
+      "id": "printful-355247274-black",
+      "n": "Sudadera Meridiano Dazmond · Negro",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/c22/c2287d28519e5ba1504c5d32700a90fe_preview.png",
+      "c": "mujer/chaqueta-sudadera-sueter",
+      "pr": 47.99,
       "why": "Archivado: imagen"
     },
     {
@@ -14862,12 +14988,30 @@
       "why": "Archivado: imagen"
     },
     {
+      "id": "shopify-mocasines-daz-luxury-de-lona-2-black",
+      "n": "Mocasines de lona DAZ Luxury · Negro",
+      "s": "Shopify",
+      "img": "assets/products/shop/6b932b8f885640ecbd5d.jpg",
+      "c": "calzado-hombre/zapatillas-hombre",
+      "pr": 197.89,
+      "why": "Archivado: imagen"
+    },
+    {
       "id": "shopify-mocasines-daz-luxury-de-lona-white",
       "n": "Mocasines de lona DAZ Luxury · Blanco",
       "s": "Shopify",
       "img": "assets/products/shop/67081b4dcf9e2b275504.jpg",
       "c": "calzado-hombre/zapatillas-hombre",
       "pr": 197.89,
+      "why": "Archivado: imagen"
+    },
+    {
+      "id": "shopify-pijama-de-verano-daz-luxury",
+      "n": "Conjunto de Pijama en Rojo Carmesí · Rojo",
+      "s": "Shopify",
+      "img": "assets/products/shop/2745d9f7b0a4bd52b6e9.jpg",
+      "c": "mujer/batas-pijamas",
+      "pr": 39.0,
       "why": "Archivado: imagen"
     },
     {
@@ -14913,6 +15057,15 @@
       "img": "assets/products/shop/1423ab01af5d8dd2fecf.jpg",
       "c": "calzado-mujer/pantuflas",
       "pr": 35.0,
+      "why": "Archivado: imagen"
+    },
+    {
+      "id": "shopify-zapatillas-daz-luxury-4",
+      "n": "Pantuflas de Gamuza Premium · Azul",
+      "s": "Shopify",
+      "img": "assets/products/shop/eda3755c833828cd6561.jpg",
+      "c": "calzado-mujer/pantuflas",
+      "pr": 29.9,
       "why": "Archivado: imagen"
     },
     {
@@ -15607,16 +15760,17 @@
     "CSV leído: telegram.csv",
     "Printify: 170 piezas leídas",
     "Printful: 769 piezas (0 actualizadas ahora)",
-    "⏱ lectura de proveedores: 21 s",
-    "Productos en catálogo: 2759 · a la vista: 1050 · archivados: 1347",
+    "⏱ lectura de proveedores: 20 s",
+    "Productos en catálogo: 2759 · a la vista: 1033 · archivados: 1364",
     "⏱ catálogo, precios y limpieza: 0 s",
     "Stripe: ventas leídas de 0 productos",
     "Firebase: visitas leídas de 2667 piezas",
-    "⏱ ventas, visitas y cupones: 5 s",
-    "Campaña activa: gala-invierno · 553 ofertas · 24 regalos",
+    "⏱ ventas, visitas y cupones: 4 s",
+    "Campaña activa: gala-invierno · 552 ofertas · 24 regalos",
     "⏱ revisión con IA: 0 s",
     "⏱ vigilante: 0 s",
     "⏱ estudio de fotos: 0 s",
+    "Stripe: 1 productos con enlace de pago nuevo en esta hora",
     "⏱ enlaces de pago: 0 s",
     "Cambio actualizado: 1 USD = 0.922 EUR",
     "Listo."
