@@ -73,6 +73,11 @@ jobs:
         timeout-minutes: 5
         run: python scripts/marketplaces.py
 
+      - name: 1i. Precios de la competencia (solo los lunes; deja una propuesta, nunca cambia precios)
+        continue-on-error: true
+        timeout-minutes: 5
+        run: python scripts/precios_competencia.py
+
       - name: 2. Informe diario por Telegram
         run: python scripts/daily_report.py
 
@@ -83,7 +88,7 @@ jobs:
         run: |
           git config user.name "dazmond-bot"
           git config user.email "dazmond-bot@users.noreply.github.com"
-          git add -A data assets disenos p shop tienda feeds policies contact sitemap.xml robots.txt yarvis/propuestas marketplaces
+          git add -A data assets disenos p shop tienda feeds policies contact sitemap.xml robots.txt yarvis/propuestas marketplaces yarvis/propuestas/precios_competencia.md yarvis/propuestas/precios_competencia.csv
           git diff --cached --quiet && exit 0
           git commit -q -m "Motor diario: catálogo actualizado"
           CHANGED=$(git diff --name-only HEAD~1 HEAD)
