@@ -78,6 +78,11 @@ jobs:
         timeout-minutes: 5
         run: python scripts/precios_competencia.py
 
+      - name: 1j. Enlaces de pago (solo lectura en Stripe, activos, precio igual al de la web y talla; avisa de problemas nuevos)
+        continue-on-error: true
+        timeout-minutes: 5
+        run: python scripts/enlaces_pago.py
+
       - name: 2. Informe diario por Telegram
         run: python scripts/daily_report.py
 
