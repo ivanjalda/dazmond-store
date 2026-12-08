@@ -1,45 +1,45 @@
 {
   "key": "",
   "owner": "891c8a9d330d7ced174a2a53929b4b26e365eca63e3fd0649e6c10ab07123735",
-  "updated": "2026-12-08 00:47 UTC",
+  "updated": "2026-12-08 01:47 UTC",
   "totals": {
     "catalogo": 2759,
-    "a_la_vista": 1131,
-    "disenos_a_la_vista": 681,
-    "ocultos": 1628,
+    "a_la_vista": 1111,
+    "disenos_a_la_vista": 672,
+    "ocultos": 1648,
     "ia_revisados": 2693,
     "ia_pendientes": 0,
-    "con_boton_de_pago": 1131,
+    "con_boton_de_pago": 1111,
     "sin_boton_de_pago": 0,
     "seccion_dudosa": 0,
     "ventas_30_dias": 0,
-    "visitas_30_dias": 2805,
+    "visitas_30_dias": 2810,
     "fotos_de_campana": 0
   },
   "reasons": {
-    "Oculto": 437,
+    "Oculto": 433,
     "Vigilante": 1,
-    "Archivado": 290,
+    "Archivado": 314,
     "Ya no está en el proveedor": 100,
     "No es un producto (venía de Shopify)": 1,
     "Lo quitaste tú (AGOTADO)": 799
   },
   "suppliers": {
     "Printify": {
-      "visibles": 80,
-      "ocultos": 328
+      "visibles": 74,
+      "ocultos": 334
     },
     "Printful": {
-      "visibles": 694,
-      "ocultos": 75
+      "visibles": 687,
+      "ocultos": 82
     },
     "Shopify": {
-      "visibles": 205,
-      "ocultos": 920
+      "visibles": 199,
+      "ocultos": 926
     },
     "InterestPrint": {
-      "visibles": 152,
-      "ocultos": 305
+      "visibles": 151,
+      "ocultos": 306
     }
   },
   "guard": [
@@ -171,6 +171,15 @@
       "v": 7
     },
     {
+      "id": "shopify-design-womens-v-neck-zip-top",
+      "n": "Túnica Dandelion Breeze Asimétrica",
+      "s": "Shopify",
+      "img": "assets/products/shop/9357621f67e943a57c3a.jpg",
+      "c": "mujer/camisetas-blusas-tops",
+      "pr": 23.99,
+      "v": 6
+    },
+    {
       "id": "printful-351492575-collegiate-navy",
       "n": "Polo Gold Crest · Collegiate Navy",
       "s": "Printful",
@@ -195,15 +204,6 @@
       "img": "https://images-api.printify.com/mockup/6b0a2360aec9e5ff69044e38/119446/109797/diamond-plaque-tote.jpg?camera_label=front",
       "c": "mujer/bolsos-carteras",
       "pr": 27.99,
-      "v": 5
-    },
-    {
-      "id": "printify-6b0667526db425f6b50b967a-black",
-      "n": "Bata Kimono Art · Negro",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0667526db425f6b50b967a/77571/35870/bata-tipo-kimono-daz-luxury-art-de-manga-larga.jpg?camera_label=on-person-front-2",
-      "c": "hombre/albornoz-pijama",
-      "pr": 56.99,
       "v": 5
     }
   ],
@@ -1272,15 +1272,6 @@
       "why": "Oculto"
     },
     {
-      "id": "interestprint-design-womens-asymmetric-hem-long-sleeve-top",
-      "n": "Top Asimétrico Estampado · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/bf1bb7121b3dc6b9598d.jpg",
-      "c": "mujer/camisetas-blusas-tops",
-      "pr": 24.99,
-      "why": "Oculto"
-    },
-    {
       "id": "interestprint-design-womens-asymmetric-hem-long-sleeve-top-2",
       "n": "Top Asimétrico Estampado · Blanco",
       "s": "InterestPrint",
@@ -1888,15 +1879,6 @@
       "n": "Bikini Estampado Cuerdas de Seda · Blanco",
       "s": "InterestPrint",
       "img": "assets/products/shop/6f6a6aa256704af5788c.jpg",
-      "c": "mujer/conjuntos",
-      "pr": 25.99,
-      "why": "Oculto"
-    },
-    {
-      "id": "interestprint-design-bikini-set-2068",
-      "n": "Bikini Estampado Cuerdas de Seda · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/424a7a22631a6302eb7d.jpg",
       "c": "mujer/conjuntos",
       "pr": 25.99,
       "why": "Oculto"
@@ -2726,15 +2708,6 @@
       "s": "Printful",
       "img": "https://files.cdn.printful.com/files/dfd/dfd5c84766774a8bebd0e09d528cb721_preview.png",
       "c": "mujer/camisetas-blusas-tops",
-      "pr": 32.99,
-      "why": "Oculto"
-    },
-    {
-      "id": "interestprint-womens-vest-shorts-pajama-set-model-sets-33-ships-from-usa-1",
-      "n": "Conjunto de Pijama Estampado · Multicolor",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/ff398b8678566c5709f3.jpg",
-      "c": "mujer/batas-pijamas",
       "pr": 32.99,
       "why": "Oculto"
     },
@@ -3963,15 +3936,6 @@
       "why": "Oculto"
     },
     {
-      "id": "shopify-mocasines-daz-de-lona-sin-cordones-1",
-      "n": "Mocasines de lona sin cordones · Naranja",
-      "s": "Shopify",
-      "img": "assets/products/shop/f9d9736d361c4a473ee8.jpg",
-      "c": "calzado-hombre/zapatillas-hombre",
-      "pr": 177.99,
-      "why": "Oculto"
-    },
-    {
       "id": "shopify-mocasines-daz-de-lona-sin-cordones-2",
       "n": "Mocasines de lona sin cordones · Verde",
       "s": "Shopify",
@@ -4150,6 +4114,60 @@
       "c": "calzado-mujer/zapatillas",
       "pr": 39.9,
       "why": "Oculto"
+    },
+    {
+      "id": "printify-6b17538ac195ccefc1026b17",
+      "n": "Corbata Baroque Medallion",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b17538ac195ccefc1026b17/63353/99207/baroque-medallion-202612032-pattern-necktie.jpg?camera_label=front",
+      "c": "hombre/corbatas",
+      "pr": 31.99,
+      "why": "Archivado: calidad"
+    },
+    {
+      "id": "printify-6b1753910b3945659f0eb3be-black",
+      "n": "Bolso Tote Medallón Barroco · Negro",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b1753910b3945659f0eb3be/119445/109797/baroque-medallion-202612032-pattern-tote.jpg?camera_label=front",
+      "c": "hombre/bolsos-carteras",
+      "pr": 35.99,
+      "why": "Archivado: calidad"
+    },
+    {
+      "id": "printify-6b1753910b3945659f0eb3be-oyster",
+      "n": "Bolso Tote Medallón Barroco · Oyster",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b1753910b3945659f0eb3be/119446/109797/baroque-medallion-202612032-pattern-tote.jpg?camera_label=front",
+      "c": "hombre/bolsos-carteras",
+      "pr": 35.99,
+      "why": "Archivado: calidad"
+    },
+    {
+      "id": "printify-6b1753968ffd118fb90f7c53",
+      "n": "Cojín Baroque Medallion",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b1753968ffd118fb90f7c53/41521/47613/baroque-medallion-202612032-pattern-cushion.jpg?camera_label=front",
+      "c": "decor",
+      "pr": 82.99,
+      "why": "Archivado: calidad"
+    },
+    {
+      "id": "printify-6b1753ac4f24d623120bef45-black",
+      "n": "Camisa Resort Diamond Lattice · Negro",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b1753ac4f24d623120bef45/77591/34137/diamond-lattice-navy-pattern-resort-shirt.jpg?camera_label=front",
+      "c": "hombre/camisas",
+      "pr": 63.99,
+      "why": "Archivado: calidad"
+    },
+    {
+      "id": "printify-6b1753ac4f24d623120bef45-white",
+      "n": "Camisa Resort Diamond Lattice · Blanco",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b1753ac4f24d623120bef45/77592/34138/diamond-lattice-navy-pattern-resort-shirt.jpg?camera_label=front",
+      "c": "hombre/camisas",
+      "pr": 63.99,
+      "why": "Archivado: calidad"
     },
     {
       "id": "printify-6b120c5a04085129d102f8ed",
@@ -5059,6 +5077,15 @@
       "c": "mujer/falda",
       "pr": 36.99,
       "why": "Archivado: retirado"
+    },
+    {
+      "id": "printful-361906822",
+      "n": "Gorro Pom-Pom Chalk",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/30c/30cc2d9ff5a8e1a75f4f9dcc11e1e3ee_preview.png",
+      "c": "hombre/gorro-bufanda",
+      "pr": 25.0,
+      "why": "Archivado: imagen"
     },
     {
       "id": "printify-6b0c8246ef831803ba051dbe",
@@ -8409,6 +8436,15 @@
       "why": "Lo quitaste tú (AGOTADO)"
     },
     {
+      "id": "interestprint-design-spaghetti-strap-tank-top-4",
+      "n": "Top de Tirantes con Estampado · Blanco",
+      "s": "InterestPrint",
+      "img": "assets/products/shop/8d0406864ee93b32f51e.jpg",
+      "c": "mujer/camisetas-blusas-tops",
+      "pr": 22.99,
+      "why": "Archivado: imagen"
+    },
+    {
       "id": "shopify-blusa-de-gasa-daz-premium-con-nudo-delantero-y-escote-en-v-para-mujer",
       "n": "Blusa de gasa con nudo · Blanco",
       "s": "Shopify",
@@ -9019,6 +9055,24 @@
       "c": "mujer/vestidos-monos-petos",
       "pr": 24.99,
       "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "interestprint-design-women-s-one-shoulder-mesh-swimsuit",
+      "n": "Bañador Asimétrico de Malla · Blanco",
+      "s": "InterestPrint",
+      "img": "assets/products/shop/0247c2075d2b098934cd.jpg",
+      "c": "mujer/trajes-bano",
+      "pr": 24.99,
+      "why": "Archivado: imagen"
+    },
+    {
+      "id": "interestprint-design-womens-asymmetric-hem-long-sleeve-top",
+      "n": "Top Asimétrico Estampado · Blanco",
+      "s": "InterestPrint",
+      "img": "assets/products/shop/bf1bb7121b3dc6b9598d.jpg",
+      "c": "mujer/camisetas-blusas-tops",
+      "pr": 24.99,
+      "why": "Archivado: imagen"
     },
     {
       "id": "interestprint-design-womens-asymmetric-hem-long-sleeve-top-3",
@@ -10204,6 +10258,15 @@
       "n": "Bikini Estampado Cuerdas de Seda · Blanco",
       "s": "InterestPrint",
       "img": "assets/products/shop/622e023b892bc2646fdf.jpg",
+      "c": "mujer/conjuntos",
+      "pr": 25.99,
+      "why": "Archivado: imagen"
+    },
+    {
+      "id": "interestprint-design-bikini-set-2068",
+      "n": "Bikini Estampado Cuerdas de Seda · Blanco",
+      "s": "InterestPrint",
+      "img": "assets/products/shop/424a7a22631a6302eb7d.jpg",
       "c": "mujer/conjuntos",
       "pr": 25.99,
       "why": "Archivado: imagen"
@@ -11964,6 +12027,51 @@
       "why": "Archivado: imagen"
     },
     {
+      "id": "printful-374479157-athletic-heather",
+      "n": "Camiseta de Manga Larga Athletic Heather · Athletic Heather",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/a21/a219d3ff793e0a30a7e45df76ed593b6_preview.png",
+      "c": "hombre/camisas",
+      "pr": 37.99,
+      "why": "Archivado: imagen"
+    },
+    {
+      "id": "printful-374479157-dark-grey-heather",
+      "n": "Camiseta de Manga Larga Athletic Heather · Dark Grey Heather",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/201/201e11d04726afe3c9d40c00bf581de3_preview.png",
+      "c": "hombre/camisas",
+      "pr": 37.99,
+      "why": "Archivado: imagen"
+    },
+    {
+      "id": "printful-374479157-heather-deep-teal",
+      "n": "Camiseta de Manga Larga Athletic Heather · Heather Deep Teal",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/63e/63eaff83559c50e379c8a8c23de7dc4d_preview.png",
+      "c": "hombre/camisas",
+      "pr": 37.99,
+      "why": "Archivado: imagen"
+    },
+    {
+      "id": "printful-374479157-maroon",
+      "n": "Camiseta de Manga Larga Athletic Heather · Maroon",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/ee8/ee86707186c3d4602fd20ba489eaffe0_preview.png",
+      "c": "hombre/camiseta",
+      "pr": 37.99,
+      "why": "Archivado: imagen"
+    },
+    {
+      "id": "printful-374479157-red",
+      "n": "Camiseta de Manga Larga Athletic Heather · Rojo",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/3d5/3d556bb2a59183b12373b8dada46deb6_preview.png",
+      "c": "hombre/camisas",
+      "pr": 37.99,
+      "why": "Archivado: imagen"
+    },
+    {
       "id": "shopify-sudadera-daz-bordado-unisex-black",
       "n": "Sudadera Bordada Dazmond · Negro",
       "s": "Shopify",
@@ -12898,6 +13006,15 @@
       "c": "calzado-mujer/zapatillas",
       "pr": 34.99,
       "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "printful-348012249",
+      "n": "Taza Obsidian Gloss",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/dcf/dcfef60ed8f70733331587c8b8006fe1_preview.png",
+      "c": "decor",
+      "pr": 21.99,
+      "why": "Archivado: imagen"
     },
     {
       "id": "printify-66d98379266c81aff6086146",
@@ -14187,6 +14304,15 @@
       "why": "Archivado: imagen"
     },
     {
+      "id": "shopify-mocasines-daz-de-lona-sin-cordones-1",
+      "n": "Mocasines de lona sin cordones · Naranja",
+      "s": "Shopify",
+      "img": "assets/products/shop/f9d9736d361c4a473ee8.jpg",
+      "c": "calzado-hombre/zapatillas-hombre",
+      "pr": 177.99,
+      "why": "Archivado: imagen"
+    },
+    {
       "id": "shopify-mocasines-daz-de-lona-sin-cordones-3",
       "n": "Mocasines de lona sin cordones · Azul",
       "s": "Shopify",
@@ -14196,12 +14322,39 @@
       "why": "Archivado: imagen"
     },
     {
+      "id": "shopify-zapatillas-daz-luxury",
+      "n": "Pantuflas de Gamuza Premium · Blanco",
+      "s": "Shopify",
+      "img": "assets/products/shop/d0bedab1fb8dde615d7a.jpg",
+      "c": "calzado-mujer/pantuflas",
+      "pr": 29.9,
+      "why": "Archivado: imagen"
+    },
+    {
       "id": "shopify-zapatillas-daz-luxury-1",
       "n": "Pantuflas de Gamuza Premium · Púrpura",
       "s": "Shopify",
       "img": "assets/products/shop/e1985dce4c306b69050a.jpg",
       "c": "calzado-mujer/pantuflas",
       "pr": 30.0,
+      "why": "Archivado: imagen"
+    },
+    {
+      "id": "shopify-zapatillas-daz-luxury-2",
+      "n": "Pantuflas de Gamuza Premium · Negro",
+      "s": "Shopify",
+      "img": "assets/products/shop/7c836830a9ce36201115.jpg",
+      "c": "calzado-mujer/pantuflas",
+      "pr": 32.0,
+      "why": "Archivado: imagen"
+    },
+    {
+      "id": "shopify-zapatillas-daz-luxury-3",
+      "n": "Pantuflas de Gamuza Premium · Rosa",
+      "s": "Shopify",
+      "img": "assets/products/shop/1423ab01af5d8dd2fecf.jpg",
+      "c": "calzado-mujer/pantuflas",
+      "pr": 35.0,
       "why": "Archivado: imagen"
     },
     {
@@ -14229,6 +14382,33 @@
       "img": "assets/products/shop/9856192786f675b251c2.jpg",
       "c": "calzado-hombre/zapatillas-hombre",
       "pr": 75.0,
+      "why": "Archivado: imagen"
+    },
+    {
+      "id": "shopify-zapatillas-ligeras-daz-luxury-de-punto-de-malla",
+      "n": "Zapatillas de Malla Daz Luxury",
+      "s": "Shopify",
+      "img": "assets/products/shop/284c2fae04e151fce419.jpg",
+      "c": "calzado-hombre/zapatillas-hombre",
+      "pr": 147.99,
+      "why": "Archivado: imagen"
+    },
+    {
+      "id": "shopify-zapatos-sin-cordones-daz-luxury-1",
+      "n": "Zapatillas Slip-On DAZ Luxury · Beige",
+      "s": "Shopify",
+      "img": "assets/products/shop/a00715abbac1dcb94307.jpg",
+      "c": "calzado-mujer/zapatillas",
+      "pr": 35.9,
+      "why": "Archivado: imagen"
+    },
+    {
+      "id": "shopify-zapatos-sin-cordones-daz-luxury-2",
+      "n": "Zapatillas Slip-On DAZ Luxury · Red And White",
+      "s": "Shopify",
+      "img": "assets/products/shop/9fb0e4b7834704400aad.jpg",
+      "c": "calzado-mujer/zapatillas",
+      "pr": 39.9,
       "why": "Archivado: imagen"
     },
     {
@@ -14868,36 +15048,19 @@
     "CSV leído: shopify_productos.csv",
     "CSV leído: telegram.csv",
     "Printify: 170 piezas leídas",
-    "Printful: 769 piezas (345 actualizadas ahora)",
-    "⏱ lectura de proveedores: 439 s",
-    "Productos en catálogo: 2759 · a la vista: 1132 · archivados: 1190",
+    "Printful: 769 piezas (114 actualizadas ahora)",
+    "⏱ lectura de proveedores: 152 s",
+    "Productos en catálogo: 2759 · a la vista: 1112 · archivados: 1214",
     "⏱ catálogo, precios y limpieza: 0 s",
     "Stripe: ventas leídas de 0 productos",
     "Firebase: visitas leídas de 2667 piezas",
     "⏱ ventas, visitas y cupones: 4 s",
-    "Campaña activa: gala-invierno · 581 ofertas · 24 regalos",
-    "IA: 6 productos revisados (fotos, guía de tallas y textos) · quedan 0",
-    "⏱ revisión con IA: 197 s",
-    "⏱ vigilante: 60 s",
-    "Estudio de fotos: Google no permite crear imágenes con esta clave gratuita hoy. Se reintenta mañana.",
-    "Estudio de fotos: 0 fotos de campaña nuevas (de 1 intentos)",
+    "Campaña activa: gala-invierno · 575 ofertas · 24 regalos",
+    "⏱ revisión con IA: 0 s",
+    "⏱ vigilante: 5 s",
     "⏱ estudio de fotos: 0 s",
-    "Stripe: enlace normal listo para printify-6b17538ac195ccefc1026b17",
-    "Stripe: enlace normal listo para printify-6b1753910b3945659f0eb3be-black",
-    "Stripe: enlace normal listo para printify-6b1753910b3945659f0eb3be-oyster",
-    "Stripe: enlace normal listo para printify-6b1753968ffd118fb90f7c53",
-    "Stripe: enlace normal listo para printify-6b1753ac4f24d623120bef45-black",
-    "Stripe: enlace normal listo para printify-6b1753ac4f24d623120bef45-white",
-    "Stripe: enlace de oferta listo para printify-6b06755d6db425f6b50bacc5",
-    "Stripe: enlace de oferta listo para printify-6b06756810baa70da60745e6",
-    "Stripe: enlace de oferta listo para printify-6b06673310baa70da6073058",
-    "Stripe: enlace de oferta listo para printify-6b066a43eca3203e09099316",
-    "Stripe: enlace de oferta listo para printify-6b06673962f038c4f00afb93",
-    "Stripe: enlace de oferta listo para printify-6b06673cfb3b556d1c05158f",
-    "Stripe: enlace de oferta listo para printify-6b066a4762f038c4f00b001f",
-    "Stripe: enlace de oferta listo para printify-6b066a4aeca3203e09099330",
-    "Stripe: 14 productos con enlace de pago nuevo en esta hora",
-    "⏱ enlaces de pago: 11 s",
+    "Stripe: 6 productos con enlace de pago nuevo en esta hora",
+    "⏱ enlaces de pago: 1 s",
     "Cambio actualizado: 1 USD = 0.9204 EUR",
     "Listo."
   ]

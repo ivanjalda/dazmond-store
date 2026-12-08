@@ -1,30 +1,37 @@
 {
-  "actualizado": "2026-12-08 01:02 UTC",
+  "actualizado": "2026-12-08 01:50 UTC",
   "desde": "20261205",
   "hoy": {
-    "visitantes": 1,
-    "visitantes_nuevos": 1,
-    "sesiones": 1,
-    "paginas": 1,
-    "fichas": 1,
+    "visitantes": 6,
+    "visitantes_nuevos": 6,
+    "sesiones": 6,
+    "paginas": 6,
+    "fichas": 5,
     "carritos": 0,
     "pagar_web": 0,
-    "sesiones_con_ficha": 1,
+    "sesiones_con_ficha": 5,
     "sesiones_con_carrito": 0,
     "sesiones_con_pagar": 0,
     "procedencia": {
+      "facebook": 5,
       "directo": 1
     },
     "dispositivo": {
-      "ordenador": 1
+      "ordenador": 3,
+      "movil": 3
     },
     "idioma": {
-      "en": 1
+      "en": 6
     },
     "zona_horaria": {
+      "America/Los_Angeles": 5,
       "Asia/Shanghai": 1
     },
     "productos_mas_vistos": [
+      [
+        "Túnica Dandelion Breeze Asimétrica",
+        4
+      ],
       [
         "Blusa de Terciopelo de Seda",
         1
@@ -34,40 +41,40 @@
     "productos_a_pagar": []
   },
   "ultimos_7_dias": {
-    "visitantes": 65,
-    "visitantes_nuevos": 65,
-    "sesiones": 65,
-    "paginas": 71,
-    "fichas": 51,
+    "visitantes": 70,
+    "visitantes_nuevos": 70,
+    "sesiones": 70,
+    "paginas": 76,
+    "fichas": 55,
     "carritos": 0,
     "pagar_web": 0,
-    "sesiones_con_ficha": 51,
+    "sesiones_con_ficha": 55,
     "sesiones_con_carrito": 0,
     "sesiones_con_pagar": 0,
     "procedencia": {
-      "facebook": 33,
+      "facebook": 38,
       "directo": 29,
       "google": 2,
       "utm_threads": 1
     },
     "dispositivo": {
-      "ordenador": 44,
-      "movil": 21
+      "ordenador": 46,
+      "movil": 24
     },
     "idioma": {
-      "en": 61,
+      "en": 66,
       "es": 4
     },
     "zona_horaria": {
-      "America/Los_Angeles": 33,
+      "America/Los_Angeles": 38,
       "Asia/Shanghai": 16,
       "America/New_York": 8,
-      "UTC": 2,
       "Etc/Unknown": 2,
+      "UTC": 2,
       "Asia/Oral": 1,
+      "America/Toronto": 1,
       "America/Bogota": 1,
-      "Europe/Madrid": 1,
-      "America/Toronto": 1
+      "Europe/Madrid": 1
     },
     "productos_mas_vistos": [
       [
@@ -87,6 +94,10 @@
         5
       ],
       [
+        "Túnica Dandelion Breeze Asimétrica",
+        4
+      ],
+      [
         "Braguita Imperial de Algodón",
         4
       ],
@@ -104,10 +115,6 @@
       ],
       [
         "Blusa de Terciopelo de Seda",
-        1
-      ],
-      [
-        "Mono Ancho Prism Triangle",
         1
       ]
     ],
