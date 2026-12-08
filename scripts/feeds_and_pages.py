@@ -146,6 +146,9 @@ def product_page(p, site, cat_names):
 <title>{titulo}</title>
 <meta name="description" content="{esc(envio_veraz(p.get('desc_en', ''))[:155])}">
 <link rel="canonical" href="{url}">
+<link rel="alternate" hreflang="en" href="{url}">
+<link rel="alternate" hreflang="es" href="{url}?lang=es">
+<link rel="alternate" hreflang="x-default" href="{url}">
 <meta property="og:type" content="product">
 <meta property="og:title" content="{titulo}">
 <meta property="og:description" content="{esc(envio_veraz(p.get('desc_en', ''))[:155])}">
