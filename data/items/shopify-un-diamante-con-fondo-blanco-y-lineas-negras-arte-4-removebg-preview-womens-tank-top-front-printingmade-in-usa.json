@@ -50,7 +50,7 @@
  "needs_studio": true,
  "page": true,
  "price_usd": 23.99,
- "rank": 77,
+ "rank": 231,
  "shipping_usd": 8.0,
  "shipping_worst_usd": 12.8,
  "shop_category": "Ropa y accesorios > Prendas de vestir > Prendas de ropa superiores > Camisetas sin mangas",
@@ -66,6 +66,142 @@
    "LONGITUD (A)",
    "ANCHURA DE PECHO (B)"
   ],
+  "norm": {
+   "alias": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "body": false,
+   "cols": [
+    {
+     "cm": [
+      [
+       69.2,
+       69.2
+      ],
+      [
+       71.8,
+       71.8
+      ],
+      [
+       74.3,
+       74.3
+      ],
+      [
+       76.8,
+       76.8
+      ],
+      [
+       79.4,
+       79.4
+      ],
+      [
+       81.9,
+       81.9
+      ]
+     ],
+     "en": "Length",
+     "es": "Largo",
+     "in": [
+      [
+       27.3,
+       27.3
+      ],
+      [
+       28.3,
+       28.3
+      ],
+      [
+       29.3,
+       29.3
+      ],
+      [
+       30.3,
+       30.3
+      ],
+      [
+       31.3,
+       31.3
+      ],
+      [
+       32.3,
+       32.3
+      ]
+     ],
+     "k": "length"
+    },
+    {
+     "cm": [
+      [
+       43.2,
+       43.2
+      ],
+      [
+       45.7,
+       45.7
+      ],
+      [
+       50.8,
+       50.8
+      ],
+      [
+       53.3,
+       53.3
+      ],
+      [
+       58.4,
+       58.4
+      ],
+      [
+       61.0,
+       61.0
+      ]
+     ],
+     "en": "Chest",
+     "es": "Pecho",
+     "in": [
+      [
+       17.0,
+       17.0
+      ],
+      [
+       18.0,
+       18.0
+      ],
+      [
+       20.0,
+       20.0
+      ],
+      [
+       21.0,
+       21.0
+      ],
+      [
+       23.0,
+       23.0
+      ],
+      [
+       24.0,
+       24.0
+      ]
+     ],
+     "k": "chest"
+    }
+   ],
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "v": 1
+  },
   "notes_en": "Consult the size chart before purchasing.",
   "notes_es": "Consulte la tabla de tallas antes de comprar.",
   "rows": [
@@ -100,6 +236,7 @@
     "24.00"
    ]
   ],
+  "source": "proveedor",
   "unit": "inches"
  },
  "size_guide": [

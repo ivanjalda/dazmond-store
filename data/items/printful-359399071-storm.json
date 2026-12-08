@@ -69,12 +69,172 @@
  },
  "page": true,
  "price_usd": 57.99,
- "rank": 307,
+ "rank": 638,
  "shipping_usd": 7.0,
  "shipping_worst_usd": 7.29,
  "shop_category": "Ropa y accesorios > Prendas de vestir > Prendas de ropa superiores > Sudaderas con capucha",
  "shop_verified": true,
- "size_chart": null,
+ "size_chart": {
+  "headers": [
+   "Size",
+   "Length",
+   "Chest"
+  ],
+  "headers_es": [
+   "Talla",
+   "Largo",
+   "Pecho"
+  ],
+  "norm": {
+   "alias": [
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "body": true,
+   "cols": [
+    {
+     "cm": [
+      [
+       47.3,
+       47.3
+      ],
+      [
+       49.2,
+       49.2
+      ],
+      [
+       54.3,
+       54.3
+      ],
+      [
+       56.2,
+       56.2
+      ],
+      [
+       58.1,
+       58.1
+      ]
+     ],
+     "en": "Length",
+     "es": "Largo",
+     "in": [
+      [
+       18.6,
+       18.6
+      ],
+      [
+       19.4,
+       19.4
+      ],
+      [
+       21.4,
+       21.4
+      ],
+      [
+       22.1,
+       22.1
+      ],
+      [
+       22.9,
+       22.9
+      ]
+     ],
+     "k": "length"
+    },
+    {
+     "cm": [
+      [
+       83.8,
+       91.4
+      ],
+      [
+       94.0,
+       101.6
+      ],
+      [
+       104.1,
+       111.8
+      ],
+      [
+       114.3,
+       121.9
+      ],
+      [
+       124.5,
+       132.1
+      ]
+     ],
+     "en": "Chest",
+     "es": "Pecho",
+     "in": [
+      [
+       33.0,
+       36.0
+      ],
+      [
+       37.0,
+       40.0
+      ],
+      [
+       41.0,
+       44.0
+      ],
+      [
+       45.0,
+       48.0
+      ],
+      [
+       49.0,
+       52.0
+      ]
+     ],
+     "k": "chest"
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "v": 1
+  },
+  "notes_en": "Body measurements: measure yourself and compare.",
+  "notes_es": "Medidas del cuerpo: mídete y compara.",
+  "rows": [
+   [
+    "S",
+    "47.3 cm / 18.6 in",
+    "83.8–91.4 cm / 33–36 in"
+   ],
+   [
+    "M",
+    "49.2 cm / 19.4 in",
+    "94–101.6 cm / 37–40 in"
+   ],
+   [
+    "L",
+    "54.3 cm / 21.4 in",
+    "104.1–111.8 cm / 41–44 in"
+   ],
+   [
+    "XL",
+    "56.2 cm / 22.1 in",
+    "114.3–121.9 cm / 45–48 in"
+   ],
+   [
+    "2XL",
+    "58.1 cm / 22.9 in",
+    "124.5–132.1 cm / 49–52 in"
+   ]
+  ],
+  "source": "printful",
+  "unit": "cm / in"
+ },
  "size_guide": [],
  "sizes": [
   "S",

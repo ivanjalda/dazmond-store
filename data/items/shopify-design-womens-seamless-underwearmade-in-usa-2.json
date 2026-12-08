@@ -47,7 +47,7 @@
  "needs_studio": true,
  "page": true,
  "price_usd": 28.99,
- "rank": 90,
+ "rank": 414,
  "shipping_usd": 8.0,
  "shipping_worst_usd": 12.8,
  "shop_category": "Ropa y accesorios > Prendas de vestir > Lencería > Calzones para mujeres > Calzoncillos",
@@ -63,6 +63,106 @@
    "Largo",
    "Cintura"
   ],
+  "norm": {
+   "alias": [
+    [],
+    [],
+    [],
+    []
+   ],
+   "body": false,
+   "cols": [
+    {
+     "cm": [
+      [
+       20.0,
+       20.0
+      ],
+      [
+       21.0,
+       21.0
+      ],
+      [
+       22.0,
+       22.0
+      ],
+      [
+       23.0,
+       23.0
+      ]
+     ],
+     "en": "Length",
+     "es": "Largo",
+     "in": [
+      [
+       7.9,
+       7.9
+      ],
+      [
+       8.3,
+       8.3
+      ],
+      [
+       8.7,
+       8.7
+      ],
+      [
+       9.1,
+       9.1
+      ]
+     ],
+     "k": "length"
+    },
+    {
+     "cm": [
+      [
+       64.0,
+       64.0
+      ],
+      [
+       68.0,
+       68.0
+      ],
+      [
+       72.0,
+       72.0
+      ],
+      [
+       76.0,
+       76.0
+      ]
+     ],
+     "en": "Waist",
+     "es": "Cintura",
+     "in": [
+      [
+       25.2,
+       25.2
+      ],
+      [
+       26.8,
+       26.8
+      ],
+      [
+       28.3,
+       28.3
+      ],
+      [
+       29.9,
+       29.9
+      ]
+     ],
+     "k": "waist"
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "v": 1
+  },
   "notes_en": "Manual measurement may exist 1-2cm difference. Please check and compare the size carefully before buying!",
   "notes_es": "La medición manual puede presentar una diferencia de 1-2cm. ¡Por favor revise y compare la talla cuidadosamente antes de comprar!",
   "rows": [
@@ -87,6 +187,7 @@
     "76cm / 29.9in"
    ]
   ],
+  "source": "proveedor",
   "unit": "cm / in"
  },
  "size_guide": [

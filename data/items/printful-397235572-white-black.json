@@ -69,12 +69,124 @@
  },
  "page": true,
  "price_usd": 35.99,
- "rank": 815,
+ "rank": 526,
  "shipping_usd": 7.0,
  "shipping_worst_usd": 7.0,
  "shop_category": "Ropa y accesorios > Prendas de vestir > Prendas de ropa superiores > Camisetas de manga corta",
  "shop_verified": true,
- "size_chart": null,
+ "size_chart": {
+  "headers": [
+   "Size",
+   "Length",
+   "Chest (laid flat)"
+  ],
+  "headers_es": [
+   "Talla",
+   "Length",
+   "Chest (en plano)"
+  ],
+  "norm": {
+   "alias": [
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "body": false,
+   "cols": [
+    {
+     "cm": [
+      [
+       48.3,
+       48.3
+      ],
+      null,
+      null,
+      null,
+      null
+     ],
+     "en": "Length",
+     "es": "Length",
+     "in": [
+      [
+       19.0,
+       19.0
+      ],
+      null,
+      null,
+      null,
+      null
+     ],
+     "k": "length"
+    },
+    {
+     "cm": [
+      [
+       35.6,
+       35.6
+      ],
+      null,
+      null,
+      null,
+      null
+     ],
+     "en": "Chest (laid flat)",
+     "es": "Chest (en plano)",
+     "in": [
+      [
+       14.0,
+       14.0
+      ],
+      null,
+      null,
+      null,
+      null
+     ],
+     "k": "other"
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "v": 1
+  },
+  "notes_en": "Garment measurements of the product.",
+  "notes_es": "Medidas de la prenda.",
+  "rows": [
+   [
+    "S",
+    "48.3 cm / 19 in",
+    "35.6 cm / 14 in"
+   ],
+   [
+    "M",
+    "—",
+    "—"
+   ],
+   [
+    "L",
+    "—",
+    "—"
+   ],
+   [
+    "XL",
+    "—",
+    "—"
+   ],
+   [
+    "2XL",
+    "—",
+    "—"
+   ]
+  ],
+  "source": "printful",
+  "unit": "cm / in"
+ },
  "size_guide": [],
  "sizes": [
   "S",

@@ -50,7 +50,7 @@
  "needs_studio": true,
  "page": true,
  "price_usd": 147.99,
- "rank": 513,
+ "rank": 1394,
  "shop_category": "Ropa y accesorios > Calzado > Zapatillas",
  "shop_verified": true,
  "size_chart": {
@@ -64,6 +64,109 @@
    "EU",
    "Longitud de pie (cm)"
   ],
+  "norm": {
+   "alias": [
+    [
+     "36"
+    ],
+    [
+     "37"
+    ],
+    [
+     "38"
+    ],
+    [
+     "39"
+    ],
+    [
+     "40"
+    ],
+    [
+     "41"
+    ],
+    [
+     "42"
+    ]
+   ],
+   "body": false,
+   "cols": [
+    {
+     "cm": [
+      [
+       24.0,
+       24.0
+      ],
+      [
+       24.7,
+       24.7
+      ],
+      [
+       25.3,
+       25.3
+      ],
+      [
+       26.0,
+       26.0
+      ],
+      [
+       26.7,
+       26.7
+      ],
+      [
+       27.3,
+       27.3
+      ],
+      [
+       28.0,
+       28.0
+      ]
+     ],
+     "en": "Foot length",
+     "es": "Largo del pie",
+     "in": [
+      [
+       9.4,
+       9.4
+      ],
+      [
+       9.7,
+       9.7
+      ],
+      [
+       10.0,
+       10.0
+      ],
+      [
+       10.2,
+       10.2
+      ],
+      [
+       10.5,
+       10.5
+      ],
+      [
+       10.7,
+       10.7
+      ],
+      [
+       11.0,
+       11.0
+      ]
+     ],
+     "k": "foot"
+    }
+   ],
+   "sizes": [
+    "5.5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "v": 1
+  },
   "notes_en": "Please allow 1-3cm difference due to manual measurement.",
   "notes_es": "Por favor, permita una diferencia de 1-3 cm debido a la medición manual.",
   "rows": [
@@ -103,6 +206,7 @@
     "28.0"
    ]
   ],
+  "source": "proveedor",
   "unit": "cm"
  },
  "size_guide": [

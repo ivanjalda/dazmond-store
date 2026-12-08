@@ -1,0 +1,52 @@
+{
+  "fecha": "2026-12-08",
+  "piezas_a_la_venta": 1047,
+  "fuera_de_todas": 1,
+  "google_articulos": 6921,
+  "pinterest_articulos": 6921,
+  "plataformas": {
+    "ebay": {
+      "piezas": 509,
+      "filas": 4096,
+      "excluidas": 537,
+      "con_perdida": 143
+    },
+    "etsy": {
+      "piezas": 833,
+      "filas": 833,
+      "excluidas": 213,
+      "con_perdida": 28
+    },
+    "tiktok": {
+      "piezas": 1018,
+      "filas": 6668,
+      "excluidas": 28,
+      "con_perdida": 0
+    },
+    "meta": {
+      "piezas": 1046,
+      "filas": 6921,
+      "excluidas": 0,
+      "con_perdida": 0
+    },
+    "amazon": {
+      "piezas": 38,
+      "filas": 318,
+      "excluidas": 1008,
+      "con_perdida": 204
+    },
+    "walmart": {
+      "piezas": 38,
+      "filas": 280,
+      "excluidas": 1008,
+      "con_perdida": 204
+    },
+    "target": {
+      "piezas": 38,
+      "filas": 280,
+      "excluidas": 1008,
+      "con_perdida": 204
+    }
+  },
+  "problemas_de_validacion": 0
+}

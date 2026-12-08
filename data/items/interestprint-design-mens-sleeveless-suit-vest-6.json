@@ -49,7 +49,7 @@
  "needs_studio": true,
  "page": true,
  "price_usd": 28.99,
- "rank": 522,
+ "rank": 411,
  "shipping_usd": 8.0,
  "shipping_worst_usd": 12.8,
  "shop_category": "",
@@ -67,6 +67,199 @@
    "Hombro",
    "Largo"
   ],
+  "norm": {
+   "alias": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "body": false,
+   "cols": [
+    {
+     "cm": [
+      [
+       102.0,
+       102.0
+      ],
+      [
+       108.0,
+       108.0
+      ],
+      [
+       114.0,
+       114.0
+      ],
+      [
+       120.0,
+       120.0
+      ],
+      [
+       126.0,
+       126.0
+      ],
+      [
+       132.0,
+       132.0
+      ]
+     ],
+     "en": "Chest",
+     "es": "Pecho",
+     "in": [
+      [
+       40.2,
+       40.2
+      ],
+      [
+       42.5,
+       42.5
+      ],
+      [
+       44.9,
+       44.9
+      ],
+      [
+       47.2,
+       47.2
+      ],
+      [
+       49.6,
+       49.6
+      ],
+      [
+       52.0,
+       52.0
+      ]
+     ],
+     "k": "chest"
+    },
+    {
+     "cm": [
+      [
+       35.0,
+       35.0
+      ],
+      [
+       36.5,
+       36.5
+      ],
+      [
+       38.0,
+       38.0
+      ],
+      [
+       39.5,
+       39.5
+      ],
+      [
+       41.0,
+       41.0
+      ],
+      [
+       42.5,
+       42.5
+      ]
+     ],
+     "en": "Shoulder",
+     "es": "Hombros",
+     "in": [
+      [
+       13.8,
+       13.8
+      ],
+      [
+       14.4,
+       14.4
+      ],
+      [
+       15.0,
+       15.0
+      ],
+      [
+       15.6,
+       15.6
+      ],
+      [
+       16.1,
+       16.1
+      ],
+      [
+       16.7,
+       16.7
+      ]
+     ],
+     "k": "shoulder"
+    },
+    {
+     "cm": [
+      [
+       60.0,
+       60.0
+      ],
+      [
+       62.0,
+       62.0
+      ],
+      [
+       64.0,
+       64.0
+      ],
+      [
+       66.0,
+       66.0
+      ],
+      [
+       68.0,
+       68.0
+      ],
+      [
+       70.0,
+       70.0
+      ]
+     ],
+     "en": "Length",
+     "es": "Largo",
+     "in": [
+      [
+       23.6,
+       23.6
+      ],
+      [
+       24.4,
+       24.4
+      ],
+      [
+       25.2,
+       25.2
+      ],
+      [
+       26.0,
+       26.0
+      ],
+      [
+       26.8,
+       26.8
+      ],
+      [
+       27.6,
+       27.6
+      ]
+     ],
+     "k": "length"
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL"
+   ],
+   "v": 1
+  },
   "notes_en": "Manual measurement may exist 1-2cm difference. Please check and compare the size carefully before buying!",
   "notes_es": "La medición manual puede presentar una diferencia de 1-2 cm. ¡Por favor revise y compare la talla cuidadosamente antes de comprar!",
   "rows": [
@@ -107,6 +300,7 @@
     "70cm / 27.6in"
    ]
   ],
+  "source": "proveedor",
   "unit": "cm / in"
  },
  "size_guide": [

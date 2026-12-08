@@ -47,7 +47,7 @@
  "needs_studio": true,
  "page": true,
  "price_usd": 28.99,
- "rank": 548,
+ "rank": 464,
  "shipping_usd": 8.0,
  "shipping_worst_usd": 12.8,
  "shop_category": "Ropa y accesorios > Prendas de vestir > Ropa para dormir y para estar en casa > Camisones",
@@ -63,6 +63,160 @@
    "LONGITUD (A)",
    "ANCHO DE PECHO (B)"
   ],
+  "norm": {
+   "alias": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "body": false,
+   "cols": [
+    {
+     "cm": [
+      [
+       65.0,
+       65.0
+      ],
+      [
+       66.0,
+       66.0
+      ],
+      [
+       67.5,
+       67.5
+      ],
+      [
+       69.0,
+       69.0
+      ],
+      [
+       70.5,
+       70.5
+      ],
+      [
+       71.5,
+       71.5
+      ],
+      [
+       72.5,
+       72.5
+      ]
+     ],
+     "en": "Length",
+     "es": "Largo",
+     "in": [
+      [
+       25.6,
+       25.6
+      ],
+      [
+       26.0,
+       26.0
+      ],
+      [
+       26.6,
+       26.6
+      ],
+      [
+       27.2,
+       27.2
+      ],
+      [
+       27.8,
+       27.8
+      ],
+      [
+       28.2,
+       28.2
+      ],
+      [
+       28.5,
+       28.5
+      ]
+     ],
+     "k": "length"
+    },
+    {
+     "cm": [
+      [
+       82.0,
+       82.0
+      ],
+      [
+       87.0,
+       87.0
+      ],
+      [
+       92.0,
+       92.0
+      ],
+      [
+       97.0,
+       97.0
+      ],
+      [
+       102.0,
+       102.0
+      ],
+      [
+       107.0,
+       107.0
+      ],
+      [
+       112.0,
+       112.0
+      ]
+     ],
+     "en": "Chest",
+     "es": "Pecho",
+     "in": [
+      [
+       32.3,
+       32.3
+      ],
+      [
+       34.3,
+       34.3
+      ],
+      [
+       36.2,
+       36.2
+      ],
+      [
+       38.2,
+       38.2
+      ],
+      [
+       40.2,
+       40.2
+      ],
+      [
+       42.1,
+       42.1
+      ],
+      [
+       44.1,
+       44.1
+      ]
+     ],
+     "k": "chest"
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL"
+   ],
+   "v": 1
+  },
   "notes_en": "Measurements are provided in inches.",
   "notes_es": "Las medidas se proporcionan en pulgadas.",
   "rows": [
@@ -102,6 +256,7 @@
     "44.09"
    ]
   ],
+  "source": "proveedor",
   "unit": "inches"
  },
  "size_guide": [

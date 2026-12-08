@@ -25,15 +25,15 @@
  "details_en": "· 100% ring-spun cotton\n· Relaxed unisex fit\n· Left chest pocket with graphic detail\n· Made to order\n· Worldwide shipping",
  "details_es": "· 100% algodón hilado en anillos\n· Calce relajado unisex\n· Bolsillo izquierdo con detalle estampado\n· Hecho por encargo\n· Envío a todo el mundo",
  "display_images": [
+  "assets/products/shop/d3469848aa318f2b9d5b.jpg",
   "assets/products/shop/290fbe68ab9781c14b1a.jpg",
   "assets/products/shop/57c769abef7a9cfcf971.jpg",
   "assets/products/shop/646203761a575fac66ce.jpg",
   "assets/products/shop/a2e98b5dbff4805a5d83.jpg",
+  "assets/products/shop/cd8427b45a86631f6ea1.jpg",
   "assets/products/shop/f63c6f582b2e82d89304.jpg",
   "assets/products/shop/b512ced23df8dd9e89f4.jpg",
-  "assets/products/shop/9ebf568046f94bf3fcee.jpg",
-  "assets/products/shop/d3469848aa318f2b9d5b.jpg",
-  "assets/products/shop/cd8427b45a86631f6ea1.jpg"
+  "assets/products/shop/9ebf568046f94bf3fcee.jpg"
  ],
  "draft": false,
  "fam": "camiseta-pure-bolsillo",
@@ -54,7 +54,7 @@
  "needs_studio": true,
  "page": true,
  "price_usd": 51.99,
- "rank": 212,
+ "rank": 1125,
  "shipping_usd": 8.0,
  "shipping_worst_usd": 12.8,
  "shop_category": "Ropa y accesorios > Prendas de vestir > Prendas de ropa superiores > Camisetas de manga corta",
@@ -70,6 +70,142 @@
    "Ancho, in",
    "Longitud, in"
   ],
+  "norm": {
+   "alias": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "body": false,
+   "cols": [
+    {
+     "cm": [
+      [
+       46.4,
+       46.4
+      ],
+      [
+       51.4,
+       51.4
+      ],
+      [
+       55.9,
+       55.9
+      ],
+      [
+       61.0,
+       61.0
+      ],
+      [
+       66.0,
+       66.0
+      ],
+      [
+       70.5,
+       70.5
+      ]
+     ],
+     "en": "Width,",
+     "es": "Ancho, in",
+     "in": [
+      [
+       18.3,
+       18.3
+      ],
+      [
+       20.3,
+       20.3
+      ],
+      [
+       22.0,
+       22.0
+      ],
+      [
+       24.0,
+       24.0
+      ],
+      [
+       26.0,
+       26.0
+      ],
+      [
+       27.8,
+       27.8
+      ]
+     ],
+     "k": "other"
+    },
+    {
+     "cm": [
+      [
+       67.6,
+       67.6
+      ],
+      [
+       71.1,
+       71.1
+      ],
+      [
+       74.6,
+       74.6
+      ],
+      [
+       78.1,
+       78.1
+      ],
+      [
+       80.3,
+       80.3
+      ],
+      [
+       82.6,
+       82.6
+      ]
+     ],
+     "en": "Length",
+     "es": "Largo",
+     "in": [
+      [
+       26.6,
+       26.6
+      ],
+      [
+       28.0,
+       28.0
+      ],
+      [
+       29.4,
+       29.4
+      ],
+      [
+       30.8,
+       30.8
+      ],
+      [
+       31.6,
+       31.6
+      ],
+      [
+       32.5,
+       32.5
+      ]
+     ],
+     "k": "length"
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL"
+   ],
+   "v": 1
+  },
   "notes_en": "Made to order piece. Worldwide shipping available.",
   "notes_es": "Pieza hecha por encargo. Envío disponible a todo el mundo.",
   "rows": [
@@ -104,6 +240,7 @@
     "32.50"
    ]
   ],
+  "source": "proveedor",
   "unit": "in"
  },
  "size_guide": [],

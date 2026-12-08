@@ -17,6 +17,7 @@
  "available": true,
  "badge": null,
  "categories": [
+  "calzado-hombre/zapatillas-hombre",
   "calzado-mujer/zapatillas"
  ],
  "cg": "t-zapatillas-daz-luxury-de-running",
@@ -39,7 +40,7 @@
  "draft": false,
  "fam": "zapatillas-luxury-running",
  "fixed_price": true,
- "gender": "women",
+ "gender": "unisex",
  "hidden": false,
  "id": "shopify-zapatillas-daz-luxury-de-running",
  "look": [
@@ -55,7 +56,7 @@
  "needs_studio": true,
  "page": true,
  "price_usd": 177.99,
- "rank": 220,
+ "rank": 1392,
  "shop_category": "Ropa y accesorios > Calzado > Zapatillas",
  "shop_verified": true,
  "size_chart": {
@@ -69,6 +70,241 @@
    "EU",
    "Longitud del pie"
   ],
+  "norm": {
+   "alias": [
+    [
+     "36"
+    ],
+    [
+     "37"
+    ],
+    [
+     "38"
+    ],
+    [
+     "39"
+    ],
+    [
+     "40"
+    ],
+    [
+     "41"
+    ],
+    [
+     "42"
+    ],
+    [
+     "43"
+    ],
+    [
+     "44"
+    ],
+    [
+     "38"
+    ],
+    [
+     "39"
+    ],
+    [
+     "40"
+    ],
+    [
+     "41"
+    ],
+    [
+     "42"
+    ],
+    [
+     "43"
+    ],
+    [
+     "44"
+    ],
+    [
+     "45"
+    ],
+    [
+     "46"
+    ]
+   ],
+   "body": false,
+   "cols": [
+    {
+     "cm": [
+      [
+       24.0,
+       24.0
+      ],
+      [
+       24.6,
+       24.6
+      ],
+      [
+       25.3,
+       25.3
+      ],
+      [
+       26.0,
+       26.0
+      ],
+      [
+       26.7,
+       26.7
+      ],
+      [
+       27.3,
+       27.3
+      ],
+      [
+       28.0,
+       28.0
+      ],
+      [
+       28.7,
+       28.7
+      ],
+      [
+       29.3,
+       29.3
+      ],
+      [
+       25.3,
+       25.3
+      ],
+      [
+       26.0,
+       26.0
+      ],
+      [
+       26.7,
+       26.7
+      ],
+      [
+       27.3,
+       27.3
+      ],
+      [
+       28.0,
+       28.0
+      ],
+      [
+       28.7,
+       28.7
+      ],
+      [
+       29.3,
+       29.3
+      ],
+      [
+       30.0,
+       30.0
+      ],
+      [
+       30.7,
+       30.7
+      ]
+     ],
+     "en": "Foot length",
+     "es": "Largo del pie",
+     "in": [
+      [
+       9.4,
+       9.4
+      ],
+      [
+       9.7,
+       9.7
+      ],
+      [
+       10.0,
+       10.0
+      ],
+      [
+       10.2,
+       10.2
+      ],
+      [
+       10.5,
+       10.5
+      ],
+      [
+       10.7,
+       10.7
+      ],
+      [
+       11.0,
+       11.0
+      ],
+      [
+       11.3,
+       11.3
+      ],
+      [
+       11.5,
+       11.5
+      ],
+      [
+       10.0,
+       10.0
+      ],
+      [
+       10.2,
+       10.2
+      ],
+      [
+       10.5,
+       10.5
+      ],
+      [
+       10.7,
+       10.7
+      ],
+      [
+       11.0,
+       11.0
+      ],
+      [
+       11.3,
+       11.3
+      ],
+      [
+       11.5,
+       11.5
+      ],
+      [
+       11.8,
+       11.8
+      ],
+      [
+       12.1,
+       12.1
+      ]
+     ],
+     "k": "foot"
+    }
+   ],
+   "sizes": [
+    "Women 5.5",
+    "Women 6",
+    "Women 7",
+    "Women 8",
+    "Women 9",
+    "Women 10",
+    "Women 11",
+    "Women 11.5",
+    "Women 12",
+    "Men 5",
+    "Men 6",
+    "Men 7",
+    "Men 7.5",
+    "Men 8.5",
+    "Men 9.5",
+    "Men 10",
+    "Men 11",
+    "Men 12"
+   ],
+   "v": 1
+  },
   "notes_en": "Please allow 1-3cm difference due to manual measurement.",
   "notes_es": "Por favor, permita una diferencia de 1-3 cm debido a la medición manual.",
   "rows": [
@@ -163,6 +399,7 @@
     "30.7"
    ]
   ],
+  "source": "proveedor",
   "unit": "cm"
  },
  "size_guide": [

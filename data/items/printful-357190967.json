@@ -20,6 +20,7 @@
  "available": true,
  "badge": null,
  "categories": [
+  "hombre/gorro-bufanda",
   "mujer/gorros-bufandas"
  ],
  "cg": "printful-357190967",
@@ -36,7 +37,7 @@
  ],
  "draft": false,
  "fam": "rouge-carre-bandana",
- "gender": "women",
+ "gender": "unisex",
  "hidden": false,
  "id": "printful-357190967",
  "img_checked": "2026-12-08",
@@ -52,12 +53,126 @@
  "needs_review": false,
  "page": true,
  "price_usd": 23.99,
- "rank": 1039,
+ "rank": 472,
  "shipping_usd": 7.0,
  "shipping_worst_usd": 7.0,
  "shop_category": "Ropa y accesorios > Complementos > Pañuelos y pañoletas",
  "shop_verified": true,
- "size_chart": null,
+ "size_chart": {
+  "headers": [
+   "Size",
+   "A (laid flat)",
+   "B (laid flat)"
+  ],
+  "headers_es": [
+   "Talla",
+   "A (en plano)",
+   "B (en plano)"
+  ],
+  "norm": {
+   "alias": [
+    [],
+    [],
+    []
+   ],
+   "body": false,
+   "cols": [
+    {
+     "cm": [
+      [
+       44.0,
+       44.0
+      ],
+      [
+       54.0,
+       54.0
+      ],
+      [
+       64.0,
+       64.0
+      ]
+     ],
+     "en": "A (laid flat)",
+     "es": "A (en plano)",
+     "in": [
+      [
+       17.3,
+       17.3
+      ],
+      [
+       21.3,
+       21.3
+      ],
+      [
+       25.2,
+       25.2
+      ]
+     ],
+     "k": "other"
+    },
+    {
+     "cm": [
+      [
+       44.0,
+       44.0
+      ],
+      [
+       54.0,
+       54.0
+      ],
+      [
+       64.0,
+       64.0
+      ]
+     ],
+     "en": "B (laid flat)",
+     "es": "B (en plano)",
+     "in": [
+      [
+       17.3,
+       17.3
+      ],
+      [
+       21.3,
+       21.3
+      ],
+      [
+       25.2,
+       25.2
+      ]
+     ],
+     "k": "other"
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L"
+   ],
+   "v": 1
+  },
+  "notes_en": "Garment measurements of the product.",
+  "notes_es": "Medidas de la prenda.",
+  "rows": [
+   [
+    "S",
+    "44 cm / 17.3 in",
+    "44 cm / 17.3 in"
+   ],
+   [
+    "M",
+    "54 cm / 21.3 in",
+    "54 cm / 21.3 in"
+   ],
+   [
+    "L",
+    "64 cm / 25.2 in",
+    "64 cm / 25.2 in"
+   ]
+  ],
+  "source": "printful",
+  "unit": "cm / in"
+ },
  "size_guide": [],
  "sizes": [
   "S",

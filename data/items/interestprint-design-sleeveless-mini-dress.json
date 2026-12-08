@@ -46,7 +46,7 @@
  "needs_studio": true,
  "page": true,
  "price_usd": 24.99,
- "rank": 656,
+ "rank": 222,
  "shipping_usd": 8.0,
  "shipping_worst_usd": 12.8,
  "shop_category": "",
@@ -62,6 +62,142 @@
    "Busto(CM/IN)",
    "Largo(CM/IN)"
   ],
+  "norm": {
+   "alias": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "body": false,
+   "cols": [
+    {
+     "cm": [
+      [
+       92.0,
+       92.0
+      ],
+      [
+       97.0,
+       97.0
+      ],
+      [
+       102.0,
+       102.0
+      ],
+      [
+       107.0,
+       107.0
+      ],
+      [
+       112.0,
+       112.0
+      ],
+      [
+       117.0,
+       117.0
+      ]
+     ],
+     "en": "Chest",
+     "es": "Pecho",
+     "in": [
+      [
+       36.2,
+       36.2
+      ],
+      [
+       38.2,
+       38.2
+      ],
+      [
+       40.2,
+       40.2
+      ],
+      [
+       42.1,
+       42.1
+      ],
+      [
+       44.1,
+       44.1
+      ],
+      [
+       46.1,
+       46.1
+      ]
+     ],
+     "k": "chest"
+    },
+    {
+     "cm": [
+      [
+       88.0,
+       88.0
+      ],
+      [
+       89.0,
+       89.0
+      ],
+      [
+       90.0,
+       90.0
+      ],
+      [
+       91.0,
+       91.0
+      ],
+      [
+       92.0,
+       92.0
+      ],
+      [
+       93.0,
+       93.0
+      ]
+     ],
+     "en": "Length",
+     "es": "Largo",
+     "in": [
+      [
+       34.7,
+       34.7
+      ],
+      [
+       35.0,
+       35.0
+      ],
+      [
+       35.4,
+       35.4
+      ],
+      [
+       35.8,
+       35.8
+      ],
+      [
+       36.2,
+       36.2
+      ],
+      [
+       36.6,
+       36.6
+      ]
+     ],
+     "k": "length"
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL"
+   ],
+   "v": 1
+  },
   "notes_en": "Please refer to the size chart to choose the correct size.",
   "notes_es": "Consulte la tabla de tallas para elegir la talla correcta.",
   "rows": [
@@ -96,6 +232,7 @@
     "93/36.61"
    ]
   ],
+  "source": "proveedor",
   "unit": "CM/IN"
  },
  "size_guide": [

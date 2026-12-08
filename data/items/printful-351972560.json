@@ -58,12 +58,228 @@
  },
  "page": true,
  "price_usd": 37.99,
- "rank": 813,
+ "rank": 523,
  "shipping_usd": 7.0,
  "shipping_worst_usd": 7.0,
  "shop_category": "Ropa y accesorios > Prendas de vestir > Prendas de ropa superiores > Camisetas sin mangas",
  "shop_verified": true,
- "size_chart": null,
+ "size_chart": {
+  "headers": [
+   "Size",
+   "Chest",
+   "Waist",
+   "Hips"
+  ],
+  "headers_es": [
+   "Talla",
+   "Pecho",
+   "Cintura",
+   "Cadera"
+  ],
+  "norm": {
+   "alias": [
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "body": true,
+   "cols": [
+    {
+     "cm": [
+      [
+       84.0,
+       84.0
+      ],
+      [
+       88.0,
+       88.0
+      ],
+      [
+       92.0,
+       92.0
+      ],
+      [
+       100.0,
+       100.0
+      ],
+      [
+       108.0,
+       108.0
+      ]
+     ],
+     "en": "Chest",
+     "es": "Pecho",
+     "in": [
+      [
+       33.1,
+       33.1
+      ],
+      [
+       34.7,
+       34.7
+      ],
+      [
+       36.2,
+       36.2
+      ],
+      [
+       39.4,
+       39.4
+      ],
+      [
+       42.5,
+       42.5
+      ]
+     ],
+     "k": "chest"
+    },
+    {
+     "cm": [
+      [
+       64.0,
+       64.0
+      ],
+      [
+       68.0,
+       68.0
+      ],
+      [
+       72.0,
+       72.0
+      ],
+      [
+       80.0,
+       80.0
+      ],
+      [
+       88.0,
+       88.0
+      ]
+     ],
+     "en": "Waist",
+     "es": "Cintura",
+     "in": [
+      [
+       25.2,
+       25.2
+      ],
+      [
+       26.8,
+       26.8
+      ],
+      [
+       28.4,
+       28.4
+      ],
+      [
+       31.5,
+       31.5
+      ],
+      [
+       34.7,
+       34.7
+      ]
+     ],
+     "k": "waist"
+    },
+    {
+     "cm": [
+      [
+       90.0,
+       90.0
+      ],
+      [
+       94.0,
+       94.0
+      ],
+      [
+       98.0,
+       98.0
+      ],
+      [
+       106.0,
+       106.0
+      ],
+      [
+       114.0,
+       114.0
+      ]
+     ],
+     "en": "Hips",
+     "es": "Cadera",
+     "in": [
+      [
+       35.4,
+       35.4
+      ],
+      [
+       37.0,
+       37.0
+      ],
+      [
+       38.6,
+       38.6
+      ],
+      [
+       41.7,
+       41.7
+      ],
+      [
+       44.9,
+       44.9
+      ]
+     ],
+     "k": "hip"
+    }
+   ],
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "v": 1
+  },
+  "notes_en": "Body measurements: measure yourself and compare.",
+  "notes_es": "Medidas del cuerpo: mídete y compara.",
+  "rows": [
+   [
+    "XS",
+    "84 cm / 33.1 in",
+    "64 cm / 25.2 in",
+    "90 cm / 35.4 in"
+   ],
+   [
+    "S",
+    "88 cm / 34.7 in",
+    "68 cm / 26.8 in",
+    "94 cm / 37 in"
+   ],
+   [
+    "M",
+    "92 cm / 36.2 in",
+    "72 cm / 28.4 in",
+    "98 cm / 38.6 in"
+   ],
+   [
+    "L",
+    "100 cm / 39.4 in",
+    "80 cm / 31.5 in",
+    "106 cm / 41.7 in"
+   ],
+   [
+    "XL",
+    "108 cm / 42.5 in",
+    "88 cm / 34.7 in",
+    "114 cm / 44.9 in"
+   ]
+  ],
+  "source": "printful",
+  "unit": "cm / in"
+ },
  "size_guide": [],
  "sizes": [
   "XS",

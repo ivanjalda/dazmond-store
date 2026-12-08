@@ -67,12 +67,260 @@
  },
  "page": true,
  "price_usd": 52.99,
- "rank": 1041,
+ "rank": 560,
  "shipping_usd": 7.0,
  "shipping_worst_usd": 7.29,
  "shop_category": "Ropa y accesorios > Prendas de vestir > Ropa deportiva > Pantalones deportivos > Pantalones de franela",
  "shop_verified": true,
- "size_chart": null,
+ "size_chart": {
+  "headers": [
+   "Size",
+   "Inseam",
+   "Waist",
+   "Hips"
+  ],
+  "headers_es": [
+   "Talla",
+   "Entrepierna",
+   "Cintura",
+   "Cadera"
+  ],
+  "norm": {
+   "alias": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "body": true,
+   "cols": [
+    {
+     "cm": [
+      [
+       71.1,
+       71.1
+      ],
+      [
+       73.7,
+       73.7
+      ],
+      [
+       76.2,
+       76.2
+      ],
+      [
+       78.7,
+       78.7
+      ],
+      [
+       81.3,
+       81.3
+      ],
+      [
+       83.8,
+       83.8
+      ]
+     ],
+     "en": "Inseam",
+     "es": "Entrepierna",
+     "in": [
+      [
+       28.0,
+       28.0
+      ],
+      [
+       29.0,
+       29.0
+      ],
+      [
+       30.0,
+       30.0
+      ],
+      [
+       31.0,
+       31.0
+      ],
+      [
+       32.0,
+       32.0
+      ],
+      [
+       33.0,
+       33.0
+      ]
+     ],
+     "k": "inseam"
+    },
+    {
+     "cm": [
+      [
+       71.1,
+       71.1
+      ],
+      [
+       76.2,
+       76.2
+      ],
+      [
+       81.3,
+       81.3
+      ],
+      [
+       86.4,
+       86.4
+      ],
+      [
+       91.4,
+       91.4
+      ],
+      [
+       96.5,
+       96.5
+      ]
+     ],
+     "en": "Waist",
+     "es": "Cintura",
+     "in": [
+      [
+       28.0,
+       28.0
+      ],
+      [
+       30.0,
+       30.0
+      ],
+      [
+       32.0,
+       32.0
+      ],
+      [
+       34.0,
+       34.0
+      ],
+      [
+       36.0,
+       36.0
+      ],
+      [
+       38.0,
+       38.0
+      ]
+     ],
+     "k": "waist"
+    },
+    {
+     "cm": [
+      [
+       50.8,
+       50.8
+      ],
+      [
+       53.3,
+       53.3
+      ],
+      [
+       55.9,
+       55.9
+      ],
+      [
+       57.2,
+       57.2
+      ],
+      [
+       58.4,
+       58.4
+      ],
+      [
+       59.7,
+       59.7
+      ]
+     ],
+     "en": "Hips",
+     "es": "Cadera",
+     "in": [
+      [
+       20.0,
+       20.0
+      ],
+      [
+       21.0,
+       21.0
+      ],
+      [
+       22.0,
+       22.0
+      ],
+      [
+       22.5,
+       22.5
+      ],
+      [
+       23.0,
+       23.0
+      ],
+      [
+       23.5,
+       23.5
+      ]
+     ],
+     "k": "hip"
+    }
+   ],
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "v": 1
+  },
+  "notes_en": "Body measurements: measure yourself and compare.",
+  "notes_es": "Medidas del cuerpo: mídete y compara.",
+  "rows": [
+   [
+    "XS",
+    "71.1 cm / 28 in",
+    "71.1 cm / 28 in",
+    "50.8 cm / 20 in"
+   ],
+   [
+    "S",
+    "73.7 cm / 29 in",
+    "76.2 cm / 30 in",
+    "53.3 cm / 21 in"
+   ],
+   [
+    "M",
+    "76.2 cm / 30 in",
+    "81.3 cm / 32 in",
+    "55.9 cm / 22 in"
+   ],
+   [
+    "L",
+    "78.7 cm / 31 in",
+    "86.4 cm / 34 in",
+    "57.2 cm / 22.5 in"
+   ],
+   [
+    "XL",
+    "81.3 cm / 32 in",
+    "91.4 cm / 36 in",
+    "58.4 cm / 23 in"
+   ],
+   [
+    "2XL",
+    "83.8 cm / 33 in",
+    "96.5 cm / 38 in",
+    "59.7 cm / 23.5 in"
+   ]
+  ],
+  "source": "printful",
+  "unit": "cm / in"
+ },
  "size_guide": [],
  "sizes": [
   "XS",

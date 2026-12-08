@@ -62,12 +62,172 @@
  },
  "page": true,
  "price_usd": 35.99,
- "rank": 800,
+ "rank": 476,
  "shipping_usd": 7.0,
  "shipping_worst_usd": 7.0,
  "shop_category": "Ropa y accesorios > Prendas de vestir > Ropa deportiva > Pantalones deportivos > Pantalones cortos",
  "shop_verified": true,
- "size_chart": null,
+ "size_chart": {
+  "headers": [
+   "Size",
+   "Waist",
+   "Hips"
+  ],
+  "headers_es": [
+   "Talla",
+   "Cintura",
+   "Cadera"
+  ],
+  "norm": {
+   "alias": [
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "body": true,
+   "cols": [
+    {
+     "cm": [
+      [
+       64.0,
+       64.0
+      ],
+      [
+       68.0,
+       68.0
+      ],
+      [
+       72.0,
+       72.0
+      ],
+      [
+       80.0,
+       80.0
+      ],
+      [
+       88.0,
+       88.0
+      ]
+     ],
+     "en": "Waist",
+     "es": "Cintura",
+     "in": [
+      [
+       25.2,
+       25.2
+      ],
+      [
+       26.8,
+       26.8
+      ],
+      [
+       28.4,
+       28.4
+      ],
+      [
+       31.5,
+       31.5
+      ],
+      [
+       34.7,
+       34.7
+      ]
+     ],
+     "k": "waist"
+    },
+    {
+     "cm": [
+      [
+       90.0,
+       90.0
+      ],
+      [
+       94.0,
+       94.0
+      ],
+      [
+       98.0,
+       98.0
+      ],
+      [
+       106.0,
+       106.0
+      ],
+      [
+       114.0,
+       114.0
+      ]
+     ],
+     "en": "Hips",
+     "es": "Cadera",
+     "in": [
+      [
+       35.4,
+       35.4
+      ],
+      [
+       37.0,
+       37.0
+      ],
+      [
+       38.6,
+       38.6
+      ],
+      [
+       41.7,
+       41.7
+      ],
+      [
+       44.9,
+       44.9
+      ]
+     ],
+     "k": "hip"
+    }
+   ],
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "v": 1
+  },
+  "notes_en": "Body measurements: measure yourself and compare.",
+  "notes_es": "Medidas del cuerpo: mídete y compara.",
+  "rows": [
+   [
+    "XS",
+    "64 cm / 25.2 in",
+    "90 cm / 35.4 in"
+   ],
+   [
+    "S",
+    "68 cm / 26.8 in",
+    "94 cm / 37 in"
+   ],
+   [
+    "M",
+    "72 cm / 28.4 in",
+    "98 cm / 38.6 in"
+   ],
+   [
+    "L",
+    "80 cm / 31.5 in",
+    "106 cm / 41.7 in"
+   ],
+   [
+    "XL",
+    "88 cm / 34.7 in",
+    "114 cm / 44.9 in"
+   ]
+  ],
+  "source": "printful",
+  "unit": "cm / in"
+ },
  "size_guide": [],
  "sizes": [
   "XS",

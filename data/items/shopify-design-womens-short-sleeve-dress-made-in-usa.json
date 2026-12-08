@@ -49,7 +49,7 @@
  "needs_studio": true,
  "page": true,
  "price_usd": 32.99,
- "rank": 129,
+ "rank": 913,
  "shipping_usd": 8.0,
  "shipping_worst_usd": 12.8,
  "shop_category": "Ropa y accesorios > Prendas de vestir > Vestidos",
@@ -67,6 +67,173 @@
    "1/2 BUSTO",
    "1/2 CINTURA"
   ],
+  "norm": {
+   "alias": [
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "body": false,
+   "cols": [
+    {
+     "cm": [
+      [
+       90.0,
+       90.0
+      ],
+      [
+       92.0,
+       92.0
+      ],
+      [
+       94.0,
+       94.0
+      ],
+      [
+       96.0,
+       96.0
+      ],
+      [
+       98.0,
+       98.0
+      ]
+     ],
+     "en": "Length",
+     "es": "Largo",
+     "in": [
+      [
+       35.4,
+       35.4
+      ],
+      [
+       36.2,
+       36.2
+      ],
+      [
+       37.0,
+       37.0
+      ],
+      [
+       37.8,
+       37.8
+      ],
+      [
+       38.6,
+       38.6
+      ]
+     ],
+     "k": "length"
+    },
+    {
+     "cm": [
+      [
+       50.0,
+       50.0
+      ],
+      [
+       52.5,
+       52.5
+      ],
+      [
+       55.0,
+       55.0
+      ],
+      [
+       57.5,
+       57.5
+      ],
+      [
+       60.0,
+       60.0
+      ]
+     ],
+     "en": "Chest",
+     "es": "Pecho",
+     "in": [
+      [
+       19.7,
+       19.7
+      ],
+      [
+       20.7,
+       20.7
+      ],
+      [
+       21.7,
+       21.7
+      ],
+      [
+       22.6,
+       22.6
+      ],
+      [
+       23.6,
+       23.6
+      ]
+     ],
+     "k": "chest"
+    },
+    {
+     "cm": [
+      [
+       50.0,
+       50.0
+      ],
+      [
+       52.5,
+       52.5
+      ],
+      [
+       55.0,
+       55.0
+      ],
+      [
+       57.5,
+       57.5
+      ],
+      [
+       60.0,
+       60.0
+      ]
+     ],
+     "en": "Waist",
+     "es": "Cintura",
+     "in": [
+      [
+       19.7,
+       19.7
+      ],
+      [
+       20.7,
+       20.7
+      ],
+      [
+       21.7,
+       21.7
+      ],
+      [
+       22.6,
+       22.6
+      ],
+      [
+       23.6,
+       23.6
+      ]
+     ],
+     "k": "waist"
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "v": 1
+  },
   "notes_en": "Manual measurement may exist 1-2cm difference. Please check and compare the size carefully before buying!",
   "notes_es": "La medición manual puede presentar una diferencia de 1-2 cm. ¡Compruebe y compare la talla cuidadosamente antes de comprar!",
   "rows": [
@@ -101,6 +268,7 @@
     "60cm/23.62in"
    ]
   ],
+  "source": "proveedor",
   "unit": "cm/in"
  },
  "size_guide": [

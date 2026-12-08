@@ -63,12 +63,164 @@
  },
  "page": true,
  "price_usd": 29.99,
- "rank": 276,
+ "rank": 444,
  "shipping_usd": 7.0,
  "shipping_worst_usd": 7.0,
  "shop_category": "Ropa y accesorios > Calzado > Sandalias",
  "shop_verified": true,
- "size_chart": null,
+ "size_chart": {
+  "headers": [
+   "Size",
+   "A",
+   "B",
+   "C"
+  ],
+  "headers_es": [
+   "Talla",
+   "A",
+   "B",
+   "C"
+  ],
+  "norm": {
+   "alias": [
+    [],
+    [],
+    []
+   ],
+   "body": true,
+   "cols": [
+    {
+     "cm": [
+      [
+       9.7,
+       9.7
+      ],
+      [
+       10.7,
+       10.7
+      ],
+      [
+       11.7,
+       11.7
+      ]
+     ],
+     "en": "A",
+     "es": "A",
+     "in": [
+      [
+       3.8,
+       3.8
+      ],
+      [
+       4.2,
+       4.2
+      ],
+      [
+       4.6,
+       4.6
+      ]
+     ],
+     "k": "other"
+    },
+    {
+     "cm": [
+      [
+       24.6,
+       24.6
+      ],
+      [
+       26.7,
+       26.7
+      ],
+      [
+       28.7,
+       28.7
+      ]
+     ],
+     "en": "B",
+     "es": "B",
+     "in": [
+      [
+       9.7,
+       9.7
+      ],
+      [
+       10.5,
+       10.5
+      ],
+      [
+       11.3,
+       11.3
+      ]
+     ],
+     "k": "other"
+    },
+    {
+     "cm": [
+      [
+       2.0,
+       2.0
+      ],
+      [
+       2.3,
+       2.3
+      ],
+      [
+       2.5,
+       2.5
+      ]
+     ],
+     "en": "C",
+     "es": "C",
+     "in": [
+      [
+       0.8,
+       0.8
+      ],
+      [
+       0.9,
+       0.9
+      ],
+      [
+       1.0,
+       1.0
+      ]
+     ],
+     "k": "other"
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L"
+   ],
+   "v": 1
+  },
+  "notes_en": "Body measurements: measure yourself and compare.",
+  "notes_es": "Medidas del cuerpo: mídete y compara.",
+  "rows": [
+   [
+    "S",
+    "9.7 cm / 3.8 in",
+    "24.6 cm / 9.7 in",
+    "2 cm / 0.8 in"
+   ],
+   [
+    "M",
+    "10.7 cm / 4.2 in",
+    "26.7 cm / 10.5 in",
+    "2.3 cm / 0.9 in"
+   ],
+   [
+    "L",
+    "11.7 cm / 4.6 in",
+    "28.7 cm / 11.3 in",
+    "2.5 cm / 1 in"
+   ]
+  ],
+  "source": "printful",
+  "unit": "cm / in"
+ },
  "size_guide": [],
  "sizes": [
   "S",

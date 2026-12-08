@@ -51,7 +51,7 @@
  "needs_studio": false,
  "page": true,
  "price_usd": 49.99,
- "rank": 40,
+ "rank": 857,
  "shipping_usd": 8.0,
  "shipping_worst_usd": 12.8,
  "shop_category": "Ropa y accesorios > Prendas de vestir > Ropa deportiva > Sudaderas para deporte y sudaderas con capucha > Sudaderas con capucha",
@@ -71,6 +71,256 @@
    "MANGA(C)",
    "CIRCUNFERENCIA DE CABEZA(D)"
   ],
+  "norm": {
+   "alias": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "body": false,
+   "cols": [
+    {
+     "cm": [
+      [
+       67.1,
+       67.1
+      ],
+      [
+       68.6,
+       68.6
+      ],
+      [
+       69.9,
+       69.9
+      ],
+      [
+       71.5,
+       71.5
+      ],
+      [
+       72.4,
+       72.4
+      ],
+      [
+       73.9,
+       73.9
+      ]
+     ],
+     "en": "Length",
+     "es": "Largo",
+     "in": [
+      [
+       26.4,
+       26.4
+      ],
+      [
+       27.0,
+       27.0
+      ],
+      [
+       27.5,
+       27.5
+      ],
+      [
+       28.2,
+       28.2
+      ],
+      [
+       28.5,
+       28.5
+      ],
+      [
+       29.1,
+       29.1
+      ]
+     ],
+     "k": "length"
+    },
+    {
+     "cm": [
+      [
+       106.9,
+       106.9
+      ],
+      [
+       111.8,
+       111.8
+      ],
+      [
+       116.8,
+       116.8
+      ],
+      [
+       121.9,
+       121.9
+      ],
+      [
+       127.0,
+       127.0
+      ],
+      [
+       132.1,
+       132.1
+      ]
+     ],
+     "en": "Chest",
+     "es": "Pecho",
+     "in": [
+      [
+       42.1,
+       42.1
+      ],
+      [
+       44.0,
+       44.0
+      ],
+      [
+       46.0,
+       46.0
+      ],
+      [
+       48.0,
+       48.0
+      ],
+      [
+       50.0,
+       50.0
+      ],
+      [
+       52.0,
+       52.0
+      ]
+     ],
+     "k": "chest"
+    },
+    {
+     "cm": [
+      [
+       63.0,
+       63.0
+      ],
+      [
+       64.0,
+       64.0
+      ],
+      [
+       65.0,
+       65.0
+      ],
+      [
+       65.5,
+       65.5
+      ],
+      [
+       66.5,
+       66.5
+      ],
+      [
+       67.6,
+       67.6
+      ]
+     ],
+     "en": "Sleeve",
+     "es": "Manga",
+     "in": [
+      [
+       24.8,
+       24.8
+      ],
+      [
+       25.2,
+       25.2
+      ],
+      [
+       25.6,
+       25.6
+      ],
+      [
+       25.8,
+       25.8
+      ],
+      [
+       26.2,
+       26.2
+      ],
+      [
+       26.6,
+       26.6
+      ]
+     ],
+     "k": "sleeve"
+    },
+    {
+     "cm": [
+      [
+       51.0,
+       51.0
+      ],
+      [
+       52.0,
+       52.0
+      ],
+      [
+       53.0,
+       53.0
+      ],
+      [
+       54.0,
+       54.0
+      ],
+      [
+       55.0,
+       55.0
+      ],
+      [
+       56.0,
+       56.0
+      ]
+     ],
+     "en": "Head Circumference",
+     "es": "CIRCUNFERENCIA DE CABEZA(D)",
+     "in": [
+      [
+       20.1,
+       20.1
+      ],
+      [
+       20.5,
+       20.5
+      ],
+      [
+       20.9,
+       20.9
+      ],
+      [
+       21.3,
+       21.3
+      ],
+      [
+       21.7,
+       21.7
+      ],
+      [
+       22.0,
+       22.0
+      ]
+     ],
+     "k": "other"
+    }
+   ],
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "v": 1
+  },
   "notes_en": "Measurements are provided in inches. Made to order for a precise fit.",
   "notes_es": "Las medidas se proporcionan en pulgadas. Fabricado bajo pedido para un ajuste preciso.",
   "rows": [
@@ -117,6 +367,7 @@
     "22.04"
    ]
   ],
+  "source": "proveedor",
   "unit": "inches"
  },
  "size_guide": [

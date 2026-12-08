@@ -1,0 +1,244 @@
+{
+  "fecha": "2026-12-08",
+  "ultimo": {
+    "contrastes_revisados": 9,
+    "contrastes_malos": 0,
+    "peor_contraste": 7.57,
+    "fallos_nombre_idioma": 2,
+    "reglas_letra_pequena": 33,
+    "reglas_letra_grave": 4,
+    "total_fallos": 35
+  },
+  "detalle": {
+    "contraste": [
+      {
+        "pareja": "texto principal",
+        "texto": "#f5f1e8",
+        "fondo": "#000000",
+        "contraste": 18.63,
+        "ok": true
+      },
+      {
+        "pareja": "texto secundario",
+        "texto": "#a0a0a0",
+        "fondo": "#000000",
+        "contraste": 8.03,
+        "ok": true
+      },
+      {
+        "pareja": "títulos y enlaces dorados",
+        "texto": "#c5a059",
+        "fondo": "#000000",
+        "contraste": 8.55,
+        "ok": true
+      },
+      {
+        "pareja": "dorado claro",
+        "texto": "#d4af37",
+        "fondo": "#000000",
+        "contraste": 9.99,
+        "ok": true
+      },
+      {
+        "pareja": "texto secundario sobre tarjeta",
+        "texto": "#a0a0a0",
+        "fondo": "#0a0a0a",
+        "contraste": 7.57,
+        "ok": true
+      },
+      {
+        "pareja": "dorado sobre tarjeta",
+        "texto": "#c5a059",
+        "fondo": "#0a0a0a",
+        "contraste": 8.06,
+        "ok": true
+      },
+      {
+        "pareja": "texto sobre tarjeta 2",
+        "texto": "#f5f1e8",
+        "fondo": "#111111",
+        "contraste": 16.75,
+        "ok": true
+      },
+      {
+        "pareja": "botón dorado (texto negro)",
+        "texto": "#000000",
+        "fondo": "#c5a059",
+        "contraste": 8.55,
+        "ok": true
+      },
+      {
+        "pareja": "botón dorado claro",
+        "texto": "#000000",
+        "fondo": "#d4af37",
+        "contraste": 9.99,
+        "ok": true
+      }
+    ],
+    "fallos": [
+      {
+        "tipo": "campo_sin_nombre",
+        "elemento": "<input EMAIL>",
+        "arreglo": "añadir aria-label (o <label>) a <input EMAIL>; el placeholder no cuenta como nombre",
+        "pagina": "index.html"
+      },
+      {
+        "tipo": "campo_sin_nombre",
+        "elemento": "<input searchInput>",
+        "arreglo": "añadir aria-label (o <label>) a <input searchInput>; el placeholder no cuenta como nombre",
+        "pagina": "index.html"
+      }
+    ],
+    "letra_pequena": [
+      {
+        "selector": ".eyebrow",
+        "px": 10.5
+      },
+      {
+        "selector": ".topbar",
+        "px": 10.0
+      },
+      {
+        "selector": ".switch",
+        "px": 10.0
+      },
+      {
+        "selector": ".count",
+        "px": 9.0
+      },
+      {
+        "selector": ".mainnav button,.mainnav a",
+        "px": 10.5
+      },
+      {
+        "selector": ".megamenu .all",
+        "px": 10.0
+      },
+      {
+        "selector": ".btn",
+        "px": 10.5
+      },
+      {
+        "selector": ".link-u",
+        "px": 10.5
+      },
+      {
+        "selector": ".campaign .ends",
+        "px": 10.5
+      },
+      {
+        "selector": ".badge",
+        "px": 8.5
+      },
+      {
+        "selector": ".crumbs",
+        "px": 10.0
+      },
+      {
+        "selector": ".subcats a",
+        "px": 10.5
+      },
+      {
+        "selector": ".filters label",
+        "px": 9.5
+      },
+      {
+        "selector": ".res-count",
+        "px": 10.0
+      },
+      {
+        "selector": ".camp-tag",
+        "px": 10.0
+      },
+      {
+        "selector": ".acc summary",
+        "px": 10.5
+      },
+      {
+        "selector": ".size-table th",
+        "px": 11.0
+      },
+      {
+        "selector": ".size-table td small",
+        "px": 10.5
+      },
+      {
+        "selector": ".seg button",
+        "px": 11.0
+      },
+      {
+        "selector": ".how li::before",
+        "px": 11.0
+      },
+      {
+        "selector": ".fit summary",
+        "px": 10.5
+      },
+      {
+        "selector": ".fit-fields label",
+        "px": 10.5
+      },
+      {
+        "selector": ".note",
+        "px": 11.5
+      },
+      {
+        "selector": ".social a",
+        "px": 10.5
+      },
+      {
+        "selector": ".social small",
+        "px": 10.0
+      },
+      {
+        "selector": ".footer h4",
+        "px": 10.5
+      },
+      {
+        "selector": ".secure",
+        "px": 10.0
+      },
+      {
+        "selector": ".copyright",
+        "px": 10.5
+      },
+      {
+        "selector": ".pay-mini",
+        "px": 9.5
+      },
+      {
+        "selector": ".toast",
+        "px": 11.0
+      },
+      {
+        "selector": ".ncolors",
+        "px": 10.5
+      },
+      {
+        "selector": ".swatches a",
+        "px": 11.0
+      },
+      {
+        "selector": ".plog",
+        "px": 11.5
+      }
+    ],
+    "propuestas": [
+      "añadir aria-label (o <label>) a <input EMAIL>; el placeholder no cuenta como nombre",
+      "añadir aria-label (o <label>) a <input searchInput>; el placeholder no cuenta como nombre",
+      "subir a 12 px o más las 33 reglas de letra pequeña (las de menos de 10 px primero: 4)"
+    ]
+  },
+  "historico": [
+    {
+      "contrastes_revisados": 9,
+      "contrastes_malos": 0,
+      "peor_contraste": 7.57,
+      "fallos_nombre_idioma": 2,
+      "reglas_letra_pequena": 33,
+      "reglas_letra_grave": 4,
+      "total_fallos": 35,
+      "fecha": "2026-12-08"
+    }
+  ]
+}
