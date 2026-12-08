@@ -68,6 +68,16 @@ def competencia_ctx():
         return ""
 
 
+def embudo_ctx():
+    """Embudo real (a reforzar / a revisar) de data/embudo.json; vacío si no existe o hay pocos datos."""
+    try:
+        import embudo
+        c = embudo.contexto_ia()
+        return f"\n{c}" if c else ""
+    except Exception:
+        return ""
+
+
 def cats_of(products):
     count = {}
     for p in products:
@@ -150,7 +160,7 @@ Analítica (si hay): {json.dumps(stats, ensure_ascii=False)[:1500]}
 Decisiones de la última reunión semanal: {json.dumps(reunion.get('decisiones', []), ensure_ascii=False)[:1500]}
 Órdenes del dueño (MÁXIMA prioridad, cúmplelas): {json.dumps((load_json("ordenes_dueno.json", {}).get("ordenes") or [])[-8:], ensure_ascii=False)[:1500]}
 Cambios de los últimos días (no repitas lo mismo): {json.dumps((hist.get('days') or [])[-5:], ensure_ascii=False)[:2500]}
-{competencia_ctx()}
+{competencia_ctx()}{embudo_ctx()}
 Elige SOLO ids de la lista de secciones. Textos en tono de marca premium, cortos, sin prometer efectos de salud ni descuentos
 que no existan. Responde SOLO JSON:
 {{"topbar":{{"text_es":"","text_en":""}},
