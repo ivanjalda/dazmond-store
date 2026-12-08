@@ -1,22 +1,21 @@
 {
   "fecha": "2026-12-08",
   "totales": {
-    "productos_a_la_venta": 1090,
-    "articulos_catalogo_en": 7205,
-    "articulos_catalogo_es": 7205,
-    "productos_con_error_grave": 3,
-    "excluidos_del_catalogo": 3,
+    "productos_a_la_venta": 1066,
+    "articulos_catalogo_en": 7051,
+    "articulos_catalogo_es": 7051,
+    "productos_con_error_grave": 2,
+    "excluidos_del_catalogo": 2,
     "tipos_de_error_grave": 1,
     "tipos_de_aviso": 1
   },
   "errores": {
     "descripcion_idioma": {
       "gravedad": "grave",
-      "articulos": 22,
-      "productos": 3,
+      "articulos": 17,
+      "productos": 2,
       "ids": [
         "interestprint-design-women-s-lace-trim-pajama-shorts-1",
-        "interestprint-womens-jeans-back-printing-ships-from-usa",
         "shopify-un-logo-de-diamante-en-negro-y-dorado-lujo-arte-simple-complejo-removebg-preview-mens-blazer-model-h64-1"
       ],
       "ejemplos": [
@@ -49,8 +48,8 @@
     },
     "titulo_idioma_dudoso": {
       "gravedad": "aviso",
-      "articulos": 246,
-      "productos": 38,
+      "articulos": 236,
+      "productos": 37,
       "ids": [
         "printify-6b0e1800214056452001b447",
         "printful-382149130",
@@ -61,7 +60,6 @@
         "shopify-leopard-pattern-jpg-lace-low-cut-backless-cami-pajama-dress-model-d72",
         "shopify-abstract-golden-music-notes-jpg-womens-all-over-print-hawaiian-shirt-model-t58-2made-in-queens",
         "shopify-chaqueta-un-diamante-con-fondo-blanco-y-lineas-negras-arte-4-removebg-preview-custom-womens-cardigan-model-h73-2",
-        "shopify-music-notes-abstract-jpg-womens-all-over-print-hawaiian-shirt-model-t58-2made-in-queens",
         "shopify-shutterstock-639812614-jpg-womens-all-over-print-hawaiian-shirt-model-t58-2made-in-queens",
         "printful-353949263-black",
         "printful-353949263-midnight-navy",
@@ -126,7 +124,6 @@
   },
   "excluir_feed": [
     "interestprint-design-women-s-lace-trim-pajama-shorts-1",
-    "interestprint-womens-jeans-back-printing-ships-from-usa",
     "shopify-un-logo-de-diamante-en-negro-y-dorado-lujo-arte-simple-complejo-removebg-preview-mens-blazer-model-h64-1"
   ],
   "nota": ""
