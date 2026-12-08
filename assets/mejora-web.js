@@ -58,7 +58,7 @@
     var h = location.hash || '';
     // barra superior (solo si no hay campaña activa, que manda)
     var top = document.getElementById('topMsg');
-    if (top && L(T.topbar, 'text') && !top.querySelector('a') && top.getAttribute('data-mw') !== '1') {
+    if (false && top && L(T.topbar, 'text')) {  /* la barra muestra siempre envío gratis y reposición (confianza fija, comprobada en las políticas) */
       top.textContent = L(T.topbar, 'text'); top.setAttribute('data-mw', '1');
     }
     if ((h === '' || h === '#' || h === '#/') && app.querySelector('.hero') && !app.querySelector('.mw-done')) {
