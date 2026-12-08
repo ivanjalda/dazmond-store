@@ -133,7 +133,16 @@ def product_page(p, site, cat_names):
         "description": envio_veraz(p.get("desc_en", ""))[:500], "sku": p["id"], "brand": {"@type": "Brand", "name": "DAZMOND & Co."},
         "category": cat[1],
         "offers": {"@type": "Offer", "url": url, "priceCurrency": "USD", "price": f"{price:.2f}",
-                   "availability": "https://schema.org/InStock", "itemCondition": "https://schema.org/NewCondition"},
+                   "availability": "https://schema.org/InStock", "itemCondition": "https://schema.org/NewCondition",
+                   # envío gratis a EE. UU. con los plazos reales (confección + entrega, días laborables)
+                   "shippingDetails": {"@type": "OfferShippingDetails",
+                                       "shippingRate": {"@type": "MonetaryAmount", "value": "0.00", "currency": "USD"},
+                                       "shippingDestination": {"@type": "DefinedRegion", "addressCountry": "US"},
+                                       "deliveryTime": {"@type": "ShippingDeliveryTime",
+                                                        "handlingTime": {"@type": "QuantitativeValue", "minValue": ENVIO_CONFECCION[0],
+                                                                         "maxValue": ENVIO_CONFECCION[1], "unitCode": "DAY"},
+                                                        "transitTime": {"@type": "QuantitativeValue", "minValue": ENVIO_ENTREGA[0],
+                                                                        "maxValue": ENVIO_ENTREGA[1], "unitCode": "DAY"}}}},
     }
     sizes = " · ".join(esc(s) for s in p.get("sizes", []))
     titulo = esc(titulo_seo(f"{name_en} — DAZMOND & Co.", f"{name_en} — DAZMOND", f"{name_en} | DAZMOND", name_en))

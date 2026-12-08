@@ -11,7 +11,7 @@
   /* ---------- Textos ES / EN ---------- */
   const T = {
     es: {
-      topbar: 'Envíos internacionales con seguimiento · Confección bajo pedido · Pago seguro',
+      topbar: 'Envío gratis con seguimiento · Reposición gratis si llega dañada · Pago seguro', top_trust: 'Envío gratis con seguimiento · Reposición gratis si llega dañada',
       colors: 'colores', color: 'Color',
       hero_eyebrow: 'Casa de moda americana · Registrada en EE. UU.',
       tr1_t: 'Envío gratis', tr1_d: 'En todos los pedidos, con seguimiento',
@@ -87,7 +87,7 @@
       fit_ask: 'Escríbenos tu medida', fit_mail: 'Ayuda con la talla', d_ship: 'Envío y devoluciones', d_ship_t: 'Confección en 2–7 días laborables y envío internacional con seguimiento en 5–15 días laborables. Devolución o reposición gratuita si la pieza llega defectuosa.', d_material: 'Material', d_color: 'Color', d_made: 'Confeccionada bajo demanda, solo para ti.', zoom: 'Toca la imagen para ampliarla', camp_off: 'Ahora no hay ninguna campaña activa.'
     },
     en: {
-      topbar: 'Tracked international shipping · Made to order · Secure checkout',
+      topbar: 'Free tracked shipping · Free replacement if it arrives damaged · Secure checkout', top_trust: 'Free tracked shipping · Free replacement if damaged',
       colors: 'colours', color: 'Colour',
       hero_eyebrow: 'American fashion house · Registered in the USA',
       tr1_t: 'Free shipping', tr1_d: 'On every order, with tracking',
@@ -242,7 +242,13 @@
     const cc = (S.cfg.coupons || []).find(x => x.for === 'subscribers' && x.created);
     if (cc) $('[data-i18n="sub_text"]').textContent = t('sub_gift').replace('{n}', cc.percent_off || 10);
     const c = S.camp.active && S.camp[S.lang];
-    $('#topMsg').innerHTML = c ? `<a href="#/campana">${esc(c.eyebrow)} · ${esc(c.title)}</a>` : esc(t('topbar'));
+    const campHTML = c ? `<a href="#/campana">${esc(c.eyebrow)} · ${esc(c.title)}</a>` : '';
+    $('#topMsg').innerHTML = c ? `${campHTML} · ${esc(t('top_trust'))}` : esc(t('topbar'));
+    clearInterval(S.topTimer);  /* en el móvil no cabe todo: campaña y confianza se turnan */
+    if (c && window.innerWidth < 700) {
+      let k = 0; $('#topMsg').innerHTML = campHTML;
+      S.topTimer = setInterval(() => { k = 1 - k; $('#topMsg').innerHTML = k ? esc(t('top_trust')) : campHTML; }, 4500);
+    }
     const so = S.cfg.social || {};
     $('#social').innerHTML = [['Instagram', so.instagram, '@dazmondco'], ['TikTok', so.tiktok, '@dazmond.com'], ['Threads', so.threads, '@dazmondco']]
       .filter(x => x[1]).map(x => `<a href="${esc(x[1])}" target="_blank" rel="noopener me">${x[0]}<small>${x[2]}</small></a>`).join('');
