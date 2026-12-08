@@ -1,35 +1,39 @@
 {
-  "actualizado": "2026-12-08 16:48 UTC",
+  "actualizado": "2026-12-08 17:49 UTC",
   "desde": "20261205",
   "hoy": {
-    "visitantes": 12,
-    "visitantes_nuevos": 12,
-    "sesiones": 12,
-    "paginas": 12,
-    "fichas": 5,
+    "visitantes": 16,
+    "visitantes_nuevos": 16,
+    "sesiones": 16,
+    "paginas": 16,
+    "fichas": 9,
     "carritos": 0,
     "pagar_web": 0,
-    "sesiones_con_ficha": 5,
+    "sesiones_con_ficha": 9,
     "sesiones_con_carrito": 0,
     "sesiones_con_pagar": 0,
     "procedencia": {
-      "directo": 7,
-      "facebook": 5
+      "facebook": 9,
+      "directo": 7
     },
     "dispositivo": {
-      "movil": 6,
-      "ordenador": 6
+      "ordenador": 7,
+      "movil": 9
     },
     "idioma": {
-      "en": 12
+      "en": 16
     },
     "zona_horaria": {
-      "America/Los_Angeles": 5,
-      "Asia/Shanghai": 3,
+      "America/Los_Angeles": 9,
       "America/New_York": 3,
+      "Asia/Shanghai": 3,
       "UTC": 1
     },
     "productos_mas_vistos": [
+      [
+        "Vestido Mini Crimson Nebula",
+        4
+      ],
       [
         "Túnica Dandelion Breeze Asimétrica",
         4
@@ -43,39 +47,39 @@
     "productos_a_pagar": []
   },
   "ultimos_7_dias": {
-    "visitantes": 76,
-    "visitantes_nuevos": 76,
-    "sesiones": 76,
-    "paginas": 82,
-    "fichas": 55,
+    "visitantes": 80,
+    "visitantes_nuevos": 80,
+    "sesiones": 80,
+    "paginas": 86,
+    "fichas": 59,
     "carritos": 0,
     "pagar_web": 0,
-    "sesiones_con_ficha": 55,
+    "sesiones_con_ficha": 59,
     "sesiones_con_carrito": 0,
     "sesiones_con_pagar": 0,
     "procedencia": {
-      "facebook": 38,
+      "facebook": 42,
       "directo": 35,
       "google": 2,
       "utm_threads": 1
     },
     "dispositivo": {
-      "movil": 27,
-      "ordenador": 49
+      "ordenador": 50,
+      "movil": 30
     },
     "idioma": {
-      "en": 72,
+      "en": 76,
       "es": 4
     },
     "zona_horaria": {
-      "America/Los_Angeles": 38,
+      "America/Los_Angeles": 42,
       "Asia/Shanghai": 18,
       "America/New_York": 11,
       "UTC": 3,
       "Etc/Unknown": 2,
       "Asia/Oral": 1,
-      "America/Bogota": 1,
       "Europe/Madrid": 1,
+      "America/Bogota": 1,
       "America/Toronto": 1
     },
     "productos_mas_vistos": [
@@ -96,6 +100,10 @@
         5
       ],
       [
+        "Vestido Mini Crimson Nebula",
+        4
+      ],
+      [
         "Túnica Dandelion Breeze Asimétrica",
         4
       ],
@@ -114,10 +122,6 @@
       [
         "Chanclas DAZ Black Sole",
         2
-      ],
-      [
-        "Blusa de Terciopelo de Seda",
-        1
       ]
     ],
     "productos_en_carrito": [],
