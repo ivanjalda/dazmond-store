@@ -13,6 +13,8 @@ Si falla algo, NO se publica y te llega un aviso corto con el motivo. Comprueba:
   6. Largo: el texto cabe en Instagram y en Facebook (largo y número de etiquetas #).
   7. Precios: si el texto muestra un precio, tiene que ser el precio real del producto.
   8. Productos: siguen a la venta en la tienda.
+  9. Fotos reales: la foto tiene que estar aprobada por el revisor de fotos (foto_redes.py): foto de aspecto real,
+     no render plano ni recorte feo. Sin aprobar (o sin IA para comprobarlo) no sale.
 
 Uso:  revisar(post, productos_por_id, historial, site) -> lista de motivos (vacía = todo bien).
 """
@@ -137,14 +139,23 @@ def comprobar_imagen(url, timeout=20):
     return False, "no carga"
 
 
-def construir(items, site):
-    """Lo que se va a publicar, tal cual: productos, fotos y textos de Instagram y Facebook."""
-    return {
-        "ids": [p["id"] for p in items],
-        "imagenes": [mp.image_url(p, site, ig=True) for p in items],
-        "texto": mp.caption(items, site),
-        "texto_fb": mp.facebook_message(items[0], site) if items else "",
-    }
+def construir(items, site, tema=None):
+    """Lo que se va a publicar, tal cual: productos, fotos y textos de Instagram y Facebook.
+    `tema` = tema del día (calendario_redes.py): añade el título y el enlace a su página."""
+    antes = mp.TEMA
+    mp.TEMA = tema
+    try:
+        post = {
+            "ids": [p["id"] for p in items],
+            "imagenes": [mp.image_url(p, site, ig=True) for p in items],
+            "texto": mp.caption(items, site),
+            "texto_fb": mp.facebook_message(items[0], site) if items else "",
+        }
+    finally:
+        mp.TEMA = antes
+    if tema:
+        post["tema"] = tema
+    return post
 
 
 def _fecha_clave(clave):
@@ -215,6 +226,13 @@ def revisar(post, productos, hist, site, comprobar=None):
         ok, porque = comprobar(u)
         if not ok:
             motivos.append(f"la foto de «{p.get('name_es') or p['id']}» {porque}")
+            continue
+        try:   # 9. última barrera: solo fotos que el revisor de fotos ha aprobado
+            import foto_redes
+            if foto_redes.estado_foto(u) != "ok":
+                motivos.append(f"la foto de «{p.get('name_es') or p['id']}» no está aprobada como foto real")
+        except ImportError:
+            pass
 
     texto, texto_fb = post.get("texto") or "", post.get("texto_fb") or ""
 
@@ -271,7 +289,12 @@ def revisar(post, productos, hist, site, comprobar=None):
     reales = [r for r in reales if r > 0]
     pat = (r"(?:US\$|\$|€|USD|EUR)\s?(\d{1,5}(?:[.,]\d{1,2})?)"
            r"|(\d{1,5}(?:[.,]\d{1,2})?)\s?(?:€|\$|USD|EUR|euros?|d[oó]lares)")
-    for a, b in re.findall(pat, texto + "\n" + texto_fb, flags=re.I):
+    sin_tema = texto + "\n" + texto_fb
+    for k in ("titulo_en", "titulo_es"):   # «under $50» del tema del día es un tope, no un precio
+        t = (post.get("tema") or {}).get(k)
+        if t:
+            sin_tema = sin_tema.replace(t, "")
+    for a, b in re.findall(pat, sin_tema, flags=re.I):
         v = float((a or b).replace(",", "."))
         if not any(abs(v - r) < 0.011 or ("." not in (a or b) and "," not in (a or b) and v == round(r))
                    for r in reales):
