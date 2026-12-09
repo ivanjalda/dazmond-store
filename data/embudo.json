@@ -1,6 +1,6 @@
 {
   "confianza": "pocos_datos",
-  "mensaje": "Pocos datos (73 fichas vistas; hacen falta 100): muestro las cifras pero no saco conclusiones todavía.",
+  "mensaje": "Pocos datos (74 fichas vistas; hacen falta 100): muestro las cifras pero no saco conclusiones todavía.",
   "umbrales": {
     "min_fichas_global": 100,
     "min_vistas_pieza": 30,
@@ -10,9 +10,9 @@
     "min_clics_reforzar": 2
   },
   "global_30d": {
-    "visitantes": 100,
-    "sesiones": 101,
-    "fichas": 73,
+    "visitantes": 101,
+    "sesiones": 102,
+    "fichas": 74,
     "carritos": 0,
     "clics_comprar": 0,
     "ventas_30d": 0,
@@ -21,9 +21,9 @@
     "dias_con_datos": 5
   },
   "global_hoy": {
-    "visitantes": 12,
-    "sesiones": 13,
-    "fichas": 6,
+    "visitantes": 13,
+    "sesiones": 14,
+    "fichas": 7,
     "carritos": 0,
     "pagar": 0
   },
@@ -336,7 +336,7 @@
     }
   },
   "claves_ambiguas": 201,
-  "actualizado": "2026-12-09 17:01 UTC",
+  "actualizado": "2026-12-09 17:52 UTC",
   "fecha": "2026-12-09",
   "alerta_pago": {
     "ultimo_aviso": "",
@@ -507,12 +507,7 @@
           0,
           0
         ],
-        "shopify-design-women-long-sleeve-blouse-4": [
-          4,
-          0,
-          0
-        ],
-        "shopify-design-women-s-long-sleeve-v-neck-ruffle-mini-dress-7": [
+        "shopify-design-womens-v-neck-zip-top": [
           4,
           0,
           0
@@ -522,7 +517,12 @@
           0,
           0
         ],
-        "shopify-design-womens-v-neck-zip-top": [
+        "shopify-design-women-long-sleeve-blouse-4": [
+          4,
+          0,
+          0
+        ],
+        "shopify-design-women-s-long-sleeve-v-neck-ruffle-mini-dress-7": [
           4,
           0,
           0
@@ -531,13 +531,18 @@
     },
     {
       "fecha": "2026-12-09",
-      "visitantes": 12,
-      "sesiones": 13,
+      "visitantes": 13,
+      "sesiones": 14,
       "paginas": 15,
-      "fichas": 6,
+      "fichas": 7,
       "carritos": 0,
       "pagar": 0,
       "prod": {
+        "interestprint-design-mens-long-sleeve-flap-pocket-shirt-10": [
+          1,
+          0,
+          0
+        ],
         "printful-359095524": [
           1,
           0,
