@@ -1,41 +1,45 @@
 {
-  "actualizado": "2026-12-09 19:48 UTC",
+  "actualizado": "2026-12-09 20:48 UTC",
   "desde": "20261205",
   "hoy": {
-    "visitantes": 14,
-    "visitantes_nuevos": 14,
-    "sesiones": 16,
-    "paginas": 17,
-    "fichas": 7,
+    "visitantes": 15,
+    "visitantes_nuevos": 15,
+    "sesiones": 17,
+    "paginas": 18,
+    "fichas": 9,
     "carritos": 0,
     "pagar_web": 0,
-    "sesiones_con_ficha": 7,
+    "sesiones_con_ficha": 9,
     "sesiones_con_carrito": 0,
     "sesiones_con_pagar": 0,
     "procedencia": {
+      "directo": 7,
       "facebook": 7,
-      "directo": 6,
       "google": 3
     },
     "dispositivo": {
       "ordenador": 7,
-      "movil": 9
+      "movil": 10
     },
     "idioma": {
-      "en": 13,
+      "en": 14,
       "es": 3
     },
     "zona_horaria": {
-      "America/Los_Angeles": 8,
-      "America/Caracas": 3,
+      "America/Los_Angeles": 9,
       "America/New_York": 3,
-      "UTC": 1,
-      "Europe/Berlin": 1
+      "America/Caracas": 3,
+      "Europe/Berlin": 1,
+      "UTC": 1
     },
     "productos_mas_vistos": [
       [
         "Vestido de Manga Larga Mármol",
         5
+      ],
+      [
+        "Camisa de manga larga casual · Blanco",
+        1
       ],
       [
         "Camisa Pure Rhythm de Manga Larga",
@@ -44,38 +48,42 @@
       [
         "Pantalón de chándal estampado All-Over",
         1
+      ],
+      [
+        "Bóxer de rayas regimental",
+        1
       ]
     ],
     "productos_en_carrito": [],
     "productos_a_pagar": []
   },
   "ultimos_7_dias": {
-    "visitantes": 102,
-    "visitantes_nuevos": 102,
-    "sesiones": 104,
-    "paginas": 111,
-    "fichas": 74,
+    "visitantes": 103,
+    "visitantes_nuevos": 103,
+    "sesiones": 105,
+    "paginas": 112,
+    "fichas": 76,
     "carritos": 0,
     "pagar_web": 0,
-    "sesiones_con_ficha": 74,
+    "sesiones_con_ficha": 76,
     "sesiones_con_carrito": 0,
     "sesiones_con_pagar": 0,
     "procedencia": {
       "facebook": 57,
-      "directo": 41,
+      "directo": 42,
       "google": 5,
       "utm_threads": 1
     },
     "dispositivo": {
       "ordenador": 62,
-      "movil": 42
+      "movil": 43
     },
     "idioma": {
-      "en": 97,
+      "en": 98,
       "es": 7
     },
     "zona_horaria": {
-      "America/Los_Angeles": 58,
+      "America/Los_Angeles": 59,
       "Asia/Shanghai": 18,
       "America/New_York": 14,
       "UTC": 4,
@@ -83,8 +91,8 @@
       "Etc/Unknown": 2,
       "Europe/Berlin": 1,
       "Asia/Oral": 1,
-      "America/Toronto": 1,
       "Europe/Madrid": 1,
+      "America/Toronto": 1,
       "America/Bogota": 1
     },
     "productos_mas_vistos": [
@@ -109,19 +117,19 @@
         5
       ],
       [
-        "Camiseta Sin Mangas Gráfica",
-        4
-      ],
-      [
         "Túnica Dandelion Breeze Asimétrica",
         4
       ],
       [
-        "Vestido Mini Crimson Nebula",
+        "Blusa de Terciopelo de Seda Golden Heraldry",
         4
       ],
       [
-        "Blusa de Terciopelo de Seda Golden Heraldry",
+        "Camiseta Sin Mangas Gráfica",
+        4
+      ],
+      [
+        "Vestido Mini Crimson Nebula",
         4
       ],
       [
