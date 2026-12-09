@@ -1,11 +1,11 @@
 {
-  "actualizado": "2026-12-09 14:48 UTC",
+  "actualizado": "2026-12-09 15:48 UTC",
   "desde": "20261205",
   "hoy": {
-    "visitantes": 10,
-    "visitantes_nuevos": 10,
-    "sesiones": 10,
-    "paginas": 11,
+    "visitantes": 12,
+    "visitantes_nuevos": 12,
+    "sesiones": 12,
+    "paginas": 13,
     "fichas": 5,
     "carritos": 0,
     "pagar_web": 0,
@@ -14,18 +14,22 @@
     "sesiones_con_pagar": 0,
     "procedencia": {
       "facebook": 7,
-      "directo": 3
+      "directo": 4,
+      "google": 1
     },
     "dispositivo": {
-      "ordenador": 7,
-      "movil": 3
+      "movil": 5,
+      "ordenador": 7
     },
     "idioma": {
-      "en": 10
+      "en": 11,
+      "es": 1
     },
     "zona_horaria": {
       "America/Los_Angeles": 7,
-      "America/New_York": 3
+      "America/New_York": 3,
+      "Europe/Berlin": 1,
+      "America/Caracas": 1
     },
     "productos_mas_vistos": [
       [
@@ -37,10 +41,10 @@
     "productos_a_pagar": []
   },
   "ultimos_7_dias": {
-    "visitantes": 98,
-    "visitantes_nuevos": 98,
-    "sesiones": 98,
-    "paginas": 105,
+    "visitantes": 100,
+    "visitantes_nuevos": 100,
+    "sesiones": 100,
+    "paginas": 107,
     "fichas": 72,
     "carritos": 0,
     "pagar_web": 0,
@@ -49,17 +53,17 @@
     "sesiones_con_pagar": 0,
     "procedencia": {
       "facebook": 57,
-      "directo": 38,
-      "google": 2,
+      "directo": 39,
+      "google": 3,
       "utm_threads": 1
     },
     "dispositivo": {
-      "ordenador": 62,
-      "movil": 36
+      "movil": 38,
+      "ordenador": 62
     },
     "idioma": {
-      "en": 94,
-      "es": 4
+      "en": 95,
+      "es": 5
     },
     "zona_horaria": {
       "America/Los_Angeles": 57,
@@ -67,10 +71,12 @@
       "America/New_York": 14,
       "UTC": 3,
       "Etc/Unknown": 2,
+      "Europe/Berlin": 1,
+      "America/Caracas": 1,
       "Asia/Oral": 1,
-      "Europe/Madrid": 1,
+      "America/Toronto": 1,
       "America/Bogota": 1,
-      "America/Toronto": 1
+      "Europe/Madrid": 1
     },
     "productos_mas_vistos": [
       [
@@ -94,7 +100,11 @@
         5
       ],
       [
-        "Vestido Mini Crimson Nebula",
+        "Blusa de Terciopelo de Seda Golden Heraldry",
+        4
+      ],
+      [
+        "Camiseta Sin Mangas Gráfica",
         4
       ],
       [
@@ -102,11 +112,7 @@
         4
       ],
       [
-        "Blusa de Terciopelo de Seda Golden Heraldry",
-        4
-      ],
-      [
-        "Camiseta Sin Mangas Gráfica",
+        "Vestido Mini Crimson Nebula",
         4
       ],
       [
