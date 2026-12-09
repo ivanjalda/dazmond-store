@@ -1,15 +1,15 @@
 {
   "key": "",
   "owner": "891c8a9d330d7ced174a2a53929b4b26e365eca63e3fd0649e6c10ab07123735",
-  "updated": "2026-12-09 07:54 UTC",
+  "updated": "2026-12-09 08:47 UTC",
   "totals": {
     "catalogo": 2774,
-    "a_la_vista": 1006,
-    "disenos_a_la_vista": 631,
-    "ocultos": 1768,
+    "a_la_vista": 1011,
+    "disenos_a_la_vista": 634,
+    "ocultos": 1763,
     "ia_revisados": 2708,
     "ia_pendientes": 0,
-    "con_boton_de_pago": 1006,
+    "con_boton_de_pago": 1011,
     "sin_boton_de_pago": 0,
     "seccion_dudosa": 0,
     "ventas_30_dias": 0,
@@ -19,7 +19,7 @@
   "reasons": {
     "Oculto": 359,
     "Vigilante": 1,
-    "Archivado": 508,
+    "Archivado": 503,
     "Ya no está en el proveedor": 100,
     "No es un producto (venía de Shopify)": 1,
     "Lo quitaste tú (AGOTADO)": 799
@@ -34,12 +34,12 @@
       "ocultos": 138
     },
     "Shopify": {
-      "visibles": 182,
-      "ocultos": 943
+      "visibles": 185,
+      "ocultos": 940
     },
     "InterestPrint": {
-      "visibles": 120,
-      "ocultos": 337
+      "visibles": 122,
+      "ocultos": 335
     }
   },
   "guard": [
@@ -5920,28 +5920,10 @@
       "why": "Lo quitaste tú (AGOTADO)"
     },
     {
-      "id": "interestprint-design-long-sleeve-mesh-top",
-      "n": "Camiseta Mesh Blanca · DAZMOND & Co.",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/c6464bfc750b1c1a2b99.jpg",
-      "c": "mujer/camisetas-blusas-tops",
-      "pr": 21.99,
-      "why": "Archivado: imagen"
-    },
-    {
       "id": "interestprint-design-lace-trim-thong",
       "n": "Tanga de encaje estampada · Blanco",
       "s": "InterestPrint",
       "img": "assets/products/shop/8277b91c9f2d885c73d2.jpg",
-      "c": "mujer/ropa-interior",
-      "pr": 19.99,
-      "why": "Archivado: imagen"
-    },
-    {
-      "id": "interestprint-design-lace-trim-thong-1",
-      "n": "Tanga de encaje estampada · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/b35a8120e3553ecd688d.jpg",
       "c": "mujer/ropa-interior",
       "pr": 19.99,
       "why": "Archivado: imagen"
@@ -6091,24 +6073,6 @@
       "why": "Lo quitaste tú (AGOTADO)"
     },
     {
-      "id": "shopify-design-all-over-print-womens-cotton-underwear-1",
-      "n": "Braguita Melting Pink Diamonds",
-      "s": "Shopify",
-      "img": "assets/products/shop/48102c117c38c51a2423.jpg",
-      "c": "mujer/ropa-interior",
-      "pr": 21.99,
-      "why": "Archivado: imagen"
-    },
-    {
-      "id": "shopify-design-all-over-print-womens-cotton-underwear-5",
-      "n": "Braguita de Algodón Crimson Kisses",
-      "s": "Shopify",
-      "img": "assets/products/shop/aa6cc3e287a75ea2820d.jpg",
-      "c": "mujer/ropa-interior",
-      "pr": 21.99,
-      "why": "Archivado: imagen"
-    },
-    {
       "id": "shopify-braguita-daz-de-mujer",
       "n": "Braguita Rosa Estampada Daz · White / Multi / Black",
       "s": "Shopify",
@@ -6161,15 +6125,6 @@
       "c": "hombre/cinturon",
       "pr": 21.99,
       "why": "Lo quitaste tú (AGOTADO)"
-    },
-    {
-      "id": "shopify-design-womens-asymmetrical-neck-button-up-shirt-1",
-      "n": "Camisa Asimétrica Bohemian Diamond",
-      "s": "Shopify",
-      "img": "assets/products/shop/92e62d5f711c6b65ca27.jpg",
-      "c": "mujer/camisas",
-      "pr": 22.99,
-      "why": "Archivado: imagen"
     },
     {
       "id": "shopify-camiseta-corta-daz-premium",
@@ -16115,15 +16070,15 @@
     "CSV leído: telegram.csv",
     "Printify: 185 piezas leídas",
     "Printful: 769 piezas (0 actualizadas ahora)",
-    "⏱ lectura de proveedores: 16 s",
-    "Productos en catálogo: 2774 · a la vista: 1007 · archivados: 1408",
+    "⏱ lectura de proveedores: 24 s",
+    "Productos en catálogo: 2774 · a la vista: 1012 · archivados: 1403",
     "⏱ catálogo, precios y limpieza: 0 s",
     "Stripe: ventas leídas de 0 productos",
     "Firebase: visitas leídas de 2667 piezas",
     "⏱ ventas, visitas y cupones: 3 s",
     "Campaña activa: gala-invierno · 543 ofertas · 24 regalos",
     "⏱ revisión con IA: 0 s",
-    "⏱ vigilante: 2 s",
+    "⏱ vigilante: 0 s",
     "⏱ estudio de fotos: 0 s",
     "⏱ enlaces de pago: 0 s",
     "Cambio actualizado: 1 USD = 0.922 EUR",
