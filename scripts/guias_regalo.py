@@ -384,7 +384,8 @@ def write_guias(show, site):
         "fecha": hoy_.isoformat(),
         "temporadas": [{"clave": k, "fiesta": f.isoformat(), "dias_laborables": dias_laborables(hoy_, f)} for k, f in activas],
         "guias": [{"temporada": o["season"], "clave": o["key"], "url_en": f"/gifts/{o['slug_en']}/", "url_es": f"/regalos/{o['slug_es']}/",
-                   "piezas": o["piezas"]} for o in todas],
+                   "piezas": o["piezas"],
+                   "ids": [p["id"] for p in o["items"]]} for o in todas],
         "tarjeta_regalo": bool(tarjeta)})
     return urls
 

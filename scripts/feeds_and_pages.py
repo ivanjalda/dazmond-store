@@ -22,6 +22,7 @@ from datetime import timedelta
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from dz_common import NOW, ROOT, TODAY, envio_veraz, load_json  # noqa: E402
+from pines_ricos import metas as pines_metas  # noqa: E402  (etiquetas Open Graph de producto para Pinterest y Meta)
 
 # Envío en cada artículo del catálogo (lo que dice la política de envíos de la web): gratis, 2-7 días laborables
 # de confección y 5-15 de entrega. Así Google y Bing no usan las tarifas antiguas de la cuenta.
@@ -172,15 +173,13 @@ def product_page(p, site, cat_names):
 <link rel="alternate" hreflang="en" href="{url}">
 <link rel="alternate" hreflang="es" href="{url}?lang=es">
 <link rel="alternate" hreflang="x-default" href="{url}">
-<meta property="og:type" content="product">
+{pines_metas(p, price, site)}
 <meta property="og:title" content="{titulo}">
 <meta property="og:description" content="{meta_desc}">
 <meta property="og:locale" content="en_US">
 <meta property="og:locale:alternate" content="es_US">
 <meta property="og:image" content="{esc(imgs[0] if imgs else '')}">
 <meta property="og:url" content="{url}">
-<meta property="product:price:amount" content="{price:.2f}">
-<meta property="product:price:currency" content="USD">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#000000">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -785,12 +784,19 @@ def main():
         portada_estatica(site, landings)
     except Exception as e:
         print(f"[escaparates] portada estática en la próxima vuelta: {e}")
+    try:  # bloque «Más de esta colección» en cada ficha (enlaces a /shop/, /collections/ y /gifts/ ya escritos); si falla, las fichas quedan igual
+        from enlazado_interno import inyectar
+        con, total, _enl = inyectar(show, site)
+        print(f"[escaparates] enlazado interno: {con}/{total} fichas con enlaces a colecciones")
+    except Exception as e:
+        print(f"[escaparates] enlazado interno no añadido: {type(e).__name__}: {e}")
     urls = [f"{site}/"] + policy_pages(cfg, site) + landings + [f"{site}/p/{p['id']}/" for p in show]
     with open(os.path.join(ROOT, "sitemap.xml"), "w", encoding="utf-8") as f:
         f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
                 + "\n".join(f"<url><loc>{u}</loc><lastmod>{TODAY}</lastmod></url>" for u in urls) + "\n</urlset>\n")
     with open(os.path.join(ROOT, "robots.txt"), "w", encoding="utf-8") as f:
-        f.write(f"User-agent: *\nAllow: /\nDisallow: /scripts/\nDisallow: /data/suppliers/\nSitemap: {site}/sitemap.xml\n")
+        f.write(f"User-agent: *\nAllow: /\nDisallow: /scripts/\nDisallow: /data/suppliers/\nSitemap: {site}/sitemap.xml\n"
+                f"Sitemap: {site}/sitemap-imagenes.xml\n")
     print(f"[escaparates] {len(landings)} páginas de búsqueda, {len(show)} páginas de producto y 2 catálogos listos ({site}/feeds/catalogo-es.xml)")
     return 0
 
