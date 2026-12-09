@@ -1,0 +1,57 @@
+{
+ "motor": "evolucion",
+ "fecha": "2026-12-09",
+ "firma": "— Maison · equipo de BELLATRIX (DAZMOND)",
+ "estado": "ok",
+ "resumen": "1 reformas/sustituciones propuestas · 2 motores nuevos propuestos para huecos (nada se aplica solo)",
+ "sustituciones": [
+  {
+   "unidad": "medico-y-mejora.yml",
+   "tipo": "workflow",
+   "score": 70,
+   "area": "Fiabilidad y coste",
+   "punto_flojo": "fiab",
+   "reforma": "Arreglar primero la fiabilidad: revisar el último error, añadir reintentos y degradar con elegancia si falla la fuente.",
+   "sustitutos": [
+    {
+     "id": "presupuesto_minutos",
+     "idea": "Medir los minutos de Actions por workflow y proponer qué agrupar o espaciar"
+    },
+    {
+     "id": "pruebas_de_humo",
+     "idea": "Prueba de humo semanal de las páginas clave en móvil"
+    }
+   ],
+   "accion": "PROPUESTA: conservar el actual hasta aprobar; no se apaga ni se borra solo."
+  }
+ ],
+ "huecos": [
+  {
+   "area": "Retención y recuperación",
+   "motores_actuales": 1,
+   "id": "encuesta_baja",
+   "idea": "Encuesta de una pregunta para quien cancela o deja de abrir mensajes"
+  },
+  {
+   "area": "Retención y recuperación",
+   "motores_actuales": 1,
+   "id": "hitos_cliente",
+   "idea": "Mensajes de hito (primer mes, tercer mes) con un consejo útil"
+  }
+ ],
+ "cobertura_por_area": {
+  "SEO y páginas nuevas": 20,
+  "Ventas y conversión": 40,
+  "Captación por email": 9,
+  "Redes sociales": 20,
+  "Marketplaces y afiliados": 4,
+  "Comunidad y soporte": 14,
+  "Datos y producto": 12,
+  "Calidad y cumplimiento": 14,
+  "Fiabilidad y coste": 28,
+  "Analítica y competencia": 16,
+  "Retención y recuperación": 1,
+  "Mercados e idiomas": 6
+ },
+ "solo_propone": true
+}

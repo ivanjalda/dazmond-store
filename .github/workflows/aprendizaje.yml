@@ -1,0 +1,41 @@
+name: Capa de aprendizaje (puntúa motores y propone cambios)
+
+# Un motor puntúa la utilidad de cada motor en sus últimas 30 ejecuciones y otro propone sustitutos para el 10 % peor
+# y motores nuevos para los huecos. SOLO PROPONE: nunca borra ni apaga nada. Dura menos de 2 minutos.
+on:
+  schedule:
+    - cron: "31 14 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: read
+
+concurrency:
+  group: capa-aprendizaje
+  cancel-in-progress: false
+
+jobs:
+  aprendizaje:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    env:
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      GITHUB_REPOSITORY: ${{ github.repository }}
+      PYTHONDONTWRITEBYTECODE: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Aprendizaje (puntúa la utilidad de cada motor)
+        run: python aprendizaje/aprendizaje.py
+      - name: Evolución (propone sustitutos y motores nuevos)
+        run: python aprendizaje/evolucion.py
+      - name: Guardar
+        run: |
+          git config user.name "capa-aprendizaje-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add equipo/estado/aprendizaje.json equipo/estado/aprendizaje_historial.json equipo/estado/evolucion.json equipo/estado/evolucion_historial.json equipo/propuestas/evolucion.md
+          git diff --cached --quiet || git commit -m "Capa de aprendizaje: puntuación de motores y propuestas de evolución"
+          for i in 1 2 3; do git pull --rebase -X ours && git push && break || sleep 6; done
