@@ -1,0 +1,19 @@
+{
+ "motor": "secuencias_brevo",
+ "grupo": "ventas",
+ "nombre": "Redactor de secuencias de correo",
+ "fecha": "2026-12-09",
+ "ok": true,
+ "seg": 0.1,
+ "ventas": true,
+ "resumen": "6 correos de la secuencia actualizados con 4 productos de hoy; cupón detectado.",
+ "acciones": [
+  "Cargar la secuencia en Brevo como borrador y activarla con el visto bueno del dueño"
+ ],
+ "necesita_dueno": [],
+ "datos": {
+  "correos": 6,
+  "cupon": true
+ },
+ "firma": "— Maison · Salón de Ventas, equipo de BELLATRIX (DAZMOND)"
+}

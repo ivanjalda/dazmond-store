@@ -1,0 +1,19 @@
+{
+ "motor": "cobro_publico",
+ "grupo": "observatorio",
+ "nombre": "Comprobador del cobro",
+ "fecha": "2026-12-09",
+ "ok": true,
+ "seg": 0.5,
+ "ventas": false,
+ "resumen": "1010 de 1010 fichas (100.0 %) con botón de pago de Stripe; 0 con enlace distinto al catálogo; 0 sin enlace.",
+ "acciones": [],
+ "necesita_dueno": [],
+ "datos": {
+  "con": 1010,
+  "sin": 0,
+  "pct": 100.0,
+  "distinto": 0
+ },
+ "firma": "— Maison · Observatorio, equipo de BELLATRIX (DAZMOND)"
+}

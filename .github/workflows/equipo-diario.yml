@@ -1,0 +1,48 @@
+name: Equipo Maison (motores diarios)
+
+on:
+  schedule:
+    - cron: "43 9 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: equipo
+  cancel-in-progress: false
+
+jobs:
+  equipo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    env:
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
+      GEMINI_API_KEY_3: ${{ secrets.GEMINI_API_KEY_3 }}
+      GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+      OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Motores del equipo (todos en una vuelta, en paralelo)
+        run: python equipo/ejecutar.py
+
+      - name: Guardar el trabajo del equipo
+        run: |
+          git config user.name "Maison-bot"
+          git config user.email "Maison-bot@users.noreply.github.com"
+          PATHS="equipo INFORME_AL_DIRECTOR.md MOTORES.md llms.txt 404.html data/seo_aplicado.json data/cobro_publico.json"
+          git add -A $PATHS
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Equipo Maison: informe al director y motores del día"
+          for i in 1 2 3 4 5; do
+            git push -q && break
+            echo "Otro flujo guardó antes: junto y reintento ($i)"
+            git pull -q --rebase -X theirs origin main || { git rebase --abort 2>/dev/null; git fetch -q origin main; git reset -q --soft FETCH_HEAD; git commit -q -m "Equipo Maison: informe al director y motores del día" || true; }
+            sleep $((i * 4))
+          done

@@ -123,6 +123,16 @@ def titulo_seo(*candidatos):
     return ult[:TITULO_MAX - 1].rsplit(" ", 1)[0].rstrip(" ,;:·—-|") + "…"
 
 
+_SEO = {}
+
+
+def seo_aplicado(pid):
+    """Título, descripción y texto alternativo ya verificados por el equipo (data/seo_aplicado.json); {} si no hay."""
+    if "d" not in _SEO:
+        _SEO["d"] = (load_json("seo_aplicado.json", {}) or {}).get("productos", {})
+    return _SEO["d"].get(pid, {})
+
+
 def product_page(p, site, cat_names):
     name_es, name_en = p.get("name_es", ""), p.get("name_en", "")
     price = (p.get("offer") or {}).get("price_usd", p["price_usd"])
@@ -146,7 +156,10 @@ def product_page(p, site, cat_names):
                                                                         "maxValue": ENVIO_ENTREGA[1], "unitCode": "DAY"}}}},
     }
     sizes = " · ".join(esc(s) for s in p.get("sizes", []))
-    titulo = esc(titulo_seo(f"{name_en} — DAZMOND & Co.", f"{name_en} — DAZMOND", f"{name_en} | DAZMOND", name_en))
+    seo = seo_aplicado(p["id"])
+    titulo = esc(seo.get("title") or titulo_seo(f"{name_en} — DAZMOND & Co.", f"{name_en} — DAZMOND", f"{name_en} | DAZMOND", name_en))
+    meta_desc = esc(seo.get("meta") or envio_veraz(p.get('desc_en', ''))[:155])
+    alt0 = esc(seo.get("alt") or name_en)
     buy = (p.get("offer") or {}).get("payment_link") or p.get("stripe_payment_link") or ""
     return f"""<!DOCTYPE html>
 <html lang="en">
@@ -154,14 +167,14 @@ def product_page(p, site, cat_names):
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>{titulo}</title>
-<meta name="description" content="{esc(envio_veraz(p.get('desc_en', ''))[:155])}">
+<meta name="description" content="{meta_desc}">
 <link rel="canonical" href="{url}">
 <link rel="alternate" hreflang="en" href="{url}">
 <link rel="alternate" hreflang="es" href="{url}?lang=es">
 <link rel="alternate" hreflang="x-default" href="{url}">
 <meta property="og:type" content="product">
 <meta property="og:title" content="{titulo}">
-<meta property="og:description" content="{esc(envio_veraz(p.get('desc_en', ''))[:155])}">
+<meta property="og:description" content="{meta_desc}">
 <meta property="og:locale" content="en_US">
 <meta property="og:locale:alternate" content="es_US">
 <meta property="og:image" content="{esc(imgs[0] if imgs else '')}">
@@ -190,7 +203,7 @@ def product_page(p, site, cat_names):
 </header>
 <nav class="mainnav" id="mainNav"></nav><div class="megamenu" id="megaMenu" hidden></div>
 <main id="app" tabindex="-1">
-  <section class="section"><div class="pdp"><div class="gallery">{''.join(f'<div class="shot"><img src="{esc(u)}" alt="{esc(name_es)}"></div>' for u in imgs[:6])}</div>
+  <section class="section"><div class="pdp"><div class="gallery">{''.join(f'<div class="shot"><img src="{esc(u)}" alt="{alt0 if i == 0 else esc(name_en) + " — view " + str(i + 1)}"></div>' for i, u in enumerate(imgs[:6]))}</div>
   <div class="pdp-info"><p class="crumbs">{esc(cat[1])}</p><h1>{esc(name_en)}</h1><div class="pdp-price">${price:,.2f}</div>
   <p class="note">{sizes}</p>{f'<a class="btn btn-solid btn-block" href="{esc(buy)}">Buy now · Comprar</a>' if buy else ''}
   <p class="muted" style="margin-top:20px;white-space:pre-line">{esc(envio_veraz(p.get('desc_en', '')))}</p>

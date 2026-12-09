@@ -1,0 +1,19 @@
+{
+ "motor": "precios_coherencia",
+ "grupo": "ventas",
+ "nombre": "Revisor de precios",
+ "fecha": "2026-12-09",
+ "ok": true,
+ "seg": 0.0,
+ "ventas": true,
+ "resumen": "91 precios atípicos frente a su categoría; 0 productos que pierden dinero tras la comisión de Stripe.",
+ "acciones": [
+  "Revisar 91 precios atípicos"
+ ],
+ "necesita_dueno": [],
+ "datos": {
+  "atipicos": 91,
+  "perdida": 0
+ },
+ "firma": "— Maison · Salón de Ventas, equipo de BELLATRIX (DAZMOND)"
+}

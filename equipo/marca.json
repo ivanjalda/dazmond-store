@@ -1,0 +1,127 @@
+{
+ "nombre": "DAZMOND & Co.",
+ "nombre_corto": "DAZMOND",
+ "dominio": "dazmond.com",
+ "repo": "dazmond-store",
+ "equipo": "Maison",
+ "jefe": "BELLATRIX",
+ "direccion": "RIGEL",
+ "email": "info@dazmond.com",
+ "logo": "https://dazmond.com/assets/brand/logo-512.jpg",
+ "tipo": "lujo",
+ "grupos": {
+  "escaparate": {
+   "puesto": "Escaparate (SEO y catálogo)",
+   "persona": "Cuida que cada ficha se vea y se encuentre perfecta. Le obsesionan los títulos, las fotos y los datos. KPI: fichas con SEO verificado, errores de catálogo."
+  },
+  "ventas": {
+   "puesto": "Salón de Ventas",
+   "persona": "Trae clientes y pedidos con métodos gratis: Pinterest, TikTok, correo, foros, creadores, packs. KPI: visitas con origen medido, correos captados, conversión de ficha."
+  },
+  "observatorio": {
+   "puesto": "Observatorio",
+   "persona": "Mide: visitas, cobro, crecimiento del catálogo. Si no se mide, no existe. KPI: medición conectada, fichas con cobro."
+  },
+  "guardia": {
+   "puesto": "Guardia",
+   "persona": "Seguridad, privacidad y funcionamiento. Nada de secretos expuestos, nada de promesas que la web no cumple. KPI: hallazgos abiertos, ejecuciones fallidas."
+  },
+  "direccion": {
+   "puesto": "Dirección del equipo",
+   "persona": "Resume y prioriza para el director."
+  }
+ },
+ "modificadores": [
+  "luxury",
+  "quiet luxury",
+  "made to order",
+  "gift for him",
+  "gift for her"
+ ],
+ "hashtags": [
+  "#DAZMOND",
+  "#LuxuryStyle",
+  "#QuietLuxury",
+  "#GiftIdeas",
+  "#MadeToOrder"
+ ],
+ "descripcion_ia": "American luxury fashion with original designs, made to order for women and men, with free tracked shipping.",
+ "tableros": [
+  "Luxury Menswear",
+  "Luxury Womenswear",
+  "Gift Ideas for Him",
+  "Gift Ideas for Her",
+  "Winter Gala Holiday Style",
+  "Home & Decor"
+ ],
+ "formatos_video": [
+  "POV: you walk in and the {n} steals the room.",
+  "Quiet luxury, loud impact: the {n}.",
+  "The gift they will actually keep: {n}.",
+  "Made to order, never mass-produced: meet the {n}.",
+  "3 ways to style the {n} this season."
+ ],
+ "preguntas_foros": [
+  [
+   "How do I dress well on a budget without looking cheap?",
+   "Start with fewer, better pieces in neutral colors (black, white, navy), check the fabric weight and the stitching, and make sure the fit is right before the brand. One well-fitting shirt beats three loose ones."
+  ],
+  [
+   "What are good gifts for a man who has everything?",
+   "Something he would not buy himself but will use daily: a quality knit beanie, a robe or pajama set, a well-cut polo. Made-to-order pieces feel more personal because they are not mass-produced."
+  ],
+  [
+   "What does 'made to order' mean for clothing quality and delivery?",
+   "The piece is produced after you order, which avoids overstock but adds production time (here 2 to 7 business days plus tracked delivery). Always check the size guide because made-to-order items are usually not returnable for change of mind."
+  ]
+ ],
+ "segmentos_creadores": [
+  "menswear and quiet luxury style",
+  "womenswear and elegant outfits",
+  "gift guides and holiday style",
+  "home decor and lifestyle"
+ ],
+ "hoja_estilos": "/assets/style.css",
+ "no_cuentan": {
+  "dz_common.py": "ayuda común",
+  "motores_util.py": "ayuda común",
+  "mirror_shopify_images.py": "heredado de la mudanza de Shopify (ya cerrada)",
+  "shopify_import.py": "heredado de la mudanza de Shopify (ya cerrada)",
+  "printify_migrate.py": "mudanza de Printify ya terminada"
+ },
+ "existentes": {},
+ "motores": [
+  "seo_titulos_aplicar",
+  "huecos_palabras_clave",
+  "landings_nuevas",
+  "enlaces_internos",
+  "alt_imagenes",
+  "merchant_atributos",
+  "feeds_salud",
+  "llms_robots",
+  "descripciones_calidad",
+  "traduccion_paridad",
+  "pines_pinterest",
+  "ganchos_tiktok",
+  "secuencias_brevo",
+  "paquetes_cruzadas",
+  "empuje_semana",
+  "precios_coherencia",
+  "fechas_clave",
+  "respuestas_foros",
+  "creadores_alianzas",
+  "cro_fichas",
+  "captacion_formulario",
+  "utm_canales",
+  "pagina_404",
+  "telemetria_visitas",
+  "cobro_publico",
+  "secretos_repo",
+  "contacto_marca",
+  "sitemap_cobertura"
+ ],
+ "promesa_envio": "Free shipping on every order, tracked delivery.",
+ "faq_envio": "Every piece is made to order: 2 to 7 business days to make it, then usually 5 to 15 business days of tracked delivery.",
+ "faq_devolucion": "Free replacement or full refund if it arrives damaged, defective or wrong (30 days); made-to-order pieces are not returnable for change of mind.",
+ "plazo_max_dias": 22
+}

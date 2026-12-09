@@ -31,7 +31,7 @@ jobs:
           mkdir -p _site
           rsync -a ./ _site/ \
             --exclude '.git' --exclude '.github' --exclude '_site' \
-            --exclude 'scripts' --exclude 'data/suppliers' --exclude '__pycache__' \
+            --exclude 'equipo' --exclude 'INFORME_AL_DIRECTOR.md' --exclude 'MOTORES.md' --exclude 'scripts' --exclude 'data/suppliers' --exclude '__pycache__' \
             --exclude '*.py' --exclude 'out' --exclude 'yarvis' --exclude 'marketplaces'
           du -sh _site
 

@@ -1,0 +1,20 @@
+{
+ "motor": "telemetria_visitas",
+ "grupo": "observatorio",
+ "nombre": "Comprobador de la medición de visitas",
+ "fecha": "2026-12-09",
+ "ok": true,
+ "seg": 0.0,
+ "ventas": false,
+ "resumen": "Medición de visitas CONECTADA: Cloudflare sí, script sí, Firebase sí; vistas por ficha leídas (30 d): 2826; panel propio activo.",
+ "acciones": [],
+ "necesita_dueno": [],
+ "datos": {
+  "cloudflare_token": true,
+  "script": true,
+  "firebase": true,
+  "vistas_fichas_30d": 2826,
+  "panel_propio": true
+ },
+ "firma": "— Maison · Observatorio, equipo de BELLATRIX (DAZMOND)"
+}

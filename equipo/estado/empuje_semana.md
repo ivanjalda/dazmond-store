@@ -1,0 +1,23 @@
+# Selector de la semana
+
+**12 productos para empujar esta semana en 7 categorías.**
+
+## Acciones
+- Destacar «Magenta Constellation Mini Dress» en portada, correo y redes
+
+| Producto | Precio | Categoría | Margen USD |
+|---|---|---|---|
+| Magenta Constellation Mini Dress | 23.99 | dresses and jumpsuits | 1.58 |
+| Marble Long Sleeve Dress | 24.99 | dresses and jumpsuits | 2.01 |
+| Dark Stellar Bikini | 23.99 | swimwear | 2.25 |
+| Deep Sleep Canvas Comforter | 107.99 | home decor | 18.87 |
+| Chromatic Splash Sweatshirt | 23.99 | jackets and sweaters | 2.39 |
+| Silk Velvet Blouse | 23.99 | tops and blouses | 1.94 |
+| Celestial Asymmetry Blouse | 22.99 | tops and blouses | 2.27 |
+| Sapphire Kisses & Diamonds Briefs | 21.99 | underwear | 2.04 |
+| Stellar Nexus Asymmetrical Shirt | 22.99 | shirts | 2.27 |
+| DAZ American Football | 46.99 | home decor | 5.54 |
+| Neon Diamonds Cotton Briefs | 21.99 | underwear | 2.04 |
+| Stellar Silhouette Sweatshirt | 23.99 | jackets and sweaters | 2.39 |
+
+— Maison · Salón de Ventas, equipo de BELLATRIX (DAZMOND)

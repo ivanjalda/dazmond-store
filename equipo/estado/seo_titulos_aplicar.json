@@ -1,0 +1,29 @@
+{
+ "motor": "seo_titulos_aplicar",
+ "grupo": "escaparate",
+ "nombre": "Aplicador de títulos SEO",
+ "fecha": "2026-12-09",
+ "ok": true,
+ "seg": 3.7,
+ "ventas": true,
+ "resumen": "310 fichas con título/descripción/alt reescritos y verificados en vivo; 190 rechazadas por calidad.",
+ "acciones": [
+  "Rechazadas (118): la descripción no termina en frase completa",
+  "Rechazadas (39): mezcla español en una página en inglés",
+  "Rechazadas (26): título repetido en otra ficha",
+  "Rechazadas (5): el título no lleva la marca"
+ ],
+ "necesita_dueno": [],
+ "datos": {
+  "aplicados": 310,
+  "rechazados": {
+   "la descripción no termina en frase completa": 118,
+   "título repetido en otra ficha": 26,
+   "el producto ya no está a la venta": 2,
+   "mezcla español en una página en inglés": 39,
+   "el título no lleva la marca": 5
+  },
+  "propuestos": 500
+ },
+ "firma": "— Maison · Escaparate (SEO y catálogo), equipo de BELLATRIX (DAZMOND)"
+}
