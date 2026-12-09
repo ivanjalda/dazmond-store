@@ -1,68 +1,74 @@
 {
-  "actualizado": "2026-12-09 01:52 UTC",
+  "actualizado": "2026-12-09 02:48 UTC",
   "desde": "20261205",
   "hoy": {
-    "visitantes": 3,
-    "visitantes_nuevos": 3,
-    "sesiones": 3,
-    "paginas": 3,
-    "fichas": 0,
+    "visitantes": 7,
+    "visitantes_nuevos": 7,
+    "sesiones": 7,
+    "paginas": 8,
+    "fichas": 5,
     "carritos": 0,
     "pagar_web": 0,
-    "sesiones_con_ficha": 0,
+    "sesiones_con_ficha": 5,
     "sesiones_con_carrito": 0,
     "sesiones_con_pagar": 0,
     "procedencia": {
-      "facebook": 3
+      "facebook": 7
     },
     "dispositivo": {
-      "ordenador": 3
+      "ordenador": 4,
+      "movil": 3
     },
     "idioma": {
-      "en": 3
+      "en": 7
     },
     "zona_horaria": {
-      "America/Los_Angeles": 3
+      "America/Los_Angeles": 7
     },
-    "productos_mas_vistos": [],
+    "productos_mas_vistos": [
+      [
+        "Vestido de Manga Larga Mármol",
+        5
+      ]
+    ],
     "productos_en_carrito": [],
     "productos_a_pagar": []
   },
   "ultimos_7_dias": {
-    "visitantes": 91,
-    "visitantes_nuevos": 91,
-    "sesiones": 91,
-    "paginas": 97,
-    "fichas": 67,
+    "visitantes": 95,
+    "visitantes_nuevos": 95,
+    "sesiones": 95,
+    "paginas": 102,
+    "fichas": 72,
     "carritos": 0,
     "pagar_web": 0,
-    "sesiones_con_ficha": 67,
+    "sesiones_con_ficha": 72,
     "sesiones_con_carrito": 0,
     "sesiones_con_pagar": 0,
     "procedencia": {
-      "facebook": 53,
+      "facebook": 57,
       "directo": 35,
       "google": 2,
       "utm_threads": 1
     },
     "dispositivo": {
-      "ordenador": 58,
-      "movil": 33
+      "ordenador": 59,
+      "movil": 36
     },
     "idioma": {
-      "en": 87,
+      "en": 91,
       "es": 4
     },
     "zona_horaria": {
-      "America/Los_Angeles": 53,
+      "America/Los_Angeles": 57,
       "Asia/Shanghai": 18,
       "America/New_York": 11,
       "UTC": 3,
       "Etc/Unknown": 2,
       "Asia/Oral": 1,
+      "America/Bogota": 1,
       "Europe/Madrid": 1,
-      "America/Toronto": 1,
-      "America/Bogota": 1
+      "America/Toronto": 1
     },
     "productos_mas_vistos": [
       [
@@ -74,12 +80,20 @@
         6
       ],
       [
+        "Vestido de Manga Larga Mármol",
+        5
+      ],
+      [
         "Blusa de Terciopelo Monograma Dorado",
         5
       ],
       [
         "Bolso Tote Diamond Plaque · Oyster",
         5
+      ],
+      [
+        "Blusa de Terciopelo de Seda Golden Heraldry",
+        4
       ],
       [
         "Vestido Mini Crimson Nebula",
@@ -94,16 +108,8 @@
         4
       ],
       [
-        "Blusa de Terciopelo de Seda Golden Heraldry",
-        4
-      ],
-      [
         "Braguita Imperial de Algodón",
         4
-      ],
-      [
-        "Camiseta Maison Logo",
-        3
       ]
     ],
     "productos_en_carrito": [],

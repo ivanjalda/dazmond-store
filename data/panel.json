@@ -1,33 +1,33 @@
 {
   "key": "",
   "owner": "891c8a9d330d7ced174a2a53929b4b26e365eca63e3fd0649e6c10ab07123735",
-  "updated": "2026-12-09 01:48 UTC",
+  "updated": "2026-12-09 02:47 UTC",
   "totals": {
     "catalogo": 2774,
-    "a_la_vista": 1008,
-    "disenos_a_la_vista": 633,
-    "ocultos": 1766,
+    "a_la_vista": 1006,
+    "disenos_a_la_vista": 631,
+    "ocultos": 1768,
     "ia_revisados": 2708,
     "ia_pendientes": 0,
-    "con_boton_de_pago": 1008,
+    "con_boton_de_pago": 1006,
     "sin_boton_de_pago": 0,
     "seccion_dudosa": 0,
     "ventas_30_dias": 0,
-    "visitas_30_dias": 2821,
+    "visitas_30_dias": 2826,
     "fotos_de_campana": 0
   },
   "reasons": {
     "Oculto": 359,
     "Vigilante": 1,
-    "Archivado": 506,
+    "Archivado": 508,
     "Ya no está en el proveedor": 100,
     "No es un producto (venía de Shopify)": 1,
     "Lo quitaste tú (AGOTADO)": 799
   },
   "suppliers": {
     "Printify": {
-      "visibles": 75,
-      "ocultos": 348
+      "visibles": 73,
+      "ocultos": 350
     },
     "Printful": {
       "visibles": 631,
@@ -166,6 +166,15 @@
       "v": 6
     },
     {
+      "id": "shopify-design-womens-long-sleeve-dress",
+      "n": "Vestido de Manga Larga Mármol",
+      "s": "Shopify",
+      "img": "assets/products/shop/6c6fd9b90655472ab146.jpg",
+      "c": "mujer/vestidos-monos-petos",
+      "pr": 24.99,
+      "v": 6
+    },
+    {
       "id": "printful-351492575-collegiate-navy",
       "n": "Polo Gold Crest · Collegiate Navy",
       "s": "Printful",
@@ -181,15 +190,6 @@
       "img": "https://files.cdn.printful.com/files/69c/69cde56bd526681458d9760dd94bcb79_preview.png",
       "c": "hombre/polos",
       "pr": 25.0,
-      "v": 5
-    },
-    {
-      "id": "printify-6b0a2360aec9e5ff69044e38-oyster",
-      "n": "Bolso Tote Diamond Plaque · Oyster",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0a2360aec9e5ff69044e38/119446/109797/diamond-plaque-tote.jpg?camera_label=front",
-      "c": "mujer/bolsos-carteras",
-      "pr": 27.99,
       "v": 5
     }
   ],
@@ -3436,6 +3436,15 @@
       "why": "Oculto"
     },
     {
+      "id": "printify-6b18b3514ec5fb41f309d494",
+      "n": "Corbata de patron celosía",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b18b3514ec5fb41f309d494/63353/99207/grand-lattice-202612042-pattern-necktie.jpg?camera_label=front",
+      "c": "hombre/corbatas",
+      "pr": 31.99,
+      "why": "Archivado: revision"
+    },
+    {
       "id": "printify-6b17538ac195ccefc1026b17",
       "n": "Corbata Baroque Medallion",
       "s": "Printify",
@@ -3479,6 +3488,15 @@
       "c": "decor",
       "pr": 51.99,
       "why": "Archivado: aprobacion"
+    },
+    {
+      "id": "printify-6b18b34cf1d10165df06049d",
+      "n": "Taza D Monogram III",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b18b34cf1d10165df06049d/62327/3387/d-monogram-iii-mug.jpg?camera_label=front",
+      "c": "decor",
+      "pr": 51.99,
+      "why": "Archivado: revision"
     },
     {
       "id": "printify-6b18a53923a19c64ed0dba7f",
@@ -16097,21 +16115,17 @@
     "CSV leído: telegram.csv",
     "Printify: 185 piezas leídas",
     "Printful: 769 piezas (0 actualizadas ahora)",
-    "⏱ lectura de proveedores: 27 s",
-    "Productos en catálogo: 2774 · a la vista: 1009 · archivados: 1406",
+    "⏱ lectura de proveedores: 31 s",
+    "Productos en catálogo: 2774 · a la vista: 1007 · archivados: 1408",
     "⏱ catálogo, precios y limpieza: 0 s",
     "Stripe: ventas leídas de 0 productos",
     "Firebase: visitas leídas de 2667 piezas",
     "⏱ ventas, visitas y cupones: 3 s",
     "Campaña activa: gala-invierno · 543 ofertas · 24 regalos",
-    "IA: 2 productos revisados (fotos, guía de tallas y textos) · quedan 0",
-    "⏱ revisión con IA: 101 s",
-    "⏱ vigilante: 18 s",
+    "⏱ revisión con IA: 0 s",
+    "⏱ vigilante: 2 s",
     "⏱ estudio de fotos: 0 s",
-    "Stripe: enlace normal listo para printify-6b18b3514ec5fb41f309d494",
-    "Stripe: enlace normal listo para printify-6b18b34cf1d10165df06049d",
-    "Stripe: 6 productos con enlace de pago nuevo en esta hora",
-    "⏱ enlaces de pago: 2 s",
+    "⏱ enlaces de pago: 0 s",
     "Cambio actualizado: 1 USD = 0.922 EUR",
     "Listo."
   ]
