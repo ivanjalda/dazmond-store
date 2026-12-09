@@ -1,15 +1,15 @@
 {
   "key": "",
   "owner": "891c8a9d330d7ced174a2a53929b4b26e365eca63e3fd0649e6c10ab07123735",
-  "updated": "2026-12-09 08:47 UTC",
+  "updated": "2026-12-09 09:47 UTC",
   "totals": {
     "catalogo": 2774,
-    "a_la_vista": 1011,
-    "disenos_a_la_vista": 634,
-    "ocultos": 1763,
+    "a_la_vista": 1024,
+    "disenos_a_la_vista": 637,
+    "ocultos": 1750,
     "ia_revisados": 2708,
     "ia_pendientes": 0,
-    "con_boton_de_pago": 1011,
+    "con_boton_de_pago": 1024,
     "sin_boton_de_pago": 0,
     "seccion_dudosa": 0,
     "ventas_30_dias": 0,
@@ -17,9 +17,9 @@
     "fotos_de_campana": 0
   },
   "reasons": {
-    "Oculto": 359,
+    "Oculto": 361,
     "Vigilante": 1,
-    "Archivado": 503,
+    "Archivado": 488,
     "Ya no está en el proveedor": 100,
     "No es un producto (venía de Shopify)": 1,
     "Lo quitaste tú (AGOTADO)": 799
@@ -34,12 +34,12 @@
       "ocultos": 138
     },
     "Shopify": {
-      "visibles": 185,
-      "ocultos": 940
+      "visibles": 186,
+      "ocultos": 939
     },
     "InterestPrint": {
-      "visibles": 122,
-      "ocultos": 335
+      "visibles": 134,
+      "ocultos": 323
     }
   },
   "guard": [
@@ -223,6 +223,15 @@
       "why": "Oculto"
     },
     {
+      "id": "interestprint-design-lace-trim-thong-2",
+      "n": "Tanga de encaje estampada · Blanco",
+      "s": "InterestPrint",
+      "img": "assets/products/shop/2f49178ce776f7a866a3.jpg",
+      "c": "mujer/ropa-interior",
+      "pr": 19.99,
+      "why": "Oculto"
+    },
+    {
       "id": "interestprint-design-lace-trim-thong-4",
       "n": "Tanga de encaje estampada · Blanco",
       "s": "InterestPrint",
@@ -236,6 +245,15 @@
       "n": "Tanga de encaje estampada · Blanco",
       "s": "InterestPrint",
       "img": "assets/products/shop/c407a86334b80feca9d6.jpg",
+      "c": "mujer/ropa-interior",
+      "pr": 19.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "interestprint-design-lace-trim-thong-9",
+      "n": "Tanga de encaje estampada · Blanco",
+      "s": "InterestPrint",
+      "img": "assets/products/shop/819002bf575a5bfc68c4.jpg",
       "c": "mujer/ropa-interior",
       "pr": 19.99,
       "why": "Oculto"
@@ -6478,51 +6496,6 @@
       "why": "Archivado: imagen"
     },
     {
-      "id": "interestprint-design-women-s-flare-sleeve-top-3",
-      "n": "Top de Manga Acampanada · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/5e43e93f92b6eb965471.jpg",
-      "c": "mujer/camisetas-blusas-tops",
-      "pr": 20.99,
-      "why": "Archivado: imagen"
-    },
-    {
-      "id": "interestprint-design-all-over-print-cropped-shirt",
-      "n": "Camiseta Cropped · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/1a94d4a23040519ff307.jpg",
-      "c": "mujer/camisetas-blusas-tops",
-      "pr": 21.99,
-      "why": "Archivado: imagen"
-    },
-    {
-      "id": "interestprint-design-womens-crop-tank-top-1",
-      "n": "Top corto monograma en blanco · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/1bae6e7a17111400c1ee.jpg",
-      "c": "mujer/camisetas-blusas-tops",
-      "pr": 23.99,
-      "why": "Archivado: imagen"
-    },
-    {
-      "id": "interestprint-design-womens-crop-tank-top-2",
-      "n": "Top corto monograma en blanco · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/8b108fd57d974a2871aa.jpg",
-      "c": "mujer/camisetas-blusas-tops",
-      "pr": 23.99,
-      "why": "Archivado: imagen"
-    },
-    {
-      "id": "interestprint-design-womens-crop-tank-top-6",
-      "n": "Top corto monograma en blanco · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/64f127da7828f627b797.jpg",
-      "c": "mujer/camisetas-blusas-tops",
-      "pr": 23.99,
-      "why": "Archivado: imagen"
-    },
-    {
       "id": "shopify-body-ajustado-daz-de-manga-corta-y-cuello-redondo-para-mujer",
       "n": "Body Ajustado de Manga Corta · Blanco",
       "s": "Shopify",
@@ -6856,24 +6829,6 @@
       "why": "Lo quitaste tú (AGOTADO)"
     },
     {
-      "id": "interestprint-design-all-over-print-tank-top-bkrev1-2",
-      "n": "Camiseta sin mangas All-over Print · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/cf834c79cddba6452afb.jpg",
-      "c": "hombre/camiseta",
-      "pr": 21.99,
-      "why": "Archivado: imagen"
-    },
-    {
-      "id": "interestprint-design-women-s-ruffle-sleeve-dress",
-      "n": "Vestido Midi Con Volantes · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/3562a6593c32b13f1fd0.jpg",
-      "c": "mujer/vestidos-monos-petos",
-      "pr": 23.99,
-      "why": "Archivado: imagen"
-    },
-    {
       "id": "shopify-cartera-fina-de-cuero-daz-luxury",
       "n": "Billetera de cuero DAZ Diamond",
       "s": "Shopify",
@@ -7144,15 +7099,6 @@
       "why": "Lo quitaste tú (AGOTADO)"
     },
     {
-      "id": "interestprint-design-womens-cropped-bolero-jacket",
-      "n": "Bolero Cosmic Glow",
-      "s": "InterestPrint",
-      "img": "assets/products/interestprint-design-womens-cropped-bolero-jacket-1.webp",
-      "c": "mujer/chaqueta-sudadera-sueter",
-      "pr": 22.99,
-      "why": "Archivado: imagen"
-    },
-    {
       "id": "shopify-cartera-daz-premium-de-cuero-sintetico-para-hombre",
       "n": "Cartera de piel sintética · Gris Y Negro",
       "s": "Shopify",
@@ -7205,15 +7151,6 @@
       "c": "hombre/gorro-bufanda",
       "pr": 23.99,
       "why": "Lo quitaste tú (AGOTADO)"
-    },
-    {
-      "id": "shopify-gorra-dazmond-luxury-baseball-cap-made-in-usa",
-      "n": "Gorra de Béisbol DAZMOND",
-      "s": "Shopify",
-      "img": "assets/products/shop/a46ce4c8b9272bf89fb4.jpg",
-      "c": "hombre/camisas",
-      "pr": 23.99,
-      "why": "Archivado: imagen"
     },
     {
       "id": "shopify-polo-daz-premium-de-algodon-con-estampado-medio-black",
@@ -7484,33 +7421,6 @@
       "c": "decor",
       "pr": 24.99,
       "why": "Lo quitaste tú (AGOTADO)"
-    },
-    {
-      "id": "interestprint-design-womens-v-neck-short-sleeve-1",
-      "n": "Camiseta estampada de corte V · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/de6f99f41259c6775e77.jpg",
-      "c": "mujer/camisetas-blusas-tops",
-      "pr": 21.99,
-      "why": "Archivado: imagen"
-    },
-    {
-      "id": "interestprint-design-womens-v-neck-short-sleeve-3",
-      "n": "Camiseta estampada de corte V · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/2a6cbc9a1d59c368ebcc.jpg",
-      "c": "mujer/camisetas-blusas-tops",
-      "pr": 21.99,
-      "why": "Archivado: imagen"
-    },
-    {
-      "id": "interestprint-design-womens-v-neck-short-sleeve-7",
-      "n": "Camiseta estampada de corte V · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/c026227d9cf27b0dd429.jpg",
-      "c": "mujer/camisetas-blusas-tops",
-      "pr": 21.99,
-      "why": "Archivado: imagen"
     },
     {
       "id": "shopify-pantalones-acampanados-elegantes-daz-premium-con-estampado-para-mujer",
@@ -7907,33 +7817,6 @@
       "c": "mujer/vestidos-monos-petos",
       "pr": 22.99,
       "why": "Lo quitaste tú (AGOTADO)"
-    },
-    {
-      "id": "interestprint-design-short-sleeve-ruffle-hem-dress-1",
-      "n": "Vestido Corto Con Volantes · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/5fd50b7cd8ff99c97a43.jpg",
-      "c": "mujer/vestidos-monos-petos",
-      "pr": 23.99,
-      "why": "Archivado: imagen"
-    },
-    {
-      "id": "interestprint-design-short-sleeve-ruffle-hem-dress-2",
-      "n": "Vestido Corto Con Volantes · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/d302d8676e767262a2ff.jpg",
-      "c": "mujer/vestidos-monos-petos",
-      "pr": 23.99,
-      "why": "Archivado: imagen"
-    },
-    {
-      "id": "interestprint-design-short-sleeve-ruffle-hem-dress-3",
-      "n": "Vestido Corto Con Volantes · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/c576113a0e9a588e56e3.jpg",
-      "c": "mujer/vestidos-monos-petos",
-      "pr": 23.99,
-      "why": "Archivado: imagen"
     },
     {
       "id": "interestprint-design-mens-long-sleeve-polo-shirt",
@@ -16070,12 +15953,12 @@
     "CSV leído: telegram.csv",
     "Printify: 185 piezas leídas",
     "Printful: 769 piezas (0 actualizadas ahora)",
-    "⏱ lectura de proveedores: 24 s",
-    "Productos en catálogo: 2774 · a la vista: 1012 · archivados: 1403",
+    "⏱ lectura de proveedores: 22 s",
+    "Productos en catálogo: 2774 · a la vista: 1025 · archivados: 1388",
     "⏱ catálogo, precios y limpieza: 0 s",
     "Stripe: ventas leídas de 0 productos",
     "Firebase: visitas leídas de 2667 piezas",
-    "⏱ ventas, visitas y cupones: 3 s",
+    "⏱ ventas, visitas y cupones: 5 s",
     "Campaña activa: gala-invierno · 543 ofertas · 24 regalos",
     "⏱ revisión con IA: 0 s",
     "⏱ vigilante: 0 s",
