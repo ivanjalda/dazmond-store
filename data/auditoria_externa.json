@@ -1,9 +1,9 @@
 {
   "fecha": "2026-12-09",
   "totales": {
-    "productos_a_la_venta": 1025,
-    "articulos_catalogo_en": 6763,
-    "articulos_catalogo_es": 6763,
+    "productos_a_la_venta": 1022,
+    "articulos_catalogo_en": 6741,
+    "articulos_catalogo_es": 6741,
     "productos_con_error_grave": 2,
     "excluidos_del_catalogo": 2,
     "tipos_de_error_grave": 1,
@@ -48,18 +48,11 @@
     },
     "titulo_idioma_dudoso": {
       "gravedad": "aviso",
-      "articulos": 229,
-      "productos": 36,
+      "articulos": 84,
+      "productos": 15,
       "ids": [
-        "printify-6b0e1800214056452001b447",
         "printful-382149130",
-        "printify-6b0a23625345eefc050c9328",
-        "shopify-purple-stars-sport-top-high-waisted-bikini-swimsuit-model-s07",
         "shopify-vaso-de-chupito-daz-1-5-oz",
-        "shopify-cracked-white-grunge-brick-wall-background-jpg-lace-low-cut-backless-cami-pajama-dress-model-d72",
-        "shopify-abstract-golden-music-notes-jpg-womens-all-over-print-hawaiian-shirt-model-t58-2made-in-queens",
-        "shopify-chaqueta-un-diamante-con-fondo-blanco-y-lineas-negras-arte-4-removebg-preview-custom-womens-cardigan-model-h73-2",
-        "shopify-watercolor-hand-drawn-flowers-of-sakura-on-white-background-seamless-393637981-jpg-womens-all-over-print-hawaiian-shirt-model-t58-2made-in-queens",
         "printful-353949263-black",
         "printful-353949263-midnight-navy",
         "printful-353949263-red",
@@ -70,49 +63,35 @@
         "printful-355648860-dark-army-green",
         "printful-355648860-denim-blue",
         "printful-355648860-garnet-red",
-        "shopify-abstract-golden-music-notes-jpg-mens-blazer-model-h64",
         "shopify-abstract-rainbow-art-jpg-mens-blazer-model-h64",
-        "shopify-keyboard-background-in-black-and-white-7609915-jpg-mens-blazer-model-h64",
-        "shopify-music-notes-background-jpg-mens-blazer-model-h64",
-        "shopify-seamless-pattern-black-silhouette-of-a-pirate-in-a-hat-and-with-a-sword-1089988487-jpg-mens-blazer-model-h64",
         "shopify-un-logo-de-diamante-en-negro-y-dorado-lujo-arte-simple-complejo-removebg-preview-mens-blazer-model-h64",
-        "shopify-white-marble-wall-texture-background-jpg-mens-blazer-model-h64",
-        "printify-6b07806fb4135d2dee0d5e31",
-        "shopify-zapatos-sin-cordones-daz-luxury",
-        "printify-6b06673310baa70da6073058",
-        "printify-6b066a43eca3203e09099316",
-        "printify-6b06673962f038c4f00afb93",
-        "printify-6b06673cfb3b556d1c05158f",
-        "printify-6b066a4762f038c4f00b001f",
-        "printify-6b066a4aeca3203e09099330",
-        "printify-6b06673510baa70da607305e",
-        "printify-6b066a45d3c2aadbe100822e"
+        "shopify-white-marble-wall-texture-background-jpg-mens-blazer-model-h64"
       ],
       "ejemplos": [
-        {
-          "id": "printify-6b0e1800214056452001b447-11oz",
-          "catalogo": "es",
-          "detalle": "ES: and en «Taza Monograma Diamond - White and Gold | DAZMOND & Co.»"
-        },
-        {
-          "id": "printify-6b0e1800214056452001b447-15oz",
-          "catalogo": "es",
-          "detalle": "ES: and en «Taza Monograma Diamond - White and Gold | DAZMOND & Co.»"
-        },
         {
           "id": "printful-382149130-9oz",
           "catalogo": "es",
           "detalle": "ES: and en «Vela aromática Salvia y Lavanda - White Sage and Lavender | DAZMOND & Co.»"
         },
         {
-          "id": "printify-6b0a23625345eefc050c9328-11oz",
+          "id": "shopify-vaso-de-chupito-daz-1-5-oz-1.5oz",
           "catalogo": "es",
-          "detalle": "ES: and en «Taza Diamond Plaque - White and Gold | DAZMOND & Co.»"
+          "detalle": "ES: of en «Vaso de Chupito Shot of Spirit - Transparente | DAZMOND & Co.»"
         },
         {
-          "id": "printify-6b0a23625345eefc050c9328-15oz",
+          "id": "printful-353949263-black-XS",
           "catalogo": "es",
-          "detalle": "ES: and en «Taza Diamond Plaque - White and Gold | DAZMOND & Co.»"
+          "detalle": "ES: the en «Camiseta The Dazmond Essence · Negro | DAZMOND & Co.»"
+        },
+        {
+          "id": "printful-353949263-black-S",
+          "catalogo": "es",
+          "detalle": "ES: the en «Camiseta The Dazmond Essence · Negro | DAZMOND & Co.»"
+        },
+        {
+          "id": "printful-353949263-black-M",
+          "catalogo": "es",
+          "detalle": "ES: the en «Camiseta The Dazmond Essence · Negro | DAZMOND & Co.»"
         }
       ]
     }

@@ -1,15 +1,15 @@
 {
   "key": "",
   "owner": "891c8a9d330d7ced174a2a53929b4b26e365eca63e3fd0649e6c10ab07123735",
-  "updated": "2026-12-09 21:11 UTC",
+  "updated": "2026-12-09 21:47 UTC",
   "totals": {
     "catalogo": 2774,
-    "a_la_vista": 1026,
-    "disenos_a_la_vista": 645,
-    "ocultos": 1748,
+    "a_la_vista": 1023,
+    "disenos_a_la_vista": 642,
+    "ocultos": 1751,
     "ia_revisados": 2708,
     "ia_pendientes": 0,
-    "con_boton_de_pago": 1026,
+    "con_boton_de_pago": 1023,
     "sin_boton_de_pago": 0,
     "seccion_dudosa": 0,
     "ventas_30_dias": 0,
@@ -19,7 +19,7 @@
   "reasons": {
     "Oculto": 372,
     "Vigilante": 1,
-    "Archivado": 475,
+    "Archivado": 478,
     "Ya no está en el proveedor": 100,
     "No es un producto (venía de Shopify)": 1,
     "Lo quitaste tú (AGOTADO)": 799
@@ -38,8 +38,8 @@
       "ocultos": 934
     },
     "InterestPrint": {
-      "visibles": 131,
-      "ocultos": 326
+      "visibles": 128,
+      "ocultos": 329
     }
   },
   "guard": [
@@ -104,7 +104,7 @@
   "top_views": [
     {
       "id": "printful-346241204-black",
-      "n": "Sandalias América · Negro",
+      "n": "Sandalias bandera americana · Negro",
       "s": "Printful",
       "img": "https://files.cdn.printful.com/files/ac7/ac74aa5b71b8b9e77ceaaee17148a5d4_preview.png",
       "c": "calzado-hombre/sandalias-chanclas-hombre",
@@ -8647,6 +8647,15 @@
       "why": "Archivado: imagen"
     },
     {
+      "id": "interestprint-design-sleeveless-v-neck-midi-dress-7",
+      "n": "Vestido Midi Sin Mangas · Blanco",
+      "s": "InterestPrint",
+      "img": "assets/products/shop/8aa738c243ccfed7543e.jpg",
+      "c": "mujer/vestidos-monos-petos",
+      "pr": 25.99,
+      "why": "Archivado: imagen"
+    },
+    {
       "id": "interestprint-design-short-sleeve-zip-polo-shirtb470",
       "n": "Polo Madison · Blanco",
       "s": "InterestPrint",
@@ -8705,6 +8714,15 @@
       "n": "Vestido Mini Sin Mangas · Blanco",
       "s": "InterestPrint",
       "img": "assets/products/shop/d1c26aae070798e3bfcd.jpg",
+      "c": "mujer/vestidos-monos-petos",
+      "pr": 24.99,
+      "why": "Archivado: imagen"
+    },
+    {
+      "id": "interestprint-design-sleeveless-mini-dress-9",
+      "n": "Vestido Mini Sin Mangas · Blanco",
+      "s": "InterestPrint",
+      "img": "assets/products/shop/747745bb8af7869d657a.jpg",
       "c": "mujer/vestidos-monos-petos",
       "pr": 24.99,
       "why": "Archivado: imagen"
@@ -9556,6 +9574,15 @@
       "why": "Archivado: imagen"
     },
     {
+      "id": "interestprint-design-all-over-print-midi-skirt-4",
+      "n": "Falda Midi Estampada Caution · Blanco",
+      "s": "InterestPrint",
+      "img": "assets/products/shop/db20622d001286db8003.jpg",
+      "c": "mujer/falda",
+      "pr": 23.99,
+      "why": "Archivado: imagen"
+    },
+    {
       "id": "interestprint-design-all-over-print-midi-skirt-8",
       "n": "Falda Midi Estampada Caution · Blanco",
       "s": "InterestPrint",
@@ -9569,6 +9596,15 @@
       "n": "Conjunto de Pijama Geométrico · Blanco",
       "s": "InterestPrint",
       "img": "assets/products/shop/e5189c14dfa7a357838a.jpg",
+      "c": "mujer/batas-pijamas",
+      "pr": 27.99,
+      "why": "Archivado: imagen"
+    },
+    {
+      "id": "interestprint-design-womens-v-neck-long-sleeve-pajama-set-1",
+      "n": "Conjunto de Pijama Geométrico · Blanco",
+      "s": "InterestPrint",
+      "img": "assets/products/shop/be4b7855975ea20dba6c.jpg",
       "c": "mujer/batas-pijamas",
       "pr": 27.99,
       "why": "Archivado: imagen"
@@ -9974,15 +10010,6 @@
       "n": "Blusa de Manga Larga · Blanco",
       "s": "InterestPrint",
       "img": "assets/products/shop/1b28ee182d7ad3192079.jpg",
-      "c": "mujer/camisetas-blusas-tops",
-      "pr": 25.99,
-      "why": "Archivado: imagen"
-    },
-    {
-      "id": "interestprint-design-womens-long-sleeve-blouse-ay008-12",
-      "n": "Blusa de Manga Larga · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/a47947f88359a26644f5.jpg",
       "c": "mujer/camisetas-blusas-tops",
       "pr": 25.99,
       "why": "Archivado: imagen"
@@ -15935,12 +15962,12 @@
     "CSV leído: telegram.csv",
     "Printify: 185 piezas leídas",
     "Printful: 769 piezas (0 actualizadas ahora)",
-    "⏱ lectura de proveedores: 23 s",
-    "Productos en catálogo: 2774 · a la vista: 1027 · archivados: 1375",
+    "⏱ lectura de proveedores: 22 s",
+    "Productos en catálogo: 2774 · a la vista: 1024 · archivados: 1378",
     "⏱ catálogo, precios y limpieza: 0 s",
     "Stripe: ventas leídas de 0 productos",
     "Firebase: visitas leídas de 2667 piezas",
-    "⏱ ventas, visitas y cupones: 4 s",
+    "⏱ ventas, visitas y cupones: 3 s",
     "Campaña activa: gala-invierno · 543 ofertas · 24 regalos",
     "⏱ revisión con IA: 0 s",
     "⏱ vigilante: 0 s",
