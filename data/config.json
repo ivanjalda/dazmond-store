@@ -15,6 +15,7 @@
   },
   "design_studio": {
     "enabled": true,
+    "designs_per_day": 6,
     "publicar_productos": false,
     "nota": "05/12/2026, orden del dueño: el estudio sigue creando diseños, pero los guarda como bocetos en data/bocetos/estudio/ y no se fabrican ni publican. Antes de fabricar, control de calidad."
   },
