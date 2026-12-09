@@ -26,9 +26,10 @@ HILOS = 10
 def toca_hoy(meta, forzar):
     if forzar or meta["frecuencia"] == "diario":
         return True
-    ultimo = n.leer(f"equipo/estado/{meta['id']}.json", {}).get("fecha")
-    if not ultimo:
-        return True
+    est = n.leer(f"equipo/estado/{meta['id']}.json", {})
+    ultimo = est.get("fecha")
+    if not ultimo or not est.get("ok", True):
+        return True  # nunca corrió o falló la última vez: se reintenta hoy
     return int(hashlib.md5(meta["id"].encode()).hexdigest(), 16) % 7 == n.DIA_SEMANA
 
 

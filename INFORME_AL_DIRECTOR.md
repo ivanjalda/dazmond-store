@@ -4,7 +4,7 @@ Para: **BELLATRIX** (dirección de la web) → **RIGEL** (Dirección de Ecommerc
 
 ## 1. Ventas y captación de clientes (lo primero)
 
-- **Vigilante de la captación de correos**: Formularios configurados: 2; responden: 2; en portada: sí; en fichas: sí.
+- **Vigilante de la captación de correos**: Formularios configurados: 2; responden: 0; en portada: sí; en fichas: sí.
 - **Buscador de alianzas**: 4 mensajes de colaboración por segmento + 5 enlaces de directorios de la Dirección.
 - **Auditor de conversión**: Nota media de conversión 9.9/10 en 1022 fichas; lo que más falta: envío (107).
 - **Selector de la semana**: 12 productos para empujar esta semana en 7 categorías.
@@ -14,7 +14,7 @@ Para: **BELLATRIX** (dirección de la web) → **RIGEL** (Dirección de Ecommerc
 - **Guionista de TikTok y Reels**: 12 guiones nuevos de 15 s (los productos con guion de la Dirección no se repiten).
 - **Cazador de palabras clave**: 26 búsquedas con ≥4 productos y sin página propia; la mayor: «women's white dresses and jumpsuits» (47 productos).
 - **Redactor de páginas de búsqueda**: 5 borradores de páginas de búsqueda listos con productos reales.
-- **Guía para buscadores de IA**: llms.txt actualizado con 22 categorías y 15 productos; robots.txt permite rastrear.
+- **Guía para buscadores de IA**: llms.txt al día con 22 categorías y 15 productos; robots.txt permite rastrear.
 - **Preparador de Google Merchant**: 100 % de los productos listos para listados gratuitos de Google; faltas más frecuentes: material (551).
 - **Rescatador de visitas perdidas**: 404.html al día con 8 productos destacados.
 - **Armador de packs**: 12 packs propuestos (4 con margen para descuento); la Dirección había propuesto 5.
@@ -27,11 +27,11 @@ Para: **BELLATRIX** (dirección de la web) → **RIGEL** (Dirección de Ecommerc
 
 ## 2. Las 5 acciones de hoy para el director
 
-1. Enviar 5 mensajes a micro-creadores esta semana (a mano) _(motor creadores_alianzas)_
-2. Arreglar «envío» en 107 fichas _(motor cro_fichas)_
-3. Destacar «Magenta Constellation Mini Dress» en portada, correo y redes _(motor empuje_semana)_
-4. Navidad: ya no llega con entrega física; cambiar el mensaje _(motor fechas_clave)_
-5. Año Nuevo: pedido límite en 1 días; preparar página de regalos y correo _(motor fechas_clave)_
+1. 2 formulario(s) de Brevo no responden _(motor captacion_formulario)_
+2. Enviar 5 mensajes a micro-creadores esta semana (a mano) _(motor creadores_alianzas)_
+3. Arreglar «envío» en 107 fichas _(motor cro_fichas)_
+4. Destacar «Magenta Constellation Mini Dress» en portada, correo y redes _(motor empuje_semana)_
+5. Navidad: ya no llega con entrega física; cambiar el mensaje _(motor fechas_clave)_
 
 ## 3. Lo que necesita al dueño
 
@@ -39,7 +39,7 @@ Nada hoy.
 
 ## 4. Salud del equipo
 
-- 28 motores OK, 0 con error, 28 ejecutados hoy en 8 s (el resto descansa por rotación semanal).
+- 28 motores OK, 0 con error, 28 ejecutados hoy en 9 s (el resto descansa por rotación semanal).
 
 ## 5. Aplicado en la web hoy / propuestas
 

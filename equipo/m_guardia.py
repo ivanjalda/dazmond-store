@@ -232,7 +232,7 @@ def imagenes_vivas():
     from concurrent.futures import ThreadPoolExecutor
     def prueba(p):
         u = p["img"]
-        if u.startswith("/"):
+        if not u.startswith("http"):
             return p, 200 if os.path.exists(ruta(u.lstrip("/"))) else 404
         x = http(u, 8, "HEAD")
         return p, x["estado"]
