@@ -38,16 +38,24 @@
  "id": "printify-6b07806fb4135d2dee0d5e31",
  "img_checked": "2026-12-04",
  "look": [
-  "printify-6b0e1800214056452001b447"
+  "printify-6b18a57c376416e7e3089f93"
  ],
  "material": "",
  "name_en": "Gold Plaque Mug",
  "name_es": "Taza Gold Plaque",
  "needs_review": false,
  "needs_studio": true,
+ "offer": {
+  "campaign": "gala-invierno",
+  "ends": "2026-12-31",
+  "payment_link": "https://buy.stripe.com/5kQaEY1IM3ak76u7mu1hc3Z",
+  "pct": 6,
+  "price_usd": 49.0,
+  "ref_price_usd": 51.99
+ },
  "page": true,
  "price_usd": 51.99,
- "rank": 229,
+ "rank": 1317,
  "shipping_usd": 28.59,
  "shipping_worst_usd": 28.59,
  "shop_category": "",
@@ -63,6 +71,7 @@
   "22236325962589080651"
  ],
  "source_title": "Gold Plaque Mug",
+ "stripe_offer_link": "https://buy.stripe.com/5kQaEY1IM3ak76u7mu1hc3Z",
  "stripe_payment_link": "https://buy.stripe.com/4gM4gA5Z2dOYcqO4ai1gY1j",
  "supplier": "Printify",
  "supplier_id": "6b07806fb4135d2dee0d5e31",

@@ -559,14 +559,69 @@
       "fecha": "2026-12-08",
       "ok": false,
       "motivo": "El nombre indica 'Blanco' pero la prenda es azul marino"
+    },
+    "printify-6b18a534b845db90f10a58f2": {
+      "fecha": "2026-12-09",
+      "ok": true,
+      "motivo": null
+    },
+    "printify-6b18a5434ec5fb41f309c26e": {
+      "fecha": "2026-12-09",
+      "ok": true,
+      "motivo": null
+    },
+    "printify-6b18a55fb845db90f10a5926": {
+      "fecha": "2026-12-09",
+      "ok": false,
+      "motivo": "La foto es un dibujo plano y no se muestra un producto de lujo real terminado"
+    },
+    "printify-6b18a57c376416e7e3089f93": {
+      "fecha": "2026-12-09",
+      "ok": true,
+      "motivo": null
+    },
+    "printify-6b18a53923a19c64ed0dba7f": {
+      "fecha": "2026-12-09",
+      "ok": true,
+      "motivo": null
+    },
+    "printify-6b18a549121e80120409e592": {
+      "fecha": "2026-12-09",
+      "ok": false,
+      "motivo": "repetido: ya hay otro producto con el mismo nombre"
+    },
+    "printify-6b18a578cf96c03374023788-black": {
+      "fecha": "2026-12-09",
+      "ok": false,
+      "motivo": "El estampado está cortado en la parte inferior y la calidad percibida parece de mercadillo."
+    },
+    "printify-6b18a578cf96c03374023788-oyster": {
+      "fecha": "2026-12-09",
+      "ok": false,
+      "motivo": "Aspecto de producto barato y estampado poco visible"
+    },
+    "printify-6b18a52fae0c37a8bb079837": {
+      "fecha": "2026-12-09",
+      "ok": false,
+      "motivo": "El logo muestra un recuadro de montaje visible alrededor del texto y carece de un acabado de lujo."
+    },
+    "printify-6b18a52b376416e7e3089f46": {
+      "fecha": "2026-12-09",
+      "ok": true,
+      "motivo": null
+    },
+    "printify-6b18a53fb845db90f10a5905": {
+      "fecha": "2026-12-09",
+      "ok": false,
+      "motivo": "el diseño impreso tiene un aspecto digital simplista y carece de los acabados de alta costura propios del lujo"
+    },
+    "printify-6b18a56f7f492c808604d271": {
+      "fecha": "2026-12-09",
+      "ok": true,
+      "motivo": null
     }
   },
   "log": [
-    {
-      "t": "2026-12-01 15:43",
-      "ok": 0,
-      "no": 0
-    },
     {
       "t": "2026-12-01 16:44",
       "ok": 0,
@@ -1566,9 +1621,16 @@
       "t": "2026-12-08 23:47",
       "ok": 0,
       "no": 0
+    },
+    {
+      "t": "2026-12-09 00:54",
+      "ok": 6,
+      "no": 6
     }
   ],
-  "envios": {},
+  "envios": {
+    "2026-12-09": 6
+  },
   "intentos": {
     "printify-6b08d1dfedc552ae3508a8e1": 1,
     "printify-6b08d1f7c87e8df47b0948ca": 1,
