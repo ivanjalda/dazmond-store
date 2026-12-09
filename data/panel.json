@@ -1,15 +1,15 @@
 {
   "key": "",
   "owner": "891c8a9d330d7ced174a2a53929b4b26e365eca63e3fd0649e6c10ab07123735",
-  "updated": "2026-12-09 16:47 UTC",
+  "updated": "2026-12-09 17:47 UTC",
   "totals": {
     "catalogo": 2774,
-    "a_la_vista": 1022,
-    "disenos_a_la_vista": 640,
-    "ocultos": 1752,
+    "a_la_vista": 1025,
+    "disenos_a_la_vista": 641,
+    "ocultos": 1749,
     "ia_revisados": 2708,
     "ia_pendientes": 0,
-    "con_boton_de_pago": 1022,
+    "con_boton_de_pago": 1025,
     "sin_boton_de_pago": 0,
     "seccion_dudosa": 0,
     "ventas_30_dias": 0,
@@ -17,9 +17,9 @@
     "fotos_de_campana": 0
   },
   "reasons": {
-    "Oculto": 370,
+    "Oculto": 372,
     "Vigilante": 1,
-    "Archivado": 481,
+    "Archivado": 476,
     "Ya no está en el proveedor": 100,
     "No es un producto (venía de Shopify)": 1,
     "Lo quitaste tú (AGOTADO)": 799
@@ -34,12 +34,12 @@
       "ocultos": 138
     },
     "Shopify": {
-      "visibles": 186,
-      "ocultos": 939
+      "visibles": 187,
+      "ocultos": 938
     },
     "InterestPrint": {
-      "visibles": 132,
-      "ocultos": 325
+      "visibles": 134,
+      "ocultos": 323
     }
   },
   "guard": [
@@ -385,10 +385,10 @@
       "why": "Oculto"
     },
     {
-      "id": "interestprint-design-womens-crop-tank-top-4",
+      "id": "interestprint-design-womens-crop-tank-top",
       "n": "Top corto monograma en blanco · Blanco",
       "s": "InterestPrint",
-      "img": "assets/products/shop/3edc9f1df5a34a502156.jpg",
+      "img": "assets/products/shop/8c5c0754d90e1a4f9d4e.jpg",
       "c": "mujer/camisetas-blusas-tops",
       "pr": 23.99,
       "why": "Oculto"
@@ -817,6 +817,15 @@
       "why": "Oculto"
     },
     {
+      "id": "interestprint-design-womens-zipper-jacket",
+      "n": "Chaqueta con Cremallera All Over · Blanco",
+      "s": "InterestPrint",
+      "img": "assets/products/shop/023e6c90619166ce4e75.jpg",
+      "c": "mujer/chaqueta-sudadera-sueter",
+      "pr": 24.99,
+      "why": "Oculto"
+    },
+    {
       "id": "interestprint-design-women-s-lightweight-cardigan",
       "n": "Cardigan ligero minimalista · Blanco",
       "s": "InterestPrint",
@@ -1100,6 +1109,15 @@
       "n": "Vestido Midi Sin Mangas · Blanco",
       "s": "InterestPrint",
       "img": "assets/products/shop/5d5c4b70ae5dce650128.jpg",
+      "c": "mujer/vestidos-monos-petos",
+      "pr": 25.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "interestprint-design-sleeveless-v-neck-midi-dress-7",
+      "n": "Vestido Midi Sin Mangas · Blanco",
+      "s": "InterestPrint",
+      "img": "assets/products/shop/8aa738c243ccfed7543e.jpg",
       "c": "mujer/vestidos-monos-petos",
       "pr": 25.99,
       "why": "Oculto"
@@ -8620,33 +8638,6 @@
       "why": "Archivado: imagen"
     },
     {
-      "id": "interestprint-design-long-sleeve-zip-polo-shirt-rl-1",
-      "n": "Polo de Manga Larga con Cremallera · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/506f1d0aa9aa91a043c5.jpg",
-      "c": "hombre/polos",
-      "pr": 24.99,
-      "why": "Archivado: imagen"
-    },
-    {
-      "id": "interestprint-design-sleeveless-mini-dress-5",
-      "n": "Vestido Mini Sin Mangas · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/d1c26aae070798e3bfcd.jpg",
-      "c": "mujer/vestidos-monos-petos",
-      "pr": 24.99,
-      "why": "Archivado: imagen"
-    },
-    {
-      "id": "interestprint-design-sleeveless-mini-dress-9",
-      "n": "Vestido Mini Sin Mangas · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/747745bb8af7869d657a.jpg",
-      "c": "mujer/vestidos-monos-petos",
-      "pr": 24.99,
-      "why": "Archivado: imagen"
-    },
-    {
       "id": "shopify-camisa-informal-daz-luxury-de-manga-larga-con-botones-para-mujer",
       "n": "Camisa Abotonada Clásica Daz · Blanco",
       "s": "Shopify",
@@ -8996,24 +8987,6 @@
       "c": "mujer/vestidos-monos-petos",
       "pr": 22.99,
       "why": "Lo quitaste tú (AGOTADO)"
-    },
-    {
-      "id": "interestprint-design-crew-neck-sleeveless-dress",
-      "n": "Vestido sin mangas con cuello redondo · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/9ec2ca469ca1a3ff3b25.jpg",
-      "c": "mujer/vestidos-monos-petos",
-      "pr": 26.99,
-      "why": "Archivado: imagen"
-    },
-    {
-      "id": "shopify-design-womens-long-sleeve-dress-2",
-      "n": "Vestido Largo Segunda Piel Magenta",
-      "s": "Shopify",
-      "img": "assets/products/shop/bc55dc85449d24839f69.jpg",
-      "c": "mujer/vestidos-monos-petos",
-      "pr": 24.99,
-      "why": "Archivado: imagen"
     },
     {
       "id": "shopify-design-womens-long-sleeve-dress-3",
@@ -15971,12 +15944,12 @@
     "CSV leído: telegram.csv",
     "Printify: 185 piezas leídas",
     "Printful: 769 piezas (0 actualizadas ahora)",
-    "⏱ lectura de proveedores: 24 s",
-    "Productos en catálogo: 2774 · a la vista: 1023 · archivados: 1381",
+    "⏱ lectura de proveedores: 36 s",
+    "Productos en catálogo: 2774 · a la vista: 1026 · archivados: 1376",
     "⏱ catálogo, precios y limpieza: 0 s",
     "Stripe: ventas leídas de 0 productos",
     "Firebase: visitas leídas de 2667 piezas",
-    "⏱ ventas, visitas y cupones: 6 s",
+    "⏱ ventas, visitas y cupones: 4 s",
     "Campaña activa: gala-invierno · 543 ofertas · 24 regalos",
     "⏱ revisión con IA: 0 s",
     "⏱ vigilante: 0 s",
