@@ -1,6 +1,6 @@
 {
   "confianza": "pocos_datos",
-  "mensaje": "Pocos datos (74 fichas vistas; hacen falta 100): muestro las cifras pero no saco conclusiones todavía.",
+  "mensaje": "Pocos datos (75 fichas vistas; hacen falta 100): muestro las cifras pero no saco conclusiones todavía.",
   "umbrales": {
     "min_fichas_global": 100,
     "min_vistas_pieza": 30,
@@ -10,9 +10,9 @@
     "min_clics_reforzar": 2
   },
   "global_30d": {
-    "visitantes": 102,
-    "sesiones": 104,
-    "fichas": 74,
+    "visitantes": 103,
+    "sesiones": 105,
+    "fichas": 75,
     "carritos": 0,
     "clics_comprar": 0,
     "ventas_30d": 0,
@@ -21,9 +21,9 @@
     "dias_con_datos": 5
   },
   "global_hoy": {
-    "visitantes": 14,
-    "sesiones": 16,
-    "fichas": 7,
+    "visitantes": 15,
+    "sesiones": 17,
+    "fichas": 8,
     "carritos": 0,
     "pagar": 0
   },
@@ -336,7 +336,7 @@
     }
   },
   "claves_ambiguas": 201,
-  "actualizado": "2026-12-09 19:16 UTC",
+  "actualizado": "2026-12-09 19:58 UTC",
   "fecha": "2026-12-09",
   "alerta_pago": {
     "ultimo_aviso": "",
@@ -502,13 +502,18 @@
       "carritos": 0,
       "pagar": 0,
       "prod": {
-        "shopify-design-womens-v-neck-zip-top": [
+        "shopify-design-women-long-sleeve-blouse-1": [
+          1,
+          0,
+          0
+        ],
+        "shopify-un-diamante-con-fondo-blanco-y-lineas-negras-arte-4-removebg-preview-womens-tank-top-front-printingmade-in-usa": [
           4,
           0,
           0
         ],
-        "shopify-design-women-long-sleeve-blouse-1": [
-          1,
+        "shopify-design-womens-v-neck-zip-top": [
+          4,
           0,
           0
         ],
@@ -521,25 +526,20 @@
           4,
           0,
           0
-        ],
-        "shopify-un-diamante-con-fondo-blanco-y-lineas-negras-arte-4-removebg-preview-womens-tank-top-front-printingmade-in-usa": [
-          4,
-          0,
-          0
         ]
       }
     },
     {
       "fecha": "2026-12-09",
-      "visitantes": 14,
-      "sesiones": 16,
-      "paginas": 17,
-      "fichas": 7,
+      "visitantes": 15,
+      "sesiones": 17,
+      "paginas": 18,
+      "fichas": 8,
       "carritos": 0,
       "pagar": 0,
       "prod": {
-        "printful-359095524": [
-          1,
+        "shopify-design-womens-long-sleeve-dress": [
+          5,
           0,
           0
         ],
@@ -548,8 +548,13 @@
           0,
           0
         ],
-        "shopify-design-womens-long-sleeve-dress": [
-          5,
+        "printful-359095524": [
+          1,
+          0,
+          0
+        ],
+        "interestprint-design-mens-casual-long-sleeve-shirt": [
+          1,
           0,
           0
         ]
