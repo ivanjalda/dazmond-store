@@ -129,6 +129,28 @@ def jubilar_antiguas():
 
 
 # ------------------------------------------------------------------ preparar y revisar
+def tema_del_dia(clave, productos, libres, state, conf):
+    """Elige las piezas del turno. Si calendario_redes.py propone un tema (guía o colección con página real) y hay
+    piezas de esa página que pasan el filtro de fotos, la publicación las enseña y enlaza a esa página.
+    Si no hay tema o no alcanzan las piezas, se publica como siempre (sin tema)."""
+    n = conf["products_per_post"]
+    tema = None
+    try:
+        import calendario_redes as cal
+        tema = cal.tema_para(clave, productos)
+    except Exception as e:
+        log(f"calendario de temas no disponible: {str(e)[:100]}")
+    if tema:
+        ids = set(tema["ids"])
+        pool = [p for p in libres if p["id"] in ids]
+        items = _orig_pick(pool, {"used": list(state.get("used", []))}, n, random.Random(clave)) if len(pool) >= n else []
+        if len(items) >= n:
+            log(f"{clave}: tema «{tema['titulo_en']}».")
+            return tema, items
+        log(f"{clave}: el tema «{tema['titulo_en']}» no tiene piezas con foto aprobada; sigo sin tema.")
+    return None, _orig_pick(libres, {"used": list(state.get("used", []))}, n, random.Random(clave))
+
+
 def preparar(productos, now=None, comprobar=None):
     """Prepara las publicaciones de los próximos turnos, las revisa y te manda la vista previa (o el motivo)."""
     now = now or ahora()
@@ -148,12 +170,11 @@ def preparar(productos, now=None, comprobar=None):
         libres = [p for p in productos.values() if p.get("id") not in reservados
                   and mp.image_url(p, site, ig=True) not in recientes  # nada repetido en 14 días
                   and not rv.marca_ajena(f"{p.get('name_en', '')} {p.get('name_es', '')}")]  # ni otras marcas
-        items = _orig_pick(libres, {"used": list(state.get("used", []))}, conf["products_per_post"],
-                           random.Random(clave))
+        tema, items = tema_del_dia(clave, productos, libres, state, conf)
         if not items:
             log(f"No hay productos para el turno {clave}.")
             continue
-        post = rv.construir(items, site)
+        post = rv.construir(items, site, tema)
         motivos = rv.revisar(post, productos, hist, site, comprobar)
         if motivos:
             q["posts"][clave] = {**post, "estado": "rechazado", "motivos": motivos, "revisado": _ts(now)}
@@ -214,7 +235,7 @@ def pick(products, state, n, rng):
     for _, k in listos:
         v = q["posts"][k]
         items = [productos[i] for i in v.get("ids", []) if i in productos]
-        post = rv.construir(items, site) if len(items) == len(v.get("ids", [])) else {"ids": v.get("ids", [])}
+        post = rv.construir(items, site, v.get("tema")) if len(items) == len(v.get("ids", [])) else {"ids": v.get("ids", [])}
         hist = rv.historial(productos, site, now=now)
         motivos = rv.revisar(post, productos, hist, site)  # se revisa otra vez justo antes de salir
         if motivos:
@@ -224,6 +245,7 @@ def pick(products, state, n, rng):
             continue
         v.update({**post, "estado": "publicando", "intentos": int(v.get("intentos", 0)) + 1})
         elegido = items
+        mp.TEMA = v.get("tema")   # el texto y el enlace de la publicación llevan el tema del día
         cambios = True
         log(f"Publico {k}: pasó la revisión y nadie la canceló.")
         break
@@ -253,6 +275,7 @@ def _enlaces(res):
 
 def cerrar(capturados):
     """Después de meta_publisher: marca lo publicado y prepara la confirmación con enlaces."""
+    mp.TEMA = None
     q = _cola()
     st = load_json("meta_publisher.json", {})
     ultimo = (st.get("log") or [{}])[-1]

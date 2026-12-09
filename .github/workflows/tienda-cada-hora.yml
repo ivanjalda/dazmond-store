@@ -99,8 +99,14 @@ jobs:
         timeout-minutes: 5
         run: python scripts/enlaces_rotos.py
 
-      - name: 3c. Redes (revisión automática, aviso con botón 🚫 No publicar y publicación sola a las 2 h)
+      - name: 3c-0. Temas del día para redes (guías de regalo y colecciones reales; cada publicación enlaza a una página que convierte)
         continue-on-error: true
+        timeout-minutes: 3
+        run: python scripts/calendario_redes.py
+
+      - name: 3c. Redes (revisor de fotos reales, logo de marca, revisión automática, botón 🚫 No publicar y publicación sola a las 2 h)
+        continue-on-error: true
+        timeout-minutes: 25
         run: python scripts/publicar_redes.py
 
       - name: 4. Enviar los pedidos nuevos a los talleres

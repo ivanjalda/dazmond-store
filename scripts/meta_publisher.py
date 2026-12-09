@@ -61,6 +61,14 @@ def api(path, params, method="POST"):
 
 def image_url(p, site, ig=False):
     """Primera foto pública del producto. Para Instagram solo valen JPG/PNG (no WEBP)."""
+    if ig:   # la mejor foto que aprobó el revisor de fotos (foto_redes.py), si ya la juzgó
+        try:
+            import foto_redes
+            u = foto_redes.elegida(p.get("id"))
+            if u:
+                return u
+        except Exception:
+            pass
     cands = []
     for src in (p.get("display_images") or []) + (p.get("images_original") or []) + (p.get("raw_images") or []):
         if not src:
@@ -109,22 +117,14 @@ def juez_foto(url):
 
 
 def apta_redes(p, juicio, budget):
-    u = image_url(p, "https://dazmond.com", ig=True)
-    if not u:
+    """Una pieza solo sale en redes si el revisor de fotos (foto_redes.py) aprueba una de sus fotos: foto real de
+    aspecto profesional, sin render plano ni recorte feo. Sin IA, solo salen las que ya tenían foto aprobada."""
+    try:
+        import foto_redes
+        return bool(foto_redes.evaluar_pieza(p, "https://dazmond.com", budget))
+    except Exception as e:
+        log(f"revisor de fotos: {str(e)[:100]}")
         return False
-    if u in juicio:
-        return juicio[u]
-    cur = load_json("curador_cache.json", {})
-    if cur.get("plano", {}).get(u) or cur.get("collage", {}).get(u):
-        juicio[u] = False
-        return False
-    if budget[0] <= 0:
-        return False
-    budget[0] -= 1
-    v = juez_foto(u)
-    if v is not None:
-        juicio[u] = v
-    return bool(v)
 
 
 def pick(products, state, n, rng):
@@ -154,6 +154,11 @@ def pick(products, state, n, rng):
         if len(out) >= n:
             break
     save_json("redes_calidad.json", juicio)
+    try:
+        import foto_redes
+        foto_redes.guardar()
+    except Exception as e:
+        log(f"no pude guardar foto_redes.json: {str(e)[:100]}")
     return out
 
 
@@ -163,6 +168,19 @@ FIRMA = {
                 "DAZMOND — Casa de lujo americana. Hecho por encargo."),
     "dpf": ("Built to train. DAZ Premium Fit.", "Hecho para entrenar. DAZ Premium Fit."),
 }
+
+
+TEMA = None   # tema del día (calendario_redes.py): {"titulo_en","titulo_es","url_en","url_es"}; lo pone publicar_redes
+
+
+def linea_tema(site):
+    """Líneas del tema del día (título en inglés y español + enlace a su página), o '' si no hay tema."""
+    t = TEMA
+    if not t or not t.get("titulo_en"):
+        return ""
+    base = site.rstrip("/")
+    return (f"{t['titulo_en']}\n{t['titulo_es']}\n{base.replace('https://', '')}{t['url_en']}\n"
+            f"{base.replace('https://', '')}{t['url_es']}\n\n")
 
 
 def firmas():
@@ -179,17 +197,20 @@ def caption(items, site):
     head_es = es[0] if len(es) == 1 else " · ".join(es[:3])
     names = head_en if head_es == head_en else f"{head_en}\n{head_es}"
     f_en, f_es = firmas()
-    return f"{names}\n\n{f_en}\n{f_es}\n{site.replace('https://', '')}\n\n{TAGS}"
+    return f"{linea_tema(site)}{names}\n\n{f_en}\n{f_es}\n{site.replace('https://', '')}\n\n{TAGS}"
 
 
 def facebook_message(p, site):
     """Texto de la publicación de Facebook (inglés y español) con el enlace directo al producto."""
     link = f"{site}/p/{p['id']}/?lang=en&cur=USD"
+    if TEMA and TEMA.get("url_en"):   # con tema del día, el enlace lleva a la página que convierte (guía o colección)
+        link = f"{site.rstrip('/')}{TEMA['url_en']}"
     en = p.get("name_en") or p.get("name_es") or "DAZMOND"
     es = p.get("name_es") or en
     f_en, f_es = firmas()
     names = en if es == en else f"{en}\n{es}"
-    return f"{names}\n\n{f_en}\n{f_es}\n{link}"
+    tema = (f"{TEMA['titulo_en']}\n{TEMA['titulo_es']}\n\n" if TEMA and TEMA.get("titulo_en") else "")
+    return f"{tema}{names}\n\n{f_en}\n{f_es}\n{link}"
 
 
 def _multipart(fields, file_field, filename, data, ctype="image/jpeg"):
@@ -236,6 +257,9 @@ def campaign_cards(items, site):
             img = Image.open(io.BytesIO(raw))
             kicker = "NEW IN" if BRAND != "dpf" else (p.get("line") or "IMMORTAL WARRIOR")
             pic = card(BRAND, img, p.get("name_en") or "", kicker)
+            if BRAND == "dazmond":   # firma de marca: logo DAZMOND & Co. en una esquina (logo_redes.py)
+                import logo_redes
+                pic, _ = logo_redes.firmar_y_guardar(pic, p.get("id"))
             buf = io.BytesIO()
             pic.save(buf, "JPEG", quality=92)
             out.append((p, buf.getvalue()))
@@ -422,6 +446,10 @@ def main():
         urls = card_urls(conf["page_id"], ptoken, cards) if cards else None
     except Exception as e:
         log(f"Piezas de campaña no disponibles, uso las fotos normales: {str(e)[:150]}")
+    if BRAND == "dazmond" and not cards:   # sin imagen firmada con el logo no se publica
+        result["instagram_error"] = "sin imágenes con el logo de la marca; no publico sin firma"
+        log(result["instagram_error"])
+        return finish(state, slot, result, items)
     try:
         result["instagram"] = publish_instagram(conf["ig_user_id"], token, items, site, urls)
         log(f"Instagram publicado: {result['instagram']}")
