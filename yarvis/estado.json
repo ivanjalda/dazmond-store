@@ -1,10 +1,10 @@
 {
  "negocio": "DAZMOND",
  "director_version": 2,
- "actualizado": "2026-12-09T20:49:12+00:00",
+ "actualizado": "2026-12-09T21:19:09+00:00",
  "tienda": {
   "productos_total": 2774,
-  "productos_a_la_venta": 1016,
+  "productos_a_la_venta": 1025,
   "por_proveedor": {
    "Printify": {
     "total": 423,
@@ -20,7 +20,7 @@
    },
    "InterestPrint": {
     "total": 457,
-    "a_la_venta": 122
+    "a_la_venta": 131
    }
   },
   "disenos_repositorio": 77,
@@ -35,12 +35,12 @@
  "ejecuciones": {
   "tienda-cada-hora.yml": {
    "resultado": "success",
-   "fecha": "2026-12-09T19:59:17Z",
+   "fecha": "2026-12-09T21:17:25Z",
    "fallos_recientes": 0
   },
   "medico-y-mejora.yml": {
    "resultado": "success",
-   "fecha": "2026-12-09T20:01:12Z",
+   "fecha": "2026-12-09T20:56:09Z",
    "fallos_recientes": 1
   },
   "motor-diario.yml": {
@@ -49,9 +49,9 @@
    "fallos_recientes": 2
   },
   "publicar-web.yml": {
-   "resultado": "cancelled",
-   "fecha": "2026-12-09T19:59:17Z",
-   "fallos_recientes": 1
+   "resultado": "success",
+   "fecha": "2026-12-09T21:16:02Z",
+   "fallos_recientes": 0
   }
  },
  "problemas": []
