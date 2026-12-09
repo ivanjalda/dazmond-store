@@ -1,15 +1,15 @@
 {
   "key": "",
   "owner": "891c8a9d330d7ced174a2a53929b4b26e365eca63e3fd0649e6c10ab07123735",
-  "updated": "2026-12-09 19:10 UTC",
+  "updated": "2026-12-09 19:47 UTC",
   "totals": {
     "catalogo": 2774,
-    "a_la_vista": 1035,
-    "disenos_a_la_vista": 644,
-    "ocultos": 1739,
+    "a_la_vista": 1037,
+    "disenos_a_la_vista": 647,
+    "ocultos": 1737,
     "ia_revisados": 2708,
     "ia_pendientes": 0,
-    "con_boton_de_pago": 1035,
+    "con_boton_de_pago": 1037,
     "sin_boton_de_pago": 0,
     "seccion_dudosa": 0,
     "ventas_30_dias": 0,
@@ -17,9 +17,9 @@
     "fotos_de_campana": 0
   },
   "reasons": {
-    "Oculto": 374,
+    "Oculto": 379,
     "Vigilante": 1,
-    "Archivado": 464,
+    "Archivado": 457,
     "Ya no está en el proveedor": 100,
     "No es un producto (venía de Shopify)": 1,
     "Lo quitaste tú (AGOTADO)": 799
@@ -34,12 +34,12 @@
       "ocultos": 138
     },
     "Shopify": {
-      "visibles": 188,
-      "ocultos": 937
+      "visibles": 192,
+      "ocultos": 933
     },
     "InterestPrint": {
-      "visibles": 143,
-      "ocultos": 314
+      "visibles": 141,
+      "ocultos": 316
     }
   },
   "guard": [
@@ -1303,6 +1303,15 @@
       "why": "Oculto"
     },
     {
+      "id": "interestprint-design-womens-sleeveless-midi-dress-1",
+      "n": "Vestido Midi Geométrico Sin Mangas · Blanco",
+      "s": "InterestPrint",
+      "img": "assets/products/shop/852cbd0181868df800dc.jpg",
+      "c": "mujer/vestidos-monos-petos",
+      "pr": 25.99,
+      "why": "Oculto"
+    },
+    {
       "id": "interestprint-design-mens-long-sleeve-flap-pocket-shirt-1",
       "n": "Camisa Gris de Diamante",
       "s": "InterestPrint",
@@ -1528,6 +1537,15 @@
       "why": "Oculto"
     },
     {
+      "id": "interestprint-design-all-over-print-midi-skirt",
+      "n": "Falda Midi Estampada Caution · Blanco",
+      "s": "InterestPrint",
+      "img": "assets/products/shop/30c51ff038058c5feeef.jpg",
+      "c": "mujer/falda",
+      "pr": 23.99,
+      "why": "Oculto"
+    },
+    {
       "id": "interestprint-design-all-over-print-midi-skirt-10",
       "n": "Falda Midi Estampada Caution · Blanco",
       "s": "InterestPrint",
@@ -1586,6 +1604,33 @@
       "n": "Falda Midi Estampada Caution · Blanco",
       "s": "InterestPrint",
       "img": "assets/products/shop/bd1b87690baa2883fa90.jpg",
+      "c": "mujer/falda",
+      "pr": 23.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "interestprint-design-all-over-print-midi-skirt-4",
+      "n": "Falda Midi Estampada Caution · Blanco",
+      "s": "InterestPrint",
+      "img": "assets/products/shop/db20622d001286db8003.jpg",
+      "c": "mujer/falda",
+      "pr": 23.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "interestprint-design-all-over-print-midi-skirt-5",
+      "n": "Falda Midi Estampada Caution · Blanco",
+      "s": "InterestPrint",
+      "img": "assets/products/shop/4871ebb0ded002a0002a.jpg",
+      "c": "mujer/falda",
+      "pr": 23.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "interestprint-design-all-over-print-midi-skirt-6",
+      "n": "Falda Midi Estampada Caution · Blanco",
+      "s": "InterestPrint",
+      "img": "assets/products/shop/989361f023f60cf6a3f1.jpg",
       "c": "mujer/falda",
       "pr": 23.99,
       "why": "Oculto"
@@ -9457,24 +9502,6 @@
       "why": "Lo quitaste tú (AGOTADO)"
     },
     {
-      "id": "interestprint-design-womens-v-neck-long-sleeve-pajama-set-1",
-      "n": "Conjunto de Pijama Geométrico · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/be4b7855975ea20dba6c.jpg",
-      "c": "mujer/batas-pijamas",
-      "pr": 27.99,
-      "why": "Archivado: imagen"
-    },
-    {
-      "id": "interestprint-design-yoga-zipper-vest-4",
-      "n": "Chaleco con Cremallera y Estampado · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/b76a6f2c3053ac95cb08.jpg",
-      "c": "mujer/camisetas-blusas-tops",
-      "pr": 23.99,
-      "why": "Archivado: imagen"
-    },
-    {
       "id": "shopify-blusa-casual-daz-premium-con-cuello-babydoll-para-mujer",
       "n": "Blusa Babydoll de Manga Larga · Negro",
       "s": "Shopify",
@@ -9619,15 +9646,6 @@
       "why": "Archivado: imagen"
     },
     {
-      "id": "shopify-design-suspender-jumpsuit-2",
-      "n": "Mono Cami Stardust",
-      "s": "Shopify",
-      "img": "assets/products/shop/ee9dbfb43fabd9f1684c.jpg",
-      "c": "mujer/vestidos-monos-petos",
-      "pr": 25.99,
-      "why": "Archivado: imagen"
-    },
-    {
       "id": "shopify-top-casual-daz-premium-con-cuello-babydoll-para-mujer",
       "n": "Blusa Fluida con Cuello Babydoll",
       "s": "Shopify",
@@ -9671,42 +9689,6 @@
       "c": "mujer/vestidos-monos-petos",
       "pr": 25.99,
       "why": "Lo quitaste tú (AGOTADO)"
-    },
-    {
-      "id": "interestprint-design-women-s-long-sleeve-v-neck-ruffle-mini-dress-3",
-      "n": "Vestido Mini Estrellas Volantes · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/9f38309d7884ca05189e.jpg",
-      "c": "mujer/vestidos-monos-petos",
-      "pr": 23.99,
-      "why": "Archivado: imagen"
-    },
-    {
-      "id": "shopify-design-long-sleeve-high-neck-long-dress-2",
-      "n": "Vestido Maxi Cuello Alto",
-      "s": "Shopify",
-      "img": "assets/products/shop/501d0c964ebf48499149.jpg",
-      "c": "mujer/vestidos-monos-petos",
-      "pr": 26.99,
-      "why": "Archivado: imagen"
-    },
-    {
-      "id": "shopify-design-women-s-long-sleeve-v-neck-ruffle-mini-dress-5",
-      "n": "Vestido Mini Estrellas Volantes · Blanco",
-      "s": "Shopify",
-      "img": "assets/products/shop/fcc998b21be01fab4ae0.jpg",
-      "c": "mujer/vestidos-monos-petos",
-      "pr": 23.99,
-      "why": "Archivado: imagen"
-    },
-    {
-      "id": "shopify-design-women-s-long-sleeve-v-neck-ruffle-mini-dress-6",
-      "n": "Vestido Mini Striped Hearts",
-      "s": "Shopify",
-      "img": "assets/products/shop/7a21f1d2c9f451991690.jpg",
-      "c": "mujer/camisetas-blusas-tops",
-      "pr": 23.99,
-      "why": "Archivado: imagen"
     },
     {
       "id": "shopify-chaqueta-bomber-daz-con-cremallera-y-estampado-integral-para-hombre-1",
@@ -15854,12 +15836,12 @@
     "CSV leído: telegram.csv",
     "Printify: 185 piezas leídas",
     "Printful: 769 piezas (0 actualizadas ahora)",
-    "⏱ lectura de proveedores: 16 s",
-    "Productos en catálogo: 2774 · a la vista: 1036 · archivados: 1364",
+    "⏱ lectura de proveedores: 23 s",
+    "Productos en catálogo: 2774 · a la vista: 1038 · archivados: 1357",
     "⏱ catálogo, precios y limpieza: 0 s",
     "Stripe: ventas leídas de 0 productos",
     "Firebase: visitas leídas de 2667 piezas",
-    "⏱ ventas, visitas y cupones: 5 s",
+    "⏱ ventas, visitas y cupones: 3 s",
     "Campaña activa: gala-invierno · 543 ofertas · 24 regalos",
     "⏱ revisión con IA: 0 s",
     "⏱ vigilante: 0 s",
