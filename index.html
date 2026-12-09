@@ -115,8 +115,8 @@
   <h2 data-i18n="sub_title"></h2>
   <p class="muted" data-i18n="sub_text"></p>
   <form id="subForm" class="sub-form">
-    <input type="email" name="EMAIL" required autocomplete="email" data-i18n-ph="sub_ph">
-    <button type="submit" class="btn" data-i18n="sub_btn"></button>
+    <input type="email" name="EMAIL" required autocomplete="email" data-i18n-ph="sub_ph" aria-label="Email · Correo">
+    <button type="submit" class="btn" data-i18n="sub_btn">Join</button>
   </form>
   <p class="sub-msg" id="subMsg" role="status"></p>
   <iframe name="subFrame" id="subFrame" hidden title="subscribe"></iframe>
@@ -164,7 +164,7 @@
 <div class="overlay" id="searchOverlay" hidden>
   <div class="overlay-inner">
     <div class="search-row">
-      <input type="search" id="searchInput" data-i18n-ph="search_ph" autocomplete="off">
+      <input type="search" id="searchInput" data-i18n-ph="search_ph" autocomplete="off" aria-label="Search · Buscar">
       <button class="icon-btn" data-close="searchOverlay" aria-label="Cerrar">✕</button>
     </div>
     <div class="grid" id="searchResults"></div>
