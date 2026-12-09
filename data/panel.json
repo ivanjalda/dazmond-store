@@ -1,15 +1,15 @@
 {
   "key": "",
   "owner": "891c8a9d330d7ced174a2a53929b4b26e365eca63e3fd0649e6c10ab07123735",
-  "updated": "2026-12-09 11:47 UTC",
+  "updated": "2026-12-09 12:47 UTC",
   "totals": {
     "catalogo": 2774,
-    "a_la_vista": 1016,
+    "a_la_vista": 1013,
     "disenos_a_la_vista": 638,
-    "ocultos": 1758,
+    "ocultos": 1761,
     "ia_revisados": 2708,
     "ia_pendientes": 0,
-    "con_boton_de_pago": 1016,
+    "con_boton_de_pago": 1013,
     "sin_boton_de_pago": 0,
     "seccion_dudosa": 0,
     "ventas_30_dias": 0,
@@ -19,7 +19,7 @@
   "reasons": {
     "Oculto": 370,
     "Vigilante": 1,
-    "Archivado": 487,
+    "Archivado": 490,
     "Ya no está en el proveedor": 100,
     "No es un producto (venía de Shopify)": 1,
     "Lo quitaste tú (AGOTADO)": 799
@@ -38,8 +38,8 @@
       "ocultos": 939
     },
     "InterestPrint": {
-      "visibles": 126,
-      "ocultos": 331
+      "visibles": 123,
+      "ocultos": 334
     }
   },
   "guard": [
@@ -6577,6 +6577,15 @@
       "why": "Archivado: imagen"
     },
     {
+      "id": "interestprint-design-women-s-flare-sleeve-top-3",
+      "n": "Top de Manga Acampanada · Blanco",
+      "s": "InterestPrint",
+      "img": "assets/products/shop/5e43e93f92b6eb965471.jpg",
+      "c": "mujer/camisetas-blusas-tops",
+      "pr": 20.99,
+      "why": "Archivado: imagen"
+    },
+    {
       "id": "interestprint-design-womens-crop-tank-top-4",
       "n": "Top corto monograma en blanco · Blanco",
       "s": "InterestPrint",
@@ -6917,6 +6926,15 @@
       "c": "decor",
       "pr": 21.99,
       "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "interestprint-design-all-over-print-tank-top-bkrev1-2",
+      "n": "Camiseta sin mangas All-over Print · Blanco",
+      "s": "InterestPrint",
+      "img": "assets/products/shop/cf834c79cddba6452afb.jpg",
+      "c": "hombre/camiseta",
+      "pr": 21.99,
+      "why": "Archivado: imagen"
     },
     {
       "id": "shopify-cartera-fina-de-cuero-daz-luxury",
@@ -7907,6 +7925,15 @@
       "c": "mujer/vestidos-monos-petos",
       "pr": 22.99,
       "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "interestprint-design-short-sleeve-ruffle-hem-dress-2",
+      "n": "Vestido Corto Con Volantes · Blanco",
+      "s": "InterestPrint",
+      "img": "assets/products/shop/d302d8676e767262a2ff.jpg",
+      "c": "mujer/vestidos-monos-petos",
+      "pr": 23.99,
+      "why": "Archivado: imagen"
     },
     {
       "id": "interestprint-design-mens-long-sleeve-polo-shirt",
@@ -16025,12 +16052,12 @@
     "CSV leído: telegram.csv",
     "Printify: 185 piezas leídas",
     "Printful: 769 piezas (0 actualizadas ahora)",
-    "⏱ lectura de proveedores: 21 s",
-    "Productos en catálogo: 2774 · a la vista: 1017 · archivados: 1387",
+    "⏱ lectura de proveedores: 23 s",
+    "Productos en catálogo: 2774 · a la vista: 1014 · archivados: 1390",
     "⏱ catálogo, precios y limpieza: 0 s",
     "Stripe: ventas leídas de 0 productos",
     "Firebase: visitas leídas de 2667 piezas",
-    "⏱ ventas, visitas y cupones: 3 s",
+    "⏱ ventas, visitas y cupones: 4 s",
     "Campaña activa: gala-invierno · 543 ofertas · 24 regalos",
     "⏱ revisión con IA: 0 s",
     "⏱ vigilante: 0 s",
