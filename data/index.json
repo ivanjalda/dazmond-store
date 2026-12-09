@@ -300,7 +300,8 @@
         "payment_link": "https://buy.stripe.com/dRm6oIevy3akgH4cGO1h82P"
       },
       "categories": [
-        "hombre/abrigo-chaqueta-sueter"
+        "hombre/abrigo-chaqueta-sueter",
+        "mujer/chaqueta-sudadera-sueter"
       ],
       "available": true,
       "rank": 15,
@@ -346,7 +347,8 @@
         "payment_link": "https://buy.stripe.com/28EaEYgDGdOY3UidKS1h82Q"
       },
       "categories": [
-        "hombre/polos"
+        "hombre/polos",
+        "mujer/polo"
       ],
       "available": true,
       "rank": 17,
@@ -427,7 +429,8 @@
         "payment_link": "https://buy.stripe.com/dRmcN6bjm3ak4YmayG1h82T"
       },
       "categories": [
-        "hombre/polos"
+        "hombre/polos",
+        "mujer/polo"
       ],
       "available": true,
       "rank": 20,
@@ -454,7 +457,8 @@
         "payment_link": "https://buy.stripe.com/aFabJ2evy4eo9eC0Y61h82U"
       },
       "categories": [
-        "hombre/polos"
+        "hombre/polos",
+        "mujer/polo"
       ],
       "available": true,
       "rank": 21,
@@ -943,7 +947,7 @@
       "name_en": "Monogram Signature Cotton Briefs",
       "price_usd": 21.99,
       "categories": [
-        "mujer/ropa-interior"
+        "hombre/ropa-interior"
       ],
       "available": true,
       "rank": 54,
@@ -2063,7 +2067,7 @@
       "name_en": "Graphic Double Breasted Blazer · White",
       "price_usd": 25.99,
       "categories": [
-        "hombre/abrigo-chaqueta-sueter"
+        "mujer/chaqueta-sudadera-sueter"
       ],
       "available": true,
       "rank": 196,
@@ -2818,7 +2822,7 @@
       "name_en": "Casual Long Sleeve Shirt · White",
       "price_usd": 24.99,
       "categories": [
-        "mujer/camisas"
+        "hombre/camisas"
       ],
       "available": true,
       "rank": 268,
@@ -3711,6 +3715,7 @@
       "name_en": "Fleece Hooded Cape · White",
       "price_usd": 26.99,
       "categories": [
+        "hombre/abrigo-chaqueta-sueter",
         "mujer/chaqueta-sudadera-sueter"
       ],
       "available": true,
@@ -3958,7 +3963,7 @@
       "name_en": "Quarter Zip Shirt · White",
       "price_usd": 25.99,
       "categories": [
-        "hombre/camisas"
+        "mujer/camisas"
       ],
       "available": true,
       "rank": 414,
@@ -4208,6 +4213,7 @@
       "price_usd": 56.99,
       "badge": "new",
       "categories": [
+        "hombre/albornoz-pijama",
         "mujer/batas-pijamas"
       ],
       "available": true,
@@ -4930,6 +4936,7 @@
         "payment_link": "https://buy.stripe.com/5kQcN6fzC3akfD0gX41h83a"
       },
       "categories": [
+        "hombre/camiseta",
         "mujer/camisetas-blusas-tops"
       ],
       "available": true,
@@ -5060,7 +5067,8 @@
         "payment_link": "https://buy.stripe.com/aFa14o87aaCM9eC9uC1h83h"
       },
       "categories": [
-        "hombre/camisas"
+        "hombre/camisas",
+        "mujer/camisas"
       ],
       "available": true,
       "rank": 486,
@@ -5114,7 +5122,8 @@
         "payment_link": "https://buy.stripe.com/3cIaEY9bedOYaiG36e1h83l"
       },
       "categories": [
-        "hombre/camisas"
+        "hombre/camisas",
+        "mujer/camisas"
       ],
       "available": true,
       "rank": 488,
@@ -5214,7 +5223,7 @@
       "name_en": "DAZ Pink Geometric Hawaiian Shirt · Pink",
       "price_usd": 37.99,
       "categories": [
-        "hombre/camisas"
+        "mujer/camisas"
       ],
       "available": true,
       "rank": 492,
@@ -5233,7 +5242,7 @@
       "name_en": "DAZ Pink Geometric Hawaiian Shirt · Orange",
       "price_usd": 37.99,
       "categories": [
-        "hombre/camisas"
+        "mujer/camisas"
       ],
       "available": true,
       "rank": 494,
@@ -5404,7 +5413,7 @@
       "name_en": "DAZ Pink Geometric Hawaiian Shirt · Multicolor",
       "price_usd": 37.99,
       "categories": [
-        "hombre/camisas"
+        "mujer/camisas"
       ],
       "available": true,
       "rank": 507,
@@ -5442,7 +5451,7 @@
       "name_en": "DAZ Pink Geometric Hawaiian Shirt · White, Black, Gold",
       "price_usd": 37.99,
       "categories": [
-        "hombre/camisas"
+        "mujer/camisas"
       ],
       "available": true,
       "rank": 510,
@@ -5461,7 +5470,7 @@
       "name_en": "DAZ Pink Geometric Hawaiian Shirt · White And Pink",
       "price_usd": 37.99,
       "categories": [
-        "hombre/camisas"
+        "mujer/camisas"
       ],
       "available": true,
       "rank": 514,
@@ -5480,7 +5489,7 @@
       "name_en": "DAZ Pink Geometric Hawaiian Shirt · Multi",
       "price_usd": 37.99,
       "categories": [
-        "hombre/camisas"
+        "mujer/camisas"
       ],
       "available": true,
       "rank": 515,
@@ -6429,6 +6438,7 @@
         "payment_link": "https://buy.stripe.com/00wdRacnqaCMeyWcGO1h841"
       },
       "categories": [
+        "hombre/camiseta",
         "mujer/camisetas-blusas-tops"
       ],
       "available": true,
@@ -6456,6 +6466,7 @@
         "payment_link": "https://buy.stripe.com/4gM3cw1IM3akduSbCK1h842"
       },
       "categories": [
+        "hombre/camiseta",
         "mujer/camisetas-blusas-tops"
       ],
       "available": true,
@@ -6510,6 +6521,7 @@
         "payment_link": "https://buy.stripe.com/bJe14oafieT20I6cGO1h845"
       },
       "categories": [
+        "hombre/camiseta",
         "mujer/camisetas-blusas-tops"
       ],
       "available": true,
@@ -6765,6 +6777,34 @@
       "img": "https://files.cdn.printful.com/files/e12/e12392b3245ae4b0fbd18a359884670d_preview.png"
     },
     {
+      "id": "printful-337184187-faded-eucalyptus",
+      "name_es": "Camiseta Oversize Timeless Essence · Faded Eucalyptus",
+      "name_en": "Timeless Essence Oversize Tee · Faded Eucalyptus",
+      "price_usd": 50.99,
+      "offer": {
+        "price_usd": 48.0,
+        "ref_price_usd": 50.99,
+        "pct": 6,
+        "campaign": "gala-invierno",
+        "ends": "2026-12-31",
+        "payment_link": "https://buy.stripe.com/14A28s87a8uE0I622a1h906"
+      },
+      "categories": [
+        "hombre/camiseta",
+        "mujer/camisetas-blusas-tops"
+      ],
+      "available": true,
+      "rank": 567,
+      "created": "2026-11-22",
+      "page": true,
+      "supplier_id": "337184187-faded-eucalyptus",
+      "fam": "timeless-essence-oversize",
+      "cg": "printful-337184187",
+      "color": "Faded Eucalyptus",
+      "art_score": 6,
+      "img": "https://files.cdn.printful.com/files/489/489b19a33a5cf79419cbe29419df0c95_preview.png"
+    },
+    {
       "id": "printful-337647274-black",
       "name_es": "Joggers de Ensueño Elite Lounge · Negro",
       "name_en": "Elite Lounge Fleece Joggers · Black",
@@ -6778,6 +6818,7 @@
         "payment_link": "https://buy.stripe.com/4gM5kEdru9yIbmK5em1h907"
       },
       "categories": [
+        "hombre/chandal-sudaderas",
         "mujer/pantalones"
       ],
       "available": true,
@@ -6830,6 +6871,7 @@
         "payment_link": "https://buy.stripe.com/9B66oI4UY5is4YmbCK1h909"
       },
       "categories": [
+        "hombre/chandal-sudaderas",
         "mujer/pantalones"
       ],
       "available": true,
@@ -7052,6 +7094,7 @@
         "payment_link": "https://buy.stripe.com/aFa4gAgDGdOYbmKeOW1h90k"
       },
       "categories": [
+        "hombre/gorro-bufanda",
         "mujer/gorros-bufandas"
       ],
       "available": true,
@@ -7079,7 +7122,8 @@
         "payment_link": "https://buy.stripe.com/9B6bJ2afi3ak1MaeOW1h90l"
       },
       "categories": [
-        "hombre/camisas"
+        "hombre/camisas",
+        "mujer/camisas"
       ],
       "available": true,
       "rank": 579,
@@ -7523,7 +7567,7 @@
       "name_en": "Hooded Puffer Coat · White",
       "price_usd": 58.99,
       "categories": [
-        "hombre/abrigo-chaqueta-sueter"
+        "mujer/chaqueta-sudadera-sueter"
       ],
       "available": true,
       "rank": 596,
@@ -8202,7 +8246,8 @@
         "payment_link": "https://buy.stripe.com/14A8wQ9be3ak2QeeOW1h918"
       },
       "categories": [
-        "hombre/camiseta"
+        "hombre/camiseta",
+        "mujer/camisetas-blusas-tops"
       ],
       "available": true,
       "rank": 632,
@@ -8757,6 +8802,7 @@
         "payment_link": "https://buy.stripe.com/fZu8wQevybGQaiG0Y61h91s"
       },
       "categories": [
+        "hombre/chandal-sudaderas",
         "mujer/chaqueta-sudadera-sueter"
       ],
       "available": true,
@@ -9908,7 +9954,8 @@
         "payment_link": "https://buy.stripe.com/4gM5kEbjm3akcqOayG1h925"
       },
       "categories": [
-        "hombre/gorro-bufanda"
+        "hombre/gorro-bufanda",
+        "mujer/gorros-bufandas"
       ],
       "available": true,
       "rank": 711,
@@ -11078,6 +11125,7 @@
       "name_en": "Legacy Blessed Trucker Cap · Pink",
       "price_usd": 27.99,
       "categories": [
+        "hombre/gorro-bufanda",
         "mujer/gorros-bufandas"
       ],
       "available": true,
@@ -11317,7 +11365,8 @@
         "payment_link": "https://buy.stripe.com/3cI8wQdru3akfD036e1h93V"
       },
       "categories": [
-        "hombre/chandal-sudaderas"
+        "hombre/chandal-sudaderas",
+        "mujer/chaqueta-sudadera-sueter"
       ],
       "available": true,
       "rank": 780,
@@ -11344,7 +11393,8 @@
         "payment_link": "https://buy.stripe.com/7sY7sM7369yI0I60Y61h93W"
       },
       "categories": [
-        "hombre/chandal-sudaderas"
+        "hombre/chandal-sudaderas",
+        "mujer/chaqueta-sudadera-sueter"
       ],
       "available": true,
       "rank": 781,
@@ -11371,7 +11421,8 @@
         "payment_link": "https://buy.stripe.com/6oU28s736dOY3Ui22a1h93X"
       },
       "categories": [
-        "hombre/chandal-sudaderas"
+        "hombre/chandal-sudaderas",
+        "mujer/chaqueta-sudadera-sueter"
       ],
       "available": true,
       "rank": 782,
@@ -11398,7 +11449,8 @@
         "payment_link": "https://buy.stripe.com/9B6bJ2afiaCMcqO6iq1h93Y"
       },
       "categories": [
-        "hombre/chandal-sudaderas"
+        "hombre/chandal-sudaderas",
+        "mujer/chaqueta-sudadera-sueter"
       ],
       "available": true,
       "rank": 783,
@@ -11425,7 +11477,8 @@
         "payment_link": "https://buy.stripe.com/6oU8wQ3QUbGQ8aycGO1h93Z"
       },
       "categories": [
-        "hombre/chandal-sudaderas"
+        "hombre/chandal-sudaderas",
+        "mujer/chaqueta-sudadera-sueter"
       ],
       "available": true,
       "rank": 784,
@@ -11934,7 +11987,8 @@
         "payment_link": "https://buy.stripe.com/aFa7sMbjm8uEaiGfT01ha0c"
       },
       "categories": [
-        "hombre/camisas"
+        "hombre/camisas",
+        "mujer/camisas"
       ],
       "available": true,
       "rank": 812,
@@ -11961,7 +12015,8 @@
         "payment_link": "https://buy.stripe.com/bJe28s1IM26gduSayG1ha0d"
       },
       "categories": [
-        "hombre/camisas"
+        "hombre/camisas",
+        "mujer/camisas"
       ],
       "available": true,
       "rank": 813,
@@ -11988,7 +12043,8 @@
         "payment_link": "https://buy.stripe.com/14A7sMbjmaCMfD05em1ha0e"
       },
       "categories": [
-        "hombre/camisas"
+        "hombre/camisas",
+        "mujer/camisas"
       ],
       "available": true,
       "rank": 814,
@@ -12015,7 +12071,8 @@
         "payment_link": "https://buy.stripe.com/aFa4gAgDGh1a0I64ai1ha0f"
       },
       "categories": [
-        "hombre/camisas"
+        "hombre/camisas",
+        "mujer/camisas"
       ],
       "available": true,
       "rank": 815,
@@ -12042,7 +12099,8 @@
         "payment_link": "https://buy.stripe.com/9B600k2MQbGQfD0ayG1ha0g"
       },
       "categories": [
-        "hombre/camisas"
+        "hombre/camisas",
+        "mujer/camisas"
       ],
       "available": true,
       "rank": 816,
@@ -12069,7 +12127,8 @@
         "payment_link": "https://buy.stripe.com/6oU14o9becKU9eCeOW1ha0h"
       },
       "categories": [
-        "hombre/camisas"
+        "hombre/camisas",
+        "mujer/camisas"
       ],
       "available": true,
       "rank": 817,
@@ -12096,7 +12155,8 @@
         "payment_link": "https://buy.stripe.com/00wfZi9beeT2cqO5em1ha0i"
       },
       "categories": [
-        "hombre/camisas"
+        "hombre/camisas",
+        "mujer/camisas"
       ],
       "available": true,
       "rank": 818,
@@ -12123,7 +12183,8 @@
         "payment_link": "https://buy.stripe.com/00w28s87a9yI62q7mu1ha0j"
       },
       "categories": [
-        "hombre/camisas"
+        "hombre/camisas",
+        "mujer/camisas"
       ],
       "available": true,
       "rank": 819,
@@ -12150,7 +12211,8 @@
         "payment_link": "https://buy.stripe.com/8x26oI9be6mw3UiayG1ha0k"
       },
       "categories": [
-        "hombre/camisas"
+        "hombre/camisas",
+        "mujer/camisas"
       ],
       "available": true,
       "rank": 820,
@@ -12177,7 +12239,8 @@
         "payment_link": "https://buy.stripe.com/8x25kE2MQ4eo1MabCK1ha0m"
       },
       "categories": [
-        "hombre/camisas"
+        "hombre/camisas",
+        "mujer/camisas"
       ],
       "available": true,
       "rank": 821,
@@ -12232,7 +12295,8 @@
         "payment_link": "https://buy.stripe.com/00w28s5Z2eT2gH422a1ha0o"
       },
       "categories": [
-        "hombre/camisas"
+        "hombre/camisas",
+        "mujer/camisas"
       ],
       "available": true,
       "rank": 823,
@@ -12259,7 +12323,8 @@
         "payment_link": "https://buy.stripe.com/4gM28s0EIeT29eC36e1ha0p"
       },
       "categories": [
-        "hombre/camisas"
+        "hombre/camisas",
+        "mujer/camisas"
       ],
       "available": true,
       "rank": 824,
@@ -12314,7 +12379,8 @@
         "payment_link": "https://buy.stripe.com/5kQbJ23QU3ak62q5em1ha0r"
       },
       "categories": [
-        "hombre/camisas"
+        "hombre/camisas",
+        "mujer/camisas"
       ],
       "available": true,
       "rank": 826,
@@ -12369,7 +12435,8 @@
         "payment_link": "https://buy.stripe.com/5kQdRa0EIaCM62q0Y61ha0t"
       },
       "categories": [
-        "hombre/camisas"
+        "hombre/camisas",
+        "mujer/camisas"
       ],
       "available": true,
       "rank": 828,
@@ -12802,6 +12869,7 @@
         "payment_link": "https://buy.stripe.com/9B65kEfzCdOY9eC22a1ha0J"
       },
       "categories": [
+        "hombre/camiseta",
         "mujer/camisetas-blusas-tops"
       ],
       "available": true,
@@ -12966,7 +13034,8 @@
         "payment_link": "https://buy.stripe.com/fZu7sMgDGh1aduS7mu1ha0P"
       },
       "categories": [
-        "hombre/camisas"
+        "hombre/camisas",
+        "mujer/camisas"
       ],
       "available": true,
       "rank": 850,
@@ -12993,7 +13062,8 @@
         "payment_link": "https://buy.stripe.com/aFaeVefzCbGQgH47mu1ha0Q"
       },
       "categories": [
-        "hombre/camisas"
+        "hombre/camisas",
+        "mujer/camisas"
       ],
       "available": true,
       "rank": 851,
@@ -13020,7 +13090,8 @@
         "payment_link": "https://buy.stripe.com/4gMfZifzC4eofD022a1ha0R"
       },
       "categories": [
-        "hombre/camisas"
+        "hombre/camisas",
+        "mujer/camisas"
       ],
       "available": true,
       "rank": 852,
@@ -14206,7 +14277,8 @@
         "payment_link": "https://buy.stripe.com/14A3cw1IM12cduS6iq1ha1A"
       },
       "categories": [
-        "hombre/chandal-sudaderas"
+        "hombre/chandal-sudaderas",
+        "mujer/chaqueta-sudadera-sueter"
       ],
       "available": true,
       "rank": 897,
@@ -14261,7 +14333,8 @@
         "payment_link": "https://buy.stripe.com/5kQ8wQfzC26g4YmbCK1ha1C"
       },
       "categories": [
-        "hombre/gorro-bufanda"
+        "hombre/gorro-bufanda",
+        "mujer/gorros-bufandas"
       ],
       "available": true,
       "rank": 900,
@@ -14724,7 +14797,8 @@
       "name_en": "Olive Tactical Geometry Track Pants",
       "price_usd": 55.99,
       "categories": [
-        "hombre/chandal-sudaderas"
+        "hombre/chandal-sudaderas",
+        "mujer/pantalones"
       ],
       "available": true,
       "rank": 919,
@@ -14743,7 +14817,8 @@
       "name_en": "Cyan Splash Track Pants",
       "price_usd": 55.99,
       "categories": [
-        "hombre/chandal-sudaderas"
+        "hombre/chandal-sudaderas",
+        "mujer/pantalones"
       ],
       "available": true,
       "rank": 920,
@@ -15087,7 +15162,8 @@
         "payment_link": "https://buy.stripe.com/4gM8wQ87afX676ucGO1ha1U"
       },
       "categories": [
-        "hombre/abrigo-chaqueta-sueter"
+        "hombre/abrigo-chaqueta-sueter",
+        "mujer/chaqueta-sudadera-sueter"
       ],
       "available": true,
       "rank": 935,
@@ -16972,7 +17048,8 @@
         "payment_link": "https://buy.stripe.com/fZu28s87acKUduSbCK1ha2x"
       },
       "categories": [
-        "hombre/chandal-sudaderas"
+        "hombre/chandal-sudaderas",
+        "mujer/chaqueta-sudadera-sueter"
       ],
       "available": true,
       "rank": 1025,
@@ -16999,7 +17076,8 @@
         "payment_link": "https://buy.stripe.com/00w14o736fX676ueOW1ha2y"
       },
       "categories": [
-        "hombre/chandal-sudaderas"
+        "hombre/chandal-sudaderas",
+        "mujer/chaqueta-sudadera-sueter"
       ],
       "available": true,
       "rank": 1026,
@@ -17026,7 +17104,8 @@
         "payment_link": "https://buy.stripe.com/6oU4gAevy8uEbmK36e1ha2z"
       },
       "categories": [
-        "hombre/chandal-sudaderas"
+        "hombre/chandal-sudaderas",
+        "mujer/chaqueta-sudadera-sueter"
       ],
       "available": true,
       "rank": 1027,
@@ -17328,7 +17407,8 @@
         "payment_link": "https://buy.stripe.com/9B69AU7367qA4Ym9uC1ha2C"
       },
       "categories": [
-        "hombre/chandal-sudaderas"
+        "hombre/chandal-sudaderas",
+        "mujer/chaqueta-sudadera-sueter"
       ],
       "available": true,
       "rank": 1045,
@@ -17382,7 +17462,8 @@
         "payment_link": "https://buy.stripe.com/14A14o1IMdOYbmK5em1ha2E"
       },
       "categories": [
-        "hombre/chandal-sudaderas"
+        "hombre/chandal-sudaderas",
+        "mujer/chaqueta-sudadera-sueter"
       ],
       "available": true,
       "rank": 1047,
@@ -17409,7 +17490,8 @@
         "payment_link": "https://buy.stripe.com/28E4gAafi8uEaiGgX41ha2F"
       },
       "categories": [
-        "hombre/chandal-sudaderas"
+        "hombre/chandal-sudaderas",
+        "mujer/chaqueta-sudadera-sueter"
       ],
       "available": true,
       "rank": 1048,
@@ -17541,6 +17623,7 @@
         "payment_link": "https://buy.stripe.com/5kQaEY87a8uE1Ma7mu1ha2L"
       },
       "categories": [
+        "hombre/gorro-bufanda",
         "mujer/gorros-bufandas"
       ],
       "available": true,
@@ -17568,6 +17651,7 @@
         "payment_link": "https://buy.stripe.com/cNi8wQ9be7qA2Qe8qy1ha2M"
       },
       "categories": [
+        "hombre/gorro-bufanda",
         "mujer/gorros-bufandas"
       ],
       "available": true,
@@ -17595,6 +17679,7 @@
         "payment_link": "https://buy.stripe.com/dRm00k7367qA8ay0Y61ha2N"
       },
       "categories": [
+        "hombre/gorro-bufanda",
         "mujer/gorros-bufandas"
       ],
       "available": true,
@@ -17622,6 +17707,7 @@
         "payment_link": "https://buy.stripe.com/fZu00k1IMaCM1Ma9uC1ha2O"
       },
       "categories": [
+        "hombre/gorro-bufanda",
         "mujer/gorros-bufandas"
       ],
       "available": true,
@@ -17676,7 +17762,8 @@
         "payment_link": "https://buy.stripe.com/cNieVeafieT2eyWgX41ha30"
       },
       "categories": [
-        "hombre/polos"
+        "hombre/polos",
+        "mujer/polo"
       ],
       "available": true,
       "rank": 1069,
@@ -17811,7 +17898,8 @@
         "payment_link": "https://buy.stripe.com/fZu9AUbjm5isbmK5em1ha35"
       },
       "categories": [
-        "hombre/polos"
+        "hombre/polos",
+        "mujer/polo"
       ],
       "available": true,
       "rank": 1074,
@@ -17946,7 +18034,7 @@
         "payment_link": "https://buy.stripe.com/9B600k7367qAduS7mu1ha3a"
       },
       "categories": [
-        "hombre/pantalones"
+        "mujer/pantalones"
       ],
       "available": true,
       "rank": 1079,
@@ -19499,7 +19587,8 @@
         "payment_link": "https://buy.stripe.com/bJe7sMgDG9yI1MabCK1ha3r"
       },
       "categories": [
-        "hombre/camiseta"
+        "hombre/camiseta",
+        "mujer/camisetas-blusas-tops"
       ],
       "available": true,
       "rank": 1180,
@@ -19583,7 +19672,8 @@
         "payment_link": "https://buy.stripe.com/8x2fZibjm4eo62qbCK1ha3u"
       },
       "categories": [
-        "hombre/abrigo-chaqueta-sueter"
+        "hombre/abrigo-chaqueta-sueter",
+        "mujer/chaqueta-sudadera-sueter"
       ],
       "available": true,
       "rank": 1186,
@@ -19610,7 +19700,8 @@
         "payment_link": "https://buy.stripe.com/3cIaEYafieT22Qe7mu1ha3w"
       },
       "categories": [
-        "hombre/abrigo-chaqueta-sueter"
+        "hombre/abrigo-chaqueta-sueter",
+        "mujer/chaqueta-sudadera-sueter"
       ],
       "available": true,
       "rank": 1187,
@@ -19637,7 +19728,8 @@
         "payment_link": "https://buy.stripe.com/7sYfZi1IM8uE8ay7mu1ha3x"
       },
       "categories": [
-        "hombre/abrigo-chaqueta-sueter"
+        "hombre/abrigo-chaqueta-sueter",
+        "mujer/chaqueta-sudadera-sueter"
       ],
       "available": true,
       "rank": 1188,
@@ -19664,7 +19756,8 @@
         "payment_link": "https://buy.stripe.com/28EbJ273626g1MafT01ha3y"
       },
       "categories": [
-        "hombre/abrigo-chaqueta-sueter"
+        "hombre/abrigo-chaqueta-sueter",
+        "mujer/chaqueta-sudadera-sueter"
       ],
       "available": true,
       "rank": 1189,
@@ -19691,7 +19784,8 @@
         "payment_link": "https://buy.stripe.com/cNicN687a4eobmK5em1ha3z"
       },
       "categories": [
-        "hombre/abrigo-chaqueta-sueter"
+        "hombre/abrigo-chaqueta-sueter",
+        "mujer/chaqueta-sudadera-sueter"
       ],
       "available": true,
       "rank": 1190,
@@ -19718,7 +19812,8 @@
         "payment_link": "https://buy.stripe.com/cNi00k5Z2fX62Qe6iq1ha3B"
       },
       "categories": [
-        "hombre/abrigo-chaqueta-sueter"
+        "hombre/abrigo-chaqueta-sueter",
+        "mujer/chaqueta-sudadera-sueter"
       ],
       "available": true,
       "rank": 1191,
@@ -19865,6 +19960,7 @@
       "name_en": "Essential Organic T-Shirt · Burgundy",
       "price_usd": 29.99,
       "categories": [
+        "hombre/camiseta",
         "mujer/camisetas-blusas-tops"
       ],
       "available": true,
@@ -19911,6 +20007,7 @@
       "name_en": "Essential Organic T-Shirt · Fraiche Peche",
       "price_usd": 29.99,
       "categories": [
+        "hombre/camiseta",
         "mujer/camisetas-blusas-tops"
       ],
       "available": true,
@@ -19930,6 +20027,7 @@
       "name_en": "Essential Organic T-Shirt · Lavender",
       "price_usd": 29.99,
       "categories": [
+        "hombre/camiseta",
         "mujer/camisetas-blusas-tops"
       ],
       "available": true,
@@ -19949,6 +20047,7 @@
       "name_en": "Essential Organic T-Shirt · Red",
       "price_usd": 29.99,
       "categories": [
+        "hombre/camiseta",
         "mujer/camisetas-blusas-tops"
       ],
       "available": true,
@@ -19976,6 +20075,7 @@
         "payment_link": "https://buy.stripe.com/00w7sMcnqcKUaiGdKS1hb0U"
       },
       "categories": [
+        "hombre/camiseta",
         "mujer/camisetas-blusas-tops"
       ],
       "available": true,
@@ -20339,7 +20439,8 @@
         "payment_link": "https://buy.stripe.com/3cI9AU4UY26g8ay22a1hb1f"
       },
       "categories": [
-        "hombre/chandal-sudaderas"
+        "hombre/chandal-sudaderas",
+        "mujer/chaqueta-sudadera-sueter"
       ],
       "available": true,
       "rank": 1228,
@@ -20366,7 +20467,8 @@
         "payment_link": "https://buy.stripe.com/fZueVe5Z212ccqO7mu1hb1g"
       },
       "categories": [
-        "hombre/chandal-sudaderas"
+        "hombre/chandal-sudaderas",
+        "mujer/chaqueta-sudadera-sueter"
       ],
       "available": true,
       "rank": 1229,
@@ -20459,7 +20561,8 @@
         "payment_link": "https://buy.stripe.com/6oU6oI3QU3akduSayG1hb1i"
       },
       "categories": [
-        "hombre/abrigo-chaqueta-sueter"
+        "hombre/abrigo-chaqueta-sueter",
+        "mujer/chaqueta-sudadera-sueter"
       ],
       "available": true,
       "rank": 1234,
@@ -20486,7 +20589,8 @@
         "payment_link": "https://buy.stripe.com/3cI6oIfzC5is2Qe4ai1hb1j"
       },
       "categories": [
-        "hombre/abrigo-chaqueta-sueter"
+        "hombre/abrigo-chaqueta-sueter",
+        "mujer/chaqueta-sudadera-sueter"
       ],
       "available": true,
       "rank": 1235,
@@ -20513,7 +20617,8 @@
         "payment_link": "https://buy.stripe.com/8x23cw1IMaCM0I6cGO1hb1k"
       },
       "categories": [
-        "hombre/abrigo-chaqueta-sueter"
+        "hombre/abrigo-chaqueta-sueter",
+        "mujer/chaqueta-sudadera-sueter"
       ],
       "available": true,
       "rank": 1236,
@@ -20596,7 +20701,8 @@
         "payment_link": "https://buy.stripe.com/cNi4gA2MQ4eo0I6fT01hb1n"
       },
       "categories": [
-        "hombre/abrigo-chaqueta-sueter"
+        "hombre/abrigo-chaqueta-sueter",
+        "mujer/chaqueta-sudadera-sueter"
       ],
       "available": true,
       "rank": 1239,
@@ -20643,7 +20749,8 @@
       "name_en": "DAZ Premium Distressed Cap · Khaki",
       "price_usd": 30.99,
       "categories": [
-        "hombre/gorro-bufanda"
+        "hombre/gorro-bufanda",
+        "mujer/gorros-bufandas"
       ],
       "available": true,
       "rank": 1241,
@@ -20780,7 +20887,8 @@
         "payment_link": "https://buy.stripe.com/14A4gA0EI12c4YmgX41hb1w"
       },
       "categories": [
-        "hombre/chandal-sudaderas"
+        "hombre/chandal-sudaderas",
+        "mujer/chaqueta-sudadera-sueter"
       ],
       "available": true,
       "rank": 1247,
@@ -21034,6 +21142,7 @@
         "payment_link": "https://buy.stripe.com/14A00kfzC26geyWfT01hb1z"
       },
       "categories": [
+        "hombre/gorro-bufanda",
         "mujer/gorros-bufandas"
       ],
       "available": true,
@@ -21089,6 +21198,7 @@
         "payment_link": "https://buy.stripe.com/4gMfZifzC4eo8ay22a1hb1B"
       },
       "categories": [
+        "hombre/gorro-bufanda",
         "mujer/gorros-bufandas"
       ],
       "available": true,
@@ -21108,6 +21218,7 @@
       "name_en": "Urban Shield Cuffed Beanie · Baby Pink",
       "price_usd": 26.99,
       "categories": [
+        "hombre/gorro-bufanda",
         "mujer/gorros-bufandas"
       ],
       "available": true,
@@ -21127,6 +21238,7 @@
       "name_en": "Urban Shield Cuffed Beanie · Gold",
       "price_usd": 26.99,
       "categories": [
+        "hombre/gorro-bufanda",
         "mujer/gorros-bufandas"
       ],
       "available": true,
@@ -21146,6 +21258,7 @@
       "name_en": "Urban Shield Cuffed Beanie · Heather Grey",
       "price_usd": 26.99,
       "categories": [
+        "hombre/gorro-bufanda",
         "mujer/gorros-bufandas"
       ],
       "available": true,
@@ -21165,6 +21278,7 @@
       "name_en": "Urban Shield Cuffed Beanie · White",
       "price_usd": 26.99,
       "categories": [
+        "hombre/gorro-bufanda",
         "mujer/gorros-bufandas"
       ],
       "available": true,
@@ -21273,7 +21387,8 @@
         "payment_link": "https://buy.stripe.com/bJecN64UY4eoaiG6iq1hb1F"
       },
       "categories": [
-        "hombre/pantalones-cortos"
+        "hombre/pantalones-cortos",
+        "mujer/pantalones-cortos"
       ],
       "available": true,
       "rank": 1270,
@@ -21300,7 +21415,8 @@
         "payment_link": "https://buy.stripe.com/aFadRadrudOY4Ym5em1hb1G"
       },
       "categories": [
-        "hombre/pantalones-cortos"
+        "hombre/pantalones-cortos",
+        "mujer/pantalones-cortos"
       ],
       "available": true,
       "rank": 1271,
@@ -21327,7 +21443,8 @@
         "payment_link": "https://buy.stripe.com/4gM7sM2MQeT2aiGeOW1hb1H"
       },
       "categories": [
-        "hombre/pantalones-cortos"
+        "hombre/pantalones-cortos",
+        "mujer/pantalones-cortos"
       ],
       "available": true,
       "rank": 1272,
@@ -21354,7 +21471,8 @@
         "payment_link": "https://buy.stripe.com/dRm3cw4UY3akbmK5em1hb1I"
       },
       "categories": [
-        "hombre/pantalones-cortos"
+        "hombre/pantalones-cortos",
+        "mujer/pantalones-cortos"
       ],
       "available": true,
       "rank": 1273,
@@ -21381,7 +21499,8 @@
         "payment_link": "https://buy.stripe.com/bJe9AUbjm4eoaiG8qy1hb1K"
       },
       "categories": [
-        "hombre/pantalones-cortos"
+        "hombre/pantalones-cortos",
+        "mujer/pantalones-cortos"
       ],
       "available": true,
       "rank": 1276,
@@ -21408,7 +21527,8 @@
         "payment_link": "https://buy.stripe.com/aFa8wQgDG3ak8ay36e1hb1L"
       },
       "categories": [
-        "hombre/pantalones-cortos"
+        "hombre/pantalones-cortos",
+        "mujer/pantalones-cortos"
       ],
       "available": true,
       "rank": 1277,
@@ -21435,7 +21555,8 @@
         "payment_link": "https://buy.stripe.com/14AcN6fzCbGQduS5em1hb1M"
       },
       "categories": [
-        "hombre/pantalones-cortos"
+        "hombre/pantalones-cortos",
+        "mujer/pantalones-cortos"
       ],
       "available": true,
       "rank": 1278,
@@ -21462,7 +21583,8 @@
         "payment_link": "https://buy.stripe.com/eVqfZifzCh1aduS0Y61hb1N"
       },
       "categories": [
-        "hombre/pantalones-cortos"
+        "hombre/pantalones-cortos",
+        "mujer/pantalones-cortos"
       ],
       "available": true,
       "rank": 1279,
@@ -21489,7 +21611,8 @@
         "payment_link": "https://buy.stripe.com/6oU6oIafi7qA1MaayG1hb1O"
       },
       "categories": [
-        "hombre/pantalones-cortos"
+        "hombre/pantalones-cortos",
+        "mujer/pantalones-cortos"
       ],
       "available": true,
       "rank": 1280,
@@ -21516,7 +21639,8 @@
         "payment_link": "https://buy.stripe.com/bJefZicnq12c76ueOW1hb1P"
       },
       "categories": [
-        "hombre/pantalones-cortos"
+        "hombre/pantalones-cortos",
+        "mujer/pantalones-cortos"
       ],
       "available": true,
       "rank": 1281,
@@ -21543,7 +21667,8 @@
         "payment_link": "https://buy.stripe.com/28EbJ273612c9eC6iq1hb1Q"
       },
       "categories": [
-        "hombre/pantalones-cortos"
+        "hombre/pantalones-cortos",
+        "mujer/pantalones-cortos"
       ],
       "available": true,
       "rank": 1282,
@@ -21811,6 +21936,7 @@
       "name_en": "DAZ Luxury Knitted Cardigan",
       "price_usd": 83.99,
       "categories": [
+        "hombre/abrigo-chaqueta-sueter",
         "mujer/chaqueta-sudadera-sueter"
       ],
       "available": true,
@@ -21954,6 +22080,7 @@
         "payment_link": "https://buy.stripe.com/00weVe9bedOY3UieOW1hb21"
       },
       "categories": [
+        "hombre/gorro-bufanda",
         "mujer/gorros-bufandas"
       ],
       "available": true,
@@ -21981,6 +22108,7 @@
         "payment_link": "https://buy.stripe.com/28EcN67364eo0I6fT01hb22"
       },
       "categories": [
+        "hombre/gorro-bufanda",
         "mujer/gorros-bufandas"
       ],
       "available": true,
@@ -22111,7 +22239,8 @@
       "name_en": "Heritage Piqué Polo · Black",
       "price_usd": 40.99,
       "categories": [
-        "hombre/polos"
+        "hombre/polos",
+        "mujer/polo"
       ],
       "available": true,
       "rank": 1308,
@@ -22130,7 +22259,8 @@
       "name_en": "Heritage Piqué Polo · Navy",
       "price_usd": 40.99,
       "categories": [
-        "hombre/polos"
+        "hombre/polos",
+        "mujer/polo"
       ],
       "available": true,
       "rank": 1309,
@@ -22233,7 +22363,8 @@
         "payment_link": "https://buy.stripe.com/00w28sbjmbGQcqO6iq1hb25"
       },
       "categories": [
-        "hombre/chandal-sudaderas"
+        "hombre/chandal-sudaderas",
+        "mujer/chaqueta-sudadera-sueter"
       ],
       "available": true,
       "rank": 1314,
@@ -22260,7 +22391,8 @@
         "payment_link": "https://buy.stripe.com/aFafZi87a4eo1Ma9uC1hb26"
       },
       "categories": [
-        "hombre/chandal-sudaderas"
+        "hombre/chandal-sudaderas",
+        "mujer/chaqueta-sudadera-sueter"
       ],
       "available": true,
       "rank": 1315,
@@ -22315,7 +22447,8 @@
         "payment_link": "https://buy.stripe.com/4gMaEYafi4eoeyWdKS1hb28"
       },
       "categories": [
-        "hombre/chandal-sudaderas"
+        "hombre/chandal-sudaderas",
+        "mujer/chaqueta-sudadera-sueter"
       ],
       "available": true,
       "rank": 1317,
@@ -22342,7 +22475,8 @@
         "payment_link": "https://buy.stripe.com/8x24gAbjm4eo3Ui4ai1hb29"
       },
       "categories": [
-        "hombre/chandal-sudaderas"
+        "hombre/chandal-sudaderas",
+        "mujer/chaqueta-sudadera-sueter"
       ],
       "available": true,
       "rank": 1318,
@@ -22383,6 +22517,7 @@
       "price_usd": 35.99,
       "badge": "new",
       "categories": [
+        "calzado-hombre/sandalias-chanclas-hombre",
         "calzado-mujer/sandalias-chanclas"
       ],
       "available": true,
@@ -22424,6 +22559,7 @@
       "price_usd": 35.99,
       "badge": "new",
       "categories": [
+        "calzado-hombre/sandalias-chanclas-hombre",
         "calzado-mujer/sandalias-chanclas"
       ],
       "available": true,
@@ -22465,6 +22601,7 @@
       "price_usd": 35.99,
       "badge": "new",
       "categories": [
+        "calzado-hombre/sandalias-chanclas-hombre",
         "calzado-mujer/sandalias-chanclas"
       ],
       "available": true,
@@ -22683,7 +22820,8 @@
       "price_usd": 52.99,
       "badge": "new",
       "categories": [
-        "hombre/polos"
+        "hombre/polos",
+        "mujer/polo"
       ],
       "available": true,
       "rank": 1333,
@@ -22768,7 +22906,8 @@
       },
       "badge": "new",
       "categories": [
-        "hombre/chandal-sudaderas"
+        "hombre/chandal-sudaderas",
+        "mujer/chaqueta-sudadera-sueter"
       ],
       "available": true,
       "rank": 1336,
@@ -22829,7 +22968,7 @@
       "name_en": "DAZ Faux Leather Boots · Negro",
       "price_usd": 227.99,
       "categories": [
-        "calzado-mujer/botas-botines"
+        "calzado-hombre/botas-botines-hombre"
       ],
       "available": true,
       "rank": 1340,
@@ -22905,7 +23044,7 @@
       "name_en": "Zip Around Wallet",
       "price_usd": 25.0,
       "categories": [
-        "mujer/bolsos-carteras"
+        "hombre/bolsos-carteras"
       ],
       "available": true,
       "rank": 1351,
@@ -23061,6 +23200,7 @@
       "name_en": "Luxury Sneakers",
       "price_usd": 177.99,
       "categories": [
+        "calzado-hombre/zapatillas-hombre",
         "calzado-mujer/zapatillas"
       ],
       "available": true,
@@ -23099,6 +23239,7 @@
       "name_en": "Canvas Casual Shoe · Blue",
       "price_usd": 39.9,
       "categories": [
+        "calzado-mujer/zapatillas",
         "calzado-hombre/zapatillas-hombre"
       ],
       "available": true,

@@ -1,21 +1,19 @@
 {
-  "fecha": "2026-12-08",
+  "fecha": "2026-12-09",
   "ultimo": {
-    "paginas_revisadas": 1088,
-    "fichas": 1026,
+    "paginas_revisadas": 1097,
+    "fichas": 1035,
     "paginas_con_fallo": 0,
-    "fallos_totales": 214,
-    "titulos_repetidos": 209,
-    "descripciones_repetidas": 5
+    "fallos_totales": 168,
+    "titulos_repetidos": 168,
+    "descripciones_repetidas": 0
   },
   "detalle": {
     "por_tipo": {
-      "títulos repetidos (páginas)": 209,
-      "descripciones repetidas (páginas)": 5
+      "títulos repetidos (páginas)": 168
     },
     "ejemplos": {
-      "títulos repetidos (páginas)": "Jumpsuit · White — DAZMOND & Co. → p/interestprint-design-3-4-sleeve-jumpsuit-1/, p/interestprint-design-3-4-sleeve-jumpsuit-4/",
-      "descripciones repetidas (páginas)": "Clean lines, commanding presence. A DAZMOND & Co. house crea → p/interestprint-design-all-over-print-cropped-shirt/, p/interestprint-design-mens-all-over-print-jacket/, p/interestprint-un-diamante-rojo-sobre-un-fondo-negro-arte-lujo-simbolo-dibujo-logo-alma-unico-4-removebg-p-womens-mary-jane-shoes/"
+      "títulos repetidos (páginas)": "Jumpsuit · White — DAZMOND & Co. → p/interestprint-design-3-4-sleeve-jumpsuit-1/, p/interestprint-design-3-4-sleeve-jumpsuit-4/"
     }
   },
   "historico": [
@@ -27,6 +25,15 @@
       "titulos_repetidos": 209,
       "descripciones_repetidas": 5,
       "fecha": "2026-12-08"
+    },
+    {
+      "paginas_revisadas": 1097,
+      "fichas": 1035,
+      "paginas_con_fallo": 0,
+      "fallos_totales": 168,
+      "titulos_repetidos": 168,
+      "descripciones_repetidas": 0,
+      "fecha": "2026-12-09"
     }
   ]
 }

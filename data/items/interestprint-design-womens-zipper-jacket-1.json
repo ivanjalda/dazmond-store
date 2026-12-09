@@ -67,6 +67,173 @@
    "PECHO",
    "ANCHO DE HOMBRO"
   ],
+  "norm": {
+   "alias": [
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "body": false,
+   "cols": [
+    {
+     "cm": [
+      [
+       58.0,
+       58.0
+      ],
+      [
+       59.0,
+       59.0
+      ],
+      [
+       60.0,
+       60.0
+      ],
+      [
+       62.0,
+       62.0
+      ],
+      [
+       63.0,
+       63.0
+      ]
+     ],
+     "en": "Length",
+     "es": "Largo",
+     "in": [
+      [
+       22.8,
+       22.8
+      ],
+      [
+       23.2,
+       23.2
+      ],
+      [
+       23.6,
+       23.6
+      ],
+      [
+       24.4,
+       24.4
+      ],
+      [
+       24.8,
+       24.8
+      ]
+     ],
+     "k": "length"
+    },
+    {
+     "cm": [
+      [
+       94.0,
+       94.0
+      ],
+      [
+       98.0,
+       98.0
+      ],
+      [
+       104.0,
+       104.0
+      ],
+      [
+       110.0,
+       110.0
+      ],
+      [
+       116.0,
+       116.0
+      ]
+     ],
+     "en": "Chest",
+     "es": "Pecho",
+     "in": [
+      [
+       37.0,
+       37.0
+      ],
+      [
+       38.6,
+       38.6
+      ],
+      [
+       40.9,
+       40.9
+      ],
+      [
+       43.3,
+       43.3
+      ],
+      [
+       45.7,
+       45.7
+      ]
+     ],
+     "k": "chest"
+    },
+    {
+     "cm": [
+      [
+       59.0,
+       59.0
+      ],
+      [
+       60.0,
+       60.0
+      ],
+      [
+       61.0,
+       61.0
+      ],
+      [
+       62.0,
+       62.0
+      ],
+      [
+       64.0,
+       64.0
+      ]
+     ],
+     "en": "Shoulder",
+     "es": "Hombros",
+     "in": [
+      [
+       23.2,
+       23.2
+      ],
+      [
+       23.6,
+       23.6
+      ],
+      [
+       24.0,
+       24.0
+      ],
+      [
+       24.4,
+       24.4
+      ],
+      [
+       25.2,
+       25.2
+      ]
+     ],
+     "k": "shoulder"
+    }
+   ],
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "v": 1
+  },
   "notes_en": "Manual measurement may exist 1-2cm difference. Please check and compare the size carefully before buying!",
   "notes_es": "La medición manual puede presentar una diferencia de 1-2 cm. Por favor revise y compare la talla cuidadosamente antes de comprar.",
   "rows": [
@@ -101,6 +268,7 @@
     "64cm / 25.2in"
    ]
   ],
+  "source": "proveedor",
   "unit": "cm / in"
  },
  "size_guide": [
