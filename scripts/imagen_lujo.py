@@ -146,6 +146,12 @@ def main():
     ps = data.get("products", [])
     st = load_json("imagen_lujo.json", {"notas": {}, "dias": {}})
     notas = st.setdefault("notas", {})
+    reord = 0
+    try:  # si el proveedor devolvió el orden antiguo, la foto rescatada vuelve a ir primera
+        from rescate_fotos import reaplicar
+        reord = reaplicar(ps)
+    except Exception as e:
+        log(f"Rescate de fotos (reorden): {e}")
     visibles = [p for p in ps if p.get("available") and not p.get("hidden")]
     st.setdefault("base_visibles", len(visibles))
     suelo = int(st["base_visibles"] * a["suelo"])
@@ -208,7 +214,7 @@ def main():
                      "por_debajo": sum(1 for x in todas if x < a["minimo"]), "minimo": a["minimo"],
                      "ocultas_ahora": sum(1 for p in ps if p.get("archived") == ARCHIVO)}
     save_json("imagen_lujo.json", st)
-    if ocultadas or vueltas:
+    if ocultadas or vueltas or reord:
         save_json("products.json", data)
         try:
             from autonomous_store_engine import write_web_files
