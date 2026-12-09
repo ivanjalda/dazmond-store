@@ -43,7 +43,8 @@
     "2026-12-08-16",
     "2026-12-08-19",
     "2026-12-08-22",
-    "2026-12-09-1"
+    "2026-12-09-1",
+    "2026-12-09-13"
   ],
   "used": [
     "printful-345759651",
@@ -177,7 +178,10 @@
     "shopify-design-women-long-sleeve-blouse-1",
     "shopify-design-womens-long-sleeve-dress",
     "shopify-design-women-s-long-sleeve-v-neck-ruffle-mini-dress-12",
-    "shopify-design-womens-boxer-briefmade-in-usa"
+    "shopify-design-womens-boxer-briefmade-in-usa",
+    "shopify-copa-de-vino-sin-tallo-11-75-oz",
+    "shopify-design-all-over-print-womens-cotton-underwear-1",
+    "shopify-design-women-s-long-sleeve-v-neck-ruffle-mini-dress-8"
   ],
   "log": [
     {
@@ -630,8 +634,18 @@
       "reel_error": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '1157001863712564' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph A",
       "instagram": "17947462725090648",
       "facebook": "1379434155262838_122113511991552762"
+    },
+    {
+      "slot": "2026-12-09-13",
+      "ids": [
+        "shopify-copa-de-vino-sin-tallo-11-75-oz",
+        "shopify-design-all-over-print-womens-cotton-underwear-1",
+        "shopify-design-women-s-long-sleeve-v-neck-ruffle-mini-dress-8"
+      ],
+      "instagram_error": "{\"error\":{\"message\":\"You cannot access the app till you log in to www.facebook.com and follow the instructions given.\",\"code\":190,\"type\":\"OAuthException\",\"error_data\":\"{\\\"checkpoint_url\\\":\\\"https:\\\\/\\\\/www.facebook.com\\\"}\",\"error_subcode\":459,\"fbtrace_id\":\"AwrGWY6HfUs-lB9wbmRcPjj\"}}",
+      "facebook_error": "{\"error\":{\"message\":\"Unsupported post request. Object with ID '1379434155262838' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https:\\/\\/developers.facebook.com\\/docs\\/graph-api\",\"type\":\"GraphMethodExceptio"
     }
   ],
-  "last_ts": 1796781123.436961,
-  "last_err": "reel_error: {\"error\":{\"message\":\"Unsupported get request. Object with ID '1157001863712564' does not exist, cannot be loaded due to missing permissions, or does n"
+  "last_ts": 1796824345.9042156,
+  "last_err": "instagram_error: {\"error\":{\"message\":\"You cannot access the app till you log in to www.facebook.com and follow the instructions given.\",\"code\":190,\"type\":\"OAuthExcepti; facebook_error: {\"error\":{\"message\":\"Unsupported post request. Object with ID '1379434155262838' does not exist, cannot be loaded due to missing permissions, or does "
 }

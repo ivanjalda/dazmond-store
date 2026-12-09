@@ -1,15 +1,15 @@
 {
   "key": "",
   "owner": "891c8a9d330d7ced174a2a53929b4b26e365eca63e3fd0649e6c10ab07123735",
-  "updated": "2026-12-09 12:47 UTC",
+  "updated": "2026-12-09 13:42 UTC",
   "totals": {
     "catalogo": 2774,
-    "a_la_vista": 1013,
+    "a_la_vista": 1018,
     "disenos_a_la_vista": 638,
-    "ocultos": 1761,
+    "ocultos": 1756,
     "ia_revisados": 2708,
     "ia_pendientes": 0,
-    "con_boton_de_pago": 1013,
+    "con_boton_de_pago": 1018,
     "sin_boton_de_pago": 0,
     "seccion_dudosa": 0,
     "ventas_30_dias": 0,
@@ -17,9 +17,9 @@
     "fotos_de_campana": 0
   },
   "reasons": {
-    "Oculto": 370,
+    "Oculto": 368,
     "Vigilante": 1,
-    "Archivado": 490,
+    "Archivado": 487,
     "Ya no está en el proveedor": 100,
     "No es un producto (venía de Shopify)": 1,
     "Lo quitaste tú (AGOTADO)": 799
@@ -38,8 +38,8 @@
       "ocultos": 939
     },
     "InterestPrint": {
-      "visibles": 123,
-      "ocultos": 334
+      "visibles": 128,
+      "ocultos": 329
     }
   },
   "guard": [
@@ -457,15 +457,6 @@
       "why": "Oculto"
     },
     {
-      "id": "interestprint-design-all-over-print-tank-top-bkrev1-3",
-      "n": "Camiseta sin mangas All-over Print · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/b602fb2d4059aa759a54.jpg",
-      "c": "hombre/camiseta",
-      "pr": 21.99,
-      "why": "Oculto"
-    },
-    {
       "id": "interestprint-design-all-over-print-tank-top-bkrev1-4",
       "n": "Camiseta sin mangas All-over Print · Blanco",
       "s": "InterestPrint",
@@ -605,15 +596,6 @@
       "n": "Vestido Corto Con Volantes · Blanco",
       "s": "InterestPrint",
       "img": "assets/products/shop/f669c9b0273dcb47fd59.jpg",
-      "c": "mujer/vestidos-monos-petos",
-      "pr": 23.99,
-      "why": "Oculto"
-    },
-    {
-      "id": "interestprint-design-short-sleeve-ruffle-hem-dress-3",
-      "n": "Vestido Corto Con Volantes · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/c576113a0e9a588e56e3.jpg",
       "c": "mujer/vestidos-monos-petos",
       "pr": 23.99,
       "why": "Oculto"
@@ -6586,15 +6568,6 @@
       "why": "Archivado: imagen"
     },
     {
-      "id": "interestprint-design-womens-crop-tank-top-4",
-      "n": "Top corto monograma en blanco · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/3edc9f1df5a34a502156.jpg",
-      "c": "mujer/camisetas-blusas-tops",
-      "pr": 23.99,
-      "why": "Archivado: imagen"
-    },
-    {
       "id": "shopify-body-ajustado-daz-de-manga-corta-y-cuello-redondo-para-mujer",
       "n": "Body Ajustado de Manga Corta · Blanco",
       "s": "Shopify",
@@ -6926,15 +6899,6 @@
       "c": "decor",
       "pr": 21.99,
       "why": "Lo quitaste tú (AGOTADO)"
-    },
-    {
-      "id": "interestprint-design-all-over-print-tank-top-bkrev1-2",
-      "n": "Camiseta sin mangas All-over Print · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/cf834c79cddba6452afb.jpg",
-      "c": "hombre/camiseta",
-      "pr": 21.99,
-      "why": "Archivado: imagen"
     },
     {
       "id": "shopify-cartera-fina-de-cuero-daz-luxury",
@@ -7925,15 +7889,6 @@
       "c": "mujer/vestidos-monos-petos",
       "pr": 22.99,
       "why": "Lo quitaste tú (AGOTADO)"
-    },
-    {
-      "id": "interestprint-design-short-sleeve-ruffle-hem-dress-2",
-      "n": "Vestido Corto Con Volantes · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/d302d8676e767262a2ff.jpg",
-      "c": "mujer/vestidos-monos-petos",
-      "pr": 23.99,
-      "why": "Archivado: imagen"
     },
     {
       "id": "interestprint-design-mens-long-sleeve-polo-shirt",
@@ -16052,8 +16007,8 @@
     "CSV leído: telegram.csv",
     "Printify: 185 piezas leídas",
     "Printful: 769 piezas (0 actualizadas ahora)",
-    "⏱ lectura de proveedores: 23 s",
-    "Productos en catálogo: 2774 · a la vista: 1014 · archivados: 1390",
+    "⏱ lectura de proveedores: 25 s",
+    "Productos en catálogo: 2774 · a la vista: 1019 · archivados: 1387",
     "⏱ catálogo, precios y limpieza: 0 s",
     "Stripe: ventas leídas de 0 productos",
     "Firebase: visitas leídas de 2667 piezas",
