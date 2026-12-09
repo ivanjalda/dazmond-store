@@ -262,7 +262,7 @@ def feed(lang, products, site, cat_names, rate, excluir=None):
         if lang == "en" and " · " in name:  # «Camiseta X · Blanco» → el color del nombre inglés va en inglés
             cabeza, cola = name.rsplit(" · ", 1)
             name = f"{cabeza} · {color_en(cola)}"
-        color_txt = color_en(p.get("color") or "") if lang == "en" else (p.get("color") or "")
+        color_txt = (p.get("color_en") or color_en(p.get("color") or "")) if lang == "en" else (p.get("color_es") or p.get("color") or "")
         titulo = name if len(name) >= 40 else (name + (f" - {color_txt}" if color_txt and color_txt.lower() not in name.lower() else "") + " | DAZMOND & Co.")
         desc = envio_veraz(p.get(f"desc_{lang}") or p.get("desc_en") or name).replace("\n", " ")
         imgs = list(dict.fromkeys(absolute(site, u) for u in p["display_images"]))  # sin fotos repetidas
@@ -274,6 +274,11 @@ def feed(lang, products, site, cat_names, rate, excluir=None):
             gender = "male" if p["gender"] == "men" else "female"
         o = p.get("offer")
         sizes = list(dict.fromkeys(p.get("sizes") or [""]))
+        try:  # puntos clave y tabla de datos para Google Shopping (solo datos reales; ver destacados_feed.py)
+            from destacados_feed import partes_destacados
+            dest = partes_destacados(p, lang, (*ENVIO_CONFECCION, *ENVIO_ENTREGA))
+        except Exception:
+            dest = []
         for s in sizes:
             iid = feed_id(p["id"], s)
             if iid in seen_ids:
@@ -301,6 +306,7 @@ def feed(lang, products, site, cat_names, rate, excluir=None):
             parts.append(f"<g:color>{esc(color_txt or 'Multicolor')}</g:color>")
             if s:
                 parts.append(f"<g:size>{esc(s)}</g:size>")
+            parts.extend(dest)
             if o:
                 start = NOW.strftime("%Y-%m-%dT00:00+0000")
                 end = f"{o.get('ends') or (NOW + timedelta(days=7)).strftime('%Y-%m-%d')}T23:59+0000"

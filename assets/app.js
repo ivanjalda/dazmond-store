@@ -175,6 +175,8 @@
   const $ = (s, el) => (el || document).querySelector(s);
   const $$ = (s, el) => Array.from((el || document).querySelectorAll(s));
   const t = k => (T[S.lang] && T[S.lang][k]) || T.es[k] || k;
+  /* color en el idioma de la persona (color_en / color_es los rellena scripts/traducciones.py; si no existen, el color de siempre) */
+  const colorTxt = q => (q && (q['color_' + S.lang] || q.color)) || '';
   const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const L = o => (o && (o[S.lang] || o.es)) || '';
   const app = $('#app');
@@ -695,7 +697,7 @@
     const c = p.offer && S.camp.active && S.camp[S.lang];
     const info = (S.catalog.menus.find(m => m.groups.some(g => g.id === (p.categories || [''])[0].split('/')[0])) || {});
     const aiDet = p['details_' + S.lang];
-    const details = aiDet ? aiDet : [p.material ? `${t('d_material')}: ${p.material}` : '', p.color ? `${t('d_color')}: ${p.color}` : '', t('d_made')].filter(Boolean).join('\n');
+    const details = aiDet ? aiDet : [p.material ? `${t('d_material')}: ${p.material}` : '', colorTxt(p) ? `${t('d_color')}: ${colorTxt(p)}` : '', t('d_made')].filter(Boolean).join('\n');
     const guide = guideBlock(p);
     app.innerHTML = `<section>
       <div class="pdp">
@@ -708,8 +710,8 @@
           ${c ? `<p class="camp-tag" style="margin-top:14px">${esc(c.title)}${p.offer.ends ? ' · ' + t('until') + ' ' + fdate(p.offer.ends) : ''}</p>` : ''}
           <div class="pdp-price">${priceHTML(p)}</div>
           ${S.cur === 'EUR' ? `<p class="note">${t('fx_note')}</p>` : ''}
-          ${siblings(p).length > 1 ? `<p class="eyebrow" style="margin-top:26px">${t('color')}${p.color ? ' · ' + esc(p.color) : ''}</p>
-            <div class="swatches">${siblings(p).map(q => `<a href="${plink(q)}" class="${q.id === p.id ? 'sel' : ''}" title="${esc(q.color || '')}" aria-label="${esc(q.color || q.name_en)}">${q.img ? `<img src="${esc(abs(q.img))}" alt="" loading="lazy">` : '<span>' + esc((q.color || '·').slice(0, 2)) + '</span>'}</a>`).join('')}</div>` : ''}
+          ${siblings(p).length > 1 ? `<p class="eyebrow" style="margin-top:26px">${t('color')}${colorTxt(p) ? ' · ' + esc(colorTxt(p)) : ''}</p>
+            <div class="swatches">${siblings(p).map(q => `<a href="${plink(q)}" class="${q.id === p.id ? 'sel' : ''}" title="${esc(colorTxt(q))}" aria-label="${esc(colorTxt(q) || q.name_en)}">${q.img ? `<img src="${esc(abs(q.img))}" alt="" loading="lazy">` : '<span>' + esc((colorTxt(q) || '·').slice(0, 2)) + '</span>'}</a>`).join('')}</div>` : ''}
           ${p.sizes && p.sizes.length ? `<p class="eyebrow" style="margin-top:26px">${t('size')}</p>
             <div class="options" id="sizes">${p.sizes.map(s => `<button type="button" data-size="${esc(s)}">${esc(s)}</button>`).join('')}</div><p class="note">${t('size_conf')}</p>
             ${fitBlock(p)}` : '<div style="height:22px"></div>'}

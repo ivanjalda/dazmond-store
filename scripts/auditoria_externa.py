@@ -136,12 +136,16 @@ def leer_items(xml_texto):
     root = ET.fromstring(xml_texto)
     items = []
     for it in root.iter("item"):
-        d = {"shipping": []}
+        d = {"shipping": [], "highlights": [], "details": []}
         extra = []
         for ch in it:
             tag = ch.tag.replace(G, "")
             if tag == "shipping":
                 d["shipping"].append({c.tag.replace(G, ""): (c.text or "") for c in ch})
+            elif tag == "product_highlight":
+                d["highlights"].append((ch.text or "").strip())
+            elif tag == "product_detail":
+                d["details"].append({c.tag.replace(G, ""): (c.text or "").strip() for c in ch})
             elif tag == "additional_image_link":
                 extra.append(ch.text or "")
             else:
@@ -248,6 +252,27 @@ def auditar_catalogo(lang, items, productos, idx_precio, paginas, rep, site):
             mal_marca = marcas_ajenas(d)
             if mal_marca:
                 err("marca_ajena", f"descripción: {', '.join(mal_marca)}")
+
+        # ---- destacados (g:product_highlight y g:product_detail: solo datos reales, 2-6 frases cortas)
+        hl = it.get("highlights") or []
+        if hl and not 2 <= len(hl) <= 6:
+            err("destacado_cantidad", f"{len(hl)} puntos clave (deben ser 2-6)")
+        for h in hl:
+            if len(h) > 150 or not h:
+                err("destacado_largo", f"{len(h)} caracteres")
+            if RE_PROMESAS.search(h) or envio_veraz(h) != h:
+                err("destacado_promesa", h[:80])
+            if marcas_ajenas(h):
+                err("destacado_marca_ajena", h[:80])
+            if EMOJI.search(h) or RE_PROMO.search(h):
+                err("destacado_promocional", h[:80])
+            if idioma_equivocado(h, lang) and lang == "en":
+                err("destacado_idioma", h[:80])
+        for dt in it.get("details") or []:
+            if not (dt.get("section_name") and dt.get("attribute_name") and dt.get("attribute_value")):
+                err("destacado_detalle_incompleto", str(dt)[:100])
+            elif RE_PROMESAS.search(dt["attribute_value"]) or marcas_ajenas(dt["attribute_value"]):
+                err("destacado_detalle_promesa", dt["attribute_value"][:80])
 
         # ---- imagen
         img = it.get("image_link", "")
