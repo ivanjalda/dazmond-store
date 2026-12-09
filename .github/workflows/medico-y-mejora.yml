@@ -72,7 +72,7 @@ jobs:
         run: |
           git config user.name "dazmond-bot"
           git config user.email "dazmond-bot@users.noreply.github.com"
-          git add -A data assets p shop tienda gifts regalos collections colecciones journal feeds sitemap.xml robots.txt index.html
+          git add -A $(for d in data assets p shop tienda gifts regalos collections colecciones journal feeds sitemap.xml robots.txt index.html; do { [ -e "$d" ] || git ls-files --error-unmatch "$d" >/dev/null 2>&1; } && echo "$d"; done)
           if git diff --cached --quiet; then echo "cambios=no" >> $GITHUB_OUTPUT; exit 0; fi
           git commit -m "Médico y mejora diaria: arreglos automáticos"
           CHANGED=$(git diff --name-only HEAD~1 HEAD)
@@ -84,7 +84,7 @@ jobs:
             for f in $CHANGED; do if [ -f "$f" ]; then mkdir -p "/tmp/keep/$(dirname "$f")"; cp "$f" "/tmp/keep/$f"; fi; done
             git reset -q --hard FETCH_HEAD
             cp -r /tmp/keep/. .
-            git add -A data assets p shop tienda gifts regalos collections colecciones journal feeds sitemap.xml robots.txt index.html
+            git add -A $(for d in data assets p shop tienda gifts regalos collections colecciones journal feeds sitemap.xml robots.txt index.html; do { [ -e "$d" ] || git ls-files --error-unmatch "$d" >/dev/null 2>&1; } && echo "$d"; done)
             git diff --cached --quiet && break
             git commit -q -m "Médico y mejora diaria: arreglos automáticos"
             sleep $((i * 4))
