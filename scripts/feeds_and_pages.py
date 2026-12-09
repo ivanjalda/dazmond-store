@@ -202,7 +202,7 @@ def product_page(p, site, cat_names):
 <footer class="footer"><div class="footer-logo">Dazmond <span>&amp;</span> Co.</div><nav class="social" id="social"></nav>
 <div class="footer-cols"><div><h4 data-i18n="f_house"></h4><a href="../../#/identidad" data-i18n="f_identity"></a><a href="../../#/c/decor" data-i18n="f_decor"></a></div>
 <div><h4 data-i18n="f_help"></h4><a href="../../policies/shipping/" data-i18n="l_envios"></a><a href="../../policies/returns/" data-i18n="l_devoluciones"></a><a href="../../contact/">Contact · Contacto</a><a href="../../shop/">Shop by collection</a><a href="../../tienda/">Comprar por colección</a></div>
-<div><h4 data-i18n="f_legal"></h4><a href="../../#/legal/aviso" data-i18n="l_aviso"></a><a href="../../policies/privacy/" data-i18n="l_privacidad"></a><a href="../../policies/terms/" data-i18n="l_terminos"></a></div></div>
+<div><h4 data-i18n="f_legal"></h4><a href="../../#/legal/aviso" data-i18n="l_aviso"></a><a href="../../policies/privacy/" data-i18n="l_privacidad"></a><a href="../../policies/terms/" data-i18n="l_terminos"></a><a href="../../policies/cookies/" data-i18n="l_cookies"></a></div></div>
 <p class="secure" data-i18n="secure"></p><div class="payments"><span title="Visa" aria-label="Visa"><svg viewBox="0 0 50 32" role="img"><rect width="50" height="32" rx="4" fill="#fff"/><text x="25" y="21" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700" font-style="italic" fill="#1A1F71">VISA</text></svg></span><span title="Mastercard" aria-label="Mastercard"><svg viewBox="0 0 50 32" role="img"><rect width="50" height="32" rx="4" fill="#fff"/><circle cx="20" cy="16" r="9" fill="#EB001B"/><circle cx="30" cy="16" r="9" fill="#F79E1B"/><path d="M25 8.5a9 9 0 010 15 9 9 0 010-15z" fill="#FF5F00"/></svg></span><span title="American Express" aria-label="American Express"><svg viewBox="0 0 50 32" role="img"><rect width="50" height="32" rx="4" fill="#2E77BC"/><text x="25" y="20" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="10" font-weight="700" fill="#fff">AMEX</text></svg></span><span title="Apple Pay" aria-label="Apple Pay"><svg viewBox="0 0 50 32" role="img"><rect width="50" height="32" rx="4" fill="#fff"/><text x="25" y="20" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="9" font-weight="700" fill="#000">Apple Pay</text></svg></span><span title="Google Pay" aria-label="Google Pay"><svg viewBox="0 0 50 32" role="img"><rect width="50" height="32" rx="4" fill="#fff"/><text x="25" y="20" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="700"><tspan fill="#4285F4">G</tspan><tspan fill="#5F6368"> Pay</tspan></text></svg></span><span title="Amazon Pay" aria-label="Amazon Pay"><svg viewBox="0 0 50 32" role="img"><rect width="50" height="32" rx="4" fill="#fff"/><text x="25" y="17" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="9" font-weight="700" fill="#232F3E">amazon</text><path d="M14 21q11 5 22 0" stroke="#FF9900" stroke-width="1.8" fill="none"/><text x="25" y="29" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="6" fill="#232F3E">pay</text></svg></span><span title="Stripe" aria-label="Stripe"><svg viewBox="0 0 50 32" role="img"><rect width="50" height="32" rx="4" fill="#635BFF"/><text x="25" y="20" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="700" fill="#fff">stripe</text></svg></span></div><p class="copyright" id="copyright"></p></footer>
 <div class="overlay" id="searchOverlay" hidden><div class="overlay-inner"><div class="search-row"><input type="search" id="searchInput" aria-label="Search · Buscar" data-i18n-ph="search_ph" autocomplete="off"><button class="icon-btn" data-close="searchOverlay" aria-label="Close · Cerrar">✕</button></div><div class="grid" id="searchResults"></div></div></div>
 <aside class="drawer" id="cartDrawer" hidden><div class="drawer-head"><h3 data-i18n="cart"></h3><button class="icon-btn" data-close="cartDrawer" aria-label="Close · Cerrar">✕</button></div><div id="cartItems" class="drawer-body"></div><div class="drawer-foot" id="cartFoot"></div></aside>
@@ -348,6 +348,20 @@ def policy_pages(cfg, site):
 <p>You can request access, correction or deletion of your data by writing to {m}.</p>
 <h2>Privacidad</h2>
 <p>Responsable: {co}, {addr}. Los pagos los procesa Stripe; tu cuenta se guarda en Google Firebase (EE. UU.); el boletín en Brevo solo si te suscribes; tu dirección solo se comparte con el taller que fabrica y envía tu pedido. No vendemos tus datos. Para acceder, corregir o borrar tus datos escribe a {m}.</p>"""),
+        "policies/cookies": ("Cookie Policy · Cookies", f"""
+<h2>Cookie Policy</h2>
+<p>DAZMOND &amp; Co. is operated by {co}, {addr}. Contact: {m}.</p>
+<ul><li><b>Essential browser storage (always on):</b> we use localStorage and sessionStorage, not advertising cookies, to remember your language (dz_lang), currency (dz_cur), cart (dz_cart), favorites (dz_favs), filters (dz_filters) and your cookie choice (dz_consent). It never leaves your device.</li>
+<li><b>Anonymous visit counts:</b> a random visitor code (dz_vid) and a session marker (dz_ses, dz_vday) let us count visits to each piece without names, emails or IP addresses. The totals are stored in Google Firebase.</li>
+<li><b>Cloudflare Web Analytics:</b> cookie-free, privacy-friendly page statistics. It does not track you across sites.</li>
+<li><b>Google Analytics:</b> not active today. If we ever turn it on, it loads only after you click &laquo;Accept&raquo; in the cookie notice, and you can change your mind at any time.</li>
+<li><b>Google sign-in (optional):</b> if you sign in, Google Firebase keeps your session in your browser.</li>
+<li><b>Checkout:</b> payment happens on Stripe's own secure page, which uses its own cookies under its own policy. We never see your card.</li>
+<li><b>Fonts:</b> Google Fonts loads typefaces, so Google receives your IP address as any web server would.</li>
+<li>We do not use advertising or retargeting cookies.</li></ul>
+<p>You can delete this data at any time from your browser settings (clear site data). Questions: {m} · {tel}. See also our <a href="../privacy/">Privacy Policy</a>.</p>
+<h2>Cookies</h2>
+<p>Usamos el almacenamiento imprescindible del navegador (no cookies publicitarias) para recordar tu idioma, divisa, carrito, favoritos, filtros y tu elección sobre cookies; no sale de tu dispositivo. Contamos las visitas a cada pieza de forma anónima con un código aleatorio, sin nombre, correo ni IP; los totales se guardan en Google Firebase. Cloudflare Web Analytics mide sin cookies. Google Analytics hoy no está activo: si lo activamos, solo se carga si pulsas «Aceptar» en el aviso y puedes cambiar de opinión cuando quieras. Si inicias sesión con Google, Firebase guarda tu sesión en tu navegador. El pago se hace en la página segura de Stripe, con sus propias cookies. Google Fonts carga las letras y recibe tu IP como cualquier servidor. Puedes borrar estos datos desde los ajustes de tu navegador. Dudas: {m}.</p>"""),
         "policies/terms": ("Terms of Service · Condiciones", f"""
 <h2>Terms of Service</h2>
 <p>This store, dazmond.com, and the DAZMOND &amp; Co. brand are operated by {co}, {addr}.</p>
@@ -369,6 +383,7 @@ def policy_pages(cfg, site):
 <li><a href="returns/">Return &amp; Refund Policy · Devoluciones</a></li>
 <li><a href="privacy/">Privacy Policy · Privacidad</a></li>
 <li><a href="terms/">Terms of Service · Condiciones</a></li>
+<li><a href="cookies/">Cookie Policy · Cookies</a></li>
 <li><a href="../contact/">Contact · Contacto</a></li>
 <li><a href="../about/">About Us · Quiénes somos</a></li>
 </ul>
@@ -388,7 +403,7 @@ def policy_pages(cfg, site):
     for path, (title, body) in pages.items():
         up = "../" * (path.count("/") + 1)
         nav = (f'<a href="{up}policies/shipping/">Shipping</a> · <a href="{up}policies/returns/">Returns</a> · '
-               f'<a href="{up}policies/privacy/">Privacy</a> · <a href="{up}policies/terms/">Terms</a> · <a href="{up}contact/">Contact</a> · <a href="{up}about/">About</a>')
+               f'<a href="{up}policies/privacy/">Privacy</a> · <a href="{up}policies/terms/">Terms</a> · <a href="{up}policies/cookies/">Cookies</a> · <a href="{up}contact/">Contact</a> · <a href="{up}about/">About</a>')
         page = f"""<!DOCTYPE html>
 <html lang="en">
 <head>
