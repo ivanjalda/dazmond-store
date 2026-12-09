@@ -53,6 +53,30 @@ jobs:
       - name: 2. Mejora diaria (fichas con IA, más vendidos arriba, informe con ideas)
         run: python scripts/mejora_diaria.py
 
+      - name: 2-t1. Títulos únicos (da un nombre propio EN/ES a las piezas con el nombre repetido; guarda el anterior; nunca toca precios)
+        timeout-minutes: 8
+        continue-on-error: true
+        env:
+          GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
+          GEMINI_API_KEY_3: ${{ secrets.GEMINI_API_KEY_3 }}
+        run: python scripts/titulos_unicos.py
+
+      - name: 2-t2. Descripciones con nota (reescribe las peores solo con datos reales de la pieza; guarda la anterior)
+        timeout-minutes: 8
+        continue-on-error: true
+        env:
+          GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
+          GEMINI_API_KEY_3: ${{ secrets.GEMINI_API_KEY_3 }}
+        run: python scripts/descripciones.py
+
+      - name: 2-t3. Traducciones (idioma mezclado en nombres, descripciones y colores de la web; guarda lo anterior)
+        timeout-minutes: 8
+        continue-on-error: true
+        env:
+          GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
+          GEMINI_API_KEY_3: ${{ secrets.GEMINI_API_KEY_3 }}
+        run: python scripts/traducciones.py
+
       - name: 2-pre. Estudio de la competencia (lee 2-3 webs públicas al día y propone mejoras gratis)
         timeout-minutes: 5
         continue-on-error: true

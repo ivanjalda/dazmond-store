@@ -61,6 +61,11 @@ jobs:
           python scripts/pines_ricos.py
           python scripts/enlazado_interno.py
 
+      - name: 1b-ter. Destacados del catálogo de Google (g:product_highlight y g:product_detail con datos reales; comprueba con la auditoría que sigue válido)
+        continue-on-error: true
+        timeout-minutes: 5
+        run: python scripts/destacados_feed.py
+
       - name: 1c. Aviso diario a Bing con IndexNow (páginas nuevas o cambiadas)
         continue-on-error: true
         timeout-minutes: 3

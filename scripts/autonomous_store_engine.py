@@ -1070,7 +1070,7 @@ def cleanup(plist, cfg):
 
 # ------------------------------------------------ archivos rápidos para la web
 LITE = ("id", "name_es", "name_en", "price_usd", "offer", "badge", "categories", "available", "rank", "created",
-        "page", "supplier_id", "fam", "cg", "color", "art_score")
+        "page", "supplier_id", "fam", "cg", "color", "color_en", "color_es", "art_score")
 ITEM_SKIP = ("cost_usd", "margin_pct", "markup_adjust", "price_history", "score", "source_text", "raw_images",
              "variant_map", "sku_map", "size_values", "stripe_product_id", "stripe_link_id", "stripe_offer_link_id",
              "stripe_price_cents", "stripe_offer_cents", "stripe_site", "images_model", "images_original",
