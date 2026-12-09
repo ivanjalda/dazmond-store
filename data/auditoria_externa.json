@@ -1,9 +1,9 @@
 {
   "fecha": "2026-12-09",
   "totales": {
-    "productos_a_la_venta": 1022,
-    "articulos_catalogo_en": 6741,
-    "articulos_catalogo_es": 6741,
+    "productos_a_la_venta": 1031,
+    "articulos_catalogo_en": 6792,
+    "articulos_catalogo_es": 6792,
     "productos_con_error_grave": 2,
     "excluidos_del_catalogo": 2,
     "tipos_de_error_grave": 1,
@@ -97,69 +97,8 @@
     }
   },
   "redes": {
-    "revisadas_en_cola": 4,
-    "problemas": [
-      {
-        "cola": "2026-12-09-13",
-        "tipo": "revision_redes",
-        "detalle": "la foto de «Copa de vino Liquid Muse» no está aprobada como foto real",
-        "gravedad": "grave"
-      },
-      {
-        "cola": "2026-12-09-13",
-        "tipo": "revision_redes",
-        "detalle": "la foto de «Braguita Melting Pink Diamonds» no está aprobada como foto real",
-        "gravedad": "grave"
-      },
-      {
-        "cola": "2026-12-09-13",
-        "tipo": "revision_redes",
-        "detalle": "la foto de «Vestido Mini Dragon Fruit Reverie» no está aprobada como foto real",
-        "gravedad": "grave"
-      },
-      {
-        "cola": "2026-12-09-16",
-        "tipo": "revision_redes",
-        "detalle": "la foto de «Mono Ancho Olive Velvet Kiss» no está aprobada como foto real",
-        "gravedad": "grave"
-      },
-      {
-        "cola": "2026-12-09-16",
-        "tipo": "revision_redes",
-        "detalle": "la foto de «Bikini Dark Stellar» no está aprobada como foto real",
-        "gravedad": "grave"
-      },
-      {
-        "cola": "2026-12-09-16",
-        "tipo": "revision_redes",
-        "detalle": "la foto de «Mono Stardust Monochrome» no está aprobada como foto real",
-        "gravedad": "grave"
-      },
-      {
-        "cola": "2026-12-09-19",
-        "tipo": "revision_redes",
-        "detalle": "la foto de «Vestido Mini Monograma Geométrico» no está aprobada como foto real",
-        "gravedad": "grave"
-      },
-      {
-        "cola": "2026-12-09-19",
-        "tipo": "revision_redes",
-        "detalle": "la foto de «Mono Amplio Estampado Urban Collage» no está aprobada como foto real",
-        "gravedad": "grave"
-      },
-      {
-        "cola": "2026-12-09-19",
-        "tipo": "revision_redes",
-        "detalle": "la foto de «Mono Estampado Canvas Abstracto» no está aprobada como foto real",
-        "gravedad": "grave"
-      },
-      {
-        "cola": "2026-12-09-22",
-        "tipo": "revision_redes",
-        "detalle": "la foto de «Vestido Largo Segunda Piel Magenta» no está aprobada como foto real",
-        "gravedad": "grave"
-      }
-    ]
+    "revisadas_en_cola": 1,
+    "problemas": []
   },
   "excluir_feed": [
     "interestprint-design-women-s-lace-trim-pajama-shorts-1",
