@@ -1,15 +1,15 @@
 {
   "key": "",
   "owner": "891c8a9d330d7ced174a2a53929b4b26e365eca63e3fd0649e6c10ab07123735",
-  "updated": "2026-12-09 22:47 UTC",
+  "updated": "2026-12-09 23:47 UTC",
   "totals": {
     "catalogo": 2774,
-    "a_la_vista": 1032,
-    "disenos_a_la_vista": 648,
-    "ocultos": 1742,
+    "a_la_vista": 1038,
+    "disenos_a_la_vista": 654,
+    "ocultos": 1736,
     "ia_revisados": 2708,
     "ia_pendientes": 0,
-    "con_boton_de_pago": 1032,
+    "con_boton_de_pago": 1038,
     "sin_boton_de_pago": 0,
     "seccion_dudosa": 0,
     "ventas_30_dias": 0,
@@ -17,9 +17,9 @@
     "fotos_de_campana": 0
   },
   "reasons": {
-    "Oculto": 369,
+    "Oculto": 370,
     "Vigilante": 1,
-    "Archivado": 472,
+    "Archivado": 465,
     "Ya no está en el proveedor": 100,
     "No es un producto (venía de Shopify)": 1,
     "Lo quitaste tú (AGOTADO)": 799
@@ -34,8 +34,8 @@
       "ocultos": 138
     },
     "Shopify": {
-      "visibles": 196,
-      "ocultos": 929
+      "visibles": 202,
+      "ocultos": 923
     },
     "InterestPrint": {
       "visibles": 132,
@@ -144,7 +144,7 @@
       "s": "Printify",
       "img": "https://images-api.printify.com/mockup/6b066744255f2587670ee018/75685/24428/conjunto-de-pijama-corto-daz-art-para-mujer.jpg?camera_label=front",
       "c": "mujer/batas-pijamas",
-      "pr": 53.99,
+      "pr": 48.99,
       "v": 7
     },
     {
@@ -1921,6 +1921,15 @@
       "img": "assets/products/shop/f2103e676ba83cd0c8cd.jpg",
       "c": "mujer/vestidos-monos-petos",
       "pr": 24.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "interestprint-design-fleece-hooded-cape-for-adults-2",
+      "n": "Capa con Capucha de Felpa · Blanco",
+      "s": "InterestPrint",
+      "img": "assets/products/shop/4b97dd7620cd85e28a11.jpg",
+      "c": "hombre/abrigo-chaqueta-sueter",
+      "pr": 26.99,
       "why": "Oculto"
     },
     {
@@ -11149,15 +11158,6 @@
       "why": "Archivado: imagen"
     },
     {
-      "id": "shopify-braguita-daz",
-      "n": "Braguita Emerald Grace",
-      "s": "Shopify",
-      "img": "assets/products/shop/5203a6fbc94249db31bf.jpg",
-      "c": "hombre/ropa-interior",
-      "pr": 29.99,
-      "why": "Archivado: imagen"
-    },
-    {
       "id": "shopify-chaleco-acolchado-unisex-ligero-con-cuello-alto-y-estampado-integral-con-cremallera",
       "n": "Chaleco acolchado de cuello alto · Negro",
       "s": "Shopify",
@@ -11291,33 +11291,6 @@
       "c": "hombre/abrigo-chaqueta-sueter",
       "pr": 27.99,
       "why": "Lo quitaste tú (AGOTADO)"
-    },
-    {
-      "id": "shopify-tangas-de-mujer-daz",
-      "n": "Tanga Hidden Canvas",
-      "s": "Shopify",
-      "img": "assets/products/shop/e2c5b4ee256b82735b0a.jpg",
-      "c": "mujer/ropa-interior",
-      "pr": 29.99,
-      "why": "Archivado: imagen"
-    },
-    {
-      "id": "shopify-zuecos-de-espuma-daz",
-      "n": "Zuecos Cosmic Bliss",
-      "s": "Shopify",
-      "img": "assets/products/shop/5ad8c7e4da0a9e4cf45f.jpg",
-      "c": "calzado-mujer/zuecos",
-      "pr": 29.99,
-      "why": "Archivado: imagen"
-    },
-    {
-      "id": "shopify-zuecos-de-espuma-daz-america",
-      "n": "Zuecos Cloud Bliss Psychedelic",
-      "s": "Shopify",
-      "img": "assets/products/shop/481744b9b4b96d790bf2.jpg",
-      "c": "calzado-hombre/zuecos-hombre",
-      "pr": 29.99,
-      "why": "Archivado: imagen"
     },
     {
       "id": "shopify-sudadera-daz-unisex-de-algodon-black",
@@ -11671,15 +11644,6 @@
       "why": "Lo quitaste tú (AGOTADO)"
     },
     {
-      "id": "interestprint-design-all-over-print-mens-dress-pants-1",
-      "n": "Pantalón Sastre Colección Privada",
-      "s": "InterestPrint",
-      "img": "assets/products/interestprint-design-all-over-print-mens-dress-pants-1-1.webp",
-      "c": "hombre/pantalones",
-      "pr": 29.99,
-      "why": "Archivado: imagen"
-    },
-    {
       "id": "shopify-estuche-para-pasaporte-de-cuero-sintetico-con-tarjetero-daz-luxury",
       "n": "Estuche para Pasaporte Diamond · Negro",
       "s": "Shopify",
@@ -11731,15 +11695,6 @@
       "img": "assets/products/shop/a5bc205a34b8c64f67f2.jpg",
       "c": "mujer/vestidos-monos-petos",
       "pr": 27.99,
-      "why": "Archivado: imagen"
-    },
-    {
-      "id": "shopify-ropa-interior-femenina-daz-art",
-      "n": "Braguita Cosmic Nebula",
-      "s": "Shopify",
-      "img": "assets/products/shop/6ae3ae56dc672821aa36.jpg",
-      "c": "mujer/ropa-interior",
-      "pr": 30.99,
       "why": "Archivado: imagen"
     },
     {
@@ -11894,15 +11849,6 @@
       "c": "hombre/conjuntos",
       "pr": 28.99,
       "why": "Lo quitaste tú (AGOTADO)"
-    },
-    {
-      "id": "shopify-leopard-pattern-jpg-lace-low-cut-backless-cami-pajama-dress-model-d72",
-      "n": "Vestido de pijama con encaje · Leopard Print And Black",
-      "s": "Shopify",
-      "img": "assets/products/shop/ef6c1c78a26303332d8d.jpg",
-      "c": "mujer/batas-pijamas",
-      "pr": 28.99,
-      "why": "Archivado: imagen"
     },
     {
       "id": "shopify-bolso-de-hombro-daz-luxury-para-mujer-con-decoracion-de-cadena",
@@ -15676,6 +15622,42 @@
       "why": "Ya no está en el proveedor"
     },
     {
+      "id": "printify-6b0667479a7ef0f8180ceea2",
+      "n": "Conjunto Pijama Corto Blanco",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0667479a7ef0f8180ceea2/75685/24428/conjunto-de-pijama-corto-daz-para-mujer.jpg?camera_label=front",
+      "c": "mujer/batas-pijamas",
+      "pr": 48.99,
+      "why": "Archivado: imagen"
+    },
+    {
+      "id": "printify-6b06674c255f2587670ee022",
+      "n": "Conjunto de Pijama Corto Feline",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b06674c255f2587670ee022/75685/24428/conjunto-de-pijama-corto-daz-para-mujer.jpg?camera_label=front",
+      "c": "mujer/batas-pijamas",
+      "pr": 48.99,
+      "why": "Archivado: imagen"
+    },
+    {
+      "id": "printify-6b066a54eca3203e09099343",
+      "n": "Conjunto de Pijama Corto Diamantes",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b066a54eca3203e09099343/75685/24428/conjunto-de-pijama-corto-daz-para-mujer.jpg?camera_label=front",
+      "c": "mujer/batas-pijamas",
+      "pr": 48.99,
+      "why": "Archivado: imagen"
+    },
+    {
+      "id": "printify-6b066a5862f038c4f00b0031",
+      "n": "Conjunto de Pijama Corto Felino",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b066a5862f038c4f00b0031/75685/24428/conjunto-de-pijama-corto-daz-para-mujer.jpg?camera_label=front",
+      "c": "mujer/batas-pijamas",
+      "pr": 48.99,
+      "why": "Archivado: imagen"
+    },
+    {
       "id": "printify-668e993080086c43e900712d",
       "n": "Pijama Pantalones Pijama Daz · Blanco",
       "s": "Printify",
@@ -15728,42 +15710,6 @@
       "c": "hombre/camiseta",
       "pr": 28.99,
       "why": "Ya no está en el proveedor"
-    },
-    {
-      "id": "printify-6b0667479a7ef0f8180ceea2",
-      "n": "Conjunto Pijama Corto Blanco",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0667479a7ef0f8180ceea2/75685/24428/conjunto-de-pijama-corto-daz-para-mujer.jpg?camera_label=front",
-      "c": "mujer/batas-pijamas",
-      "pr": 53.99,
-      "why": "Archivado: imagen"
-    },
-    {
-      "id": "printify-6b06674c255f2587670ee022",
-      "n": "Conjunto de Pijama Corto Feline",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b06674c255f2587670ee022/75685/24428/conjunto-de-pijama-corto-daz-para-mujer.jpg?camera_label=front",
-      "c": "mujer/batas-pijamas",
-      "pr": 53.99,
-      "why": "Archivado: imagen"
-    },
-    {
-      "id": "printify-6b066a54eca3203e09099343",
-      "n": "Conjunto de Pijama Corto Diamantes",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b066a54eca3203e09099343/75685/24428/conjunto-de-pijama-corto-daz-para-mujer.jpg?camera_label=front",
-      "c": "mujer/batas-pijamas",
-      "pr": 53.99,
-      "why": "Archivado: imagen"
-    },
-    {
-      "id": "printify-6b066a5862f038c4f00b0031",
-      "n": "Conjunto de Pijama Corto Felino",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b066a5862f038c4f00b0031/75685/24428/conjunto-de-pijama-corto-daz-para-mujer.jpg?camera_label=front",
-      "c": "mujer/batas-pijamas",
-      "pr": 53.99,
-      "why": "Archivado: imagen"
     },
     {
       "id": "printify-667ff286278e297032061cca",
@@ -15881,8 +15827,8 @@
     "CSV leído: telegram.csv",
     "Printify: 185 piezas leídas",
     "Printful: 769 piezas (0 actualizadas ahora)",
-    "⏱ lectura de proveedores: 20 s",
-    "Productos en catálogo: 2774 · a la vista: 1033 · archivados: 1372",
+    "⏱ lectura de proveedores: 23 s",
+    "Productos en catálogo: 2774 · a la vista: 1039 · archivados: 1365",
     "⏱ catálogo, precios y limpieza: 0 s",
     "Stripe: ventas leídas de 0 productos",
     "Firebase: visitas leídas de 2667 piezas",
@@ -15891,7 +15837,20 @@
     "⏱ revisión con IA: 0 s",
     "⏱ vigilante: 0 s",
     "⏱ estudio de fotos: 0 s",
-    "⏱ enlaces de pago: 0 s",
+    "Stripe: enlace normal listo para printify-6b066744255f2587670ee018",
+    "Stripe: enlace normal listo para printify-6b066740eca3203e09098ed4",
+    "Stripe: enlace normal listo para printify-6b06674262f038c4f00afba4",
+    "Stripe: enlace normal listo para printify-6b0667499a7ef0f8180ceea5",
+    "Stripe: enlace normal listo para printify-6b066a4d58dd70255e0d3563",
+    "Stripe: enlace normal listo para printify-6b066a4f71915c76bb02aa5e",
+    "Stripe: enlace normal listo para printify-6b066a51255f2587670ee398",
+    "Stripe: enlace normal listo para printify-6b066a5662f038c4f00b002f",
+    "Stripe: enlace normal listo para printify-6b0667479a7ef0f8180ceea2",
+    "Stripe: enlace normal listo para printify-6b06674c255f2587670ee022",
+    "Stripe: enlace normal listo para printify-6b066a54eca3203e09099343",
+    "Stripe: enlace normal listo para printify-6b066a5862f038c4f00b0031",
+    "Stripe: 12 productos con enlace de pago nuevo en esta hora",
+    "⏱ enlaces de pago: 8 s",
     "Cambio actualizado: 1 USD = 0.9191 EUR",
     "Listo."
   ]
