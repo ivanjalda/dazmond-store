@@ -1,120 +1,78 @@
 {
-  "fecha": "2026-12-08",
+  "fecha": "2026-12-09",
   "competidores": [
     {
-      "url": "https://www.buckmason.com/",
-      "dominio": "buckmason.com",
-      "titulo": "Buck Mason® Official Site",
-      "descripcion": "Buck Mason makes updated, modern American classics with a commitment to timelessness, quality, and our California roots.",
-      "oferta_primer_bloque": "Shop New Arrivals Click to view our Accessibility Statement or contact us with accessibility-related questions Shipping On Us Over $150 & 365-Day Returns Gabardine Deluxe Western Shirt",
+      "url": "https://kith.com/",
+      "dominio": "kith.com",
+      "titulo": "Kith – HomepageMenu BarsKith LogoAvatarMagnifying GlassBagKith LogoCloseMagnifying GlassCaretCaretCaretCaretCaretCaretCa",
+      "descripcion": "Apparel, Footwear, Sneakers, Boots, Shoes, Bags, Accessories, Lifestyle, Men's, Women's, Kid's, Ronnie Fieg, Men's Shoes & Footwear, Men's Accessories, Women's Shoes & Footwear, Women's Clothing, Wome",
+      "oferta_primer_bloque": "Kith Women Palette | Active The Tonic Bar by Erewhon at Kith Women Kith Women Palette | Active",
       "barra_superior": [],
       "llamadas_accion": [
-        "explore our flagship",
-        "shop best sellers",
-        "shop men",
-        "shop new arrivals",
-        "shop outerwear",
-        "shop shirts",
-        "shop sweaters",
-        "shop the collaboration"
+        "explore kids & baby",
+        "explore mens",
+        "explore womens",
+        "new arrivals",
+        "shop all",
+        "shop all kith home",
+        "shop footwear",
+        "shop kids"
       ],
       "confianza": {
         "devoluciones": false,
         "envio_gratis": false,
         "pagos": false,
-        "opiniones": false,
+        "opiniones": true,
         "garantia": false
       },
       "guia_tallas": false,
-      "enlaces_menu": 27,
-      "enlaces_totales": 112,
+      "enlaces_menu": 810,
+      "enlaces_totales": 813,
       "datos_estructurados": [
-        "Organization",
-        "WebSite"
-      ],
-      "ficha_con_product_offer": false,
-      "precio_visible": true,
-      "formato_precio": "$N",
-      "idiomas": [
-        "en"
-      ],
-      "tipo": "portada"
-    },
-    {
-      "url": "https://www.indochino.com/",
-      "dominio": "indochino.com",
-      "titulo": "INDOCHINO | Custom Men's Made-to-Measure Suits",
-      "descripcion": "Explore Indochino: Custom clothing for the modern man. We're innovating the way men dress. Shop made-to-measure suits, shirts & accessories.",
-      "oferta_primer_bloque": "INDOCHINO Shop Custom Men's Made-to-Measure Suits Get expert guidance in person. Made-to-measure starts here. Start with your style. End with a perfect fit. Visit a showroom near you and find your perfect fit with expert guidance.",
-      "barra_superior": [],
-      "llamadas_accion": [
-        "new arrivals",
-        "shop all accessories",
-        "shop all blazers",
-        "shop all business suits",
-        "shop all casual wear",
-        "shop all holiday gifts",
-        "shop all outerwear",
-        "shop all pants"
-      ],
-      "confianza": {
-        "devoluciones": false,
-        "envio_gratis": true,
-        "pagos": false,
-        "opiniones": true,
-        "garantia": true
-      },
-      "guia_tallas": false,
-      "enlaces_menu": 763,
-      "enlaces_totales": 767,
-      "datos_estructurados": [
-        "ContactPoint",
         "EntryPoint",
+        "ImageObject",
         "Organization",
-        "PostalAddress",
+        "Person",
         "SearchAction",
         "WebSite"
       ],
       "ficha_con_product_offer": false,
-      "precio_visible": true,
-      "formato_precio": "$N",
+      "precio_visible": false,
+      "formato_precio": "",
       "idiomas": [
-        "en"
+        "en",
+        "en-at",
+        "en-be",
+        "en-bg",
+        "en-ca",
+        "en-ch",
+        "en-cz",
+        "en-de"
       ],
       "tipo": "portada"
     },
     {
-      "url": "https://bonobos.com/",
-      "dominio": "bonobos.com",
-      "titulo": "Bonobos Official: Men’s Clothing & Accessories",
-      "descripcion": "Shop men's clothing with Bonobos. Find the latest in men's fashion with casual and formal clothes options, including dress shirts, pants, and more.",
-      "oferta_primer_bloque": "25-40% Off Dashing Through the Holidays Festive Fits Sale: 25-40% Off Everything SHOP NOW Free Shipping & Returns in the U.S. Free Shipping & Returns in the U.S.",
-      "barra_superior": [
-        "Enable Accessibility",
-        "GET 25% OFF",
-        "FIND YOUR FIT",
-        "FIND A LOCATION"
-      ],
+      "url": "https://www.reiss.com/us/en/",
+      "dominio": "reiss.com",
+      "titulo": "Reiss US - Womenswear, Menswear, & Accessories",
+      "descripcion": "Discover timeless style with Reiss. Shop premium womenswear, menswear and accessories. Download the Reiss app today and enjoy 15% off your first app order. T&Cs apply.",
+      "oferta_primer_bloque": "THE GIFT GUIDE DRESSES TOPS Get 15% off your first app order* Offer automatically applied at checkout. Excludes markdown items. T&Cs apply. Scan the QR code to download the app.",
+      "barra_superior": [],
       "llamadas_accion": [
-        "cashmere shop",
-        "corduroy shop",
-        "flannel shop",
-        "fleece shop",
-        "layer shop",
-        "new arrivals fit for festivities",
-        "performance & tech shop",
-        "shop all blazers"
+        "shop men's",
+        "shop women's",
+        "view all"
       ],
       "confianza": {
         "devoluciones": false,
-        "envio_gratis": true,
+        "envio_gratis": false,
         "pagos": false,
         "opiniones": true,
         "garantia": false
       },
       "guia_tallas": true,
-      "enlaces_menu": 259,
-      "enlaces_totales": 372,
+      "enlaces_menu": 112,
+      "enlaces_totales": 118,
       "datos_estructurados": [
         "Organization"
       ],
@@ -122,37 +80,19 @@
       "precio_visible": true,
       "formato_precio": "$N",
       "idiomas": [
-        "en"
+        "en-us"
       ],
       "tipo": "portada"
     }
   ],
-  "saltadas": [],
-  "comparacion": [
-    "Los competidores destacan claramente sus políticas de envío y garantía en la portada, mientras nosotros las omitimos.",
-    "Nuestros competidores utilizan llamadas a la acción directas basadas en categorías de producto, superando nuestra navegación actual.",
-    "La competencia integra datos estructurados avanzados como SearchAction y ContactPoint que mejoran su visibilidad frente a nuestra configuración básica."
-  ],
-  "propuestas": [
+  "saltadas": [
     {
-      "mejora": "Incluir en la barra superior un mensaje claro sobre el envío gratuito y la garantía de reposición ante errores.",
-      "donde": "barra",
-      "medida": "Aumento del 10% en la tasa de clics (CTR) desde la portada hacia las colecciones.",
-      "motivo": "Indochino y Bonobos muestran señales de confianza directamente en la parte superior para reducir la fricción de compra."
-    },
-    {
-      "mejora": "Añadir al menos 5 enlaces directos a categorías clave (ej. camisas, pantalones, abrigos) en el menú principal.",
-      "donde": "menu",
-      "medida": "Reducción del 15% en la tasa de rebote del sitio web.",
-      "motivo": "Buck Mason y Bonobos utilizan menús extensos para facilitar la navegación inmediata del usuario hacia el producto."
-    },
-    {
-      "mejora": "Implementar el marcado de datos estructurados 'Product' y 'Offer' en las fichas para mostrar disponibilidad y tiempos de confección en Google.",
-      "donde": "datos",
-      "medida": "Incremento del 5% en el tráfico orgánico proveniente de búsquedas de producto.",
-      "motivo": "Indochino utiliza datos estructurados avanzados que les otorgan mayor relevancia y visibilidad en los resultados de búsqueda."
+      "url": "https://www.theory.com/",
+      "motivo": "HTTP Error 403: Forbidden"
     }
   ],
+  "comparacion": [],
+  "propuestas": [],
   "nuestras": {
     "portada": {
       "dominio": "",
@@ -182,7 +122,9 @@
       ],
       "precio_visible": false,
       "idiomas": [
-        "es"
+        "en",
+        "es",
+        "x-defaul"
       ]
     },
     "textos_web": {
@@ -221,6 +163,14 @@
         "buckmason.com",
         "indochino.com",
         "bonobos.com"
+      ]
+    },
+    {
+      "fecha": "2026-12-09",
+      "propuestas": [],
+      "dominios": [
+        "kith.com",
+        "reiss.com"
       ]
     }
   ]
