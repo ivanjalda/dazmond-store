@@ -684,7 +684,9 @@ def portada_estatica(site, landings):
               '<p class="eyebrow">DAZMOND &amp; Co.</p><h1>American luxury fashion, made to order for you</h1>',
               '<p class="muted">Original designs for women and men, footwear and decor. Every piece is made to order. '
               'Free tracked shipping in the US, prices in USD and secure checkout. '
-              '<a href="/?lang=es" hreflang="es">Ver en español</a></p>']
+              '<a href="/?lang=es" hreflang="es">Ver en español</a></p>',
+              '<p><a class="btn" href="/shop/">Start shopping</a> '
+              '<a class="btn btn-ghost" href="#subscribe">Join the DAZMOND circle (free)</a></p>']
     for nombre, us in grupos:
         enlaces = [(u, titulo(u)) for u in us if u.rstrip("/").count("/") > 3]
         enlaces = [(u, t) for u, t in enlaces if t][:40]
