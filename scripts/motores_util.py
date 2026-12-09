@@ -26,7 +26,7 @@ def guardar(nombre, metricas, detalle=None):
     return previo
 
 
-def paginas_html(carpetas=("p", "shop", "tienda", "policies", "contact", "about", "collections", "colecciones")):
+def paginas_html(carpetas=("p", "shop", "tienda", "policies", "contact", "about", "collections", "colecciones", "journal")):
     """Rutas de todas las páginas generadas (index.html de la portada y de cada carpeta)."""
     out = [os.path.join(ROOT, "index.html")]
     for c in carpetas:

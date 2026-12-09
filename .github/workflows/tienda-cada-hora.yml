@@ -123,7 +123,7 @@ jobs:
         run: |
           git config user.name "dazmond-bot"
           git config user.email "dazmond-bot@users.noreply.github.com"
-          git add -A data assets disenos p shop tienda gifts regalos collections colecciones feeds policies contact sitemap.xml robots.txt
+          git add -A data assets disenos p shop tienda gifts regalos collections colecciones journal feeds policies contact sitemap.xml robots.txt
           git diff --cached --quiet && exit 0
           git commit -m "Tienda: actualización automática"
           CHANGED=$(git diff --name-only HEAD~1 HEAD)
@@ -135,7 +135,7 @@ jobs:
             for f in $CHANGED; do if [ -f "$f" ]; then mkdir -p "/tmp/keep/$(dirname "$f")"; cp "$f" "/tmp/keep/$f"; fi; done
             git reset -q --hard FETCH_HEAD
             cp -r /tmp/keep/. .
-            git add -A data assets disenos p shop tienda gifts regalos collections colecciones feeds policies contact sitemap.xml robots.txt
+            git add -A data assets disenos p shop tienda gifts regalos collections colecciones journal feeds policies contact sitemap.xml robots.txt
             git diff --cached --quiet && break
             git commit -q -m "Tienda: actualización automática"
             sleep $((i * 4))

@@ -83,6 +83,15 @@ jobs:
         timeout-minutes: 5
         run: python scripts/enlaces_pago.py
 
+      - name: 1k. THE DAZMOND JOURNAL (un artículo de estilo cada lunes en inglés y español; borrador con botón «No publicar» y sale solo a las 24 h)
+        continue-on-error: true
+        timeout-minutes: 6
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
+          GEMINI_API_KEY_3: ${{ secrets.GEMINI_API_KEY_3 }}
+        run: python scripts/journal.py
+
       - name: 2. Informe diario por Telegram
         run: python scripts/daily_report.py
 
@@ -93,7 +102,7 @@ jobs:
         run: |
           git config user.name "dazmond-bot"
           git config user.email "dazmond-bot@users.noreply.github.com"
-          git add -A data assets disenos p shop tienda feeds policies contact sitemap.xml robots.txt yarvis/propuestas marketplaces yarvis/propuestas/precios_competencia.md yarvis/propuestas/precios_competencia.csv gifts regalos collections colecciones
+          git add -A data assets disenos p shop tienda feeds policies contact sitemap.xml robots.txt yarvis/propuestas marketplaces yarvis/propuestas/precios_competencia.md yarvis/propuestas/precios_competencia.csv gifts regalos collections colecciones journal
           git diff --cached --quiet && exit 0
           git commit -q -m "Motor diario: catálogo actualizado"
           CHANGED=$(git diff --name-only HEAD~1 HEAD)
@@ -106,7 +115,7 @@ jobs:
             for f in $CHANGED; do if [ -f "$f" ]; then mkdir -p "/tmp/keep/$(dirname "$f")"; cp "$f" "/tmp/keep/$f"; fi; done
             git reset -q --hard FETCH_HEAD
             cp -r /tmp/keep/. .
-            git add -A data assets disenos p shop tienda feeds policies contact sitemap.xml robots.txt yarvis/propuestas marketplaces gifts regalos collections colecciones
+            git add -A data assets disenos p shop tienda feeds policies contact sitemap.xml robots.txt yarvis/propuestas marketplaces gifts regalos collections colecciones journal
             git diff --cached --quiet && break
             git commit -q -m "Motor diario: catálogo actualizado"
             sleep $((i * 4))
