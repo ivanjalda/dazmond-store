@@ -679,7 +679,8 @@ def portada_estatica(site, landings):
             return None
     grupos = [("Shop by collection", [u for u in landings if "/shop/" in u]),
               ("Gift guides", [u for u in landings if "/gifts/" in u]),
-              ("Collections by color & style", [u for u in landings if "/collections/" in u])]
+              ("Collections by color & style", [u for u in landings if "/collections/" in u]),
+              ("The DAZMOND Journal", [u for u in landings if "/journal/" in u and "/journal/es/" not in u])]
     partes = ['<section class="section" style="max-width:1100px;margin:0 auto;text-align:center">',
               '<p class="eyebrow">DAZMOND &amp; Co.</p><h1>American luxury fashion, made to order for you</h1>',
               '<p class="muted">Original designs for women and men, footwear and decor. Every piece is made to order. '
@@ -747,6 +748,11 @@ def main():
         landings = landings + write_colecciones(show, site)
     except Exception as e:
         print(f"[escaparates] colecciones no generadas: {type(e).__name__}")
+    try:  # THE DAZMOND JOURNAL (journal/ y journal/es/): solo artículos ya publicados; si falla, no se paran las demás páginas
+        from journal import write_journal
+        landings = landings + write_journal(show, site)
+    except Exception as e:
+        print(f"[escaparates] journal no generado: {type(e).__name__}")
     try:
         portada_estatica(site, landings)
     except Exception as e:

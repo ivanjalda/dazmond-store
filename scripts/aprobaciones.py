@@ -38,22 +38,22 @@ def _botones(kind, pid):
         {"text": "❌ No, descartar", "callback_data": f"no:{kind}:{pid}"[:64]}]]})
 
 
-def _boton_veto(pid):
+def _boton_veto(pid, tipo="post"):
     return json.dumps({"inline_keyboard": [[
-        {"text": "🚫 No publicar", "callback_data": f"veto:post:{pid}"[:64]}]]})
+        {"text": "🚫 No publicar", "callback_data": f"veto:{tipo}:{pid}"[:64]}]]})
 
 
-def avisar_veto(pid, foto, texto):
-    """Vista previa de una publicación de redes ya revisada, con el botón 🚫 No publicar.
-    Devuelve el número del mensaje de Telegram (o None si no se pudo enviar)."""
+def avisar_veto(pid, foto, texto, tipo="post"):
+    """Vista previa de una publicación ya revisada (tipo «post» = redes, «journal» = artículo del Journal),
+    con el botón 🚫 No publicar. Devuelve el número del mensaje de Telegram (o None si no se pudo enviar)."""
     me = env("TELEGRAM_CHAT_ID")
     res = None
     try:
         if foto:
             res = telegram("sendPhoto", {"chat_id": me, "photo": foto, "caption": texto[:1000],
-                                         "reply_markup": _boton_veto(pid)})
+                                         "reply_markup": _boton_veto(pid, tipo)})
         if not res or not res.get("ok"):
-            res = telegram("sendMessage", {"chat_id": me, "text": texto[:3900], "reply_markup": _boton_veto(pid),
+            res = telegram("sendMessage", {"chat_id": me, "text": texto[:3900], "reply_markup": _boton_veto(pid, tipo),
                                            "disable_web_page_preview": "true"})
     except Exception as e:
         log(f"No pude enviar la vista previa de {pid}: {e}")
@@ -205,6 +205,24 @@ def callback(cq, me):
             telegram("editMessageText", {"chat_id": me, "message_id": msg.get("message_id"),
                                          "text": (f"{txt}\n\n{old}" if ok else f"{old}\n\n{txt}")[:3900],
                                          "reply_markup": json.dumps({"inline_keyboard": []})})
+        except Exception as e:
+            log(f"No pude confirmar en Telegram: {e}")
+        return
+    if decision == "veto" and kind == "journal":  # 🚫 No publicar un artículo del Journal (journal.py)
+        try:
+            from journal import vetar
+            txt, ok = vetar(pid)
+        except Exception as e:
+            txt, ok = f"No pude aplicarlo: {e}"[:150], False
+        try:
+            telegram("answerCallbackQuery", {"callback_query_id": cq.get("id"), "text": txt})
+            msg = cq.get("message") or {}
+            method = "editMessageCaption" if msg.get("photo") else "editMessageText"
+            field = "caption" if msg.get("photo") else "text"
+            old = msg.get("caption") or msg.get("text") or ""
+            nuevo = f"🚫 Cancelado: no se publicará.\n\n{old}" if ok else f"{old}\n\n{txt}"
+            telegram(method, {"chat_id": me, "message_id": msg.get("message_id"), field: nuevo[:1000],
+                              "reply_markup": json.dumps({"inline_keyboard": []})})
         except Exception as e:
             log(f"No pude confirmar en Telegram: {e}")
         return
