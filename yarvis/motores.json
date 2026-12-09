@@ -1,6 +1,6 @@
 {
  "negocio": "DAZMOND",
- "actualizado": "2026-12-06T15:47:07+00:00",
+ "actualizado": "2026-12-09T20:49:12+00:00",
  "motores_oficiales": [
   {
    "id": "product_intelligence",
@@ -87,6 +87,7 @@
    "social_studio",
    "brand_reel",
    "publicar_redes",
+   "revision_redes",
    "meta_publisher"
   ],
   "canales_externos": [
@@ -137,7 +138,7 @@
    "id": "aprobaciones",
    "nombre": "Aprobaciones del dueño",
    "departamento": "Dirección y comunicación",
-   "objetivo": "Nada sale a la venta ni a redes sin Sí (o 24 h sin respuesta)",
+   "objetivo": "Productos: nada sale a la venta sin Sí (o 24 h sin respuesta). Redes: botón 🚫 No publicar",
    "programacion": "cada hora",
    "paso": "",
    "salidas": "data/aprobaciones.json",
@@ -398,13 +399,24 @@
   },
   {
    "id": "publicar_redes",
-   "nombre": "Publicación con aprobación",
+   "nombre": "Publicación automática con veto",
    "departamento": "Marketing y redes",
-   "objetivo": "Capa de aprobación antes de publicar",
+   "objetivo": "Revisa cada publicación, te la enseña y sale sola a las 2 h si no pulsas 🚫 No publicar",
    "programacion": "cada hora",
    "paso": "3c.",
    "salidas": "Instagram, Facebook",
-   "permisos": "publica tras Sí",
+   "permisos": "publica tras revisión y 2 h sin veto",
+   "ultimo_resultado": "success"
+  },
+  {
+   "id": "revision_redes",
+   "nombre": "Motor de revisión de redes",
+   "departamento": "Marketing y redes",
+   "objetivo": "Foto propia que carga, inglés y español, solo enlaces propios, sin otras marcas, sin repetir en 14 días, largo y precios reales",
+   "programacion": "con redes",
+   "paso": "3c.",
+   "salidas": "data/cola_redes.json",
+   "permisos": "solo revisa",
    "ultimo_resultado": "success"
   },
   {
