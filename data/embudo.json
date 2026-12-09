@@ -1,6 +1,6 @@
 {
   "confianza": "pocos_datos",
-  "mensaje": "Pocos datos (72 fichas vistas; hacen falta 100): muestro las cifras pero no saco conclusiones todavía.",
+  "mensaje": "Pocos datos (73 fichas vistas; hacen falta 100): muestro las cifras pero no saco conclusiones todavía.",
   "umbrales": {
     "min_fichas_global": 100,
     "min_vistas_pieza": 30,
@@ -11,8 +11,8 @@
   },
   "global_30d": {
     "visitantes": 100,
-    "sesiones": 100,
-    "fichas": 72,
+    "sesiones": 101,
+    "fichas": 73,
     "carritos": 0,
     "clics_comprar": 0,
     "ventas_30d": 0,
@@ -22,8 +22,8 @@
   },
   "global_hoy": {
     "visitantes": 12,
-    "sesiones": 12,
-    "fichas": 5,
+    "sesiones": 13,
+    "fichas": 6,
     "carritos": 0,
     "pagar": 0
   },
@@ -45,7 +45,7 @@
       "tasa_clic": 0.0
     },
     "hombre/chandal-sudaderas": {
-      "vistas": 7,
+      "vistas": 8,
       "clics_comprar": 0,
       "ventas_30d": 0,
       "tasa_clic": 0.0
@@ -274,6 +274,18 @@
       "tasa_clic": 0.0,
       "tasa_compra": null
     },
+    "printful-359095524": {
+      "nombre": "Pantalón de chándal estampado All-Over",
+      "seccion": "hombre/chandal-sudaderas",
+      "vistas": 1,
+      "carritos": 0,
+      "clics_comprar": 0,
+      "ventas_30d": 0,
+      "vistas_7d": 1,
+      "clics_7d": 0,
+      "tasa_clic": 0.0,
+      "tasa_compra": null
+    },
     "printify-6b06675de33616fd220895f7": {
       "nombre": "Chanclas DAZ Black Sole",
       "seccion": "calzado-hombre/sandalias-chanclas-hombre",
@@ -324,7 +336,7 @@
     }
   },
   "claves_ambiguas": 201,
-  "actualizado": "2026-12-09 15:51 UTC",
+  "actualizado": "2026-12-09 17:01 UTC",
   "fecha": "2026-12-09",
   "alerta_pago": {
     "ultimo_aviso": "",
@@ -495,8 +507,8 @@
           0,
           0
         ],
-        "shopify-design-women-long-sleeve-blouse-1": [
-          1,
+        "shopify-design-women-long-sleeve-blouse-4": [
+          4,
           0,
           0
         ],
@@ -505,12 +517,12 @@
           0,
           0
         ],
-        "shopify-design-womens-v-neck-zip-top": [
-          4,
+        "shopify-design-women-long-sleeve-blouse-1": [
+          1,
           0,
           0
         ],
-        "shopify-design-women-long-sleeve-blouse-4": [
+        "shopify-design-womens-v-neck-zip-top": [
           4,
           0,
           0
@@ -520,12 +532,17 @@
     {
       "fecha": "2026-12-09",
       "visitantes": 12,
-      "sesiones": 12,
-      "paginas": 13,
-      "fichas": 5,
+      "sesiones": 13,
+      "paginas": 15,
+      "fichas": 6,
       "carritos": 0,
       "pagar": 0,
       "prod": {
+        "printful-359095524": [
+          1,
+          0,
+          0
+        ],
         "shopify-design-womens-long-sleeve-dress": [
           5,
           0,
