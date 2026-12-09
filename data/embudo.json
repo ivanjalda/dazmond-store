@@ -1,6 +1,6 @@
 {
   "confianza": "pocos_datos",
-  "mensaje": "Pocos datos (67 fichas vistas; hacen falta 100): muestro las cifras pero no saco conclusiones todavía.",
+  "mensaje": "Pocos datos (72 fichas vistas; hacen falta 100): muestro las cifras pero no saco conclusiones todavía.",
   "umbrales": {
     "min_fichas_global": 100,
     "min_vistas_pieza": 30,
@@ -10,20 +10,20 @@
     "min_clics_reforzar": 2
   },
   "global_30d": {
-    "visitantes": 88,
-    "sesiones": 88,
-    "fichas": 67,
+    "visitantes": 95,
+    "sesiones": 95,
+    "fichas": 72,
     "carritos": 0,
     "clics_comprar": 0,
     "ventas_30d": 0,
     "tasa_ficha_a_clic": 0.0,
     "tasa_clic_a_venta": null,
-    "dias_con_datos": 4
+    "dias_con_datos": 5
   },
   "global_hoy": {
-    "visitantes": 0,
-    "sesiones": 0,
-    "fichas": 0,
+    "visitantes": 7,
+    "sesiones": 7,
+    "fichas": 5,
     "carritos": 0,
     "pagar": 0
   },
@@ -62,6 +62,12 @@
       "ventas_30d": 0,
       "tasa_clic": 0.0
     },
+    "mujer/vestidos-monos-petos": {
+      "vistas": 8,
+      "clics_comprar": 0,
+      "ventas_30d": 0,
+      "tasa_clic": 0.0
+    },
     "mujer/batas-pijamas": {
       "vistas": 1,
       "clics_comprar": 0,
@@ -70,12 +76,6 @@
     },
     "mujer/pantalones": {
       "vistas": 1,
-      "clics_comprar": 0,
-      "ventas_30d": 0,
-      "tasa_clic": 0.0
-    },
-    "mujer/vestidos-monos-petos": {
-      "vistas": 3,
       "clics_comprar": 0,
       "ventas_30d": 0,
       "tasa_clic": 0.0
@@ -157,6 +157,18 @@
     "shopify-design-women-long-sleeve-blouse": {
       "nombre": "Blusa de Terciopelo Monograma Dorado",
       "seccion": "mujer/camisetas-blusas-tops",
+      "vistas": 5,
+      "carritos": 0,
+      "clics_comprar": 0,
+      "ventas_30d": 0,
+      "vistas_7d": 5,
+      "clics_7d": 0,
+      "tasa_clic": 0.0,
+      "tasa_compra": null
+    },
+    "shopify-design-womens-long-sleeve-dress": {
+      "nombre": "Vestido de Manga Larga Mármol",
+      "seccion": "mujer/vestidos-monos-petos",
       "vistas": 5,
       "carritos": 0,
       "clics_comprar": 0,
@@ -312,7 +324,7 @@
     }
   },
   "claves_ambiguas": 201,
-  "actualizado": "2026-12-09 01:07 UTC",
+  "actualizado": "2026-12-09 01:52 UTC",
   "fecha": "2026-12-09",
   "alerta_pago": {
     "ultimo_aviso": "",
@@ -478,7 +490,7 @@
       "carritos": 0,
       "pagar": 0,
       "prod": {
-        "shopify-design-women-s-long-sleeve-v-neck-ruffle-mini-dress-7": [
+        "shopify-design-women-long-sleeve-blouse-4": [
           4,
           0,
           0
@@ -488,7 +500,7 @@
           0,
           0
         ],
-        "shopify-design-women-long-sleeve-blouse-4": [
+        "shopify-design-women-s-long-sleeve-v-neck-ruffle-mini-dress-7": [
           4,
           0,
           0
@@ -500,6 +512,22 @@
         ],
         "shopify-un-diamante-con-fondo-blanco-y-lineas-negras-arte-4-removebg-preview-womens-tank-top-front-printingmade-in-usa": [
           4,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "fecha": "2026-12-09",
+      "visitantes": 7,
+      "sesiones": 7,
+      "paginas": 8,
+      "fichas": 5,
+      "carritos": 0,
+      "pagar": 0,
+      "prod": {
+        "shopify-design-womens-long-sleeve-dress": [
+          5,
           0,
           0
         ]
