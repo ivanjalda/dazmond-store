@@ -1,15 +1,15 @@
 {
   "key": "",
   "owner": "891c8a9d330d7ced174a2a53929b4b26e365eca63e3fd0649e6c10ab07123735",
-  "updated": "2026-12-09 09:47 UTC",
+  "updated": "2026-12-09 10:47 UTC",
   "totals": {
     "catalogo": 2774,
-    "a_la_vista": 1024,
-    "disenos_a_la_vista": 637,
-    "ocultos": 1750,
+    "a_la_vista": 1018,
+    "disenos_a_la_vista": 638,
+    "ocultos": 1756,
     "ia_revisados": 2708,
     "ia_pendientes": 0,
-    "con_boton_de_pago": 1024,
+    "con_boton_de_pago": 1018,
     "sin_boton_de_pago": 0,
     "seccion_dudosa": 0,
     "ventas_30_dias": 0,
@@ -17,9 +17,9 @@
     "fotos_de_campana": 0
   },
   "reasons": {
-    "Oculto": 361,
+    "Oculto": 369,
     "Vigilante": 1,
-    "Archivado": 488,
+    "Archivado": 486,
     "Ya no está en el proveedor": 100,
     "No es un producto (venía de Shopify)": 1,
     "Lo quitaste tú (AGOTADO)": 799
@@ -38,8 +38,8 @@
       "ocultos": 939
     },
     "InterestPrint": {
-      "visibles": 134,
-      "ocultos": 323
+      "visibles": 128,
+      "ocultos": 329
     }
   },
   "guard": [
@@ -385,10 +385,28 @@
       "why": "Oculto"
     },
     {
-      "id": "interestprint-design-womens-crop-tank-top-4",
+      "id": "interestprint-design-womens-crop-tank-top",
       "n": "Top corto monograma en blanco · Blanco",
       "s": "InterestPrint",
-      "img": "assets/products/shop/3edc9f1df5a34a502156.jpg",
+      "img": "assets/products/shop/8c5c0754d90e1a4f9d4e.jpg",
+      "c": "mujer/camisetas-blusas-tops",
+      "pr": 23.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "interestprint-design-womens-crop-tank-top-5",
+      "n": "Top corto monograma en blanco · Blanco",
+      "s": "InterestPrint",
+      "img": "assets/products/shop/f3c772c75096e1cda053.jpg",
+      "c": "mujer/camisetas-blusas-tops",
+      "pr": 23.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "interestprint-design-womens-crop-tank-top-6",
+      "n": "Top corto monograma en blanco · Blanco",
+      "s": "InterestPrint",
+      "img": "assets/products/shop/64f127da7828f627b797.jpg",
       "c": "mujer/camisetas-blusas-tops",
       "pr": 23.99,
       "why": "Oculto"
@@ -434,6 +452,15 @@
       "n": "Camiseta sin mangas All-over Print · Blanco",
       "s": "InterestPrint",
       "img": "assets/products/shop/debf27e718a1c9f25a6d.jpg",
+      "c": "hombre/camiseta",
+      "pr": 21.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "interestprint-design-all-over-print-tank-top-bkrev1-3",
+      "n": "Camiseta sin mangas All-over Print · Blanco",
+      "s": "InterestPrint",
+      "img": "assets/products/shop/b602fb2d4059aa759a54.jpg",
       "c": "hombre/camiseta",
       "pr": 21.99,
       "why": "Oculto"
@@ -520,10 +547,28 @@
       "why": "Oculto"
     },
     {
+      "id": "interestprint-design-womens-v-neck-short-sleeve-1",
+      "n": "Camiseta estampada de corte V · Blanco",
+      "s": "InterestPrint",
+      "img": "assets/products/shop/de6f99f41259c6775e77.jpg",
+      "c": "mujer/camisetas-blusas-tops",
+      "pr": 21.99,
+      "why": "Oculto"
+    },
+    {
       "id": "interestprint-design-womens-v-neck-short-sleeve-2",
       "n": "Camiseta estampada de corte V · Blanco",
       "s": "InterestPrint",
       "img": "assets/products/shop/c43353d9f2e59359b1a6.jpg",
+      "c": "mujer/camisetas-blusas-tops",
+      "pr": 21.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "interestprint-design-womens-v-neck-short-sleeve-4",
+      "n": "Camiseta estampada de corte V · Blanco",
+      "s": "InterestPrint",
+      "img": "assets/products/shop/13ec9c835a1bd9762523.jpg",
       "c": "mujer/camisetas-blusas-tops",
       "pr": 21.99,
       "why": "Oculto"
@@ -544,6 +589,33 @@
       "img": "assets/products/shop/6fe9b455f9e76f55b47e.jpg",
       "c": "mujer/camisetas-blusas-tops",
       "pr": 21.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "interestprint-design-womens-v-neck-short-sleeve-7",
+      "n": "Camiseta estampada de corte V · Blanco",
+      "s": "InterestPrint",
+      "img": "assets/products/shop/c026227d9cf27b0dd429.jpg",
+      "c": "mujer/camisetas-blusas-tops",
+      "pr": 21.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "interestprint-design-short-sleeve-ruffle-hem-dress",
+      "n": "Vestido Corto Con Volantes · Blanco",
+      "s": "InterestPrint",
+      "img": "assets/products/shop/f669c9b0273dcb47fd59.jpg",
+      "c": "mujer/vestidos-monos-petos",
+      "pr": 23.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "interestprint-design-short-sleeve-ruffle-hem-dress-3",
+      "n": "Vestido Corto Con Volantes · Blanco",
+      "s": "InterestPrint",
+      "img": "assets/products/shop/c576113a0e9a588e56e3.jpg",
+      "c": "mujer/vestidos-monos-petos",
+      "pr": 23.99,
       "why": "Oculto"
     },
     {
@@ -7834,24 +7906,6 @@
       "img": "assets/products/shop/076864471b75ab5930a0.jpg",
       "c": "hombre/polos",
       "pr": 24.99,
-      "why": "Archivado: imagen"
-    },
-    {
-      "id": "interestprint-design-mens-long-sleeve-polo-shirt-2",
-      "n": "Polo de Manga Larga · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/0f13121fac79148354bd.jpg",
-      "c": "hombre/polos",
-      "pr": 24.99,
-      "why": "Archivado: imagen"
-    },
-    {
-      "id": "interestprint-design-spaghetti-strap-tank-top-4",
-      "n": "Top de Tirantes con Estampado · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/8d0406864ee93b32f51e.jpg",
-      "c": "mujer/camisetas-blusas-tops",
-      "pr": 22.99,
       "why": "Archivado: imagen"
     },
     {
@@ -15953,12 +16007,12 @@
     "CSV leído: telegram.csv",
     "Printify: 185 piezas leídas",
     "Printful: 769 piezas (0 actualizadas ahora)",
-    "⏱ lectura de proveedores: 22 s",
-    "Productos en catálogo: 2774 · a la vista: 1025 · archivados: 1388",
+    "⏱ lectura de proveedores: 23 s",
+    "Productos en catálogo: 2774 · a la vista: 1019 · archivados: 1386",
     "⏱ catálogo, precios y limpieza: 0 s",
     "Stripe: ventas leídas de 0 productos",
     "Firebase: visitas leídas de 2667 piezas",
-    "⏱ ventas, visitas y cupones: 5 s",
+    "⏱ ventas, visitas y cupones: 4 s",
     "Campaña activa: gala-invierno · 543 ofertas · 24 regalos",
     "⏱ revisión con IA: 0 s",
     "⏱ vigilante: 0 s",
