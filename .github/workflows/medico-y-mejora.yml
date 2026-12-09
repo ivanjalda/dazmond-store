@@ -40,6 +40,11 @@ jobs:
         continue-on-error: true
         run: python scripts/imagen_lujo.py
 
+      - name: 1c2. Rescate de fotos (prueba otras fotos de las piezas ocultas por imagen; si una llega al nivel lujo, la pieza vuelve)
+        timeout-minutes: 6
+        continue-on-error: true
+        run: python scripts/rescate_fotos.py
+
       - name: 1d. Embudo y conversión (visitas → fichas → clic en comprar → pago; avisa solo si falla el pago)
         timeout-minutes: 5
         continue-on-error: true
