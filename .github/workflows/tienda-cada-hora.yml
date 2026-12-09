@@ -99,6 +99,11 @@ jobs:
         timeout-minutes: 5
         run: python scripts/enlaces_rotos.py
 
+      - name: 3b-quater. Mapa de imágenes para Google (sitemap-imagenes.xml con las piezas que hay a la venta ahora)
+        continue-on-error: true
+        timeout-minutes: 3
+        run: python scripts/sitemap_imagenes.py
+
       - name: 3c-0. Temas del día para redes (guías de regalo y colecciones reales; cada publicación enlaza a una página que convierte)
         continue-on-error: true
         timeout-minutes: 3
@@ -129,7 +134,7 @@ jobs:
         run: |
           git config user.name "dazmond-bot"
           git config user.email "dazmond-bot@users.noreply.github.com"
-          git add -A $(for d in data assets disenos p shop tienda gifts regalos collections colecciones journal feeds policies contact sitemap.xml robots.txt; do { [ -e "$d" ] || git ls-files --error-unmatch "$d" >/dev/null 2>&1; } && echo "$d"; done)
+          git add -A $(for d in data assets disenos p shop tienda gifts regalos collections colecciones journal feeds policies contact sitemap.xml sitemap-imagenes.xml robots.txt; do { [ -e "$d" ] || git ls-files --error-unmatch "$d" >/dev/null 2>&1; } && echo "$d"; done)
           git diff --cached --quiet && exit 0
           git commit -m "Tienda: actualización automática"
           CHANGED=$(git diff --name-only HEAD~1 HEAD)
@@ -141,7 +146,7 @@ jobs:
             for f in $CHANGED; do if [ -f "$f" ]; then mkdir -p "/tmp/keep/$(dirname "$f")"; cp "$f" "/tmp/keep/$f"; fi; done
             git reset -q --hard FETCH_HEAD
             cp -r /tmp/keep/. .
-            git add -A $(for d in data assets disenos p shop tienda gifts regalos collections colecciones journal feeds policies contact sitemap.xml robots.txt; do { [ -e "$d" ] || git ls-files --error-unmatch "$d" >/dev/null 2>&1; } && echo "$d"; done)
+            git add -A $(for d in data assets disenos p shop tienda gifts regalos collections colecciones journal feeds policies contact sitemap.xml sitemap-imagenes.xml robots.txt; do { [ -e "$d" ] || git ls-files --error-unmatch "$d" >/dev/null 2>&1; } && echo "$d"; done)
             git diff --cached --quiet && break
             git commit -q -m "Tienda: actualización automática"
             sleep $((i * 4))
