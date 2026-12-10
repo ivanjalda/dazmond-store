@@ -154,8 +154,14 @@ def product_page(p, site, cat_names):
                                                         "handlingTime": {"@type": "QuantitativeValue", "minValue": ENVIO_CONFECCION[0],
                                                                          "maxValue": ENVIO_CONFECCION[1], "unitCode": "DAY"},
                                                         "transitTime": {"@type": "QuantitativeValue", "minValue": ENVIO_ENTREGA[0],
-                                                                        "maxValue": ENVIO_ENTREGA[1], "unitCode": "DAY"}}}},
+                                                                        "maxValue": ENVIO_ENTREGA[1], "unitCode": "DAY"}}},
+                   # política real (policies/returns): en EE. UU. no hay devoluciones por cambio de opinión o talla
+                   # (pieza hecha por encargo); dañada, defectuosa o equivocada: reposición o reembolso sin devolverla
+                   "hasMerchantReturnPolicy": {"@type": "MerchantReturnPolicy", "applicableCountry": "US",
+                                               "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted"}},
     }
+    if (p.get("offer") or {}).get("ends"):  # el precio rebajado tiene fecha de fin real (la de la campaña)
+        ld["offers"]["priceValidUntil"] = str(p["offer"]["ends"])[:10]
     sizes = " · ".join(esc(s) for s in p.get("sizes", []))
     seo = seo_aplicado(p["id"])
     titulo = esc(seo.get("title") or titulo_seo(f"{name_en} — DAZMOND & Co.", f"{name_en} — DAZMOND", f"{name_en} | DAZMOND", name_en))
