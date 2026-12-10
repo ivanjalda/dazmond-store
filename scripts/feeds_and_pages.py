@@ -728,6 +728,8 @@ def portada_estatica(site, landings):
         if enlaces:
             partes.append(f"<h2>{nombre}</h2><p>" + " · ".join(
                 f'<a href="{esc(u.replace(site, ""))}">{esc(t)}</a>' for u, t in enlaces) + "</p>")
+    if os.path.isfile(os.path.join(ROOT, "faq", "index.html")) and os.path.isfile(os.path.join(ROOT, "preguntas", "index.html")):
+        partes.append('<p><a href="/faq/">Frequently asked questions</a> · <a href="/preguntas/" hreflang="es">Preguntas frecuentes</a></p>')
     partes.append("</section>")
     bloque = "".join(partes)
     nuevo = re.sub(r'(<main id="app" tabindex="-1">).*?(</main>)', lambda m: m.group(1) + bloque + m.group(2), html, count=1, flags=re.S)
@@ -771,6 +773,7 @@ def main():
     if fuera:
         print(f"[escaparates] {fuera} productos fuera de los catálogos externos por la auditoría (siguen en la web)")
 
+    pol_urls = policy_pages(cfg, site)  # primero las políticas: las preguntas frecuentes se construyen con lo que dicen
     landings = write_landings(load_json("catalog.json", {"menus": []}), show, site)
     try:  # guías de regalo y temporadas (gifts/ y regalos/); si falla, no se paran las demás páginas
         from guias_regalo import write_guias
@@ -802,6 +805,11 @@ def main():
         landings = landings + write_journal(show, site)
     except Exception as e:
         print(f"[escaparates] journal no generado: {type(e).__name__}")
+    try:  # preguntas frecuentes (faq/ y preguntas/) con datos FAQPage, hechas con las políticas reales; si falla, no se paran las demás páginas
+        from preguntas import write_preguntas
+        landings = landings + write_preguntas(show, site)
+    except Exception as e:
+        print(f"[escaparates] preguntas frecuentes no generadas: {type(e).__name__}")
     try:
         portada_estatica(site, landings)
     except Exception as e:
@@ -812,7 +820,23 @@ def main():
         print(f"[escaparates] enlazado interno: {con}/{total} fichas con enlaces a colecciones")
     except Exception as e:
         print(f"[escaparates] enlazado interno no añadido: {type(e).__name__}: {e}")
-    urls = [f"{site}/"] + policy_pages(cfg, site) + landings + [f"{site}/p/{p['id']}/" for p in show]
+    try:  # migas de pan (BreadcrumbList) en fichas y páginas de búsqueda, con las migas visibles en las fichas
+        from migas import inyectar as migas_inyectar
+        m_fichas, m_paginas = migas_inyectar(show, site)
+        print(f"[escaparates] migas: {m_fichas} fichas y {m_paginas} páginas con BreadcrumbList")
+    except Exception as e:
+        print(f"[escaparates] migas no añadidas: {type(e).__name__}: {e}")
+    try:  # imagen para compartir (og:image) en secciones, colecciones y guías: usa solo las imágenes ya creadas en compartir/
+        from imagenes_compartir import inyectar as og_inyectar
+        print(f"[escaparates] og:image: {og_inyectar(show, site)} páginas con imagen para compartir")
+    except Exception as e:
+        print(f"[escaparates] imágenes para compartir no enlazadas: {type(e).__name__}: {e}")
+    try:  # canales RSS de Pinterest por sección y colección (feeds/rss/*.xml y rss/LEEME.md)
+        from rss_pinterest import escribir as rss_escribir
+        print(f"[escaparates] rss para Pinterest: {rss_escribir(show, site)} canales")
+    except Exception as e:
+        print(f"[escaparates] rss para Pinterest no generado: {type(e).__name__}: {e}")
+    urls = [f"{site}/"] + pol_urls + landings + [f"{site}/p/{p['id']}/" for p in show]
     with open(os.path.join(ROOT, "sitemap.xml"), "w", encoding="utf-8") as f:
         f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
                 + "\n".join(f"<url><loc>{u}</loc><lastmod>{TODAY}</lastmod></url>" for u in urls) + "\n</urlset>\n")
