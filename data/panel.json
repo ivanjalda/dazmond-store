@@ -1,15 +1,15 @@
 {
   "key": "",
   "owner": "891c8a9d330d7ced174a2a53929b4b26e365eca63e3fd0649e6c10ab07123735",
-  "updated": "2026-12-10 03:47 UTC",
+  "updated": "2026-12-10 04:47 UTC",
   "totals": {
     "catalogo": 2775,
-    "a_la_vista": 1068,
-    "disenos_a_la_vista": 675,
-    "ocultos": 1707,
+    "a_la_vista": 1075,
+    "disenos_a_la_vista": 682,
+    "ocultos": 1700,
     "ia_revisados": 2709,
     "ia_pendientes": 0,
-    "con_boton_de_pago": 1068,
+    "con_boton_de_pago": 1075,
     "sin_boton_de_pago": 0,
     "seccion_dudosa": 0,
     "ventas_30_dias": 0,
@@ -17,17 +17,17 @@
     "fotos_de_campana": 0
   },
   "reasons": {
-    "Oculto": 377,
+    "Oculto": 378,
     "Vigilante": 3,
-    "Archivado": 427,
+    "Archivado": 419,
     "Ya no está en el proveedor": 100,
     "No es un producto (venía de Shopify)": 1,
     "Lo quitaste tú (AGOTADO)": 799
   },
   "suppliers": {
     "Printify": {
-      "visibles": 79,
-      "ocultos": 345
+      "visibles": 86,
+      "ocultos": 338
     },
     "Printful": {
       "visibles": 634,
@@ -3603,6 +3603,15 @@
       "n": "Zapatillas Slip-On de lona · Azul",
       "s": "Shopify",
       "img": "assets/products/shop/b48096f2a3edae8d143e.jpg",
+      "c": "calzado-mujer/zapatillas",
+      "pr": 39.9,
+      "why": "Oculto"
+    },
+    {
+      "id": "shopify-zapatos-sin-cordones-daz-luxury",
+      "n": "Zapatillas Slip-On DAZ Luxury · Verde Azulado y Blanco",
+      "s": "Shopify",
+      "img": "assets/products/shop/98129a75629205aea980.jpg",
       "c": "calzado-mujer/zapatillas",
       "pr": 39.9,
       "why": "Oculto"
@@ -14723,15 +14732,6 @@
       "why": "Archivado: imagen"
     },
     {
-      "id": "shopify-zapatos-sin-cordones-daz-luxury-2",
-      "n": "Zapatillas Slip-On DAZ Luxury · Red And White",
-      "s": "Shopify",
-      "img": "assets/products/shop/9fb0e4b7834704400aad.jpg",
-      "c": "calzado-mujer/zapatillas",
-      "pr": 39.9,
-      "why": "Archivado: imagen"
-    },
-    {
       "id": "printify-667f166751b029587d086730",
       "n": "Reloj Pared Daz · Negro",
       "s": "Printify",
@@ -14786,15 +14786,6 @@
       "why": "Ya no está en el proveedor"
     },
     {
-      "id": "printify-6b066a6beca3203e09099358",
-      "n": "Bolsa térmica de almuerzo",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b066a6beca3203e09099358/80176/47003/bolsa-daz-luxury-de-almuerzo-de-poliester.jpg?camera_label=front",
-      "c": "mujer/bolsos-carteras",
-      "pr": 44.99,
-      "why": "Archivado: imagen"
-    },
-    {
       "id": "printify-669e806425958c3555000e36",
       "n": "Bolsa de Almuerzo Daz Luxury",
       "s": "Printify",
@@ -14802,15 +14793,6 @@
       "c": "hombre/bolsos-carteras",
       "pr": 44.99,
       "why": "Ya no está en el proveedor"
-    },
-    {
-      "id": "printify-6b06756c10baa70da60745ec",
-      "n": "Copa de vino sin tallo",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b06756c10baa70da60745ec/98948/88877/copa-de-vino-sin-tallo-1175-oz.jpg?camera_label=front",
-      "c": "decor",
-      "pr": 23.99,
-      "why": "Archivado: imagen"
     },
     {
       "id": "printify-668d262a442fbb17cc0643ca",
@@ -15245,15 +15227,6 @@
       "why": "Ya no está en el proveedor"
     },
     {
-      "id": "printify-6b06756610baa70da60745e3",
-      "n": "Jarra de vidrio esmerilado DAZ",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b06756610baa70da60745e3/87958/55346/jarra-de-cerveza-de-vidrio-esmerilado-daz.jpg?camera_label=front",
-      "c": "decor",
-      "pr": 48.99,
-      "why": "Archivado: imagen"
-    },
-    {
       "id": "printify-667d857d08d6eaf0770fb9a6",
       "n": "Zuecos de Espuma DAZ White",
       "s": "Printify",
@@ -15351,42 +15324,6 @@
       "c": "calzado-hombre/zapatillas-hombre",
       "pr": 76.99,
       "why": "Ya no está en el proveedor"
-    },
-    {
-      "id": "printify-6b0667479a7ef0f8180ceea2",
-      "n": "Conjunto Pijama Corto Blanco",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0667479a7ef0f8180ceea2/75685/24428/conjunto-de-pijama-corto-daz-para-mujer.jpg?camera_label=front",
-      "c": "mujer/batas-pijamas",
-      "pr": 48.99,
-      "why": "Archivado: imagen"
-    },
-    {
-      "id": "printify-6b06674c255f2587670ee022",
-      "n": "Conjunto de Pijama Corto Feline",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b06674c255f2587670ee022/75685/24428/conjunto-de-pijama-corto-daz-para-mujer.jpg?camera_label=front",
-      "c": "mujer/batas-pijamas",
-      "pr": 48.99,
-      "why": "Archivado: imagen"
-    },
-    {
-      "id": "printify-6b066a54eca3203e09099343",
-      "n": "Conjunto de Pijama Corto Diamantes",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b066a54eca3203e09099343/75685/24428/conjunto-de-pijama-corto-daz-para-mujer.jpg?camera_label=front",
-      "c": "mujer/batas-pijamas",
-      "pr": 48.99,
-      "why": "Archivado: imagen"
-    },
-    {
-      "id": "printify-6b066a5862f038c4f00b0031",
-      "n": "Conjunto de Pijama Corto Felino",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b066a5862f038c4f00b0031/75685/24428/conjunto-de-pijama-corto-daz-para-mujer.jpg?camera_label=front",
-      "c": "mujer/batas-pijamas",
-      "pr": 48.99,
-      "why": "Archivado: imagen"
     },
     {
       "id": "printify-668e993080086c43e900712d",
@@ -15558,8 +15495,8 @@
     "CSV leído: telegram.csv",
     "Printify: 186 piezas leídas",
     "Printful: 769 piezas (0 actualizadas ahora)",
-    "⏱ lectura de proveedores: 23 s",
-    "Productos en catálogo: 2775 · a la vista: 1071 · archivados: 1327",
+    "⏱ lectura de proveedores: 22 s",
+    "Productos en catálogo: 2775 · a la vista: 1078 · archivados: 1319",
     "⏱ catálogo, precios y limpieza: 0 s",
     "Stripe: ventas leídas de 0 productos",
     "Firebase: visitas leídas de 2667 piezas",
