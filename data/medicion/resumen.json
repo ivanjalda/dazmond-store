@@ -1,32 +1,46 @@
 {
-  "actualizado": "2026-12-10 02:48 UTC",
+  "actualizado": "2026-12-10 03:48 UTC",
   "desde": "20261205",
   "hoy": {
-    "visitantes": 1,
-    "visitantes_nuevos": 1,
-    "sesiones": 1,
-    "paginas": 2,
-    "fichas": 1,
+    "visitantes": 5,
+    "visitantes_nuevos": 5,
+    "sesiones": 5,
+    "paginas": 4,
+    "fichas": 4,
     "carritos": 0,
     "pagar_web": 0,
-    "sesiones_con_ficha": 1,
+    "sesiones_con_ficha": 4,
     "sesiones_con_carrito": 0,
     "sesiones_con_pagar": 0,
     "procedencia": {
-      "directo": 1
+      "directo": 5
     },
     "dispositivo": {
-      "movil": 1
+      "movil": 3,
+      "ordenador": 2
     },
     "idioma": {
-      "en": 1
+      "en": 5
     },
     "zona_horaria": {
-      "America/Los_Angeles": 1
+      "America/Los_Angeles": 3,
+      "America/New_York": 2
     },
     "productos_mas_vistos": [
       [
         "Vestido Midi Estampado DAZ",
+        1
+      ],
+      [
+        "Taza Maison Crest",
+        1
+      ],
+      [
+        "Pantalón Sastre Colección Privada",
+        1
+      ],
+      [
+        "Taza Diamond Plaque",
         1
       ]
     ],
@@ -34,42 +48,42 @@
     "productos_a_pagar": []
   },
   "ultimos_7_dias": {
-    "visitantes": 106,
-    "visitantes_nuevos": 106,
-    "sesiones": 108,
-    "paginas": 116,
-    "fichas": 78,
+    "visitantes": 110,
+    "visitantes_nuevos": 110,
+    "sesiones": 112,
+    "paginas": 118,
+    "fichas": 81,
     "carritos": 0,
     "pagar_web": 0,
-    "sesiones_con_ficha": 78,
+    "sesiones_con_ficha": 81,
     "sesiones_con_carrito": 0,
     "sesiones_con_pagar": 0,
     "procedencia": {
       "facebook": 57,
-      "directo": 45,
+      "directo": 49,
       "google": 5,
       "utm_threads": 1
     },
     "dispositivo": {
-      "movil": 44,
-      "ordenador": 64
+      "movil": 46,
+      "ordenador": 66
     },
     "idioma": {
-      "en": 101,
+      "en": 105,
       "es": 7
     },
     "zona_horaria": {
-      "America/Los_Angeles": 60,
+      "America/Los_Angeles": 62,
       "Asia/Shanghai": 18,
-      "America/New_York": 15,
+      "America/New_York": 17,
       "UTC": 4,
       "America/Caracas": 3,
       "Etc/Unknown": 2,
-      "Europe/Berlin": 1,
       "America/Phoenix": 1,
+      "Europe/Berlin": 1,
       "Asia/Oral": 1,
-      "Europe/Madrid": 1,
       "America/Bogota": 1,
+      "Europe/Madrid": 1,
       "America/Toronto": 1
     },
     "productos_mas_vistos": [
@@ -94,19 +108,19 @@
         5
       ],
       [
-        "Camiseta Sin Mangas Gráfica",
-        4
-      ],
-      [
         "Blusa de Terciopelo de Seda Golden Heraldry",
         4
       ],
       [
-        "Túnica Dandelion Breeze Asimétrica",
+        "Camiseta Sin Mangas Gráfica",
         4
       ],
       [
         "Vestido Mini Crimson Nebula",
+        4
+      ],
+      [
+        "Túnica Dandelion Breeze Asimétrica",
         4
       ],
       [
