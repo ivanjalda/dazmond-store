@@ -168,12 +168,47 @@ def apoyo(piezas, usados, k0=2):
     for en, es in cands:
         if clave(en) not in usados["en"] and clave(es) not in usados["es"]:
             return en, es, "apoyo"
-    k = k0
-    while True:
-        en, es = f"{be} No. {k}", f"{bs} N.º {k}"
-        if clave(en) not in usados["en"] and clave(es) not in usados["es"]:
-            return en, es, "numero"
-        k += 1
+    return None, None, "sin_nombre"   # sin «No. 2»: queda como está y se reintenta con la IA otro día
+
+
+MENORES_EN = {"a", "an", "and", "as", "at", "by", "for", "in", "of", "on", "or", "the", "to", "with"}
+
+
+def mayusculas(nombre, lang):
+    """Inglés en Title Case (como las casas de lujo); español con mayúscula inicial. Siglas como DAZ se respetan."""
+    palabras = (nombre or "").strip().split()
+    out = []
+    for i, w in enumerate(palabras):
+        if w.isupper() and len(w) > 1:          # DAZ, DAZMOND, USA
+            out.append(w)
+        elif lang == "en":
+            out.append(w.lower() if i and w.lower() in MENORES_EN else w[:1].upper() + w[1:].lower())
+        else:
+            out.append(w[:1].upper() + w[1:] if i == 0 else w)
+    return " ".join(out)
+
+
+def arreglar_mayusculas(products, mem):
+    """Una pasada sobre los nombres que ya dio este motor: misma forma de escribir en toda la tienda."""
+    n = 0
+    for p in products:
+        if not p.get("titulo_unico"):
+            continue
+        for lang in ("en", "es"):
+            campo = f"name_{lang}"
+            base, suf = partir(p.get(campo) or "")
+            nuevo_base = mayusculas(base, lang)
+            if re.search(r"\b(No\.|N\.º) \d+$", base):   # los «No. 2» antiguos vuelven a su nombre de antes
+                reg = (mem.h["productos"].get(p["id"]) or {}).get(campo)
+                if reg and reg.get("valor"):
+                    p[campo] = reg["valor"]
+                    n += 1
+                continue
+            nuevo = f"{nuevo_base} · {suf}" if suf else nuevo_base
+            if nuevo != p.get(campo):
+                p[campo] = nuevo
+                n += 1
+    return n
 
 
 def aplicar(piezas, en, es, mem, hermanas=None):
@@ -204,6 +239,11 @@ def main():
     limite = int(T.valor_argumento("--limite", defecto=LIMITE))
     data, products = T.cargar()
     antes = T.foto_precios(products)
+    mem0 = T.Memoria()
+    if arreglar_mayusculas(products, mem0):
+        T.guardar_productos(data, products, antes, MOTOR)
+        data, products = T.cargar()
+        antes = T.foto_precios(products)
     vis = T.visibles(products)
     fam_todas, por_nombre = familias_repetidas(vis)
     piezas_rep = sum(len(v) for v in fam_todas.values())
@@ -246,6 +286,9 @@ def main():
             en, es, via = cand[0], cand[1], "ia"
         else:
             en, es, via = apoyo(ps, usados)
+        if not en:
+            continue
+        en, es = mayusculas(en, "en"), mayusculas(es, "es")
         usados["en"].add(clave(en))
         usados["es"].add(clave(es))
         aplicar(ps, en, es, mem, [q for q in vis if grupo(q) == grupo(ps[0])])
