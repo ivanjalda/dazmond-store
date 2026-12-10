@@ -53,7 +53,7 @@
         fit: 'Encuentre mi talla', guide: 'Guía de tallas', ask: 'Escribir mi medida'
       },
       mail_subject: 'Consulta desde dazmond.com', mail_hello: 'Hola, equipo DAZMOND:', mail_q: 'Mi consulta:', mail_page: 'Página', mail_piece: 'Pieza',
-      more: 'Más información', pol: { envio: 'policies/shipping/', devol: 'policies/returns/' }
+      more: 'Más información', faq: 'Ver todas las preguntas', faqUrl: 'preguntas/', pol: { envio: 'policies/shipping/', devol: 'policies/returns/' }
     },
     en: {
       btn: 'Concierge', title: 'DAZMOND Concierge', sub: 'The house’s virtual assistant',
@@ -86,7 +86,7 @@
         fit: 'Find my size', guide: 'Size guide', ask: 'Send my measurement'
       },
       mail_subject: 'Question from dazmond.com', mail_hello: 'Hello DAZMOND team,', mail_q: 'My question:', mail_page: 'Page', mail_piece: 'Piece',
-      more: 'More information', pol: { envio: 'policies/shipping/', devol: 'policies/returns/' }
+      more: 'More information', faq: 'View all questions', faqUrl: 'faq/', pol: { envio: 'policies/shipping/', devol: 'policies/returns/' }
     }
   };
 
@@ -395,6 +395,7 @@
     function answerPolicy(key) {
       say(msg(function (l) { return l.a[key]; }, function (d, l) {
         if (l.pol[key]) { var a = h('a', { href: BASE + l.pol[key] }, l.more); var p = h('p'); p.appendChild(a); d.appendChild(p); }
+        var q = h('p'); q.appendChild(h('a', { href: BASE + l.faqUrl }, l.faq)); d.appendChild(q);
         if (key === 'pedido') acts(d, [{ t: l.human, href: mailHref() }]);
       }));
     }
