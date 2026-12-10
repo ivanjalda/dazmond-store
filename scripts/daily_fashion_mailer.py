@@ -44,7 +44,8 @@ def save(name, obj):
 
 
 def brevo(path, body, key):
-    req = urllib.request.Request(f"{API}{path}", data=json.dumps(body).encode("utf-8"), method="POST")
+    req = (urllib.request.Request(f"{API}{path}", method="GET") if body is None   # lectura (p. ej. contar suscriptores)
+           else urllib.request.Request(f"{API}{path}", data=json.dumps(body).encode("utf-8"), method="POST"))
     req.add_header("api-key", key)
     req.add_header("Content-Type", "application/json")
     req.add_header("Accept", "application/json")
@@ -194,6 +195,15 @@ def main():
             continue
         if state.get(f"last_sent_{lang}") == TODAY:
             print(f"[correo] {lang.upper()}: ya se envió hoy.")
+            continue
+        try:  # lista vacía: no se crea una campaña que Brevo rechazaría (evita borradores fallidos cada día)
+            info = brevo(f"/contacts/lists/{list_id}", None, key)
+            subs = int(info.get("uniqueSubscribers") or info.get("totalSubscribers") or 0)
+        except Exception:
+            subs = -1  # no se pudo comprobar: se intenta como siempre
+        if subs == 0:
+            print(f"[correo] {lang.upper()}: la lista aún no tiene suscriptores; hoy no se envía.")
+            state[f"lista_vacia_{lang}"] = TODAY
             continue
         date_txt = datetime.now(timezone.utc).strftime("%d/%m/%Y" if lang == "es" else "%b %d, %Y")
         try:
