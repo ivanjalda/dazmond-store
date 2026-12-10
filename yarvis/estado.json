@@ -1,30 +1,30 @@
 {
  "negocio": "DAZMOND",
  "director_version": 2,
- "actualizado": "2026-12-09T21:19:09+00:00",
+ "actualizado": "2026-12-10T23:02:55+00:00",
  "tienda": {
-  "productos_total": 2774,
-  "productos_a_la_venta": 1025,
+  "productos_total": 2775,
+  "productos_a_la_venta": 1074,
   "por_proveedor": {
    "Printify": {
-    "total": 423,
-    "a_la_venta": 73
+    "total": 424,
+    "a_la_venta": 86
    },
    "Printful": {
     "total": 769,
-    "a_la_venta": 630
+    "a_la_venta": 633
    },
    "Shopify": {
     "total": 1125,
-    "a_la_venta": 191
+    "a_la_venta": 221
    },
    "InterestPrint": {
     "total": 457,
-    "a_la_venta": 131
+    "a_la_venta": 134
    }
   },
   "disenos_repositorio": 77,
-  "bocetos_estudio": 15,
+  "bocetos_estudio": 21,
   "sustitucion_pendiente": 376,
   "interruptores": {
    "estudio_publica_productos": false,
@@ -35,22 +35,22 @@
  "ejecuciones": {
   "tienda-cada-hora.yml": {
    "resultado": "success",
-   "fecha": "2026-12-09T21:17:25Z",
-   "fallos_recientes": 0
+   "fecha": "2026-12-10T22:56:03Z",
+   "fallos_recientes": 2
   },
   "medico-y-mejora.yml": {
    "resultado": "success",
-   "fecha": "2026-12-09T20:56:09Z",
-   "fallos_recientes": 1
+   "fecha": "2026-12-10T22:58:04Z",
+   "fallos_recientes": 0
   },
   "motor-diario.yml": {
    "resultado": "success",
-   "fecha": "2026-12-09T19:16:48Z",
-   "fallos_recientes": 2
+   "fecha": "2026-12-10T21:37:12Z",
+   "fallos_recientes": 0
   },
   "publicar-web.yml": {
    "resultado": "success",
-   "fecha": "2026-12-09T21:16:02Z",
+   "fecha": "2026-12-10T13:49:15Z",
    "fallos_recientes": 0
   }
  },
