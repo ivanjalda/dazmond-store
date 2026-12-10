@@ -710,7 +710,8 @@ def portada_estatica(site, landings):
             return html_mod.unescape(t.group(1)) if t else None
         except OSError:
             return None
-    grupos = [("Shop by collection", [u for u in landings if "/shop/" in u]),
+    grupos = [("New & featured", [u for u in landings if u.rstrip("/").endswith(("/new", "/editors-picks"))]),
+              ("Shop by collection", [u for u in landings if "/shop/" in u]),
               ("Gift guides", [u for u in landings if "/gifts/" in u]),
               ("Collections by color & style", [u for u in landings if "/collections/" in u]),
               ("The DAZMOND Journal", [u for u in landings if "/journal/" in u and "/journal/es/" not in u])]
@@ -722,7 +723,7 @@ def portada_estatica(site, landings):
               '<p><a class="btn" href="/shop/">Start shopping</a> '
               '<a class="btn btn-ghost" href="#subscribe">Join the DAZMOND circle (free)</a></p>']
     for nombre, us in grupos:
-        enlaces = [(u, titulo(u)) for u in us if u.rstrip("/").count("/") > 3]
+        enlaces = [(u, titulo(u)) for u in us if u.rstrip("/").count("/") > 3 or nombre == "New & featured"]
         enlaces = [(u, t) for u, t in enlaces if t][:40]
         if enlaces:
             partes.append(f"<h2>{nombre}</h2><p>" + " · ".join(
@@ -781,6 +782,21 @@ def main():
         landings = landings + write_colecciones(show, site)
     except Exception as e:
         print(f"[escaparates] colecciones no generadas: {type(e).__name__}")
+    try:  # novedades (new/ y novedades/): las piezas más recientes por fecha real de alta; si falla, no se paran las demás páginas
+        from novedades import write_novedades
+        landings = landings + write_novedades(show, site)
+    except Exception as e:
+        print(f"[escaparates] novedades no generadas: {type(e).__name__}")
+    try:  # selección de la casa (editors-picks/ y seleccion/): mejores fotos, variadas por sección; si falla, no se paran las demás páginas
+        from selecciones import write_selecciones
+        landings = landings + write_selecciones(show, site)
+    except Exception as e:
+        print(f"[escaparates] selección de la casa no generada: {type(e).__name__}")
+    try:  # aviso honesto de plazos de fiestas (data/plazos.json, lo pinta app.js); fuera de temporada queda desactivado
+        from plazos_fiestas import write_plazos
+        write_plazos()
+    except Exception as e:
+        print(f"[escaparates] plazos de fiestas no calculados: {type(e).__name__}")
     try:  # THE DAZMOND JOURNAL (journal/ y journal/es/): solo artículos ya publicados; si falla, no se paran las demás páginas
         from journal import write_journal
         landings = landings + write_journal(show, site)
