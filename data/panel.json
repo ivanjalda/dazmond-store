@@ -1,15 +1,15 @@
 {
   "key": "",
   "owner": "891c8a9d330d7ced174a2a53929b4b26e365eca63e3fd0649e6c10ab07123735",
-  "updated": "2026-12-10 01:47 UTC",
+  "updated": "2026-12-10 02:47 UTC",
   "totals": {
     "catalogo": 2775,
-    "a_la_vista": 1054,
-    "disenos_a_la_vista": 664,
-    "ocultos": 1721,
+    "a_la_vista": 1066,
+    "disenos_a_la_vista": 672,
+    "ocultos": 1709,
     "ia_revisados": 2709,
     "ia_pendientes": 0,
-    "con_boton_de_pago": 1054,
+    "con_boton_de_pago": 1066,
     "sin_boton_de_pago": 0,
     "seccion_dudosa": 0,
     "ventas_30_dias": 0,
@@ -17,29 +17,29 @@
     "fotos_de_campana": 0
   },
   "reasons": {
-    "Oculto": 373,
-    "Vigilante": 1,
-    "Archivado": 447,
+    "Oculto": 374,
+    "Vigilante": 3,
+    "Archivado": 432,
     "Ya no está en el proveedor": 100,
     "No es un producto (venía de Shopify)": 1,
     "Lo quitaste tú (AGOTADO)": 799
   },
   "suppliers": {
     "Printify": {
-      "visibles": 74,
-      "ocultos": 350
+      "visibles": 79,
+      "ocultos": 345
     },
     "Printful": {
       "visibles": 634,
       "ocultos": 135
     },
     "Shopify": {
-      "visibles": 211,
-      "ocultos": 914
+      "visibles": 219,
+      "ocultos": 906
     },
     "InterestPrint": {
-      "visibles": 135,
-      "ocultos": 322
+      "visibles": 134,
+      "ocultos": 323
     }
   },
   "guard": [
@@ -85,8 +85,11 @@
     },
     {
       "date": "2026-12-10",
-      "n": 0,
-      "fixes": []
+      "n": 2,
+      "fixes": [
+        "Traje de baño halter Dazmond · Negro: oculto: repetido de shopify-design-swimsuit-set-front-side-printingmade-in-usa-azul-medio-profundo",
+        "Traje de baño halter Dazmond · Verde Medio Intenso: oculto: repetido de shopify-design-swimsuit-set-front-side-printingmade-in-usa-azul-medio-profundo"
+      ]
     }
   ],
   "top_sales": [],
@@ -2669,6 +2672,15 @@
       "why": "Oculto"
     },
     {
+      "id": "interestprint-un-diamante-con-fondo-blanco-y-lineas-negras-arte-3-removebg-preview-womens-cotton-padded-shoes-model-19291",
+      "n": "Botines Estilizados de Tiro Alto · Oro",
+      "s": "InterestPrint",
+      "img": "assets/products/shop/9fb772588ffe058a5f11.jpg",
+      "c": "calzado-mujer/botas-botines",
+      "pr": 45.99,
+      "why": "Oculto"
+    },
+    {
       "id": "printful-350684556",
       "n": "Calcetines Crew Step into Art",
       "s": "Printful",
@@ -3344,6 +3356,24 @@
       "why": "Oculto"
     },
     {
+      "id": "shopify-design-swimsuit-set-front-side-printingmade-in-usa-negro",
+      "n": "Traje de baño halter Dazmond · Negro",
+      "s": "Shopify",
+      "img": "assets/products/shop/37c0656dcd219992c5de.jpg",
+      "c": "mujer/trajes-bano",
+      "pr": 42.99,
+      "why": "Vigilante: repetido de shopify-design-swimsuit-set-front-side-printingmade-in-usa-azul-medio-profundo"
+    },
+    {
+      "id": "shopify-design-swimsuit-set-front-side-printingmade-in-usa-verde-medio-intenso",
+      "n": "Traje de baño halter Dazmond · Verde Medio Intenso",
+      "s": "Shopify",
+      "img": "assets/products/shop/37c0656dcd219992c5de.jpg",
+      "c": "mujer/trajes-bano",
+      "pr": 42.99,
+      "why": "Vigilante: repetido de shopify-design-swimsuit-set-front-side-printingmade-in-usa-azul-medio-profundo"
+    },
+    {
       "id": "shopify-mocasines-daz-de-lona-black",
       "n": "Mocasines de lona DAZ Luxury · Negro",
       "s": "Shopify",
@@ -3578,15 +3608,6 @@
       "why": "Archivado: calidad"
     },
     {
-      "id": "printify-6b18a5434ec5fb41f309c26e",
-      "n": "Sudadera Born To Stand Out",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b18a5434ec5fb41f309c26e/32920/98424/born-to-stand-out-hoodie.jpg?camera_label=front",
-      "c": "hombre/chandal-sudaderas",
-      "pr": 46.99,
-      "why": "Archivado: aprobacion"
-    },
-    {
       "id": "printify-6b18a55fb845db90f10a5926",
       "n": "Conjunto de Pijama Club Stripe",
       "s": "Printify",
@@ -3596,15 +3617,6 @@
       "why": "Archivado: calidad"
     },
     {
-      "id": "printify-6b18a57c376416e7e3089f93",
-      "n": "Taza D Monogram II",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b18a57c376416e7e3089f93/62327/3387/d-monogram-ii-mug.jpg?camera_label=front",
-      "c": "decor",
-      "pr": 51.99,
-      "why": "Archivado: aprobacion"
-    },
-    {
       "id": "printify-6b18b34cf1d10165df06049d",
       "n": "Taza D Monogram III",
       "s": "Printify",
@@ -3612,15 +3624,6 @@
       "c": "decor",
       "pr": 51.99,
       "why": "Archivado: calidad"
-    },
-    {
-      "id": "printify-6b18a53923a19c64ed0dba7f",
-      "n": "Sudadera Bold Logo II",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b18a53923a19c64ed0dba7f/25459/98502/bold-logo-ii-crewneck.jpg?camera_label=front",
-      "c": "hombre/chandal-sudaderas",
-      "pr": 45.99,
-      "why": "Archivado: aprobacion"
     },
     {
       "id": "printify-6b18a549121e80120409e592",
@@ -3659,15 +3662,6 @@
       "why": "Archivado: calidad"
     },
     {
-      "id": "printify-6b18a52b376416e7e3089f46",
-      "n": "Camiseta Bold Logo II",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b18a52b376416e7e3089f46/12124/102005/bold-logo-ii-tee.jpg?camera_label=front-2",
-      "c": "hombre/camiseta",
-      "pr": 28.99,
-      "why": "Archivado: aprobacion"
-    },
-    {
       "id": "printify-6b18a53fb845db90f10a5905",
       "n": "Camiseta Born To Stand Out",
       "s": "Printify",
@@ -3675,15 +3669,6 @@
       "c": "hombre/camiseta",
       "pr": 28.99,
       "why": "Archivado: calidad"
-    },
-    {
-      "id": "printify-6b18a56f7f492c808604d271",
-      "n": "Cojín D Monogram II",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b18a56f7f492c808604d271/41521/47613/d-monogram-ii-cushion.jpg?camera_label=front",
-      "c": "decor",
-      "pr": 82.99,
-      "why": "Archivado: aprobacion"
     },
     {
       "id": "printify-6b18a569b845db90f10a5937",
@@ -14432,15 +14417,6 @@
       "why": "Lo quitaste tú (AGOTADO)"
     },
     {
-      "id": "shopify-design-swimsuit-set-front-side-printingmade-in-usa-azul-medio-profundo",
-      "n": "Traje de baño halter Dazmond · Azul Medio Profundo",
-      "s": "Shopify",
-      "img": "assets/products/shop/37c0656dcd219992c5de.jpg",
-      "c": "mujer/trajes-bano",
-      "pr": 42.99,
-      "why": "Archivado: imagen"
-    },
-    {
       "id": "shopify-reloj-calado-daz-luxury-para-hombre",
       "n": "Reloj Calado Automático de Cuero",
       "s": "Shopify",
@@ -14448,33 +14424,6 @@
       "c": "decor",
       "pr": 68.99,
       "why": "Lo quitaste tú (AGOTADO)"
-    },
-    {
-      "id": "shopify-un-logo-de-diamante-en-negro-y-dorado-lujo-arte-simple-removebg-preview-blanket-hoodie-for-men-model-h67",
-      "n": "Manta con capucha Diamond",
-      "s": "Shopify",
-      "img": "assets/products/shop/f1a93d074fb5d56a3562.jpg",
-      "c": "decor",
-      "pr": 59.99,
-      "why": "Archivado: imagen"
-    },
-    {
-      "id": "shopify-design-swimsuit-set-front-side-printingmade-in-usa-negro",
-      "n": "Traje de baño halter Dazmond · Negro",
-      "s": "Shopify",
-      "img": "assets/products/shop/37c0656dcd219992c5de.jpg",
-      "c": "mujer/trajes-bano",
-      "pr": 42.99,
-      "why": "Archivado: imagen"
-    },
-    {
-      "id": "shopify-design-swimsuit-set-front-side-printingmade-in-usa-verde-medio-intenso",
-      "n": "Traje de baño halter Dazmond · Verde Medio Intenso",
-      "s": "Shopify",
-      "img": "assets/products/shop/37c0656dcd219992c5de.jpg",
-      "c": "mujer/trajes-bano",
-      "pr": 42.99,
-      "why": "Archivado: imagen"
     },
     {
       "id": "printify-6682f7eaabc218c5680b99db",
@@ -14621,24 +14570,6 @@
       "why": "Archivado: calidad"
     },
     {
-      "id": "shopify-botas-daz-luxury-de-piel-sintetica",
-      "n": "Botas de Piel Sintética DAZ · Amarillo",
-      "s": "Shopify",
-      "img": "assets/products/shop/5a3f418dcee7a65e4b41.jpg",
-      "c": "calzado-hombre/botas-botines-hombre",
-      "pr": 227.99,
-      "why": "Archivado: imagen"
-    },
-    {
-      "id": "shopify-zapatillas-de-cana-alta-dazmond-art-negro",
-      "n": "Zapatillas Altas DAZMOND Art · Negro",
-      "s": "Shopify",
-      "img": "assets/products/shop/052a718c5075560c800a.jpg",
-      "c": "calzado-hombre/zapatillas-hombre",
-      "pr": 70.0,
-      "why": "Archivado: imagen"
-    },
-    {
       "id": "shopify-zapatillas-de-cana-alta-dazmond-luxury-art-negro",
       "n": "Zapatillas Altas Diamond · Negro",
       "s": "Shopify",
@@ -14655,42 +14586,6 @@
       "c": "mujer/vestidos-monos-petos",
       "pr": 67.99,
       "why": "Ya no está en el proveedor"
-    },
-    {
-      "id": "shopify-botas-de-cuero-sintetico-daz-luxury-6",
-      "n": "Botas de cuero vegano · Multicolor",
-      "s": "Shopify",
-      "img": "assets/products/shop/0a7c7c4e0932b1bdff4a.jpg",
-      "c": "calzado-hombre/botas-botines-hombre",
-      "pr": 109.0,
-      "why": "Archivado: imagen"
-    },
-    {
-      "id": "shopify-mocasines-daz-de-lona-sin-cordones",
-      "n": "Mocasines de lona sin cordones · Yellow",
-      "s": "Shopify",
-      "img": "assets/products/shop/09768d5b0239720fd8b9.jpg",
-      "c": "calzado-hombre/zapatillas-hombre",
-      "pr": 177.99,
-      "why": "Archivado: imagen"
-    },
-    {
-      "id": "shopify-mocasines-daz-de-lona-sin-cordones-1",
-      "n": "Mocasines de lona sin cordones · Naranja",
-      "s": "Shopify",
-      "img": "assets/products/shop/f9d9736d361c4a473ee8.jpg",
-      "c": "calzado-hombre/zapatillas-hombre",
-      "pr": 177.99,
-      "why": "Archivado: imagen"
-    },
-    {
-      "id": "shopify-mocasines-daz-de-lona-sin-cordones-3",
-      "n": "Mocasines de lona sin cordones · Azul",
-      "s": "Shopify",
-      "img": "assets/products/shop/db444ec3eef0d4bd19b1.jpg",
-      "c": "calzado-hombre/zapatillas-hombre",
-      "pr": 177.99,
-      "why": "Archivado: imagen"
     },
     {
       "id": "shopify-mocasines-daz-de-lona-white",
@@ -15681,14 +15576,15 @@
     "CSV leído: telegram.csv",
     "Printify: 186 piezas leídas",
     "Printful: 769 piezas (0 actualizadas ahora)",
-    "⏱ lectura de proveedores: 24 s",
-    "Productos en catálogo: 2775 · a la vista: 1055 · archivados: 1347",
+    "⏱ lectura de proveedores: 20 s",
+    "Productos en catálogo: 2775 · a la vista: 1069 · archivados: 1332",
     "⏱ catálogo, precios y limpieza: 0 s",
     "Stripe: ventas leídas de 0 productos",
     "Firebase: visitas leídas de 2667 piezas",
     "⏱ ventas, visitas y cupones: 4 s",
     "Campaña activa: gala-invierno · 545 ofertas · 24 regalos",
     "⏱ revisión con IA: 0 s",
+    "Vigilante: 2 correcciones en esta hora",
     "⏱ vigilante: 0 s",
     "⏱ estudio de fotos: 0 s",
     "⏱ enlaces de pago: 0 s",
