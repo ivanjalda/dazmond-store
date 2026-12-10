@@ -17,9 +17,9 @@
  "available": true,
  "badge": null,
  "categories": [
-  "hombre/gorro-bufanda",
-  "mujer/gorros-bufandas"
+  "hombre/gorro-bufanda"
  ],
+ "cats_curador": "2026-12-10",
  "cg": "t-dazmond-emerald-horizon-bucket-hat",
  "color": "\"Modern Verde\"",
  "color_en": "\"modern Green\"",
@@ -37,6 +37,9 @@
  ],
  "draft": false,
  "fam": "emerald-horizon-bucket",
+ "fixed_cats": [
+  "hombre/gorro-bufanda"
+ ],
  "gender": "unisex",
  "hidden": false,
  "hidden_reason": null,
@@ -55,7 +58,7 @@
  "needs_studio": false,
  "page": true,
  "price_usd": 30.99,
- "rank": 56,
+ "rank": 57,
  "shipping_usd": 8.0,
  "shipping_worst_usd": 12.8,
  "shop_category": "Ropa y accesorios > Complementos > Sombreros > Sombreros de pesca",

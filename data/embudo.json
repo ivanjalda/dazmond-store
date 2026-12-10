@@ -1,6 +1,6 @@
 {
   "confianza": "pocos_datos",
-  "mensaje": "Pocos datos (81 fichas vistas; hacen falta 100): muestro las cifras pero no saco conclusiones todavía.",
+  "mensaje": "Pocos datos (83 fichas vistas; hacen falta 100): muestro las cifras pero no saco conclusiones todavía.",
   "umbrales": {
     "min_fichas_global": 100,
     "min_vistas_pieza": 30,
@@ -12,7 +12,7 @@
   "global_30d": {
     "visitantes": 110,
     "sesiones": 112,
-    "fichas": 81,
+    "fichas": 83,
     "carritos": 0,
     "clics_comprar": 0,
     "ventas_30d": 0,
@@ -23,7 +23,7 @@
   "global_hoy": {
     "visitantes": 5,
     "sesiones": 5,
-    "fichas": 4,
+    "fichas": 6,
     "carritos": 0,
     "pagar": 0
   },
@@ -45,7 +45,7 @@
       "tasa_clic": 0.0
     },
     "decor": {
-      "vistas": 2,
+      "vistas": 4,
       "clics_comprar": 0,
       "ventas_30d": 0,
       "tasa_clic": 0.0
@@ -130,8 +130,32 @@
       "tasa_clic": 0.0,
       "tasa_compra": null
     },
+    "printify-6b0e1800214056452001b447": {
+      "nombre": "Taza Monograma Diamond",
+      "seccion": "decor",
+      "vistas": 1,
+      "carritos": 0,
+      "clics_comprar": 0,
+      "ventas_30d": 0,
+      "vistas_7d": 1,
+      "clics_7d": 0,
+      "tasa_clic": 0.0,
+      "tasa_compra": null
+    },
     "printify-6b0e181c3e54c7dbe7059ad1": {
       "nombre": "Taza Maison Crest",
+      "seccion": "decor",
+      "vistas": 1,
+      "carritos": 0,
+      "clics_comprar": 0,
+      "ventas_30d": 0,
+      "vistas_7d": 1,
+      "clics_7d": 0,
+      "tasa_clic": 0.0,
+      "tasa_compra": null
+    },
+    "printify-6b0e17ec214056452001b42a": {
+      "nombre": "Cojín Crest Medallion",
       "seccion": "decor",
       "vistas": 1,
       "carritos": 0,
@@ -396,7 +420,7 @@
     }
   },
   "claves_ambiguas": 201,
-  "actualizado": "2026-12-10 04:49 UTC",
+  "actualizado": "2026-12-10 05:06 UTC",
   "fecha": "2026-12-10",
   "alerta_pago": {
     "ultimo_aviso": "",
@@ -598,6 +622,21 @@
       "carritos": 0,
       "pagar": 0,
       "prod": {
+        "interestprint-design-mens-long-sleeve-flap-pocket-shirt": [
+          1,
+          0,
+          0
+        ],
+        "printful-359095524": [
+          1,
+          0,
+          0
+        ],
+        "shopify-design-womens-long-sleeve-dress": [
+          5,
+          0,
+          0
+        ],
         "printify-6b0e261452de3f08940dfef7": [
           1,
           0,
@@ -608,22 +647,7 @@
           0,
           0
         ],
-        "shopify-design-womens-long-sleeve-dress": [
-          5,
-          0,
-          0
-        ],
         "interestprint-design-mens-casual-long-sleeve-shirt": [
-          1,
-          0,
-          0
-        ],
-        "printful-359095524": [
-          1,
-          0,
-          0
-        ],
-        "interestprint-design-mens-long-sleeve-flap-pocket-shirt": [
           1,
           0,
           0
@@ -635,16 +659,16 @@
       "visitantes": 5,
       "sesiones": 5,
       "paginas": 4,
-      "fichas": 4,
+      "fichas": 6,
       "carritos": 0,
       "pagar": 0,
       "prod": {
-        "printify-6b0a23625345eefc050c9328": [
+        "printify-6b0e17ec214056452001b42a": [
           1,
           0,
           0
         ],
-        "printful-387730756": [
+        "printify-6b0a23625345eefc050c9328": [
           1,
           0,
           0
@@ -654,7 +678,17 @@
           0,
           0
         ],
+        "printful-387730756": [
+          1,
+          0,
+          0
+        ],
         "interestprint-design-all-over-print-mens-dress-pants-1": [
+          1,
+          0,
+          0
+        ],
+        "printify-6b0e1800214056452001b447": [
           1,
           0,
           0
