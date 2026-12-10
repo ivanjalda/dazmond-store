@@ -205,7 +205,7 @@ def reloj_workflows():
        "API de GitHub Actions (solo lectura)", ventas=False)
 def salud_workflows():
     repo = marca()["repo"]
-    d = gh(f"repos/ivanjalda/{repo}/actions/runs?per_page=40")
+    d = gh(f"repos/ivanjalda/{repo}/actions/runs?per_page=25")
     if not d:
         return r("No se pudo leer la API de ejecuciones (sin red o sin permiso); se reintenta mañana.", [], {})
     por = collections.defaultdict(lambda: [0, 0, ""])

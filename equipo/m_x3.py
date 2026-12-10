@@ -227,7 +227,8 @@ def dominio_salud():
     pages = {"185.199.108.153", "185.199.109.153", "185.199.110.153", "185.199.111.153"}
     www = doh(f"www.{dom}", "CNAME") or []
     cname_archivo = (leer("CNAME", "", texto=True) or "").strip()
-    chk = {"A apunta a GitHub Pages": bool(set(a) & pages), "las 4 direcciones A": pages <= set(a), "www tiene CNAME": bool(www), "archivo CNAME correcto": cname_archivo == dom}
+    por_actions = any("deploy-pages" in (leer(f".github/workflows/{f}", "", texto=True) or "") for f in os.listdir(ruta(".github/workflows")))
+    chk = {"A apunta a GitHub Pages": bool(set(a) & pages), "las 4 direcciones A": pages <= set(a), "www tiene CNAME": bool(www), "dominio personalizado configurado (archivo CNAME o despliegue por Actions)": cname_archivo == dom or por_actions}
     falta = [k for k, v in chk.items() if not v]
     return r(f"DNS de {dom}: {len(chk) - len(falta)}/{len(chk)}; falta: {', '.join(falta) or 'nada'}.", [f"DNS: {k}" for k in falta[:2]], {"a": a, "www": www, "comprobaciones": chk}, tabla(["Comprobación", "Resultado"], [(k, "sí" if v else "NO") for k, v in chk.items()]), dueno=[f"En Cloudflare corregir el DNS: {', '.join(falta)}"] if falta else [])
 
