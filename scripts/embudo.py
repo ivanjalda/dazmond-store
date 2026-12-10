@@ -74,10 +74,16 @@ def dia_desde_web(cfg, day, medicion):
     for i, sec in enumerate(("item_ficha", "item_carrito", "item_pagar")):
         for k, v in (r.get(sec) or {}).items():
             prod.setdefault(k, [0, 0, 0])[i] += int(v)
-    return {"fecha": f"{day[:4]}-{day[4:6]}-{day[6:]}", "visitantes": int(tot.get("visitantes", 0)),
-            "sesiones": int(tot.get("sesiones", 0)), "paginas": int(tot.get("paginas", 0)),
-            "fichas": int(tot.get("fichas", 0)), "carritos": int(tot.get("carritos", 0)),
-            "pagar": int(tot.get("pagar_web", 0)), "intentos": int(tot.get("intentos_talla", 0)), "prod": prod}
+    dia = {"fecha": f"{day[:4]}-{day[4:6]}-{day[6:]}", "visitantes": int(tot.get("visitantes", 0)),
+           "sesiones": int(tot.get("sesiones", 0)), "paginas": int(tot.get("paginas", 0)),
+           "fichas": int(tot.get("fichas", 0)), "carritos": int(tot.get("carritos", 0)),
+           "pagar": int(tot.get("pagar_web", 0)), "intentos": int(tot.get("intentos_talla", 0)), "prod": prod}
+    try:  # solo personas: se restan las visitas de robot probables (scripts/trafico_bots.py) y su cifra queda aparte en «robots»
+        import trafico_bots
+        trafico_bots.solo_personas(dia, trafico_bots.separar(web))
+    except Exception:
+        dia["robots"] = 0
+    return dia
 
 
 def actualizar_historial(hist, cfg, ahora, medicion):
@@ -195,7 +201,8 @@ def analizar(hist, productos, analytics, ahora):
     glob = {"visitantes": suma("visitantes", hist), "sesiones": suma("sesiones", hist),
             "fichas": fichas30, "carritos": suma("carritos", hist), "clics_comprar": pagar30, "ventas_30d": ventas30,
             "tasa_ficha_a_clic": pct(pagar30, fichas30), "tasa_clic_a_venta": pct(ventas30, pagar30) if pagar30 else None,
-            "intentos_sin_talla": suma("intentos", hist), "dias_con_datos": len(con_datos)}
+            "intentos_sin_talla": suma("intentos", hist), "dias_con_datos": len(con_datos),
+            "robots_30d": suma("robots", hist)}   # aparte: visitantes y sesiones de arriba ya son solo personas
     hoy_d = next((d for d in hist if d["fecha"] == hoy_f), {})
     glob_hoy = {k: hoy_d.get(k, 0) for k in ("visitantes", "sesiones", "fichas", "carritos", "pagar", "intentos")}
     return {"confianza": conf, "mensaje": msg, "umbrales": UMBRALES, "global_30d": glob, "global_hoy": glob_hoy,

@@ -114,6 +114,11 @@ jobs:
         timeout-minutes: 25
         run: python scripts/publicar_redes.py
 
+      - name: 3c-bis. Vigía de canales (Instagram, Facebook, catálogos, IndexNow, Telegram, enlaces de pago y correo; avisa si uno se bloquea y cuando se arregla)
+        continue-on-error: true
+        timeout-minutes: 2
+        run: python scripts/vigia_canales.py
+
       - name: 4. Enviar los pedidos nuevos a los talleres
         run: python scripts/order_router.py
 

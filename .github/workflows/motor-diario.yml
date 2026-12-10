@@ -97,6 +97,21 @@ jobs:
         timeout-minutes: 10
         run: python scripts/velocidad_web.py
 
+      - name: 1f-bis. Robots frente a personas (separa las visitas de robots en la medición; el embudo usa solo personas)
+        continue-on-error: true
+        timeout-minutes: 4
+        run: python scripts/trafico_bots.py
+
+      - name: 1f-ter. Búsqueda interna (qué busca la gente, qué no encuentra y qué proponer)
+        continue-on-error: true
+        timeout-minutes: 4
+        run: python scripts/busqueda_interna.py
+
+      - name: 1f-quater. Velocidad real de los clientes (LCP, CLS e INP por móvil/ordenador y página; avisa si pasa de los umbrales de Google)
+        continue-on-error: true
+        timeout-minutes: 4
+        run: python scripts/velocidad_real.py
+
       - name: 1g. Accesibilidad (contraste, nombres de botones y campos, idioma, letra mínima; solo propone)
         continue-on-error: true
         timeout-minutes: 3
