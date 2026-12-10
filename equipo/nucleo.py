@@ -11,6 +11,7 @@ import json
 import os
 import re
 import sys
+import threading
 import time
 import urllib.request
 from datetime import datetime, timedelta, timezone
@@ -145,7 +146,7 @@ def cfg():
 def paginas_html():
     """Rutas relativas de todas las páginas .html propias (sin assets ni data)."""
     out = []
-    for base in ("p", "shop", "tienda", "es", "policies", "contact", "about", "colecciones", "collections", "regalos", "gifts", "journal"):
+    for base in ("p", "shop", "tienda", "es", "policies", "contact", "about", "colecciones", "collections", "regalos", "gifts", "journal", "find", "faq", "new-arrivals"):
         for d, _, fs in os.walk(ruta(base)):
             if "index.html" in fs:
                 out.append(os.path.relpath(os.path.join(d, "index.html"), ROOT))
@@ -314,3 +315,69 @@ def tit(t):
 
 def absoluta(u):
     return u if u.startswith("http") else sitio() + "/" + u.lstrip("/")
+
+
+# ---------------------------------------------------------------- ayudas de la ola 150 (caché compartida entre motores y DNS)
+_LOCK = threading.Lock()
+_HTML = {}
+
+
+def todas():
+    """{ruta relativa: html} de todas las páginas propias, leídas UNA sola vez por vuelta (la comparten todos los motores)."""
+    with _LOCK:
+        if "t" not in _HTML:
+            d = {}
+            for rel in paginas_html():
+                try:
+                    with open(ruta(rel), encoding="utf-8", errors="replace") as f:
+                        d[rel] = f.read()
+                except OSError:
+                    pass
+            _HTML["t"] = d
+        return _HTML["t"]
+
+
+def fichas_html():
+    return {k: v for k, v in todas().items() if k.startswith("p/")}
+
+
+def otras_html():
+    return {k: v for k, v in todas().items() if not k.startswith("p/")}
+
+
+def doh(nombre, tipo="TXT", timeout=8):
+    """Consulta DNS pública (Cloudflare DNS sobre HTTPS, gratis). Devuelve lista de respuestas, [] si no hay, None si no hubo red."""
+    r_ = http(f"https://cloudflare-dns.com/dns-query?name={nombre}&type={tipo}", timeout, cabeceras={"Accept": "application/dns-json"})
+    if r_["estado"] != 200:
+        return None
+    try:
+        return [a.get("data", "") for a in json.loads(r_["cuerpo"]).get("Answer", []) or []]
+    except Exception:
+        return None
+
+
+FAMILIA = [("home", ("home decor",)), ("shoes", ("sneakers", "boots", "slides", "sandals", "pantuflas", "zuecos")), ("acc", ("bags", "hats", "scarves")),
+           ("dress", ("dresses", "matching sets")), ("swim", ("swim",)), ("under", ("underwear", "robes")),
+           ("bottoms", ("pants", "shorts", "skirts", "leggings", "tights")), ("outer", ("hoodies", "jackets", "sweaters", "blazers")),
+           ("tops", ("shirts", "t-shirts", "tops", "polo"))]
+COMPLEMENTO = {"tops": ("bottoms", "outer", "acc"), "outer": ("tops", "bottoms", "acc"), "bottoms": ("tops", "outer", "shoes"), "dress": ("acc", "shoes", "outer"),
+               "shoes": ("bottoms", "tops", "acc"), "acc": ("tops", "outer", "bottoms"), "swim": ("acc", "shoes", "tops"), "under": ("tops", "bottoms"), "home": ("home", "acc")}
+
+
+def familia(cat):
+    """Familia de prenda (tops, outer, bottoms, dress, shoes, acc, swim, under, home) a partir de la categoría del catálogo."""
+    nombre = categoria_en(cat)[1].lower()
+    for f, claves in FAMILIA:
+        if any(k in nombre for k in claves):
+            return f
+    return "otros"
+
+
+def genero(cat):
+    g = categoria_en(cat)[0]
+    return "women" if g.startswith("women") else ("men" if g.startswith("men") else "")
+
+
+def previo(motor_id, defecto=None):
+    """Último resultado guardado de otro motor (para no recalcular)."""
+    return (leer(f"equipo/estado/{motor_id}.json", {}) or {}).get("datos", defecto if defecto is not None else {})

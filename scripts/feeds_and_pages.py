@@ -843,7 +843,8 @@ def main():
                 + "\n".join(f"<url><loc>{u}</loc><lastmod>{TODAY}</lastmod></url>" for u in urls) + "\n</urlset>\n")
     with open(os.path.join(ROOT, "robots.txt"), "w", encoding="utf-8") as f:
         f.write(f"User-agent: *\nAllow: /\nDisallow: /scripts/\nDisallow: /data/suppliers/\nSitemap: {site}/sitemap.xml\n"
-                f"Sitemap: {site}/sitemap-imagenes.xml\n")
+                f"Sitemap: {site}/sitemap-imagenes.xml\n"
+                + (f"Sitemap: {site}/sitemap-equipo.xml\n" if os.path.exists(os.path.join(ROOT, "sitemap-equipo.xml")) else ""))
     print(f"[escaparates] {len(landings)} páginas de búsqueda, {len(show)} páginas de producto y 2 catálogos listos ({site}/feeds/catalogo-es.xml)")
     return 0
 

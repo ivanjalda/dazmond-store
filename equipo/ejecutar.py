@@ -16,11 +16,11 @@ import traceback
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import nucleo as n  # noqa: E402
 
-for mod in ("m_escaparate", "m_ventas", "m_guardia"):
+for mod in ("m_escaparate", "m_ventas", "m_guardia", "m_x1", "m_x2", "m_x3"):
     importlib.import_module(mod)
 
-PLAZO = 170  # segundos para toda la vuelta
-HILOS = 10
+PLAZO = 240  # segundos para toda la vuelta (presupuesto del repo: < 20 min al día; los motores pesados rotan por día de la semana)
+HILOS = 12
 
 
 def toca_hoy(meta, forzar):
@@ -98,7 +98,7 @@ def motores_md(resultados):
     L += ["", "## Motores que ya tenía la web (scripts/)", "", "| # | Motor | Qué hace | Estado |", "|---|---|---|---|"]
     for i, (b, est, doc) in enumerate(ex, 1):
         L.append(f"| {i} | `{b}` | {doc} | {est} |")
-    L += ["", "Los motores «apagado», «heredado» o «parado» no cuentan para los 80.", "", n.firma("direccion")]
+    L += ["", f"Los motores «apagado», «heredado» o «parado» no cuentan para los {total}.", "", n.firma("direccion")]
     return "\n".join(L) + "\n", total
 
 
@@ -107,8 +107,11 @@ def informe(resultados, seg):
     ok = [x for x in resultados if x[1].get("ok")]
     mal = [x for x in resultados if not x[1].get("ok")]
     ventas = [x for x in ok if x[0]["ventas"]]
+    ex_act = [e for e in existentes() if e[1] == "activo"]
+    total = len(ex_act) + len(resultados)
     L = [f"# INFORME AL DIRECTOR — {m['nombre']} ({n.HOY})", "",
          f"Para: **{m['jefe']}** (dirección de la web) → **{m['direccion']}** (Dirección de Ecommerce, Marca y Monetización). De: equipo «{m['equipo']}».", "",
+         f"**Motores reales: {total}** ({len(ex_act)} que ya tenía la web + {len(resultados)} del equipo, de los cuales {sum(1 for x, _ in resultados if x['ventas'])} empujan ventas o captación). Ola 150: ver MOTORES.md.", "",
          "## 1. Ventas y captación de clientes (lo primero)", ""]
     for meta, res in sorted(ventas, key=lambda x: x[0]["id"]):
         L.append(f"- **{meta['nombre']}**: {res['resumen']}")
@@ -128,7 +131,7 @@ def informe(resultados, seg):
           f"- {len(ok)} motores OK, {len(mal)} con error, {len(resultados)} ejecutados hoy en {seg:.0f} s (el resto descansa por rotación semanal).",
           ] + [f"- ERROR en `{x[0]['id']}`: {x[1]['resumen']}" for x in mal] + [
           "", "## 5. Aplicado en la web hoy / propuestas", "",
-          "- Aplicado en vivo (pasa antes por los filtros de calidad): títulos y descripciones SEO de las fichas, textos alternativos de fotos, llms.txt, página 404.",
+          "- Aplicado en vivo (pasa antes por los filtros de calidad; solo archivos propios del equipo o ya verificados): títulos y descripciones SEO de las fichas, textos alternativos, llms.txt y llms-full.txt, página 404, páginas /find/ (búsquedas de compra), /faq/, /new-arrivals/, sitemap-equipo.xml y feeds/novedades.xml.",
           "- Solo propuesta (nunca se aplica solo): precios, packs con descuento, cupones, correos a clientes, publicaciones en redes (van por el aviso de Telegram con «🚫 No publicar»).",
           "", n.firma("direccion")]
     return "\n".join(L) + "\n"
