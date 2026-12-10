@@ -317,6 +317,13 @@
     "blocked_reason": "bloqueado: HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://a"
   },
   "migr_cls3": true,
+  "viralidad": {
+    "aplicar": false,
+    "min_publicaciones": 10,
+    "min_muestras_rasgo": 4,
+    "dia_semana": 0,
+    "nota": "Punto 24: scripts/viralidad.py mide lo publicado (solo lectura) y propone hora y gancho. Con aplicar=false solo escribe la propuesta en data/viralidad.json; con true (solo si el dueño lo decide) mueve un turno por semana y prefiere el gancho ganador."
+  },
   "temas_redes_semana": {
     "from": "2026-12-07",
     "temas": [

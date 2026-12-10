@@ -149,8 +149,23 @@ def candidatos_colecciones(productos, tendencias):
 
 
 # ------------------------------------------------------------------ elección
+def _gancho_preferido():
+    """Tipo de gancho que viralidad.py ha visto funcionar (solo si el dueño encendió «aplicar»); si no, nada."""
+    try:
+        return (load_json("viralidad.json", {}).get("aplicado") or {}).get("gancho")
+    except Exception:
+        return None
+
+
 def elegir(clave_turno, cands, usados_recientes):
     """El tema con más peso entre los que no se han usado en 3 días; los empates se reparten según el turno."""
+    pref = _gancho_preferido()
+    if pref:   # empujón pequeño (+0.75) al tema cuyo título tiene el gancho que mejor funciona
+        try:
+            from viralidad import clasificar_gancho
+            cands = [dict(c, peso=c["peso"] + (0.75 if clasificar_gancho(c.get("titulo_en")) == pref else 0)) for c in cands]
+        except Exception:
+            pass
     libres = [c for c in cands if c["clave"] not in usados_recientes] or cands
     if not libres:
         return None
