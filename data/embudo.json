@@ -10,22 +10,24 @@
     "min_clics_reforzar": 2
   },
   "global_30d": {
-    "visitantes": 110,
-    "sesiones": 112,
+    "visitantes": 111,
+    "sesiones": 113,
     "fichas": 83,
     "carritos": 0,
     "clics_comprar": 0,
     "ventas_30d": 0,
     "tasa_ficha_a_clic": 0.0,
     "tasa_clic_a_venta": null,
+    "intentos_sin_talla": 0,
     "dias_con_datos": 6
   },
   "global_hoy": {
-    "visitantes": 5,
-    "sesiones": 5,
+    "visitantes": 6,
+    "sesiones": 6,
     "fichas": 6,
     "carritos": 0,
-    "pagar": 0
+    "pagar": 0,
+    "intentos": 0
   },
   "a_reforzar": [],
   "a_revisar": [],
@@ -420,7 +422,7 @@
     }
   },
   "claves_ambiguas": 201,
-  "actualizado": "2026-12-10 05:11 UTC",
+  "actualizado": "2026-12-10 05:49 UTC",
   "fecha": "2026-12-10",
   "alerta_pago": {
     "ultimo_aviso": "",
@@ -621,9 +623,15 @@
       "fichas": 10,
       "carritos": 0,
       "pagar": 0,
+      "intentos": 0,
       "prod": {
         "printify-6b0e261452de3f08940dfef7": [
           1,
+          0,
+          0
+        ],
+        "shopify-design-womens-long-sleeve-dress": [
+          5,
           0,
           0
         ],
@@ -642,11 +650,6 @@
           0,
           0
         ],
-        "shopify-design-womens-long-sleeve-dress": [
-          5,
-          0,
-          0
-        ],
         "interestprint-design-mens-long-sleeve-flap-pocket-shirt-10": [
           1,
           0,
@@ -656,24 +659,25 @@
     },
     {
       "fecha": "2026-12-10",
-      "visitantes": 5,
-      "sesiones": 5,
-      "paginas": 4,
+      "visitantes": 6,
+      "sesiones": 6,
+      "paginas": 5,
       "fichas": 6,
       "carritos": 0,
       "pagar": 0,
+      "intentos": 0,
       "prod": {
-        "printify-6b0a23625345eefc050c9328": [
-          1,
-          0,
-          0
-        ],
         "printify-6b0e1800214056452001b447": [
           1,
           0,
           0
         ],
-        "interestprint-design-all-over-print-mens-dress-pants-1": [
+        "printful-387730756": [
+          1,
+          0,
+          0
+        ],
+        "printify-6b0a23625345eefc050c9328": [
           1,
           0,
           0
@@ -683,7 +687,7 @@
           0,
           0
         ],
-        "printful-387730756": [
+        "interestprint-design-all-over-print-mens-dress-pants-1": [
           1,
           0,
           0
