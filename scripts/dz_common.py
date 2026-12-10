@@ -209,6 +209,22 @@ def notify(text):
         print(f"[telegram] no se pudo enviar el aviso: {str(e)[:120]}")
 
 
+# ----------------------------------------------------------------- precio tachado (precio de referencia)
+_BLOQUEADAS = None
+
+
+def tachado_bloqueado(pid):
+    """True si precio_referencia.py ha quitado el precio tachado de esta pieza (no se ha cobrado el tiempo exigido).
+    Solo afecta al texto «antes»: el precio que se cobra y los enlaces de Stripe no cambian nunca."""
+    global _BLOQUEADAS
+    if _BLOQUEADAS is None:
+        try:
+            _BLOQUEADAS = set((load_json("precio_referencia.json", {}).get("detalle") or {}).get("bloqueadas", {}))
+        except Exception:
+            _BLOQUEADAS = set()
+    return pid in _BLOQUEADAS
+
+
 # ----------------------------------------------------------------- textos de envío veraces
 _VERAZ = [
     (r"\bworldwide shipping\b", "tracked international shipping"),

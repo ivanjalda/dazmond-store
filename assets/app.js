@@ -198,7 +198,8 @@
   const priceNow = p => (p.offer ? p.offer.price_usd : p.price_usd);
   function priceHTML(p) {
     if (!p.price_usd) return t('soon');
-    if (p.offer) return `${money(p.offer.price_usd)}<s>${money(p.offer.ref_price_usd)}</s><span class="pct">−${p.offer.pct}%</span>`;
+    if (p.offer && p.offer.ref_price_usd) return `${money(p.offer.price_usd)}<s>${money(p.offer.ref_price_usd)}</s><span class="pct">−${p.offer.pct}%</span>`;
+    if (p.offer) return money(p.offer.price_usd); // sin precio de referencia válido: solo el precio real, sin tachado
     return money(p.price_usd);
   }
   function fdate(iso) {

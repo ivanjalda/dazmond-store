@@ -91,6 +91,11 @@ jobs:
       - name: 2c. Informe diario por Telegram (a partir de las 21:00)
         run: python scripts/informe_diario.py
 
+      - name: 2d. Salud de los motores (el motor de motores, lista todos, marca los parados o con error y avisa solo si cambia algo)
+        timeout-minutes: 3
+        continue-on-error: true
+        run: python scripts/salud_motores.py
+
       - name: 3. Guardar cambios
         id: guardar
         run: |
