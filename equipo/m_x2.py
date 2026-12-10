@@ -619,7 +619,7 @@ ES_CAT = {"camisas": "camisas", "camiseta": "camisetas", "chandal-sudaderas": "s
        "catálogo + páginas /tienda/, /regalos/, /es/", "semanal", ventas=True)
 def huecos_palabras_clave_es():
     m = marca()
-    textos = " ".join(meta_de(h)["title"].lower() + " " + (meta_de(h)["h1"] and "") for k, h in todas().items() if k.split("/")[0] in ("tienda", "regalos", "es", "colecciones"))
+    textos = " ".join(meta_de(h)["title"].lower() for k, h in todas().items() if k.split("/")[0] in ("tienda", "regalos", "es", "colecciones"))
     cnt = collections.Counter()
     for p in catalogo():
         g = {"men": "hombre", "women": "mujer"}.get(genero(p["cat"]), "")
