@@ -19,7 +19,8 @@
     "tasa_ficha_a_clic": 0.0,
     "tasa_clic_a_venta": null,
     "intentos_sin_talla": 0,
-    "dias_con_datos": 6
+    "dias_con_datos": 6,
+    "robots_30d": 0
   },
   "global_hoy": {
     "visitantes": 7,
@@ -434,7 +435,7 @@
     }
   },
   "claves_ambiguas": 201,
-  "actualizado": "2026-12-10 12:49 UTC",
+  "actualizado": "2026-12-10 13:12 UTC",
   "fecha": "2026-12-10",
   "alerta_pago": {
     "ultimo_aviso": "",
@@ -637,16 +638,6 @@
       "pagar": 0,
       "intentos": 0,
       "prod": {
-        "interestprint-design-mens-long-sleeve-flap-pocket-shirt": [
-          1,
-          0,
-          0
-        ],
-        "interestprint-design-mens-casual-long-sleeve-shirt": [
-          1,
-          0,
-          0
-        ],
         "printify-6b0e261452de3f08940dfef7": [
           1,
           0,
@@ -657,17 +648,28 @@
           0,
           0
         ],
-        "interestprint-design-mens-long-sleeve-flap-pocket-shirt-10": [
-          1,
-          0,
-          0
-        ],
         "printful-359095524": [
           1,
           0,
           0
+        ],
+        "interestprint-design-mens-long-sleeve-flap-pocket-shirt": [
+          1,
+          0,
+          0
+        ],
+        "interestprint-design-mens-casual-long-sleeve-shirt": [
+          1,
+          0,
+          0
+        ],
+        "interestprint-design-mens-long-sleeve-flap-pocket-shirt-10": [
+          1,
+          0,
+          0
         ]
-      }
+      },
+      "robots": 0
     },
     {
       "fecha": "2026-12-10",
@@ -679,22 +681,7 @@
       "pagar": 0,
       "intentos": 0,
       "prod": {
-        "printful-382664306-heather-grey": [
-          1,
-          0,
-          0
-        ],
-        "printify-6b0e17ec214056452001b42a": [
-          1,
-          0,
-          0
-        ],
         "printify-6b0e181c3e54c7dbe7059ad1": [
-          1,
-          0,
-          0
-        ],
-        "interestprint-design-all-over-print-mens-dress-pants-1": [
           1,
           0,
           0
@@ -709,7 +696,17 @@
           0,
           0
         ],
-        "printful-387730756": [
+        "interestprint-design-all-over-print-mens-dress-pants-1": [
+          1,
+          0,
+          0
+        ],
+        "printify-6b0e17ec214056452001b42a": [
+          1,
+          0,
+          0
+        ],
+        "printful-382664306-heather-grey": [
           1,
           0,
           0
@@ -718,8 +715,14 @@
           1,
           0,
           0
+        ],
+        "printful-387730756": [
+          1,
+          0,
+          0
         ]
-      }
+      },
+      "robots": 0
     }
   ]
 }
