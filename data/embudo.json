@@ -1,6 +1,6 @@
 {
   "confianza": "pocos_datos",
-  "mensaje": "Pocos datos (78 fichas vistas; hacen falta 100): muestro las cifras pero no saco conclusiones todavía.",
+  "mensaje": "Pocos datos (81 fichas vistas; hacen falta 100): muestro las cifras pero no saco conclusiones todavía.",
   "umbrales": {
     "min_fichas_global": 100,
     "min_vistas_pieza": 30,
@@ -10,9 +10,9 @@
     "min_clics_reforzar": 2
   },
   "global_30d": {
-    "visitantes": 106,
-    "sesiones": 108,
-    "fichas": 78,
+    "visitantes": 110,
+    "sesiones": 112,
+    "fichas": 81,
     "carritos": 0,
     "clics_comprar": 0,
     "ventas_30d": 0,
@@ -21,9 +21,9 @@
     "dias_con_datos": 6
   },
   "global_hoy": {
-    "visitantes": 1,
-    "sesiones": 1,
-    "fichas": 1,
+    "visitantes": 5,
+    "sesiones": 5,
+    "fichas": 4,
     "carritos": 0,
     "pagar": 0
   },
@@ -40,6 +40,12 @@
     },
     "hombre/camiseta": {
       "vistas": 3,
+      "clics_comprar": 0,
+      "ventas_30d": 0,
+      "tasa_clic": 0.0
+    },
+    "decor": {
+      "vistas": 2,
       "clics_comprar": 0,
       "ventas_30d": 0,
       "tasa_clic": 0.0
@@ -120,6 +126,18 @@
       "clics_comprar": 0,
       "ventas_30d": 0,
       "vistas_7d": 3,
+      "clics_7d": 0,
+      "tasa_clic": 0.0,
+      "tasa_compra": null
+    },
+    "printify-6b0e181c3e54c7dbe7059ad1": {
+      "nombre": "Taza Maison Crest",
+      "seccion": "decor",
+      "vistas": 1,
+      "carritos": 0,
+      "clics_comprar": 0,
+      "ventas_30d": 0,
+      "vistas_7d": 1,
       "clics_7d": 0,
       "tasa_clic": 0.0,
       "tasa_compra": null
@@ -292,6 +310,18 @@
       "tasa_clic": 0.0,
       "tasa_compra": null
     },
+    "printify-6b0a23625345eefc050c9328": {
+      "nombre": "Taza Diamond Plaque",
+      "seccion": "decor",
+      "vistas": 1,
+      "carritos": 0,
+      "clics_comprar": 0,
+      "ventas_30d": 0,
+      "vistas_7d": 1,
+      "clics_7d": 0,
+      "tasa_clic": 0.0,
+      "tasa_compra": null
+    },
     "printful-359095524": {
       "nombre": "pantalón de chándal con salpicaduras de pintura",
       "seccion": "hombre/chandal-sudaderas",
@@ -366,7 +396,7 @@
     }
   },
   "claves_ambiguas": 201,
-  "actualizado": "2026-12-10 02:52 UTC",
+  "actualizado": "2026-12-10 03:51 UTC",
   "fecha": "2026-12-10",
   "alerta_pago": {
     "ultimo_aviso": "",
@@ -578,8 +608,8 @@
           0,
           0
         ],
-        "interestprint-design-mens-casual-long-sleeve-shirt": [
-          1,
+        "shopify-design-womens-long-sleeve-dress": [
+          5,
           0,
           0
         ],
@@ -588,13 +618,13 @@
           0,
           0
         ],
-        "interestprint-design-mens-long-sleeve-flap-pocket-shirt": [
+        "interestprint-design-mens-casual-long-sleeve-shirt": [
           1,
           0,
           0
         ],
-        "shopify-design-womens-long-sleeve-dress": [
-          5,
+        "interestprint-design-mens-long-sleeve-flap-pocket-shirt": [
+          1,
           0,
           0
         ]
@@ -602,13 +632,28 @@
     },
     {
       "fecha": "2026-12-10",
-      "visitantes": 1,
-      "sesiones": 1,
-      "paginas": 2,
-      "fichas": 1,
+      "visitantes": 5,
+      "sesiones": 5,
+      "paginas": 4,
+      "fichas": 4,
       "carritos": 0,
       "pagar": 0,
       "prod": {
+        "interestprint-design-all-over-print-mens-dress-pants-1": [
+          1,
+          0,
+          0
+        ],
+        "printify-6b0a23625345eefc050c9328": [
+          1,
+          0,
+          0
+        ],
+        "printify-6b0e181c3e54c7dbe7059ad1": [
+          1,
+          0,
+          0
+        ],
         "printful-387730756": [
           1,
           0,
