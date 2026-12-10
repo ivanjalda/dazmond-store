@@ -867,16 +867,38 @@
   }
 
   /* ---------- Buscador ---------- */
+  /* Sinónimos EN/ES seguros: quien escribe una palabra del grupo encuentra también las demás (palabra completa, sin tildes). */
+  const nrm = x => String(x || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+  const SINONIMOS = [
+    ['tee', 't-shirt', 'camiseta', 'playera'], ['hoodie', 'sudadera'], ['sweatshirt', 'sudadera'], ['crewneck', 'sudadera'],
+    ['jacket', 'chaqueta', 'cazadora'], ['coat', 'abrigo'], ['sweater', 'jersey', 'suéter'], ['cardigan', 'rebeca'],
+    ['pants', 'trousers', 'pantalon', 'pantalones'], ['jeans', 'vaqueros'], ['leggings', 'mallas'], ['shorts', 'bermudas'],
+    ['dress', 'vestido'], ['skirt', 'falda'], ['blazer', 'americana'], ['tracksuit', 'chandal'],
+    ['pajamas', 'pajama', 'pijama'], ['underwear', 'calzoncillos', 'bragas'], ['swimsuit', 'bikini', 'banador'], ['socks', 'calcetines'],
+    ['shoes', 'zapatos', 'calzado'], ['sneakers', 'zapatillas', 'tenis'], ['boots', 'botas'], ['hat', 'sombrero'], ['cap', 'gorra'],
+    ['beanie', 'gorro'], ['scarf', 'bufanda'], ['gloves', 'guantes'], ['belt', 'cinturon'], ['bag', 'bolso', 'bolsa'],
+    ['wallet', 'cartera', 'billetera'], ['mug', 'taza'], ['pillow', 'cojin'], ['blanket', 'manta'], ['gift', 'regalo']
+  ].map(g => g.map(nrm));
+  const SINON = {};
+  SINONIMOS.forEach(g => g.forEach(w => { SINON[w] = (SINON[w] || []).concat(g.filter(o => o !== w)); }));
+  const hasWord = (txt, w) => new RegExp('(^|[^a-z0-9])' + w.replace(/[^a-z0-9]/g, '\\$&') + '(s|es)?($|[^a-z0-9])').test(txt);
+  function alternativas(w) {  /* la palabra en singular y sus sinónimos (tees → tee, camisetas → camiseta, pantalones → pantalon) */
+    const bases = [w, w.replace(/s$/, ''), w.replace(/es$/, '')].filter((b, i, a) => b.length > 1 && a.indexOf(b) === i);
+    let alt = []; bases.forEach(b => { alt = alt.concat(SINON[b] || []); });
+    return bases.slice(1).concat(alt);
+  }
   function renderSearch(q) {
-    q = q.trim().toLowerCase();
-    if (q.length < 2) { $('#searchResults').innerHTML = ''; return; }
+    q = nrm(q.trim()).replace(/\bt[\s-]+shirts?\b/g, 't-shirt');
+    if (q.length < 2) { clearTimeout(S.qT); $('#searchResults').innerHTML = ''; return; }
     const words = q.split(/\s+/);
     const res = S.products.filter(p => {
-      const txt = [p.name_es, p.name_en, p.source_title, (p.categories || []).join(' ')].join(' ').toLowerCase();
-      return words.every(w => txt.includes(w));
+      const txt = nrm([p.name_es, p.name_en, p.source_title, (p.categories || []).join(' ')].join(' '));
+      return words.every(w => txt.includes(w) || alternativas(w).some(o => hasWord(txt, o)));
     });
-    $('#searchResults').innerHTML = grid(collapse(res).slice(0, 24));
+    const vistos = collapse(res);
+    $('#searchResults').innerHTML = grid(vistos.slice(0, 24));
     $$('#searchResults a').forEach(a => a.addEventListener('click', closeLayers));
+    clearTimeout(S.qT); S.qT = setTimeout(() => MED.search(q, vistos.length), 1200);  /* se mide al dejar de escribir */
   }
 
   /* ---------- Panel del dueño (#/panel): todo lo que pasa dentro de la tienda ---------- */
@@ -1125,20 +1147,22 @@
       if (qs.get('prueba') === '1') sessionStorage.setItem('dz_prueba', '1');
       if (qs.get('prueba') === '0') sessionStorage.removeItem('dz_prueba');
       const ua = navigator.userAgent || '';
-      M.bot = !!navigator.webdriver || /bot|crawl|spider|slurp|headless|lighthouse|pagespeed|preview|facebookexternalhit|embedly|python|curl|wget|httpclient|monitor|uptime|scrap|phantom|selenium|puppeteer/i.test(ua);
+      M.motivo = navigator.webdriver || /headless|phantom|selenium|puppeteer|playwright/i.test(ua) ? 'navegador_automatizado'
+        : (/bot|crawl|spider|slurp|lighthouse|pagespeed|preview|facebookexternalhit|embedly|python|curl|wget|httpclient|monitor|uptime|scrap/i.test(ua) ? 'agente_conocido' : '');
+      M.bot = !!M.motivo;
       M.bucket = sessionStorage.getItem('dz_prueba') === '1' ? 'prueba' : (store.get('dz_interno', 0) ? 'interno' : 'real');
-    } catch (e) { M.bot = true; }
+    } catch (e) { M.bot = true; M.motivo = 'navegador_automatizado'; }
     const day = () => new Date().toISOString().slice(0, 10).replace(/-/g, '');
     const clean = s => String(s || '').toLowerCase().replace(/[^a-z0-9_\-]/g, '').slice(0, 40) || 'na';
     const q = k => '`' + String(k).replace(/[`\\]/g, '') + '`';
     let queue = [];
-    function send(keys) {
-      if (M.bot || !keys.length) return;
+    function send(keys, cubo) {  /* cubo = 'robot' solo para contar robots aparte (sin datos personales); por defecto el de la visita */
+      if (!keys.length || (M.bot && cubo !== 'robot')) return;
       const c = (S.cfg && S.cfg.firebase) || {};
       if (!c.apiKey || !c.projectId) return;
       const doc = `projects/${c.projectId}/databases/(default)/documents/stats/m2_${day()}`;
       const body = { writes: [{ update: { name: doc, fields: {} }, updateMask: { fieldPaths: [] },
-        updateTransforms: keys.map(k => ({ fieldPath: 'views.' + q(M.bucket + '__' + k), increment: { integerValue: '1' } })) }] };
+        updateTransforms: keys.map(k => ({ fieldPath: 'views.' + q((cubo || M.bucket) + '__' + k), increment: { integerValue: '1' } })) }] };
       try {
         fetch(`https://firestore.googleapis.com/v1/projects/${c.projectId}/databases/(default)/documents:commit?key=${c.apiKey}`,
           { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body), keepalive: true }).catch(() => {});
@@ -1166,6 +1190,63 @@
       if (/iPad|Tablet|PlayBook|Silk|(Android(?!.*Mobile))/i.test(ua)) return 'tablet';
       return /Mobi|iPhone|Android/i.test(ua) ? 'movil' : 'ordenador';
     }
+    function zona() {
+      let tz = 'na'; try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || 'na'; } catch (e) { /* */ }
+      return String(tz).replace(/[`\\]/g, '').slice(0, 40);
+    }
+    /* Visita de 0 segundos: la página se cierra o se oculta en menos de 1,5 s sin ningún gesto (clic, toque, tecla, desplazamiento).
+       Una persona lo hace de vez en cuando; una ráfaga desde la misma zona horaria es un robot (scripts/trafico_bots.py lo separa). */
+    function vigilarSalida() {
+      const t0 = Date.now(); let tocado = false, enviado = false;
+      const toca = () => { tocado = true; };
+      ['pointerdown', 'keydown', 'touchstart', 'wheel', 'scroll', 'mousemove'].forEach(ev => addEventListener(ev, toca, { passive: true, once: true }));
+      const salida = () => {
+        if (tocado || enviado || M.bucket !== 'real' || Date.now() - t0 > 1500) return;
+        enviado = true; emit(['rb0', 'rb0tz__' + zona()]);
+      };
+      addEventListener('pagehide', salida);
+      document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') salida(); });
+    }
+    /* Velocidad real de los clientes (Core Web Vitals): LCP, CLS e INP en el 20 % de las sesiones.
+       Solo se guardan contadores por tramos (p. ej. LCP hasta 2500 ms) + dispositivo + tipo de página: nada personal. */
+    const TRAMOS = { lcp: [1000, 1500, 2000, 2500, 3000, 4000, 6000, 10000], cls: [10, 50, 100, 150, 250, 500], inp: [100, 150, 200, 300, 500] };
+    function tramo(m, v) { const t = TRAMOS[m].find(x => v <= x); return t === undefined ? 99999 : t; }
+    function tipoPagina() {
+      const h = location.hash.replace(/^#\/?/, '').split('/')[0], p = location.pathname;
+      if (window.DZ_PRODUCT || h === 'p' || /^\/p\//.test(p)) return 'ficha';
+      if (h === 'c' || /^\/(shop|tienda|collections|colecciones)\//.test(p)) return 'tienda';
+      if (!h && /^\/(index\.html)?$/.test(p)) return 'portada';
+      return 'otra';
+    }
+    function medirVelocidad() {
+      try {
+        if (M.bucket !== 'real' || !window.PerformanceObserver) return;
+        const s0 = store.get('dz_ses', null);
+        if (!s0) return;
+        if (s0.vm === undefined) { s0.vm = Math.random() < 0.2; store.set('dz_ses', s0); }
+        if (!s0.vm) return;
+        const v = { lcp: null, cls: 0, inp: null }, pag = tipoPagina(); let ventana = 0, ult = 0, prim = 0, enviado = false;
+        const obs = (tipo, fn, extra) => { try { new PerformanceObserver(l => l.getEntries().forEach(fn)).observe(Object.assign({ type: tipo, buffered: true }, extra || {})); } catch (e) { /* el navegador no lo mide */ } };
+        obs('largest-contentful-paint', e => { v.lcp = e.startTime; });
+        obs('layout-shift', e => {  // CLS = la ventana de 5 s (máx. 1 s entre saltos) con más desplazamiento
+          if (e.hadRecentInput) return;
+          if (ventana && e.startTime - ult < 1000 && e.startTime - prim < 5000) ventana += e.value; else { ventana = e.value; prim = e.startTime; }
+          ult = e.startTime; v.cls = Math.max(v.cls, ventana);
+        });
+        obs('event', e => { if (e.interactionId && (v.inp === null || e.duration > v.inp)) v.inp = e.duration; }, { durationThreshold: 40 });
+        const enviar = forzar => {
+          if (enviado || (forzar !== true && document.visibilityState !== 'hidden')) return;
+          enviado = true;
+          const dev = dispositivo(), k = [];
+          if (v.lcp !== null) k.push('vr__lcp__' + tramo('lcp', v.lcp) + '__' + dev + '__' + pag);
+          k.push('vr__cls__' + tramo('cls', Math.round(v.cls * 1000)) + '__' + dev + '__' + pag);
+          if (v.inp !== null) k.push('vr__inp__' + tramo('inp', v.inp) + '__' + dev + '__' + pag);
+          k.push('vr__n__' + dev + '__' + pag);
+          send(k);
+        };
+        document.addEventListener('visibilitychange', () => enviar()); addEventListener('pagehide', () => enviar(true));
+      } catch (e) { /* sin medición de velocidad */ }
+    }
     // sesión (30 minutos sin actividad) y visitante del día
     const now = Date.now();
     let ses = store.get('dz_ses', null);
@@ -1177,15 +1258,33 @@
       if (!store.get('dz_vid', null)) { store.set('dz_vid', Math.random().toString(36).slice(2)); k.push('visitantes_nuevos'); }
       if (store.get('dz_vday', '') !== day()) { store.set('dz_vday', day()); k.push('visitantes'); }
       if (nueva) {
-        let tz = 'na'; try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || 'na'; } catch (e) { /* */ }
         k.push('sesiones', 'src__' + fuente(), 'dev__' + dispositivo(),
-          'lang__' + clean((navigator.language || 'na').slice(0, 2)), 'tz__' + String(tz).replace(/[`\\]/g, '').slice(0, 40));
+          'lang__' + clean((navigator.language || 'na').slice(0, 2)), 'tz__' + zona());
       }
       emit(k);
+      vigilarSalida(); medirVelocidad();
     }
     // API pública del módulo
-    M.start = () => { M.ready = true; const k = queue; queue = []; send(k); };
+    M.start = () => {
+      M.ready = true; const k = queue; queue = []; send(k);
+      /* Robots: se cuentan aparte (cubo «robot»: solo cuántos y por qué motivo), nunca con los clientes. Sin datos personales. */
+      if (M.bot && M.bucket === 'real') send(['cargas', 'motivo__' + M.motivo], 'robot');
+    };
     M.page = () => { if (!M.bot) emit(['paginas']); };
+    /* Búsquedas internas (anónimas): texto normalizado (solo a-z, 0-9 y espacios, máx. 40 letras y 5 palabras) y nº de resultados.
+       Se descartan las que parecen datos personales (arroba, 6 o más cifras). Una vez por sesión y texto; máx. 8 por sesión. */
+    M.search = (txt, n) => {
+      if (M.bot || M.bucket !== 'real') return;
+      const t = String(txt || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+      if (t.includes('@') || /\d{6,}/.test(t.replace(/[\s.\-]/g, ''))) return;
+      const w = t.replace(/[^a-z0-9 ]+/g, ' ').trim().replace(/\s+/g, ' ').slice(0, 40).trim();
+      if (w.length < 2 || w.split(' ').length > 5) return;
+      const s = store.get('dz_ses', null) || ses; s.seen = s.seen || {};
+      if (s.seen['q:' + w] || Object.keys(s.seen).filter(x => x.startsWith('q:')).length >= 8) return;
+      s.seen['q:' + w] = 1; store.set('dz_ses', s);
+      const tr = n === 0 ? '0' : n <= 5 ? '1_5' : n <= 23 ? '6_23' : '24mas', id = w.replace(/ /g, '_');
+      emit(['busquedas', 'bn__' + tr, 'bq__' + id].concat(n === 0 ? ['bq0__' + id] : []));
+    };
     M.step = (paso, id) => {  // paso: ficha | carrito | pagar
       if (M.bot || !id) return;
       const s = store.get('dz_ses', null) || ses;
