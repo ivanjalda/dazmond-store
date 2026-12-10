@@ -4,9 +4,9 @@
     "productos_a_la_venta": 1074,
     "articulos_catalogo_en": 7097,
     "articulos_catalogo_es": 7097,
-    "productos_con_error_grave": 1,
-    "excluidos_del_catalogo": 1,
-    "tipos_de_error_grave": 1,
+    "productos_con_error_grave": 3,
+    "excluidos_del_catalogo": 3,
+    "tipos_de_error_grave": 2,
     "tipos_de_aviso": 1
   },
   "errores": {
@@ -42,6 +42,42 @@
           "id": "shopify-un-logo-de-diamante-en-negro-y--f4ded29968",
           "catalogo": "es",
           "detalle": "ES con mucho inglés: your, with, the, for, the"
+        }
+      ]
+    },
+    "precio_distinto": {
+      "gravedad": "grave",
+      "articulos": 20,
+      "productos": 2,
+      "ids": [
+        "printify-6b08d1ecf7ed4c973b05978a",
+        "printify-6b08d1e9edc552ae3508a8f0"
+      ],
+      "ejemplos": [
+        {
+          "id": "printify-6b08d1ecf7ed4c973b05978a-11oz",
+          "catalogo": "en",
+          "detalle": "catálogo 49.00 USD, tienda 51.99 USD"
+        },
+        {
+          "id": "printify-6b08d1ecf7ed4c973b05978a-15oz",
+          "catalogo": "en",
+          "detalle": "catálogo 49.00 USD, tienda 51.99 USD"
+        },
+        {
+          "id": "printify-6b08d1e9edc552ae3508a8f0-2XL",
+          "catalogo": "en",
+          "detalle": "catálogo 43.00 USD, tienda 45.99 USD"
+        },
+        {
+          "id": "printify-6b08d1e9edc552ae3508a8f0-XL",
+          "catalogo": "en",
+          "detalle": "catálogo 43.00 USD, tienda 45.99 USD"
+        },
+        {
+          "id": "printify-6b08d1e9edc552ae3508a8f0-S",
+          "catalogo": "en",
+          "detalle": "catálogo 43.00 USD, tienda 45.99 USD"
         }
       ]
     },
@@ -104,6 +140,8 @@
     "problemas": []
   },
   "excluir_feed": [
+    "printify-6b08d1e9edc552ae3508a8f0",
+    "printify-6b08d1ecf7ed4c973b05978a",
     "shopify-un-logo-de-diamante-en-negro-y-dorado-lujo-arte-simple-complejo-removebg-preview-mens-blazer-model-h64-1"
   ],
   "nota": ""

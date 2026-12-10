@@ -23,8 +23,8 @@
  "created": "2026-11-27",
  "desc_en": "A refined expression of contemporary design. This piece combines a classic silhouette with distinctive house details. Crafted to elevate everyday rituals with a minimalist and sophisticated aesthetic. Made to order with tracked international shipping available.",
  "desc_es": "Una expresión refinada de diseño contemporáneo. Esta pieza combina una silueta clásica con detalles distintivos de la casa. Diseñada para elevar los rituales cotidianos con una estética minimalista y sofisticada. Fabricada bajo pedido con disponibilidad de envíos internacionales con seguimiento.",
- "details_en": "· Made to order\n· Worldwide shipping",
- "details_es": "· Hecho a pedido\n· Envíos a todo el mundo",
+ "details_en": "· Made to order\n· Tracked international shipping",
+ "details_es": "· Hecho a pedido\n· Envíos internacionales con seguimiento",
  "display_images": [
   "https://images-api.printify.com/mockup/6b08d1ecf7ed4c973b05978a/62327/3387/house-seal-ii-mug.jpg?camera_label=front",
   "https://images-api.printify.com/mockup/6b08d1ecf7ed4c973b05978a/62327/3389/house-seal-ii-mug.jpg?camera_label=right",
@@ -52,9 +52,10 @@
   "campaign": "gala-invierno",
   "ends": "2026-12-31",
   "payment_link": "https://buy.stripe.com/9B68wQ5Z2aCM3UidKS1hd0O",
-  "pct": 6,
+  "pct": null,
   "price_usd": 49.0,
-  "ref_price_usd": 51.99
+  "ref_price_usd": null,
+  "sin_tachado": true
  },
  "page": true,
  "price_usd": 51.99,
