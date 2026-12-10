@@ -229,7 +229,8 @@
       let tz = ''; try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch (e) {}
       S.cur = /^Europe\//.test(tz) ? 'EUR' : (cfg.default_currency || 'USD');
     }
-    bindUI(); applyStatic(); renderNav(); route(); updateCounts(); initFirebase(); initAnalytics(); MED.start(); MED.page();
+    S.plazo = await getJSON(BASE + 'data/plazos.json', null);
+    bindUI(); applyStatic(); renderPlazo(); renderNav(); route(); updateCounts(); initFirebase(); initAnalytics(); MED.start(); MED.page();
     /* Las fichas generadas no traen chat.js: se carga aquí el Concierge si todavía no está */
     if (!window.__dzConcierge) loadScript(BASE + 'assets/chat.js').catch(() => {});
   }
@@ -258,8 +259,20 @@
     $('#copyright').textContent = `© ${y} DAZMOND & Co. · ${S.cfg.company || ''} · ${S.lang === 'es' ? 'Todos los derechos reservados' : 'All rights reserved'}.`;
   }
 
+  /* ---------- Aviso honesto de plazos de fiestas (data/plazos.json lo calcula plazos_fiestas.py; fuera de temporada no sale nada) ---------- */
+  function renderPlazo() {
+    const z = S.plazo, tb = document.querySelector('.topbar');
+    let el = $('#plazoBar');
+    const hoy = new Date().toISOString().slice(0, 10);
+    const txt = z && z.activo && z.valido_hasta >= hoy ? (z[S.lang] || z.en) : '';
+    if (!txt || !tb) { if (el) el.remove(); return; }
+    if (!el) { el = document.createElement('div'); el.id = 'plazoBar'; el.className = 'plazo-bar'; el.setAttribute('role', 'note'); tb.insertAdjacentElement('afterend', el); }
+    el.dataset.estado = z.estado || '';
+    el.textContent = txt;
+  }
+
   function bindUI() {
-    $('#langBtn').onclick = () => { S.lang = S.lang === 'es' ? 'en' : 'es'; store.set('dz_lang', S.lang); refresh(); };
+    $('#langBtn').onclick = () => { S.lang = S.lang === 'es' ? 'en' : 'es'; store.set('dz_lang', S.lang); refresh(); renderPlazo(); };
     $('#curBtn').onclick = () => { S.cur = S.cur === 'USD' ? 'EUR' : 'USD'; store.set('dz_cur', S.cur); refresh(); };
     $('#menuBtn').onclick = () => { $('#mainNav').classList.toggle('open'); closeMega(); };
     $('#searchBtn').onclick = () => openLayer('searchOverlay', () => $('#searchInput').focus());

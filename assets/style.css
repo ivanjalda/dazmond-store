@@ -373,3 +373,5 @@ h1,h2,h3,h4{font-family:var(--serif);font-weight:400;color:var(--gold);letter-sp
 .trust b{font-family:var(--serif);font-weight:400;color:var(--gold2);font-size:19px;letter-spacing:.04em}
 .trust span{color:var(--pearl);font-size:12px;letter-spacing:.06em}
 @media(max-width:760px){.trust{grid-template-columns:repeat(2,1fr)}.trust>div:nth-child(2){border-right:0}.trust>div:nth-child(-n+2){border-bottom:1px solid var(--line)}}
+.plazo-bar{width:100%;padding:6px 14px;text-align:center;font-size:11px;line-height:1.4;letter-spacing:.08em;color:var(--pearl);background:var(--bg);border-bottom:1px solid var(--line)}
+.plazo-bar[data-estado="ok"]{color:var(--gold)}
