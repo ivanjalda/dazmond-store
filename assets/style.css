@@ -375,3 +375,19 @@ h1,h2,h3,h4{font-family:var(--serif);font-weight:400;color:var(--gold);letter-sp
 @media(max-width:760px){.trust{grid-template-columns:repeat(2,1fr)}.trust>div:nth-child(2){border-right:0}.trust>div:nth-child(-n+2){border-bottom:1px solid var(--line)}}
 .plazo-bar{width:100%;padding:6px 14px;text-align:center;font-size:11px;line-height:1.4;letter-spacing:.08em;color:var(--pearl);background:var(--bg);border-bottom:1px solid var(--line)}
 .plazo-bar[data-estado="ok"]{color:var(--gold)}
+
+/* Ficha: aviso de talla, nota de envío/plazo/pago y barra fija «Añadir a la bolsa» en móvil */
+.size-msg{color:var(--gold);font-size:12.5px;letter-spacing:.04em;margin:-12px 0 12px}
+.size-msg[hidden]{display:none}
+.buy-note{margin-top:12px;font-size:12px;line-height:1.6;color:var(--pearl);text-align:center}
+.buy-note b{color:var(--gold);font-weight:400}
+.sticky-buy{display:none}
+@media(max-width:759px){
+  .sticky-buy{display:flex;align-items:center;justify-content:space-between;gap:14px;position:fixed;left:0;right:0;bottom:0;z-index:70;box-sizing:border-box;width:100%;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:#0A0A0A;border-top:1px solid var(--line2)}
+  .sticky-buy .sb-price{color:var(--gold);letter-spacing:.08em;font-size:15px;white-space:nowrap}
+  .sticky-buy .btn{flex:1;max-width:260px;padding:14px 12px}
+  body:has(.sticky-buy) .toast{bottom:84px}
+  body:has(.sticky-buy) #dzc-btn{bottom:calc(76px + env(safe-area-inset-bottom))}
+  body:has(.sticky-buy) .pdp-info{padding-bottom:84px}
+}
+body:has(#cartDrawer:not([hidden])) #dzc-btn{display:none}

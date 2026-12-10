@@ -42,11 +42,11 @@
       f_help: 'Ayuda', f_account: 'Mi cuenta', f_legal: 'Legal',
       l_aviso: 'Aviso legal', l_privacidad: 'Privacidad', l_terminos: 'Términos y condiciones', l_cookies: 'Cookies',
       l_envios: 'Envíos', l_devoluciones: 'Devoluciones',
-      search_ph: 'Buscar en DAZMOND & Co.', cart: 'Tu selección', cart_empty: 'Tu selección está vacía.',
+      search_ph: 'Buscar en DAZMOND & Co.', cart: 'Tu bolsa', cart_empty: 'Tu bolsa está vacía.',
       total: 'Total', checkout: 'Pagar de forma segura', pay_item: 'Pagar esta pieza',
       multi_note: 'Cada pieza se paga en su propia página segura de Stripe.',
       fx_note: 'El cobro se realiza en USD. El importe en EUR es orientativo.',
-      add: 'Añadir a mi selección', buy: 'Comprar ahora', added: 'Añadido a tu selección',
+      add: 'Añadir a la bolsa', buy: 'Comprar ahora', added: 'Añadido a tu bolsa', view_bag: 'Ver mi bolsa', size_need: 'Elige tu talla para continuar', buy_ship: 'Envío gratis con seguimiento', buy_time: 'Hecho por encargo: entrega en unos 7–22 días laborables (2–7 de confección + 5–15 de envío)', buy_secure: 'Pago seguro con Stripe',
       size: 'Talla', choose_size: 'Elige tu talla', size_conf: 'En el pago seguro vuelves a marcar la misma talla.', soon: 'Disponible muy pronto',
       look: 'Completa el Look', all: 'Ver todo', availability: 'Disponibilidad', any: 'Todas',
       instock: 'Disponible', price: 'Precio', min: 'Mín.', max: 'Máx.', sort: 'Ordenar por',
@@ -118,11 +118,11 @@
       f_help: 'Help', f_account: 'My account', f_legal: 'Legal',
       l_aviso: 'Legal notice', l_privacidad: 'Privacy', l_terminos: 'Terms & conditions', l_cookies: 'Cookies',
       l_envios: 'Shipping', l_devoluciones: 'Returns',
-      search_ph: 'Search DAZMOND & Co.', cart: 'Your selection', cart_empty: 'Your selection is empty.',
+      search_ph: 'Search DAZMOND & Co.', cart: 'Your bag', cart_empty: 'Your bag is empty.',
       total: 'Total', checkout: 'Secure checkout', pay_item: 'Pay for this piece',
       multi_note: 'Each piece is paid on its own secure Stripe page.',
       fx_note: 'You are charged in USD. EUR amounts are approximate.',
-      add: 'Add to my selection', buy: 'Buy now', added: 'Added to your selection',
+      add: 'Add to bag', buy: 'Buy now', added: 'Added to your bag', view_bag: 'View my bag', size_need: 'Choose your size to continue', buy_ship: 'Free tracked shipping', buy_time: 'Made to order: delivered in about 7–22 business days (2–7 to make + 5–15 shipping)', buy_secure: 'Secure payment by Stripe',
       size: 'Size', choose_size: 'Choose your size', size_conf: 'Select the same size again at secure checkout.', soon: 'Available very soon',
       look: 'Complete the Look', all: 'View all', availability: 'Availability', any: 'All',
       instock: 'In stock', price: 'Price', min: 'Min', max: 'Max', sort: 'Sort by',
@@ -727,13 +727,14 @@
           ${siblings(p).length > 1 ? `<p class="eyebrow" style="margin-top:26px">${t('color')}${colorTxt(p) ? ' · ' + esc(colorTxt(p)) : ''}</p>
             <div class="swatches">${siblings(p).map(q => `<a href="${plink(q)}" class="${q.id === p.id ? 'sel' : ''}" title="${esc(colorTxt(q))}" aria-label="${esc(colorTxt(q) || q.name_en)}">${q.img ? `<img src="${esc(abs(q.img))}" alt="" loading="lazy">` : '<span>' + esc((colorTxt(q) || '·').slice(0, 2)) + '</span>'}</a>`).join('')}</div>` : ''}
           ${p.sizes && p.sizes.length ? `<p class="eyebrow" style="margin-top:26px">${t('size')}</p>
-            <div class="options" id="sizes">${p.sizes.map(s => `<button type="button" data-size="${esc(s)}">${esc(s)}</button>`).join('')}</div><p class="note">${t('size_conf')}</p>
+            <div class="options" id="sizes">${p.sizes.map(s => `<button type="button" data-size="${esc(s)}">${esc(s)}</button>`).join('')}</div><p class="size-msg" id="sizeMsg" role="alert" hidden>${t('size_need')}</p><p class="note">${t('size_conf')}</p>
             ${fitBlock(p)}` : '<div style="height:22px"></div>'}
           <div class="actions">
             ${canBuy ? `<button class="btn btn-solid btn-block" id="buyBtn">${t('buy')}</button>
             <button class="btn btn-block" id="addBtn">${t('add')}</button>` : `<p class="muted">${t('soon')}</p>`}
             <button class="btn btn-block" data-fav="${p.id}" style="border-color:var(--line2)">${S.favs.includes(p.id) ? '♥' : '♡'} ${t('favs')}</button>
           </div>
+          ${canBuy ? `<p class="buy-note"><b>${t('buy_ship')}</b> · ${t('buy_secure')}<br>${t('buy_time')}</p>` : ''}
           <p class="note" style="margin-top:14px;text-align:center">${t('zoom')}</p>
           <div class="acc">
             <details open><summary>${S.lang === 'es' ? 'Descripción' : 'Description'}</summary><div class="body">${esc(p['desc_' + S.lang] || p.desc_en || '')}</div></details>
@@ -748,7 +749,8 @@
     </section>`;
     bindZoom();
     track('views', p.id); MED.step('ficha', p.id);
-    $$('#sizes button').forEach(b => { b.onclick = () => { size = b.dataset.size; $$('#sizes button').forEach(x => x.classList.toggle('sel', x === b)); $$('#sizes button').forEach(x => x.classList.remove('hint')); }; });
+    $$('#sizes button').forEach(b => { b.onclick = () => { size = b.dataset.size; $$('#sizes button').forEach(x => x.classList.toggle('sel', x === b)); $$('#sizes button').forEach(x => x.classList.remove('hint')); const m = $('#sizeMsg'); if (m) m.hidden = true; }; });
+    if (p.sizes && p.sizes.length === 1) $('#sizes button').click();  /* una sola talla: ya queda elegida */
     bindGuide(p);
     try {  /* visita desde Google Shopping con la talla del anuncio (?size=M): queda ya marcada */
       const qs = new URLSearchParams(location.search).get('size');
@@ -756,8 +758,29 @@
       if (b && window.DZ_PRODUCT === p.id) b.click();
     } catch (e) {}
     const needSize = () => p.sizes && p.sizes.length && !size;
-    if ($('#addBtn')) $('#addBtn').onclick = () => { if (needSize()) { toast(t('choose_size')); return; } addToCart(p.id, size); };
-    if ($('#buyBtn')) $('#buyBtn').onclick = () => { if (needSize()) { toast(t('choose_size')); return; } pay(p); };
+    /* Falta la talla: mensaje claro junto a las tallas, que se ven y parpadean (no solo un aviso que desaparece) */
+    const askSize = () => {
+      const m = $('#sizeMsg'); if (m) m.hidden = false;
+      $$('#sizes button').forEach(x => x.classList.add('hint'));
+      const z = $('#sizes'); if (z) z.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      toast(t('choose_size'));
+    };
+    if ($('#addBtn')) $('#addBtn').onclick = () => { if (needSize()) { askSize(); return; } addToCart(p.id, size); markBagged(); };
+    if ($('#buyBtn')) $('#buyBtn').onclick = () => { if (needSize()) { askSize(); return; } pay(p); };
+    /* Barra fija abajo en móvil: precio + «Añadir a la bolsa» siempre a mano (con talla ya elegida se añade; luego «Ver mi bolsa») */
+    let bagged = false;
+    const markBagged = () => { bagged = true; const b = $('#stickyAdd'); if (b) b.textContent = t('view_bag'); };
+    if (canBuy) {
+      const bar = document.createElement('div');
+      bar.className = 'sticky-buy';
+      bar.innerHTML = `<div class="sb-price">${priceHTML(p)}</div><button type="button" class="btn btn-solid" id="stickyAdd">${t('add')}</button>`;
+      app.firstElementChild.appendChild(bar);
+      $('#stickyAdd').onclick = () => {
+        if (bagged) { renderCart(); openLayer('cartDrawer'); return; }
+        if (needSize()) { askSize(); return; }
+        addToCart(p.id, size); markBagged();
+      };
+    }
   }
 
   /* Zoom de alta definición: lupa al pasar el ratón y visor a pantalla completa al tocar */
