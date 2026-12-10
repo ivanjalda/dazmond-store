@@ -1,6 +1,6 @@
 {
   "confianza": "pocos_datos",
-  "mensaje": "Pocos datos (83 fichas vistas; hacen falta 100): muestro las cifras pero no saco conclusiones todavía.",
+  "mensaje": "Pocos datos (84 fichas vistas; hacen falta 100): muestro las cifras pero no saco conclusiones todavía.",
   "umbrales": {
     "min_fichas_global": 100,
     "min_vistas_pieza": 30,
@@ -10,9 +10,9 @@
     "min_clics_reforzar": 2
   },
   "global_30d": {
-    "visitantes": 111,
-    "sesiones": 113,
-    "fichas": 83,
+    "visitantes": 112,
+    "sesiones": 114,
+    "fichas": 84,
     "carritos": 0,
     "clics_comprar": 0,
     "ventas_30d": 0,
@@ -22,9 +22,9 @@
     "dias_con_datos": 6
   },
   "global_hoy": {
-    "visitantes": 6,
-    "sesiones": 6,
-    "fichas": 6,
+    "visitantes": 7,
+    "sesiones": 7,
+    "fichas": 7,
     "carritos": 0,
     "pagar": 0,
     "intentos": 0
@@ -35,7 +35,7 @@
   "secciones_sin_ventas": [],
   "secciones": {
     "hombre/camisas": {
-      "vistas": 6,
+      "vistas": 7,
       "clics_comprar": 0,
       "ventas_30d": 0,
       "tasa_clic": 0.0
@@ -111,11 +111,11 @@
     "printify-6b0f646dab3469c58701e652-white": {
       "nombre": "Camisa Riviera Deco · Blanco",
       "seccion": "hombre/camisas",
-      "vistas": 6,
+      "vistas": 7,
       "carritos": 0,
       "clics_comprar": 0,
       "ventas_30d": 0,
-      "vistas_7d": 6,
+      "vistas_7d": 7,
       "clics_7d": 0,
       "tasa_clic": 0.0,
       "tasa_compra": null
@@ -422,7 +422,7 @@
     }
   },
   "claves_ambiguas": 201,
-  "actualizado": "2026-12-10 06:49 UTC",
+  "actualizado": "2026-12-10 08:49 UTC",
   "fecha": "2026-12-10",
   "alerta_pago": {
     "ultimo_aviso": "",
@@ -635,12 +635,7 @@
           0,
           0
         ],
-        "printful-359095524": [
-          1,
-          0,
-          0
-        ],
-        "interestprint-design-mens-casual-long-sleeve-shirt": [
+        "interestprint-design-mens-long-sleeve-flap-pocket-shirt": [
           1,
           0,
           0
@@ -650,7 +645,12 @@
           0,
           0
         ],
-        "interestprint-design-mens-long-sleeve-flap-pocket-shirt": [
+        "interestprint-design-mens-casual-long-sleeve-shirt": [
+          1,
+          0,
+          0
+        ],
+        "printful-359095524": [
           1,
           0,
           0
@@ -659,15 +659,15 @@
     },
     {
       "fecha": "2026-12-10",
-      "visitantes": 6,
-      "sesiones": 6,
-      "paginas": 5,
-      "fichas": 6,
+      "visitantes": 7,
+      "sesiones": 7,
+      "paginas": 6,
+      "fichas": 7,
       "carritos": 0,
       "pagar": 0,
       "intentos": 0,
       "prod": {
-        "printify-6b0e17ec214056452001b42a": [
+        "printify-6b0a23625345eefc050c9328": [
           1,
           0,
           0
@@ -677,7 +677,12 @@
           0,
           0
         ],
-        "printify-6b0a23625345eefc050c9328": [
+        "printify-6b0e17ec214056452001b42a": [
+          1,
+          0,
+          0
+        ],
+        "printify-6b0e181c3e54c7dbe7059ad1": [
           1,
           0,
           0
@@ -687,12 +692,12 @@
           0,
           0
         ],
-        "printful-387730756": [
+        "printify-6b0f646dab3469c58701e652-white": [
           1,
           0,
           0
         ],
-        "printify-6b0e181c3e54c7dbe7059ad1": [
+        "printful-387730756": [
           1,
           0,
           0
