@@ -290,7 +290,8 @@ def feed(lang, products, site, cat_names, rate, excluir=None):
                 f"<link>{site}/p/{p['id']}/?lang={lang}&amp;cur=USD{('&amp;size=' + quote(s)) if s else ''}</link>", f"<g:image_link>{esc(imgs[0])}</g:image_link>",
                 *[f"<g:additional_image_link>{esc(u)}</g:additional_image_link>" for u in imgs[1:10]],
                 "<g:availability>in_stock</g:availability>", "<g:condition>new</g:condition>",
-                f"<g:price>{p['price_usd']:.2f} USD</g:price>",
+                # con tachado válido: precio normal + sale_price; sin él, solo el precio real (el rebajado)
+                f"<g:price>{(o['price_usd'] if o and not o.get('ref_price_usd') else p['price_usd']):.2f} USD</g:price>",
                 "<g:brand>DAZMOND &amp; Co.</g:brand>", "<g:identifier_exists>no</g:identifier_exists>",
                 f"<g:product_type>{esc(cat)}</g:product_type>", "<g:age_group>adult</g:age_group>",
                 f"<g:gender>{gender}</g:gender>",
@@ -307,7 +308,7 @@ def feed(lang, products, site, cat_names, rate, excluir=None):
             if s:
                 parts.append(f"<g:size>{esc(s)}</g:size>")
             parts.extend(dest)
-            if o:
+            if o and o.get("ref_price_usd"):
                 start = NOW.strftime("%Y-%m-%dT00:00+0000")
                 end = f"{o.get('ends') or (NOW + timedelta(days=7)).strftime('%Y-%m-%d')}T23:59+0000"
                 parts.append(f"<g:sale_price>{o['price_usd']:.2f} USD</g:sale_price>")

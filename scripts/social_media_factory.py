@@ -173,7 +173,7 @@ def build_video(lang, items, camp, cfg, photos):
                      "hot": "In high demand", "new": "New"}}[lang]
     for i, p in enumerate(items):
         o = p.get("offer")
-        price = money(o["price_usd"], lang, rate) + f"   ·   -{o['pct']}%" if o else money(p["price_usd"], lang, rate)
+        price = money(o["price_usd"], lang, rate) + (f"   ·   -{o['pct']}%" if o.get("pct") else "") if o else money(p["price_usd"], lang, rate)
         clip = os.path.join(TMP, f"c{lang}{i}.mp4")
         product_clip(clip, photos[i] or placeholder(i, 1080, 1440), p[f"name_{lang}"], price,
                      badges.get(p.get("badge") or "", ""), sec, i)
@@ -210,7 +210,7 @@ def build_post(lang, i, p, photo, camp, cfg):
         "drawbox=x=40:y=40:w=iw-80:h=ih-80:color=0xC5A05988:t=2",
         draw(txt(f"ig_e{lang}{i}.txt", eyebrow), 24, PEARL, 1100),
         draw(txt(f"ig_n{lang}{i}.txt", name), name_size(name, 56, 1000), GOLD, 1145),
-        draw(txt(f"ig_p{lang}{i}.txt", price + (f"  ·  -{o['pct']}%" if o else "")), 34, "0xF5F1E8", 1220),
+        draw(txt(f"ig_p{lang}{i}.txt", price + (f"  ·  -{o['pct']}%" if o and o.get("pct") else "")), 34, "0xF5F1E8", 1220),
         draw(txt(f"ig_u{lang}{i}.txt", "DAZMOND.COM"), 22, GOLD2, 1280),
     ]
     out = os.path.join(OUT, f"foto_{lang}_{i + 1}.jpg")

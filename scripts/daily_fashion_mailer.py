@@ -110,8 +110,10 @@ def build_html(lang, items, cfg, camp=None):
     for p in items:
         name = html.escape(p.get(f"name_{lang}", p.get("name_en", "")))
         o = p.get("offer")
-        price = (f'{fmt(o["price_usd"], lang, rate)} <s style="color:#666">{fmt(o["ref_price_usd"], lang, rate)}</s>'
-                 if o else fmt(p["price_usd"], lang, rate))
+        if o and o.get("ref_price_usd"):
+            price = f'{fmt(o["price_usd"], lang, rate)} <s style="color:#666">{fmt(o["ref_price_usd"], lang, rate)}</s>'
+        else:  # sin tachado válido solo se muestra el precio real
+            price = fmt(o["price_usd"] if o else p["price_usd"], lang, rate)
         imgs = p.get("display_images") or []
         img = imgs[0] if imgs else ""
         if img and not img.startswith("http"):

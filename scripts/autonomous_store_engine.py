@@ -41,7 +41,7 @@ import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from dz_common import env, envio_veraz, load_json as _lj, printful, printify, printify_shop_id, request, save_json as _sj, stripe  # noqa: E402
+from dz_common import env, envio_veraz, tachado_bloqueado, load_json as _lj, printful, printify, printify_shop_id, request, save_json as _sj, stripe  # noqa: E402
 import ai_vision  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -1488,6 +1488,8 @@ def apply_offer(p, camp, cfg):
         if margin >= o.get("min_margin_after_discount_pct", 15) and offer - cost - fees >= o.get("min_profit_after_discount_usd", 4):
             p["offer"] = {"price_usd": float(offer), "ref_price_usd": ref,
                           "pct": round((ref - offer) / ref * 100), "campaign": camp["id"], "ends": camp.get("ends")}
+            if tachado_bloqueado(p["id"]):  # precio_referencia.py: el «antes» aún no se ha cobrado el tiempo exigido
+                p["offer"].update(ref_price_usd=None, pct=None, sin_tachado=True)  # se queda el precio rebajado, sin tachado
             return
 
 
