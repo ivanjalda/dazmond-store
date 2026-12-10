@@ -27,10 +27,10 @@
  "details_en": "· 85% nylon, 15% spandex\n· Snug and seamless fit\n· Made-to-order piece\n· Hand or machine wash with water up to 45 C",
  "details_es": "· 85% nailon, 15% elastano\n· Ajuste ceñido y sin costuras\n· Pieza fabricada bajo demanda\n· Lavar a mano o a máquina con agua a máximo 45 C",
  "display_images": [
-  "assets/products/shop/9fce789d35ddc05cc238.jpg",
   "assets/products/shop/a656b47715bac8bfbc8d.jpg",
   "assets/products/shop/b7c2c8e8640080ee8849.jpg",
   "assets/products/shop/a0cd93d4f8d1e488e7a7.jpg",
+  "assets/products/shop/9fce789d35ddc05cc238.jpg",
   "assets/products/shop/0a0601dd3421bc57c8e5.jpg",
   "assets/products/shop/b23c3902d3322091816c.jpg"
  ],
@@ -57,7 +57,7 @@
  "needs_studio": false,
  "page": true,
  "price_usd": 28.99,
- "rank": 93,
+ "rank": 421,
  "shipping_usd": 8.0,
  "shipping_worst_usd": 12.8,
  "shop_category": "Ropa y accesorios > Prendas de vestir > Ropa interior para chicas",
@@ -73,6 +73,106 @@
    "Largo",
    "Cintura"
   ],
+  "norm": {
+   "alias": [
+    [],
+    [],
+    [],
+    []
+   ],
+   "body": false,
+   "cols": [
+    {
+     "cm": [
+      [
+       20.0,
+       20.0
+      ],
+      [
+       21.0,
+       21.0
+      ],
+      [
+       22.0,
+       22.0
+      ],
+      [
+       23.0,
+       23.0
+      ]
+     ],
+     "en": "Length",
+     "es": "Largo",
+     "in": [
+      [
+       7.9,
+       7.9
+      ],
+      [
+       8.3,
+       8.3
+      ],
+      [
+       8.7,
+       8.7
+      ],
+      [
+       9.1,
+       9.1
+      ]
+     ],
+     "k": "length"
+    },
+    {
+     "cm": [
+      [
+       64.0,
+       64.0
+      ],
+      [
+       68.0,
+       68.0
+      ],
+      [
+       72.0,
+       72.0
+      ],
+      [
+       76.0,
+       76.0
+      ]
+     ],
+     "en": "Waist",
+     "es": "Cintura",
+     "in": [
+      [
+       25.2,
+       25.2
+      ],
+      [
+       26.8,
+       26.8
+      ],
+      [
+       28.3,
+       28.3
+      ],
+      [
+       29.9,
+       29.9
+      ]
+     ],
+     "k": "waist"
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "v": 1
+  },
   "notes_en": "Manual measurement may exist 1-2cm difference. Please check and compare the size carefully before buying.",
   "notes_es": "La medición manual puede presentar una diferencia de 1-2 cm. Verifique y compare la talla cuidadosamente antes de comprar.",
   "rows": [
@@ -97,6 +197,7 @@
     "76cm / 29.9in"
    ]
   ],
+  "source": "proveedor",
   "unit": "cm / in"
  },
  "size_guide": [

@@ -1,0 +1,105 @@
+{
+  "fecha": "2026-12-10",
+  "ultimo": {
+    "acciones": 6,
+    "al_dia": 0,
+    "una_version_atras": 3,
+    "mas_de_una_version_atras": 3,
+    "sin_dato": 0,
+    "fijadas_por_codigo": 0
+  },
+  "detalle": {
+    "acciones": [
+      {
+        "accion": "actions/checkout",
+        "usa": [
+          "v4",
+          "v5"
+        ],
+        "ultima": "v7.0.1",
+        "retraso_mayores": 3,
+        "archivos": [
+          "aprendizaje.yml",
+          "director.yml",
+          "equipo-diario.yml",
+          "medico-y-mejora.yml",
+          "motor-diario.yml",
+          "publicar-web.yml",
+          "tienda-cada-hora.yml"
+        ]
+      },
+      {
+        "accion": "actions/configure-pages",
+        "usa": [
+          "v5"
+        ],
+        "ultima": "v6.0.0",
+        "retraso_mayores": 1,
+        "archivos": [
+          "publicar-web.yml"
+        ]
+      },
+      {
+        "accion": "actions/deploy-pages",
+        "usa": [
+          "v4"
+        ],
+        "ultima": "v5.0.1",
+        "retraso_mayores": 1,
+        "archivos": [
+          "publicar-web.yml"
+        ]
+      },
+      {
+        "accion": "actions/setup-python",
+        "usa": [
+          "v5"
+        ],
+        "ultima": "v7.1.0",
+        "retraso_mayores": 2,
+        "archivos": [
+          "aprendizaje.yml",
+          "director.yml",
+          "equipo-diario.yml",
+          "medico-y-mejora.yml",
+          "motor-diario.yml",
+          "tienda-cada-hora.yml"
+        ]
+      },
+      {
+        "accion": "actions/upload-artifact",
+        "usa": [
+          "v4"
+        ],
+        "ultima": "v7.0.2",
+        "retraso_mayores": 3,
+        "archivos": [
+          "motor-diario.yml"
+        ]
+      },
+      {
+        "accion": "actions/upload-pages-artifact",
+        "usa": [
+          "v4"
+        ],
+        "ultima": "v5.0.0",
+        "retraso_mayores": 1,
+        "archivos": [
+          "publicar-web.yml"
+        ]
+      }
+    ],
+    "nota": "Solo informa: los workflows no se cambian solos."
+  },
+  "historico": [
+    {
+      "acciones": 6,
+      "al_dia": 0,
+      "una_version_atras": 3,
+      "mas_de_una_version_atras": 3,
+      "sin_dato": 0,
+      "fijadas_por_codigo": 0,
+      "fecha": "2026-12-10"
+    }
+  ]
+}

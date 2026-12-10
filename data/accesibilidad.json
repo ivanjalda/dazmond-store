@@ -1,13 +1,13 @@
 {
-  "fecha": "2026-12-09",
+  "fecha": "2026-12-10",
   "ultimo": {
     "contrastes_revisados": 9,
     "contrastes_malos": 0,
     "peor_contraste": 7.57,
     "fallos_nombre_idioma": 0,
-    "reglas_letra_pequena": 33,
+    "reglas_letra_pequena": 36,
     "reglas_letra_grave": 4,
-    "total_fallos": 33
+    "total_fallos": 36
   },
   "detalle": {
     "contraste": [
@@ -208,10 +208,22 @@
       {
         "selector": ".plog",
         "px": 11.5
+      },
+      {
+        "selector": ".plazo-bar",
+        "px": 11.0
+      },
+      {
+        "selector": ".assure li:before",
+        "px": 10.0
+      },
+      {
+        "selector": ".sbar-p small",
+        "px": 10.5
       }
     ],
     "propuestas": [
-      "subir a 12 px o más las 33 reglas de letra pequeña (las de menos de 10 px primero: 4)"
+      "subir a 12 px o más las 36 reglas de letra pequeña (las de menos de 10 px primero: 4)"
     ]
   },
   "historico": [
@@ -234,6 +246,16 @@
       "reglas_letra_grave": 4,
       "total_fallos": 33,
       "fecha": "2026-12-09"
+    },
+    {
+      "contrastes_revisados": 9,
+      "contrastes_malos": 0,
+      "peor_contraste": 7.57,
+      "fallos_nombre_idioma": 0,
+      "reglas_letra_pequena": 36,
+      "reglas_letra_grave": 4,
+      "total_fallos": 36,
+      "fecha": "2026-12-10"
     }
   ]
 }

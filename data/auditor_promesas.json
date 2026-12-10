@@ -1,0 +1,71 @@
+{
+  "fecha": "2026-12-10",
+  "ultimo": {
+    "textos_revisados": 1357,
+    "promesas_graves": 0,
+    "avisos": 465,
+    "corregidos_archivos": 0,
+    "corregidas_fichas": 7475
+  },
+  "detalle": {
+    "reglas": {
+      "origen_artesania": {
+        "grave": false,
+        "explicacion": "dice dónde o cómo se fabrica y no hay dato que lo respalde (las piezas se hacen bajo pedido con proveedores)",
+        "frases_distintas": 10,
+        "paginas": 10,
+        "ejemplos": [
+          {
+            "archivo": "p/shopify-zuecos-de-espuma-daz-america/index.html",
+            "texto": "— Redefina el confort cotidiano con esta silueta artesanal. Elaborados íntegramente en espuma EVA de alta de",
+            "clave": "6739072bdd28"
+          },
+          {
+            "archivo": "p/printful-353391864-black/index.html",
+            "texto": "e bajo pedido en un proceso que prioriza el rigor artesanal. Disponibles con envío internacional para asegura",
+            "clave": "6fb599020c87"
+          },
+          {
+            "archivo": "p/shopify-zapatillas-de-cana-alta-dazmond-luxury-art-blanco/index.html",
+            "texto": "cable entre confort contemporáneo y sofisticación artesanal. Cada par se elabora exclusivamente bajo pedido p",
+            "clave": "00849cd6a949"
+          }
+        ]
+      },
+      "precio_desde": {
+        "grave": false,
+        "explicacion": "«desde $36» no coincide con la pieza más barata ($14.99)",
+        "frases_distintas": 455,
+        "paginas": 407,
+        "ejemplos": [
+          {
+            "archivo": "p/printful-388090129-khaki/index.html",
+            "texto": "acked international shipping. From $36.00. Shop now. product DAZMOND &",
+            "clave": "ef14f1c7032c"
+          },
+          {
+            "archivo": "p/printful-388090129-khaki/index.html",
+            "texto": "acked international shipping. From $36.00. Shop now. en_US es_US https:",
+            "clave": "a6c59030270c"
+          },
+          {
+            "archivo": "p/shopify-design-women-s-long-sleeve-v-neck-ruffle-mini-dress-8/index.html",
+            "texto": "acked international shipping. From $23.99. product DAZMOND & Co. 23.99",
+            "clave": "3ee18158eec7"
+          }
+        ]
+      }
+    },
+    "claves_graves": []
+  },
+  "historico": [
+    {
+      "textos_revisados": 1357,
+      "promesas_graves": 0,
+      "avisos": 465,
+      "corregidos_archivos": 0,
+      "corregidas_fichas": 7475,
+      "fecha": "2026-12-10"
+    }
+  ]
+}

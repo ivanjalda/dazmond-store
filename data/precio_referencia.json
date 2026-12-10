@@ -1,0 +1,36 @@
+{
+  "fecha": "2026-12-10",
+  "ultimo": {
+    "en_campana": 545,
+    "tachado_ok": 543,
+    "sin_tachado": 2,
+    "nuevas_sin_tachado": 2,
+    "tachado_recuperado": 0,
+    "piezas_en_historial": 2775
+  },
+  "detalle": {
+    "bloqueadas": {
+      "printify-6b08d1ecf7ed4c973b05978a": {
+        "motivo": "solo 13 días cobrado a $51.99 (se exigen 14)",
+        "desde": "2026-12-10"
+      },
+      "printify-6b08d1e9edc552ae3508a8f0": {
+        "motivo": "solo 13 días cobrado a $45.99 (se exigen 14)",
+        "desde": "2026-12-10"
+      }
+    },
+    "minimo_dias_cobrado": 14,
+    "ventana_dias": 30
+  },
+  "historico": [
+    {
+      "en_campana": 545,
+      "tachado_ok": 543,
+      "sin_tachado": 2,
+      "nuevas_sin_tachado": 2,
+      "tachado_recuperado": 0,
+      "piezas_en_historial": 2775,
+      "fecha": "2026-12-10"
+    }
+  ]
+}

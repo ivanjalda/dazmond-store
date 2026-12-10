@@ -1,0 +1,91 @@
+{
+  "fecha": "2026-12-10",
+  "ultimo": {
+    "piezas": 1075,
+    "piezas_con_destacados_en": 1075,
+    "puntos_medios_en": 4.33,
+    "con_composicion_en": 514,
+    "piezas_con_destacados_es": 1075,
+    "puntos_medios_es": 4.31,
+    "con_composicion_es": 412,
+    "articulos_en": 7103,
+    "articulos_con_highlight_en": 7103,
+    "highlights_fuera_de_rango_en": 0,
+    "articulos_es": 7103,
+    "articulos_con_highlight_es": 7103,
+    "highlights_fuera_de_rango_es": 0,
+    "productos_con_error_grave": 3,
+    "errores_de_destacados": 0,
+    "catalogo_valido": true
+  },
+  "detalle": {
+    "ejemplos": [
+      {
+        "id": "printify-6b18a534b845db90f10a58f2",
+        "idioma": "en",
+        "highlights": [
+          "Made to order, just for you",
+          "Available in sizes S to 5XL",
+          "Tracked shipping included to the US, Canada and Spain"
+        ],
+        "detalles": [
+          {
+            "section_name": "Product",
+            "attribute_name": "Color",
+            "attribute_value": "Black"
+          },
+          {
+            "section_name": "Product",
+            "attribute_name": "Sizes",
+            "attribute_value": "M, L, XL, S, 2XL, 4XL, 5XL, 3XL"
+          },
+          {
+            "section_name": "Product",
+            "attribute_name": "Production",
+            "attribute_value": "Made to order"
+          },
+          {
+            "section_name": "Materials and care",
+            "attribute_name": "Composition",
+            "attribute_value": "unspecified"
+          },
+          {
+            "section_name": "Shipping",
+            "attribute_name": "Delivery",
+            "attribute_value": "Made in 2-7 business days, delivered with tracking in 5-15 business days"
+          }
+        ]
+      }
+    ],
+    "errores_de_destacados": {},
+    "errores_graves_por_tipo": {
+      "descripcion_idioma": 1,
+      "precio_distinto": 2
+    }
+  },
+  "historico": [
+    {
+      "piezas": 1075,
+      "piezas_con_destacados_en": 1075,
+      "puntos_medios_en": 4.33,
+      "con_composicion_en": 514,
+      "piezas_con_destacados_es": 1075,
+      "puntos_medios_es": 4.31,
+      "con_composicion_es": 412,
+      "articulos_en": 7103,
+      "articulos_con_highlight_en": 7103,
+      "highlights_fuera_de_rango_en": 0,
+      "articulos_es": 7103,
+      "articulos_con_highlight_es": 7103,
+      "highlights_fuera_de_rango_es": 0,
+      "productos_con_error_grave": 3,
+      "errores_de_destacados": 0,
+      "catalogo_valido": true,
+      "fecha": "2026-12-10"
+    }
+  ],
+  "contadores": {
+    "vueltas": 1
+  },
+  "completo": true
+}
