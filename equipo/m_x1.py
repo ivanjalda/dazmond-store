@@ -338,7 +338,7 @@ def ofertas_de_entrada():
     m = marca()
     t = m.get("tipo", "")
     recursos = [{"nombre": "Size & Fit Guide", "gancho": f"Order your {m['nombre_corto']} size right the first time", "contenido": ["Tabla en pulgadas por categoría", "Cómo medirse en 3 pasos", "Qué tallas piden más clientes"], "piezas": [p["id"] for p in _top(4)]},
-                {"nombre": "Training Wardrobe Checklist" if t == "deporte" else "Style & Gift Guide", "gancho": "The 7 pieces that cover every week" if t == "deporte" else "Quiet-luxury picks for every occasion", "contenido": ["7 piezas clave", "Cómo combinarlas", "Cuidado de las prendas"], "piezas": [p["id"] for p in _top(4)]}]
+                {"nombre": "Training Wardrobe Checklist" if t == "deporte" else "Style & Gift Guide", "gancho": "The 7 pieces that cover every week" if t == "deporte" else ("Quiet-luxury picks for every occasion" if t == "lujo" else "Picks for every occasion"), "contenido": ["7 piezas clave", "Cómo combinarlas", "Cuidado de las prendas"], "piezas": [p["id"] for p in _top(4)]}]
     propuesta("recursos_entrada.json", {"fecha": HOY, "regla": "Recurso gratuito, sin cambiar precios ni cupones", "recursos": recursos})
     return r(f"{len(recursos)} recursos gratuitos de captación diseñados con piezas reales.", ["Maquetar el primer recurso en un PDF con el logo de la marca"], {"recursos": [x["nombre"] for x in recursos]}, "\n".join(f"- {x['nombre']}: {x['gancho']}" for x in recursos))
 
