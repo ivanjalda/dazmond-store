@@ -1,0 +1,112 @@
+{
+  "actualizado": "2026-12-10 21:13 UTC",
+  "ultimos_7_dias": {
+    "sesiones_medidas": 117,
+    "sesiones_personas": 117,
+    "sesiones_robot_probable": 0,
+    "pct_robot_probable": 0.0,
+    "robots_declarados_cargas": 0,
+    "motivos_declarados": {},
+    "zonas_en_rafaga": {}
+  },
+  "ultimos_30_dias": {
+    "sesiones_medidas": 117,
+    "sesiones_personas": 117,
+    "sesiones_robot_probable": 0,
+    "pct_robot_probable": 0.0,
+    "robots_declarados_cargas": 0,
+    "motivos_declarados": {},
+    "zonas_en_rafaga": {}
+  },
+  "umbrales": {
+    "rafaga_min_visitas_0s": 5,
+    "rafaga_ratio_sesiones_zona": 0.5,
+    "centro_datos_min": 2,
+    "zonas_centro_datos": [
+      "Etc/GMT",
+      "Etc/UTC",
+      "Etc/Universal",
+      "Etc/Zulu",
+      "GMT",
+      "UTC",
+      "Universal",
+      "Zulu",
+      "na"
+    ]
+  },
+  "nota": "Estimación sin IP ni datos personales: «centro de datos» se deduce de la zona horaria UTC y la «ciudad» es la zona horaria. El embudo usa solo personas (sesiones − robots probables). Antes de la primera medición con robots (10/12/2026) las cifras no traen esta separación.",
+  "historial": [
+    {
+      "sesiones_bruto": 6,
+      "visitantes_bruto": 6,
+      "paginas_bruto": 7,
+      "visitas_0s": 0,
+      "sospechosos": 0,
+      "zonas_en_rafaga": [],
+      "robots_declarados": 0,
+      "motivos": {},
+      "robots_total": 0,
+      "fecha": "2026-12-05"
+    },
+    {
+      "sesiones_bruto": 27,
+      "visitantes_bruto": 27,
+      "paginas_bruto": 33,
+      "visitas_0s": 0,
+      "sospechosos": 0,
+      "zonas_en_rafaga": [],
+      "robots_declarados": 0,
+      "motivos": {},
+      "robots_total": 0,
+      "fecha": "2026-12-06"
+    },
+    {
+      "sesiones_bruto": 31,
+      "visitantes_bruto": 31,
+      "paginas_bruto": 30,
+      "visitas_0s": 0,
+      "sospechosos": 0,
+      "zonas_en_rafaga": [],
+      "robots_declarados": 0,
+      "motivos": {},
+      "robots_total": 0,
+      "fecha": "2026-12-07"
+    },
+    {
+      "sesiones_bruto": 24,
+      "visitantes_bruto": 24,
+      "paginas_bruto": 24,
+      "visitas_0s": 0,
+      "sospechosos": 0,
+      "zonas_en_rafaga": [],
+      "robots_declarados": 0,
+      "motivos": {},
+      "robots_total": 0,
+      "fecha": "2026-12-08"
+    },
+    {
+      "sesiones_bruto": 19,
+      "visitantes_bruto": 17,
+      "paginas_bruto": 20,
+      "visitas_0s": 0,
+      "sospechosos": 0,
+      "zonas_en_rafaga": [],
+      "robots_declarados": 0,
+      "motivos": {},
+      "robots_total": 0,
+      "fecha": "2026-12-09"
+    },
+    {
+      "sesiones_bruto": 10,
+      "visitantes_bruto": 10,
+      "paginas_bruto": 10,
+      "visitas_0s": 0,
+      "sospechosos": 0,
+      "zonas_en_rafaga": [],
+      "robots_declarados": 0,
+      "motivos": {},
+      "robots_total": 0,
+      "fecha": "2026-12-10"
+    }
+  ]
+}

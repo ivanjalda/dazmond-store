@@ -1,0 +1,17 @@
+{
+  "actualizado": "2026-12-10 21:13 UTC",
+  "muestreo": "20 % de las sesiones",
+  "umbrales_google": {
+    "lcp_s": 2.5,
+    "cls": 0.1,
+    "inp_ms": 200
+  },
+  "min_informes_por_grupo": 30,
+  "informes_7d": 0,
+  "ultimos_7_dias": {},
+  "ultimos_30_dias": {},
+  "avisos": {},
+  "historial": [],
+  "nota": "Mide clientes reales (LCP, CLS, INP), complementa a velocidad_web.py (laboratorio). Percentil 75 estimado por tramos; la página se toma al entrar (los cambios dentro de la tienda cuentan para la página de entrada). Anónimo.",
+  "mensaje": "Todavía no hay informes de velocidad (empiezan al publicarse la nueva web)."
+}
