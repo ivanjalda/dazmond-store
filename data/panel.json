@@ -1,15 +1,15 @@
 {
   "key": "",
   "owner": "891c8a9d330d7ced174a2a53929b4b26e365eca63e3fd0649e6c10ab07123735",
-  "updated": "2026-12-10 00:47 UTC",
+  "updated": "2026-12-10 01:47 UTC",
   "totals": {
     "catalogo": 2775,
-    "a_la_vista": 1048,
-    "disenos_a_la_vista": 660,
-    "ocultos": 1727,
+    "a_la_vista": 1054,
+    "disenos_a_la_vista": 664,
+    "ocultos": 1721,
     "ia_revisados": 2709,
     "ia_pendientes": 0,
-    "con_boton_de_pago": 1048,
+    "con_boton_de_pago": 1054,
     "sin_boton_de_pago": 0,
     "seccion_dudosa": 0,
     "ventas_30_dias": 0,
@@ -17,9 +17,9 @@
     "fotos_de_campana": 0
   },
   "reasons": {
-    "Oculto": 370,
+    "Oculto": 373,
     "Vigilante": 1,
-    "Archivado": 456,
+    "Archivado": 447,
     "Ya no está en el proveedor": 100,
     "No es un producto (venía de Shopify)": 1,
     "Lo quitaste tú (AGOTADO)": 799
@@ -30,16 +30,16 @@
       "ocultos": 350
     },
     "Printful": {
-      "visibles": 633,
-      "ocultos": 136
+      "visibles": 634,
+      "ocultos": 135
     },
     "Shopify": {
-      "visibles": 208,
-      "ocultos": 917
+      "visibles": 211,
+      "ocultos": 914
     },
     "InterestPrint": {
-      "visibles": 133,
-      "ocultos": 324
+      "visibles": 135,
+      "ocultos": 322
     }
   },
   "guard": [
@@ -2264,6 +2264,15 @@
       "why": "Oculto"
     },
     {
+      "id": "shopify-summer-travel-invitation-advert-background-with-empty-space-199255865-jpg-womens-all-over-print-hawaiian-shirt-model-t58-2made-in-queens",
+      "n": "Camisa Hawaiana Geométrica Rosa DAZ · Multi",
+      "s": "Shopify",
+      "img": "assets/products/shop/0c3a2dedd8de60d2e46a.jpg",
+      "c": "hombre/camisas",
+      "pr": 37.99,
+      "why": "Oculto"
+    },
+    {
       "id": "shopify-un-logo-de-diamante-en-negro-y-dorado-lujo-arte-simple-complejo-removebg-preview-womens-all-over-print-hawaiian-shirt-model-t58-2made-in-queens",
       "n": "Camisa Hawaiana Geométrica Rosa DAZ · Multicolor",
       "s": "Shopify",
@@ -2300,6 +2309,15 @@
       "why": "Oculto"
     },
     {
+      "id": "shopify-watercolor-hand-drawn-flowers-of-sakura-on-white-background-seamless-393637981-jpg-womens-all-over-print-hawaiian-shirt-model-t58-2made-in-queens",
+      "n": "Camisa Hawaiana Geométrica Rosa DAZ · Blanco y Rosa",
+      "s": "Shopify",
+      "img": "assets/products/shop/985f4b772c00d1129665.jpg",
+      "c": "mujer/camisas",
+      "pr": 37.99,
+      "why": "Oculto"
+    },
+    {
       "id": "shopify-design-womens-seamless-bramade-in-usa",
       "n": "Sujetador sin costuras esencial negro · Negro",
       "s": "Shopify",
@@ -2307,6 +2325,15 @@
       "c": "mujer/ropa-interior",
       "pr": 30.99,
       "why": "Vigilante: repetido de shopify-design-womens-boxer-briefmade-in-usa"
+    },
+    {
+      "id": "shopify-design-womens-seamless-bramade-in-usa-2",
+      "n": "Sujetador sin costuras negro",
+      "s": "Shopify",
+      "img": "assets/products/shop/fdb8263d444250a51f15.jpg",
+      "c": "mujer/ropa-interior",
+      "pr": 30.99,
+      "why": "Oculto"
     },
     {
       "id": "interestprint-un-logo-de-diamante-en-negro-y-dorado-lujo-arte-simple-removebg-preview-mens-cotton-padded-shoes-model-19292",
@@ -3530,7 +3557,16 @@
       "img": "https://images-api.printify.com/mockup/6b18b3514ec5fb41f309d494/63353/99207/grand-lattice-202612042-pattern-necktie.jpg?camera_label=front",
       "c": "hombre/corbatas",
       "pr": 31.99,
-      "why": "Archivado: revision"
+      "why": "Archivado: calidad"
+    },
+    {
+      "id": "printify-6b19f6a17ff30dba3900b6a0",
+      "n": "Camiseta Maison Logo II",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b19f6a17ff30dba3900b6a0/18102/102044/maison-logo-ii-jersey-tee.jpg?camera_label=front-2",
+      "c": "hombre/camiseta",
+      "pr": 37.99,
+      "why": "Archivado: calidad"
     },
     {
       "id": "printify-6b17538ac195ccefc1026b17",
@@ -3540,15 +3576,6 @@
       "c": "hombre/corbatas",
       "pr": 31.99,
       "why": "Archivado: calidad"
-    },
-    {
-      "id": "printify-6b18a534b845db90f10a58f2",
-      "n": "Sudadera Dazmond Bold Logo II",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b18a534b845db90f10a58f2/32920/98424/bold-logo-ii-hoodie.jpg?camera_label=front",
-      "c": "hombre/chandal-sudaderas",
-      "pr": 46.99,
-      "why": "Archivado: aprobacion"
     },
     {
       "id": "printify-6b18a5434ec5fb41f309c26e",
@@ -3584,7 +3611,7 @@
       "img": "https://images-api.printify.com/mockup/6b18b34cf1d10165df06049d/62327/3387/d-monogram-iii-mug.jpg?camera_label=front",
       "c": "decor",
       "pr": 51.99,
-      "why": "Archivado: revision"
+      "why": "Archivado: calidad"
     },
     {
       "id": "printify-6b18a53923a19c64ed0dba7f",
@@ -3665,7 +3692,7 @@
       "img": "https://images-api.printify.com/mockup/6b18a569b845db90f10a5937/61882/2577/club-stripe-202612043-pattern-boxer-briefs.jpg?camera_label=front",
       "c": "hombre/ropa-interior",
       "pr": 41.99,
-      "why": "Archivado: revision"
+      "why": "Archivado: aprobacion"
     },
     {
       "id": "printify-6b1753910b3945659f0eb3be-black",
@@ -12029,15 +12056,6 @@
       "why": "Lo quitaste tú (AGOTADO)"
     },
     {
-      "id": "shopify-christmas-seamless-pattern-with-candy-sticks-for-holiday-design-167655107-jpg-womens-all-over-print-hawaiian-shirt-model-t58-2made-in-queens",
-      "n": "Camisa Hawaiana Geométrica Rosa DAZ · White / Green / Red",
-      "s": "Shopify",
-      "img": "assets/products/shop/61b524d099e9b1bfeef6.jpg",
-      "c": "hombre/camisas",
-      "pr": 37.99,
-      "why": "Archivado: imagen"
-    },
-    {
       "id": "shopify-music-notes-abstract-jpg-womens-all-over-print-hawaiian-shirt-model-t58-2made-in-queens",
       "n": "Camisa Hawaiana Geométrica Rosa DAZ · White And Black",
       "s": "Shopify",
@@ -12252,15 +12270,6 @@
       "c": "decor",
       "pr": 32.99,
       "why": "Lo quitaste tú (AGOTADO)"
-    },
-    {
-      "id": "interestprint-design-mens-all-over-print-jacket",
-      "n": "Chaqueta Golden Heritage · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/67b86f5e59b5bb200a76.jpg",
-      "c": "hombre/abrigo-chaqueta-sueter",
-      "pr": 35.99,
-      "why": "Archivado: imagen"
     },
     {
       "id": "printful-353935974-heather-prism-ice-blue",
@@ -13010,15 +13019,6 @@
       "why": "Lo quitaste tú (AGOTADO)"
     },
     {
-      "id": "interestprint-un-diamante-con-fondo-blanco-y-lineas-negras-arte-4-removebg-preview-womens-cotton-padded-shoes-model-19291",
-      "n": "Botines Estilizados de Tiro Alto · Multicolor",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/0b0deb543d3e75afc6f3.jpg",
-      "c": "calzado-mujer/botas-botines",
-      "pr": 45.99,
-      "why": "Archivado: imagen"
-    },
-    {
       "id": "printful-346066674",
       "n": "Bóxer Briefs Bubble Flow",
       "s": "Printful",
@@ -13172,15 +13172,6 @@
       "why": "Archivado: imagen"
     },
     {
-      "id": "printful-348012249",
-      "n": "Taza Obsidian Gloss",
-      "s": "Printful",
-      "img": "https://files.cdn.printful.com/files/dcf/dcfef60ed8f70733331587c8b8006fe1_preview.png",
-      "c": "decor",
-      "pr": 21.99,
-      "why": "Archivado: imagen"
-    },
-    {
       "id": "printful-351512008",
       "n": "Vestido Amber Geometry",
       "s": "Printful",
@@ -13296,15 +13287,6 @@
       "c": "mujer/camisetas-blusas-tops",
       "pr": 31.99,
       "why": "Lo quitaste tú (AGOTADO)"
-    },
-    {
-      "id": "shopify-sombrero-de-pescador-daz",
-      "n": "Sombrero Emerald Horizon",
-      "s": "Shopify",
-      "img": "assets/products/shop/44ee14305a3934a7d2e2.jpg",
-      "c": "hombre/gorro-bufanda",
-      "pr": 30.99,
-      "why": "Archivado: imagen"
     },
     {
       "id": "printful-351736483",
@@ -13658,15 +13640,6 @@
       "why": "Lo quitaste tú (AGOTADO)"
     },
     {
-      "id": "shopify-celebratory-background-with-bright-neon-stripes-of-light-for-christmas-design-713731378-jpg-mens-blazer-model-h64",
-      "n": "Blazer Estampado de Lujo DAZ · Azul",
-      "s": "Shopify",
-      "img": "assets/products/shop/1639c2aded1cb85dacd3.jpg",
-      "c": "hombre/americana-blazer",
-      "pr": 46.99,
-      "why": "Archivado: imagen"
-    },
-    {
       "id": "shopify-polo-de-algodon-daz-bordado-azul",
       "n": "Polo de Algodón Bordado DAZ · Azul",
       "s": "Shopify",
@@ -13710,33 +13683,6 @@
       "c": "hombre/polos",
       "pr": 36.99,
       "why": "Lo quitaste tú (AGOTADO)"
-    },
-    {
-      "id": "shopify-ropa-interior-femenina-daz-2",
-      "n": "Braguita Electric Orchid",
-      "s": "Shopify",
-      "img": "assets/products/shop/ebdb2065dd12cf080c76.jpg",
-      "c": "mujer/ropa-interior",
-      "pr": 31.99,
-      "why": "Archivado: imagen"
-    },
-    {
-      "id": "shopify-shutterstock-629995226-jpg-mens-blazer-model-h64",
-      "n": "Blazer Estampado de Lujo DAZ · Azul",
-      "s": "Shopify",
-      "img": "assets/products/shop/5395ad8647a44c643d82.jpg",
-      "c": "hombre/americana-blazer",
-      "pr": 46.99,
-      "why": "Archivado: imagen"
-    },
-    {
-      "id": "shopify-tangas-de-mujer-daz-luxury-1",
-      "n": "Tanga Crimson Glow",
-      "s": "Shopify",
-      "img": "assets/products/shop/6de968abbb8c67f7bbcf.jpg",
-      "c": "mujer/ropa-interior",
-      "pr": 31.99,
-      "why": "Archivado: imagen"
     },
     {
       "id": "shopify-un-logo-de-diamante-en-negro-y-dorado-lujo-arte-simple-complejo-removebg-preview-mens-blazer-model-h64-13",
@@ -15734,25 +15680,18 @@
     "CSV leído: shopify_productos.csv",
     "CSV leído: telegram.csv",
     "Printify: 186 piezas leídas",
-    "Printful: 769 piezas (459 actualizadas ahora)",
-    "⏱ lectura de proveedores: 375 s",
-    "Productos en catálogo: 2775 · a la vista: 1049 · archivados: 1356",
+    "Printful: 769 piezas (0 actualizadas ahora)",
+    "⏱ lectura de proveedores: 24 s",
+    "Productos en catálogo: 2775 · a la vista: 1055 · archivados: 1347",
     "⏱ catálogo, precios y limpieza: 0 s",
     "Stripe: ventas leídas de 0 productos",
     "Firebase: visitas leídas de 2667 piezas",
     "⏱ ventas, visitas y cupones: 4 s",
     "Campaña activa: gala-invierno · 545 ofertas · 24 regalos",
-    "IA: 1 productos revisados (fotos, guía de tallas y textos) · quedan 0",
-    "⏱ revisión con IA: 76 s",
-    "⏱ vigilante: 5 s",
-    "Estudio de fotos: Google no permite crear imágenes con esta clave gratuita hoy. Se reintenta mañana.",
-    "Estudio de fotos: 0 fotos de campaña nuevas (de 1 intentos)",
+    "⏱ revisión con IA: 0 s",
+    "⏱ vigilante: 0 s",
     "⏱ estudio de fotos: 0 s",
-    "Stripe: enlace normal listo para printify-6b19f6a17ff30dba3900b6a0",
-    "Stripe: enlace de oferta listo para printify-6b08d1ecf7ed4c973b05978a",
-    "Stripe: enlace de oferta listo para printify-6b08d1e9edc552ae3508a8f0",
-    "Stripe: 3 productos con enlace de pago nuevo en esta hora",
-    "⏱ enlaces de pago: 2 s",
+    "⏱ enlaces de pago: 0 s",
     "Cambio actualizado: 1 USD = 0.9191 EUR",
     "Listo."
   ]

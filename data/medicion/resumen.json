@@ -1,30 +1,38 @@
 {
-  "actualizado": "2026-12-10 00:58 UTC",
+  "actualizado": "2026-12-10 01:49 UTC",
   "desde": "20261205",
   "hoy": {
-    "visitantes": 0,
-    "visitantes_nuevos": 0,
-    "sesiones": 0,
-    "paginas": 0,
+    "visitantes": 1,
+    "visitantes_nuevos": 1,
+    "sesiones": 1,
+    "paginas": 1,
     "fichas": 0,
     "carritos": 0,
     "pagar_web": 0,
     "sesiones_con_ficha": 0,
     "sesiones_con_carrito": 0,
     "sesiones_con_pagar": 0,
-    "procedencia": {},
-    "dispositivo": {},
-    "idioma": {},
-    "zona_horaria": {},
+    "procedencia": {
+      "directo": 1
+    },
+    "dispositivo": {
+      "movil": 1
+    },
+    "idioma": {
+      "en": 1
+    },
+    "zona_horaria": {
+      "America/Los_Angeles": 1
+    },
     "productos_mas_vistos": [],
     "productos_en_carrito": [],
     "productos_a_pagar": []
   },
   "ultimos_7_dias": {
-    "visitantes": 105,
-    "visitantes_nuevos": 105,
-    "sesiones": 107,
-    "paginas": 114,
+    "visitantes": 106,
+    "visitantes_nuevos": 106,
+    "sesiones": 108,
+    "paginas": 115,
     "fichas": 77,
     "carritos": 0,
     "pagar_web": 0,
@@ -33,20 +41,20 @@
     "sesiones_con_pagar": 0,
     "procedencia": {
       "facebook": 57,
-      "directo": 44,
+      "directo": 45,
       "google": 5,
       "utm_threads": 1
     },
     "dispositivo": {
-      "movil": 43,
+      "movil": 44,
       "ordenador": 64
     },
     "idioma": {
-      "en": 100,
+      "en": 101,
       "es": 7
     },
     "zona_horaria": {
-      "America/Los_Angeles": 59,
+      "America/Los_Angeles": 60,
       "Asia/Shanghai": 18,
       "America/New_York": 15,
       "UTC": 4,
@@ -81,15 +89,15 @@
         5
       ],
       [
-        "Vestido Mini Crimson Nebula",
-        4
-      ],
-      [
         "Túnica Dandelion Breeze Asimétrica",
         4
       ],
       [
         "Blusa de Terciopelo de Seda Golden Heraldry",
+        4
+      ],
+      [
+        "Vestido Mini Crimson Nebula",
         4
       ],
       [
