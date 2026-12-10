@@ -52,7 +52,7 @@ def web_dia(cfg, day):
     for key, n in raw.items():
         grupo, _, resto = key.partition("__")
         g = out.setdefault(grupo, {"tot": {}, "src": {}, "dev": {}, "lang": {}, "tz": {},
-                                   "item_ficha": {}, "item_carrito": {}, "item_pagar": {}})
+                                   "item_ficha": {}, "item_carrito": {}, "item_pagar": {}, "item_intento": {}})
         partes = resto.split("__", 1)
         if len(partes) == 2 and partes[0] in g:
             g[partes[0]][partes[1]] = g[partes[0]].get(partes[1], 0) + n
@@ -62,7 +62,7 @@ def web_dia(cfg, day):
 
 
 def sumar(dias):
-    tot = {"tot": {}, "src": {}, "dev": {}, "lang": {}, "tz": {}, "item_ficha": {}, "item_carrito": {}, "item_pagar": {}}
+    tot = {"tot": {}, "src": {}, "dev": {}, "lang": {}, "tz": {}, "item_ficha": {}, "item_carrito": {}, "item_pagar": {}, "item_intento": {}}
     for d in dias:
         for sec, vals in d.items():
             for k, v in vals.items():
@@ -140,6 +140,7 @@ def main():
         return {"visitantes": tt.get("visitantes", 0), "visitantes_nuevos": tt.get("visitantes_nuevos", 0),
                 "sesiones": tt.get("sesiones", 0), "paginas": tt.get("paginas", 0), "fichas": tt.get("fichas", 0),
                 "carritos": tt.get("carritos", 0), "pagar_web": tt.get("pagar_web", 0),
+                "intentos_sin_talla": tt.get("intentos_talla", 0),
                 "sesiones_con_ficha": tt.get("ses_ficha", 0), "sesiones_con_carrito": tt.get("ses_carrito", 0),
                 "sesiones_con_pagar": tt.get("ses_pagar", 0),
                 "procedencia": dict(top(t["src"], 20)), "dispositivo": t["dev"], "idioma": dict(top(t["lang"], 10)),

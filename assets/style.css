@@ -375,3 +375,16 @@ h1,h2,h3,h4{font-family:var(--serif);font-weight:400;color:var(--gold);letter-sp
 @media(max-width:760px){.trust{grid-template-columns:repeat(2,1fr)}.trust>div:nth-child(2){border-right:0}.trust>div:nth-child(-n+2){border-bottom:1px solid var(--line)}}
 .plazo-bar{width:100%;padding:6px 14px;text-align:center;font-size:11px;line-height:1.4;letter-spacing:.08em;color:var(--pearl);background:var(--bg);border-bottom:1px solid var(--line)}
 .plazo-bar[data-estado="ok"]{color:var(--gold)}
+
+/* Ficha: confianza junto al botón y barra de compra fija en móvil */
+.assure{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:6px;font-size:12px;line-height:1.5;color:var(--pearl);letter-spacing:.02em}
+.assure li{padding-left:18px;position:relative}
+.assure li:before{content:'\2726';position:absolute;left:0;color:var(--gold);font-size:10px;top:2px}
+.assure a{color:var(--gold);text-decoration:underline;text-underline-offset:3px}
+.sbar{position:fixed;left:0;right:0;bottom:0;z-index:70;display:none;align-items:center;gap:14px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:#000;border-top:1px solid var(--gold);box-shadow:0 -8px 24px rgba(0,0,0,.6)}
+.sbar-p{display:flex;flex-direction:column;gap:2px;flex:1;min-width:0}
+.sbar-p b{font-weight:400;color:var(--gold);font-size:16px;letter-spacing:.08em}
+.sbar-p b s{font-size:.75em}
+.sbar-p small{color:var(--pearl);font-size:10.5px;letter-spacing:.04em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sbar .btn{flex:0 0 auto;min-width:150px;padding:14px 22px;text-align:center}
+@media(max-width:759px){.sbar.on{display:flex}body.has-sbar{padding-bottom:78px}body.has-sbar .toast{bottom:92px}.gallery .shot{aspect-ratio:4/5}}

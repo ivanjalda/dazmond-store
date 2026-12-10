@@ -47,7 +47,7 @@
       multi_note: 'Cada pieza se paga en su propia página segura de Stripe.',
       fx_note: 'El cobro se realiza en USD. El importe en EUR es orientativo.',
       add: 'Añadir a mi selección', buy: 'Comprar ahora', added: 'Añadido a tu selección',
-      size: 'Talla', choose_size: 'Elige tu talla', size_conf: 'En el pago seguro vuelves a marcar la misma talla.', soon: 'Disponible muy pronto',
+      size: 'Talla', choose_size: 'Elige tu talla', as_ship: 'Envío con seguimiento gratis · lista en 2–7 días y entrega en 5–15 días laborables', as_pay: 'Pago seguro con Stripe · tarjeta y carteras digitales', as_care: '¿Llega dañada o defectuosa? Reposición gratis o reembolso completo', as_more: 'Ver envíos y devoluciones', sb_free: 'Envío con seguimiento gratis', size_conf: 'En el pago seguro vuelves a marcar la misma talla.', soon: 'Disponible muy pronto',
       look: 'Completa el Look', all: 'Ver todo', availability: 'Disponibilidad', any: 'Todas',
       instock: 'Disponible', price: 'Precio', min: 'Mín.', max: 'Máx.', sort: 'Ordenar por',
       s_featured: 'Destacados', s_low: 'Precio: menor a mayor', s_high: 'Precio: mayor a menor', s_new: 'Novedades',
@@ -123,7 +123,7 @@
       multi_note: 'Each piece is paid on its own secure Stripe page.',
       fx_note: 'You are charged in USD. EUR amounts are approximate.',
       add: 'Add to my selection', buy: 'Buy now', added: 'Added to your selection',
-      size: 'Size', choose_size: 'Choose your size', size_conf: 'Select the same size again at secure checkout.', soon: 'Available very soon',
+      size: 'Size', choose_size: 'Choose your size', as_ship: 'Free tracked shipping · made in 2–7 days, delivered in 5–15 business days', as_pay: 'Secure checkout by Stripe · cards and digital wallets', as_care: 'Damaged or defective? Free replacement or full refund', as_more: 'See shipping and returns', sb_free: 'Free tracked shipping', size_conf: 'Select the same size again at secure checkout.', soon: 'Available very soon',
       look: 'Complete the Look', all: 'View all', availability: 'Availability', any: 'All',
       instock: 'In stock', price: 'Price', min: 'Min', max: 'Max', sort: 'Sort by',
       s_featured: 'Featured', s_low: 'Price: low to high', s_high: 'Price: high to low', s_new: 'Newest',
@@ -326,6 +326,7 @@
     const [path, anchor] = raw.split('#');
     const parts = path.split('/').filter(Boolean);
     window.scrollTo(0, 0);
+    try { if (S.sbarObs) S.sbarObs.disconnect(); const sb = document.getElementById('sbar'); if (sb) sb.remove(); document.body.classList.remove('has-sbar'); } catch (e) {}
     if (!parts.length && window.DZ_PRODUCT) productView(window.DZ_PRODUCT);
     else if (!parts.length) homeView();
     else if (parts[0] === 'c') listView(parts[1], parts[2]);
@@ -705,7 +706,7 @@
     document.title = name + ' — DAZMOND & Co.';
     let size = null;
     const list = imgs(p).length ? imgs(p) : [null];
-    const shots = list.map(u => `<div class="shot">${u ? `<img src="${esc(u)}" alt="${esc(name)}" decoding="async">` : '<span class="ph" style="font-size:140px">D</span>'}</div>`).join('');
+    const shots = list.map((u, i) => `<div class="shot">${u ? `<img src="${esc(u)}" alt="${esc(name)}" decoding="async"${i ? ' loading="lazy"' : ' fetchpriority="high"'}>` : '<span class="ph" style="font-size:140px">D</span>'}</div>`).join('');
     const look = collapse(picks(p.look).filter(q => (q.cg || q.id) !== (p.cg || p.id)));
     const canBuy = p.available !== false && p.price_usd > 0;
     const c = p.offer && S.camp.active && S.camp[S.lang];
@@ -734,6 +735,7 @@
             <button class="btn btn-block" id="addBtn">${t('add')}</button>` : `<p class="muted">${t('soon')}</p>`}
             <button class="btn btn-block" data-fav="${p.id}" style="border-color:var(--line2)">${S.favs.includes(p.id) ? '♥' : '♡'} ${t('favs')}</button>
           </div>
+          ${canBuy ? `<ul class="assure"><li>${t('as_ship')}</li><li>${t('as_pay')}</li><li>${t('as_care')} · <a href="${BASE}policies/returns/">${t('as_more')}</a></li></ul>` : ''}
           <p class="note" style="margin-top:14px;text-align:center">${t('zoom')}</p>
           <div class="acc">
             <details open><summary>${S.lang === 'es' ? 'Descripción' : 'Description'}</summary><div class="body">${esc(p['desc_' + S.lang] || p.desc_en || '')}</div></details>
@@ -756,8 +758,32 @@
       if (b && window.DZ_PRODUCT === p.id) b.click();
     } catch (e) {}
     const needSize = () => p.sizes && p.sizes.length && !size;
-    if ($('#addBtn')) $('#addBtn').onclick = () => { if (needSize()) { toast(t('choose_size')); return; } addToCart(p.id, size); };
-    if ($('#buyBtn')) $('#buyBtn').onclick = () => { if (needSize()) { toast(t('choose_size')); return; } pay(p); };
+    /* Una sola talla (p. ej. «One Size»): ya viene elegida, el cliente no tiene que hacer nada */
+    if (p.sizes && p.sizes.length === 1 && !size) { const b1 = $('#sizes button'); if (b1) b1.click(); }
+    /* Pulsó comprar sin talla: se cuenta como intento (medición anónima), se lleva a las tallas y se marcan */
+    const askSize = () => {
+      MED.step('intento', p.id); toast(t('choose_size'));
+      const el = $('#sizes');
+      if (el) { try { el.scrollIntoView({ behavior: 'smooth', block: 'center' }); } catch (e) { el.scrollIntoView(); } $$('#sizes button').forEach(x => x.classList.add('hint')); }
+    };
+    const doBuy = () => { if (needSize()) { askSize(); return; } pay(p); };
+    if ($('#addBtn')) $('#addBtn').onclick = () => { if (needSize()) { askSize(); return; } addToCart(p.id, size); };
+    if ($('#buyBtn')) $('#buyBtn').onclick = doBuy;
+    /* Móvil: barra fija abajo con el precio y «Comprar» cuando el botón grande no se ve en pantalla */
+    if (canBuy && $('#buyBtn')) {
+      const bar = document.createElement('div');
+      bar.className = 'sbar'; bar.id = 'sbar';
+      bar.innerHTML = `<div class="sbar-p"><b>${priceHTML(p)}</b><small>${t('sb_free')}</small></div><button type="button" class="btn btn-solid" id="sbarBuy">${t('buy')}</button>`;
+      document.body.appendChild(bar);
+      $('#sbarBuy').onclick = doBuy;
+      if ('IntersectionObserver' in window) {
+        S.sbarObs = new IntersectionObserver(es => {
+          const vis = es[0].isIntersecting;
+          bar.classList.toggle('on', !vis); document.body.classList.toggle('has-sbar', !vis);
+        });
+        S.sbarObs.observe($('#buyBtn'));
+      } else { bar.classList.add('on'); document.body.classList.add('has-sbar'); }
+    }
   }
 
   /* Zoom de alta definición: lupa al pasar el ratón y visor a pantalla completa al tocar */
@@ -1089,7 +1115,7 @@
   /* ---------- Medición comercial v2 (anónima: sin nombres, correos ni direcciones) ----------
      Cuenta por separado: real (clientes), prueba (?prueba=1, solo esa pestaña) e interno (?interno=1, este navegador).
      Robots y navegadores automáticos no se cuentan. Visitante = navegador anónimo; sesión = 30 min sin actividad.
-     Cada ficha / carrito / pagar se cuenta una vez por sesión y producto. Se guarda en Firebase (stats/m2_AAAAMMDD). */
+     Cada ficha / carrito / pagar / intento (pulsó comprar sin elegir talla) se cuenta una vez por sesión y producto. Se guarda en Firebase (stats/m2_AAAAMMDD). */
   const MED = (() => {
     const M = { bucket: 'real', bot: false, ready: false };
     try {
@@ -1166,7 +1192,7 @@
       s.seen = s.seen || {};
       const k = [];
       if (!s.seen[paso]) { s.seen[paso] = 1; k.push('ses_' + paso); }
-      const total = { ficha: 'fichas', carrito: 'carritos', pagar: 'pagar_web' }[paso] || paso;
+      const total = { ficha: 'fichas', carrito: 'carritos', pagar: 'pagar_web', intento: 'intentos_talla' }[paso] || paso;
       if (!s.seen[paso + ':' + id]) { s.seen[paso + ':' + id] = 1; k.push(total, 'item_' + paso + '__' + id); }
       s.t = Date.now(); store.set('dz_ses', s);
       emit(k);

@@ -524,7 +524,7 @@
     }
 
     /* ----- Nunca tapar el botón de compra ----- */
-    var GUARD = '#buyBtn,#addBtn,[data-pay],.drawer-foot .btn';
+    var GUARD = '#buyBtn,#addBtn,[data-pay],.drawer-foot .btn,#sbar.on';
     function hits(el) {
       var r = el.getBoundingClientRect(); if (!r.width || !r.height) return false;
       var els = document.querySelectorAll(GUARD);
