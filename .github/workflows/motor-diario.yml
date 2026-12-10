@@ -143,6 +143,13 @@ jobs:
         timeout-minutes: 3
         run: python scripts/peso_datos.py
 
+      - name: 1o. Viralidad (mide lo ya publicado en Instagram y Facebook, solo lectura, aprende qué hora y qué gancho funcionan, apagado solo propone, aviso semanal)
+        continue-on-error: true
+        timeout-minutes: 5
+        env:
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+        run: python scripts/viralidad.py
+
       - name: 2. Informe diario por Telegram
         run: python scripts/daily_report.py
 
