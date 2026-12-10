@@ -36,7 +36,7 @@ jobs:
         run: |
           git config user.name "Maison-bot"
           git config user.email "Maison-bot@users.noreply.github.com"
-          PATHS="equipo INFORME_AL_DIRECTOR.md MOTORES.md llms.txt llms-full.txt 404.html sitemap-equipo.xml find faq new-arrivals feeds/novedades.xml data/seo_aplicado.json data/cobro_publico.json"
+          PATHS="equipo INFORME_AL_DIRECTOR.md MOTORES.md llms.txt llms-full.txt 404.html sitemap-equipo.xml find data/seo_aplicado.json data/cobro_publico.json"
           git add -A $PATHS
           git diff --cached --quiet && exit 0
           git commit -q -m "Equipo Maison: informe al director y motores del día"

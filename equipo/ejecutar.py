@@ -131,7 +131,7 @@ def informe(resultados, seg):
           f"- {len(ok)} motores OK, {len(mal)} con error, {len(resultados)} ejecutados hoy en {seg:.0f} s (el resto descansa por rotación semanal).",
           ] + [f"- ERROR en `{x[0]['id']}`: {x[1]['resumen']}" for x in mal] + [
           "", "## 5. Aplicado en la web hoy / propuestas", "",
-          "- Aplicado en vivo (pasa antes por los filtros de calidad; solo archivos propios del equipo o ya verificados): títulos y descripciones SEO de las fichas, textos alternativos, llms.txt y llms-full.txt, página 404, páginas /find/ (búsquedas de compra), /faq/, /new-arrivals/, sitemap-equipo.xml y feeds/novedades.xml.",
+          "- Aplicado en vivo (pasa antes por los filtros de calidad; solo archivos propios del equipo o ya verificados): títulos y descripciones SEO de las fichas, textos alternativos, llms.txt y llms-full.txt, página 404, páginas /find/ (búsquedas de compra) con su índice y sitemap-equipo.xml.",
           "- Solo propuesta (nunca se aplica solo): precios, packs con descuento, cupones, correos a clientes, publicaciones en redes (van por el aviso de Telegram con «🚫 No publicar»).",
           "", n.firma("direccion")]
     return "\n".join(L) + "\n"

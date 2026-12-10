@@ -1,5 +1,5 @@
 """OLA 150 · parte 2 — CONVERSIÓN, SURTIDO, CONTENIDO QUE POSICIONA y PÁGINAS NUEVAS EN VIVO.
-Aplican en vivo SOLO archivos nuevos propios del equipo (find/, faq/, new-arrivals/, llms-full.txt, sitemap-equipo.xml, feeds/novedades.xml) y solo tras pasar el filtro de calidad.
+Aplican en vivo SOLO archivos nuevos propios del equipo (find/, llms-full.txt, sitemap-equipo.xml) y solo tras pasar el filtro de calidad. (/faq/, /new/, RSS por sección y migas ya los publica otro motor de la web: aquí no se duplican.)
 Todo lo demás es propuesta: precios, pagos, Stripe, cupones, correos a clientes y publicaciones en redes no se tocan."""
 import collections
 import html as _h
@@ -441,7 +441,7 @@ def _pagina(titulo, desc, ruta_url, h1, cuerpo, jsonld=None, noindex=False):
 {'<meta name="robots" content="noindex">' if noindex else ''}<meta property="og:type" content="website"><meta property="og:title" content="{esc(titulo)}"><meta property="og:description" content="{esc(desc)}"><meta property="og:url" content="{esc(canon)}">{f'<meta property="og:image" content="{esc(m["logo"])}">' if m.get("logo") else ''}
 <link rel="stylesheet" href="{css}">{ld}</head>
 <body><header style="padding:16px 20px;border-bottom:1px solid rgba(0,0,0,.08)"><a href="/" style="text-decoration:none;color:inherit;letter-spacing:.12em;text-transform:uppercase">{logo}{esc(m['nombre'])}</a>
-<nav style="float:right"><a href="/shop/">Shop · Tienda</a> &nbsp; <a href="/faq/">FAQ</a> &nbsp; <a href="/new-arrivals/">New</a></nav></header>
+<nav style="float:right"><a href="/shop/">Shop · Tienda</a> &nbsp; <a href="/new/">New</a> &nbsp; <a href="/faq/">FAQ</a></nav></header>
 <main style="width:100%;max-width:1400px;margin:0 auto;padding:32px 20px"><nav aria-label="Breadcrumb" style="font-size:.85rem;opacity:.7"><a href="/">Home</a> › {esc(h1)}</nav><h1>{esc(h1)}</h1>
 {cuerpo}
 <p style="margin-top:40px;font-size:.85rem;opacity:.75">{esc(m['promesa_envio'])} · <a href="/policies/shipping/">Shipping</a> · <a href="/policies/returns/">Returns</a> · <a href="mailto:{esc(m['email'])}">{esc(m['email'])}</a></p></main></body></html>
@@ -512,52 +512,28 @@ def landings_publicar():
         tallas = sorted({x for p in ps for x in (p["sizes"] or []) if x in ORD}, key=ORD.index)
         intro = (f"Browse {len(ps)} {e['kw']}: prices from ${min(precios):.2f} to ${max(precios):.2f}" + (f", in {', '.join(colores[:4])}" if colores else "") + (f", sizes {tallas[0]} to {tallas[-1]}" if len(tallas) > 1 else "") +
                  f". Every piece is made to order for {m['nombre']} and ships with tracking.")
-        cuerpo = f"<p>{esc(intro)}</p>{_tarjetas(ps)}<h2>Frequently asked questions</h2>{faq_html}<p><a class=\"btn btn-solid\" href=\"/shop/\">See the full shop · Ver toda la tienda</a></p>"
+        cuerpo = f"<p>{esc(intro)}</p>{_tarjetas(ps)}<h2>Frequently asked questions</h2>{faq_html}<p>Related: " + " · ".join(f'<a href="/find/{k}/">{esc(v["h1"])}</a>' for k, v in list(estado.items())[:6] if k != slug) + "</p><p><a class=\"btn btn-solid\" href=\"/shop/\">See the full shop · Ver toda la tienda</a></p>"
         ld = [_lista_ld(ps, e["h1"], url), _migas(e["h1"], url), {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in e["faq"]]}]
         escribir(f"find/{slug}/index.html", _pagina(e["title"], e["meta"], url, e["h1"], cuerpo, ld))
         publicadas += 1
+    if estado:
+        hub = "<ul>" + "".join(f'<li><a href="/find/{k}/">{esc(e["h1"])}</a> ({len(e["ids"])} pieces)</li>' for k, e in sorted(estado.items())) + "</ul>"
+        escribir("find/index.html", _pagina(f"Shop by search | {m['nombre_corto']}"[:65], f"Find what you are looking for at {m['nombre']}: curated searches with real pieces. {m['promesa_envio']}"[:160], "/find/", "Shop by search", hub, [_migas("Shop by search", "/find/")]))
     escribir("equipo/memoria/landings_publicadas.json", estado)
     return r(f"{publicadas} páginas de búsqueda publicadas en vivo en /find/ ({nuevas} nuevas hoy, {retiradas} retiradas); borradores rechazados: {dict(rechazadas) or 'ninguno'}.", [], {"publicadas": publicadas, "nuevas": nuevas, "retiradas": retiradas, "rechazos": dict(rechazadas)},
              tabla(["Página", "Productos"], [(f"/find/{s}/", len(e["ids"])) for s, e in list(estado.items())[:10]]))
 
 
-@motor("faq_publica", ES, "Publicador de la página de preguntas frecuentes", "Publica en vivo /faq/ con las respuestas reales de envío, devolución, tallas, pagos y contacto (visibles y en datos estructurados FAQPage) para responder dudas antes de comprar.",
-       "marca (políticas) + config → faq/index.html", "diario", ventas=True)
-def faq_publica():
-    m, c = marca(), cfg()
-    qa = [("How long does delivery take?", m["faq_envio"]), ("Is shipping free?", m["promesa_envio"]), ("What if my order arrives damaged, defective or wrong?", m["faq_devolucion"]),
-          ("Can I return an item if I change my mind?", "Pieces are made to order, so they are not returnable for change of mind. If you are unsure about the size, check the size guide on the product page or write to us before ordering."),
-          ("How do I choose my size?", "Every product page lists the available sizes. Use the size guide and, if you are between sizes, write to us and we will advise."),
-          ("How do I pay?", "Checkout is handled securely by Stripe, with major cards and digital wallets."), ("Do you ship to my country?", "We ship with tracking. If your country is not available at checkout, write to us."),
-          ("How can I contact you?", f"Email {m['email']}. {c.get('company', '')}, {c.get('company_address', '')}.")]
-    cuerpo = "".join(f"<h2>{esc(q)}</h2><p>{esc(a)}</p>" for q, a in qa)
-    ld = [{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in qa]}, _migas("FAQ", "/faq/")]
-    ch = escribir("faq/index.html", _pagina(f"FAQ — shipping, returns and sizing | {m['nombre_corto']}"[:65], f"Answers about delivery, returns, sizing and payment at {m['nombre']}. {m['promesa_envio']}"[:160], "/faq/", "Frequently asked questions", cuerpo, ld))
-    return r(f"/faq/ {'actualizada' if ch else 'al día'} con {len(qa)} respuestas reales y datos FAQPage.", [], {"preguntas": len(qa)})
-
-
-@motor("novedades_publica", ES, "Publicador de novedades", "Publica en vivo /new-arrivals/ con las 24 piezas más recientes que pasan el filtro de foto (una página fresca cada día que Google y los clientes recurrentes pueden visitar).",
-       "catálogo (fecha de alta) → new-arrivals/index.html", "diario", ventas=True)
-def novedades_publica():
-    m = marca()
-    ps = sorted([p for p in _vendibles() if _foto_ok(p)[0]], key=lambda p: (p["created"], puntos(p)), reverse=True)[:24]
-    if len(ps) < 8:
-        return r("Menos de 8 novedades con foto aprobada: no se publica la página.", [], {})
-    cuerpo = f"<p>The latest pieces from {esc(m['nombre'])}, updated {HOY}.</p>{_tarjetas(ps)}"
-    ch = escribir("new-arrivals/index.html", _pagina(f"New arrivals | {m['nombre_corto']}"[:65], f"The newest pieces at {m['nombre']}: {len(ps)} new arrivals, made to order. {m['promesa_envio']}"[:160], "/new-arrivals/", "New arrivals", cuerpo, [_lista_ld(ps, "New arrivals", "/new-arrivals/"), _migas("New arrivals", "/new-arrivals/")]))
-    return r(f"/new-arrivals/ {'actualizada' if ch else 'al día'} con {len(ps)} novedades.", [], {"piezas": len(ps)})
-
-
-@motor("sitemap_equipo", ES, "Generador del mapa de páginas del equipo", "Genera sitemap-equipo.xml con las páginas nuevas del equipo (/find/, /faq/, /new-arrivals/) para que Google y Bing las descubran, y comprueba que robots.txt lo enlaza.",
-       "find/ + faq/ + new-arrivals/ → sitemap-equipo.xml", "diario", ventas=False)
+@motor("sitemap_equipo", ES, "Generador del mapa de páginas del equipo", "Genera sitemap-equipo.xml con las páginas de búsqueda que publica el equipo en /find/ (más su índice) para que Google y Bing las descubran, y comprueba que robots.txt lo enlaza.",
+       "find/ → sitemap-equipo.xml", "diario", ventas=False)
 def sitemap_equipo():
-    for f_ in (landings_publicar, faq_publica, novedades_publica):  # garantiza que las páginas existen antes de listarlas
+    for f_ in (landings_publicar,):  # garantiza que las páginas existen antes de listarlas
         try:
             f_()
         except Exception:
             pass
     urls = []
-    for base in ("find", "faq", "new-arrivals"):
+    for base in ("find",):
         if os.path.isdir(ruta(base)):
             for d, _, fs in os.walk(ruta(base)):
                 if "index.html" in fs:
@@ -586,19 +562,78 @@ def llms_full():
     return r(f"llms-full.txt {'actualizado' if ch else 'al día'}: {min(300, len(_vendibles()))} piezas y {len(cats)} categorías.", [], {"piezas": min(300, len(_vendibles()))})
 
 
-@motor("rss_novedades", G, "Generador del canal RSS de novedades", "Publica feeds/novedades.xml (RSS) con las 30 novedades más recientes y enlaces con UTM: sirve para que Pinterest, Make/Zapier y lectores publiquen solos lo nuevo con el filtro de fotos.",
-       "catálogo → feeds/novedades.xml", "diario", ventas=True)
-def rss_novedades():
+
+
+# ================================================================== sustitutos de lo que otro motor de la web ya publica
+@motor("pinterest_tableros_seo", G, "Arquitecto de tableros de Pinterest", "Redacta título, descripción con palabras clave y secciones de cada tablero de la marca, calcula cuántas piezas reales caben en cada uno y comprueba la reclamación del dominio; distinto de los pines de la semana.",
+       "marca (tableros) + catálogo + portada", "semanal", ventas=True)
+def pinterest_tableros_seo():
+    from m_ventas import _tablero
     m = marca()
-    ps = sorted([p for p in _vendibles() if _foto_ok(p)[0]], key=lambda p: (p["created"], puntos(p)), reverse=True)[:30]
-    items = ""
-    for p in ps:
-        try:
-            fecha = datetime.strptime(p["created"][:10], "%Y-%m-%d").strftime("%a, %d %b %Y 12:00:00 +0000")
-        except ValueError:
-            fecha = NOW.strftime("%a, %d %b %Y 12:00:00 +0000")
-        items += (f"<item><title>{esc(p['name_en'])}</title><link>{esc(_utm(p, 'rss', 'feed', 'novedades'))}</link><guid isPermaLink=\"false\">{esc(p['id'])}</guid><pubDate>{fecha}</pubDate>"
-                  f"<description>{esc((p['desc_en'] or '')[:300])}</description><enclosure url=\"{esc(absoluta(p['img']))}\" type=\"image/jpeg\" length=\"0\"/></item>\n")
-    xml = f'<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>{esc(m["nombre"])} · New arrivals</title><link>{sitio()}/new-arrivals/</link><description>{esc(m["descripcion_ia"])}</description><language>en-us</language>\n{items}</channel></rss>\n'
-    ch = escribir("feeds/novedades.xml", xml)
-    return r(f"feeds/novedades.xml {'actualizado' if ch else 'al día'} con {len(ps)} novedades.", [], {"items": len(ps)})
+    plan = leer("equipo/entrada_rigel/pinterest_plan.json", {}) or {}
+    tableros = plan.get("tableros") or m.get("tableros", [])
+    por = collections.defaultdict(list)
+    for p in _vendibles():
+        gen, cat = categoria_en(p["cat"])
+        por[_tablero(gen, cat, tableros)].append((cat, p))
+    out = []
+    for t in tableros:
+        ps = por.get(t, [])
+        cats = collections.Counter(c for c, _ in ps).most_common(8)
+        kw = ", ".join(c for c, _ in cats[:3]) or t.lower()
+        desc = f"{t}: {kw} by {m['nombre_corto']}. {m['promesa_envio']} {' '.join(m.get('hashtags', [])[:3])}"[:500]
+        out.append({"tablero": t, "titulo": f"{t} | {m['nombre_corto']}"[:100], "descripcion": desc, "secciones": [c.title() for c, _ in cats[:6]], "piezas_reales": len(ps), "portada": [p["id"] for _, p in sorted(ps, key=lambda x: puntos(x[1]), reverse=True)[:3]]})
+    reclamado = "p:domain_verify" in todas().get("index.html", "")
+    propuesta("pinterest_tableros.json", {"fecha": HOY, "dominio_reclamado": reclamado, "tableros": out})
+    vacios = [o["tablero"] for o in out if o["piezas_reales"] < 6]
+    return r(f"{len(out)} tableros redactados con palabras clave; {len(vacios)} con menos de 6 piezas reales; dominio {'reclamado' if reclamado else 'sin reclamar'} en Pinterest.", [f"Reclamar el dominio en Pinterest (gratis) para activar pines enriquecidos"] if not reclamado else ([f"Reforzar el tablero «{vacios[0]}» ({[o['piezas_reales'] for o in out if o['tablero'] == vacios[0]][0]} piezas)"] if vacios else []),
+             {"tableros": len(out), "vacios": vacios, "reclamado": reclamado}, tabla(["Tablero", "Piezas reales", "Secciones"], [(o["tablero"], o["piezas_reales"], ", ".join(o["secciones"][:3])) for o in out]),
+             dueno=[] if reclamado else ["Reclamar el dominio en Pinterest (Ajustes → Reclamar) y pegar la etiqueta p:domain_verify"])
+
+
+@motor("kit_prensa", G, "Redactor del kit de prensa", "Prepara el kit de prensa con datos reales (quiénes somos, categorías, rango de precios, envío), tres correos de presentación (editores de guías de regalo, bloggers de estilo, prensa local) y la lista de fotos aprobadas con logo para adjuntar.",
+       "marca + config + catálogo + filtro de fotos", "semanal", ventas=True)
+def kit_prensa():
+    m, c = marca(), cfg()
+    cat = _vendibles()
+    precios = [p["price"] for p in cat]
+    cats = collections.Counter(categoria_en(p["cat"])[1] for p in cat).most_common(5)
+    fotos = [p for p in sorted(cat, key=puntos, reverse=True) if _foto_ok(p)[0]][:6]
+    sobre = f"{m['nombre']} is operated by {c.get('company', '')} ({c.get('company_address', '')}). {m['descripcion_ia']} Prices from ${min(precios):.0f} to ${max(precios):.0f}; best-represented categories: {', '.join(x for x, _ in cats)}."
+    correos = [("editores de guías de regalo", f"Gift guide suggestion: {fotos[0]['name_en']}", f"Hi, I follow your gift guides. {m['nombre']} makes made-to-order pieces with tracked shipping; the {fotos[0]['name_en']} (${fotos[0]['price']:.0f}) fits your «under ${int(fotos[0]['price'] // 25 * 25 + 25)}» section. Happy to send photos or a sample. {_utm(fotos[0], 'press', 'email', 'giftguide')}"),
+               ("bloggers de estilo", f"Collab idea with {m['nombre_corto']}", f"Hi, I like your style content. We would love to send you a piece to style your way, no strings attached; if you like it, a mention is welcome with a clear #gifted tag (FTC). {sitio()}"),
+               ("prensa local y nicho", f"New brand: {m['nombre']}", f"Short pitch for your readers: {m['descripcion_ia']} Press photos and facts available at your request. Contact: {m['email']}.")]
+    propuesta("kit_prensa.md", f"# {m['nombre']} · kit de prensa ({HOY})\n\n## Sobre la marca\n{sobre}\n\n## Fotos aprobadas (con logo)\n" + "\n".join(f"- {p['name_en']}: {absoluta(p['img'])}" for p in fotos) + "\n\n" + "\n\n".join(f"## Correo para {a}\nAsunto: {b}\n{t}" for a, b, t in correos) +
+              "\n\nNorma: enviar uno a uno desde el correo de la marca, nunca en masa; el dueño aprueba cada envío.\n")
+    return r(f"Kit de prensa listo: texto real de marca, {len(fotos)} fotos aprobadas y {len(correos)} correos de presentación.", ["Enviar el correo para editores de guías de regalo a 5 medios esta semana (a mano)"], {"fotos": len(fotos), "correos": len(correos)}, sobre)
+
+
+ES_CAT = {"camisas": "camisas", "camiseta": "camisetas", "chandal-sudaderas": "sudaderas y chándales", "bolsos-carteras": "bolsos y carteras", "ropa-interior": "ropa interior", "abrigo-chaqueta-sueter": "abrigos y chaquetas",
+          "polos": "polos", "polo": "polos", "sandalias-chanclas-hombre": "sandalias y chanclas", "sandalias-chanclas": "sandalias y chanclas", "camisetas-blusas-tops": "camisetas y blusas", "batas-pijamas": "pijamas y batas",
+          "trajes-bano": "trajes de baño", "banador": "bañadores", "vestidos-monos-petos": "vestidos y monos", "conjuntos": "conjuntos", "falda": "faldas", "gorro-bufanda": "gorros y bufandas", "pantalones": "pantalones",
+          "pantalones-cortos": "pantalones cortos", "zapatillas-hombre": "zapatillas", "zapatillas": "zapatillas", "americana-blazer": "americanas", "camisetas-deportivas": "camisetas deportivas", "mallas-leggings": "mallas",
+          "leggings": "leggings", "chaqueta-sudadera-sueter": "sudaderas y chaquetas", "decor": "decoración del hogar", "botas-botines-hombre": "botas"}
+
+
+@motor("huecos_palabras_clave_es", G, "Cazador de búsquedas en español", "Cruza categoría × género de tu catálogo con las páginas en español que ya existen y lista las búsquedas de compra en español (mercado hispano de EE. UU.) con ≥4 productos y sin página propia; el cazador de palabras clave solo mira inglés.",
+       "catálogo + páginas /tienda/, /regalos/, /es/", "semanal", ventas=True)
+def huecos_palabras_clave_es():
+    m = marca()
+    textos = " ".join(meta_de(h)["title"].lower() + " " + (meta_de(h)["h1"] and "") for k, h in todas().items() if k.split("/")[0] in ("tienda", "regalos", "es", "colecciones"))
+    cnt = collections.Counter()
+    for p in catalogo():
+        g = {"men": "hombre", "women": "mujer"}.get(genero(p["cat"]), "")
+        slug = p["cat"].split("/")[-1]
+        if slug in ES_CAT:
+            cnt[(ES_CAT[slug], g)] += 1
+    filas = []
+    for (cat, g), n_ in cnt.items():
+        if n_ >= 4:
+            kw = f"{cat} de {g}" if g else cat
+            if cat.split()[0][:6] not in textos or (g and g not in textos):
+                if kw.lower() not in textos:
+                    filas.append((kw, n_, f"comprar {kw}", f"{kw} {(m.get('modificadores') or ['regalo'])[0]}"))
+    filas.sort(key=lambda x: -x[1])
+    propuesta("palabras_clave_es.md", f"# {m['nombre']} · búsquedas en español sin página ({HOY})\n\n" + tabla(["Búsqueda", "Productos", "Intención de compra", "Variante"], filas[:30]) + "\n")
+    return r(f"{len(filas)} búsquedas en español con ≥4 productos y sin página propia; la mayor: «{filas[0][0]}» ({filas[0][1]})." if filas else "Las búsquedas en español fuertes ya tienen página.", [f"Crear página en español «{a}» ({b} productos)" for a, b, _, _ in filas[:3]],
+             {"huecos": [{"kw": a, "productos": b} for a, b, _, _ in filas[:30]]}, tabla(["Búsqueda", "Productos"], [(a, b) for a, b, _, _ in filas[:10]]))

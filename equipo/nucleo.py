@@ -146,7 +146,7 @@ def cfg():
 def paginas_html():
     """Rutas relativas de todas las páginas .html propias (sin assets ni data)."""
     out = []
-    for base in ("p", "shop", "tienda", "es", "policies", "contact", "about", "colecciones", "collections", "regalos", "gifts", "journal", "find", "faq", "new-arrivals"):
+    for base in ("p", "shop", "tienda", "es", "policies", "contact", "about", "colecciones", "collections", "regalos", "gifts", "journal", "find", "faq", "preguntas", "new", "editors-picks"):
         for d, _, fs in os.walk(ruta(base)):
             if "index.html" in fs:
                 out.append(os.path.relpath(os.path.join(d, "index.html"), ROOT))

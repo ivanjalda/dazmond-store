@@ -183,24 +183,6 @@ def assets_locales_peso():
              [f"Comprimir {grandes[0][0]} ({grandes[0][1]} KB)"] if grandes else [], {"total_mb": round(total / 1e6, 1), "grandes": grandes[:20], "por_tipo_kb": {k: round(v / 1024) for k, v in por_tipo.most_common(8)}}, tabla(["Archivo", "KB", "Tipo"], grandes[:10]))
 
 
-@motor("promesas_coherencia", GU, "Auditor de coherencia de promesas", "Extrae todos los plazos en días («5 to 15 business days», «30 days») que aparecen en páginas y textos de la web y los compara con los plazos oficiales de la marca: una promesa distinta en otra página es un problema legal y de confianza.",
-       "páginas + assets/app.js + marca", "semanal", ventas=False)
-def promesas_coherencia():
-    m = marca()
-    oficial = {tuple(int(x) for x in mm) for mm in re.findall(r"(\d+)\s*(?:to|-|–)\s*(\d+)", m["faq_envio"])}
-    textos = {k: re.sub(r"<[^>]+>", " ", h) for k, h in todas().items() if k.startswith(("policies", "about", "contact", "faq", "index"))}
-    textos["assets/app.js"] = leer("assets/app.js", "", texto=True) or ""
-    rangos = collections.defaultdict(set)
-    for k, t in textos.items():
-        for mm in re.finditer(r"(\d{1,2})\s*(?:to|-|–|a)\s*(\d{1,2})\s*(?:business\s*|working\s*|hábiles\s*|laborables\s*)?(?:days|días|dias)", t, re.I):
-            if re.search(r"refund|reembols", t[max(0, mm.start() - 90):mm.start()], re.I):
-                continue  # los plazos de reembolso son otra promesa distinta a la de entrega
-            rangos[(int(mm.group(1)), int(mm.group(2)))].add(k)
-    fuera = {k: sorted(v)[:3] for k, v in rangos.items() if oficial and k not in oficial}
-    return r(f"{len(rangos)} plazos distintos en la web; {len(fuera)} no coinciden con los oficiales {sorted(oficial)}." if oficial else "La marca no define plazos numéricos.", [f"Unificar el plazo {k[0]}-{k[1]} días en {v[0]}" for k, v in list(fuera.items())[:2]], {"plazos": {f"{a}-{b}": sorted(v)[:4] for (a, b), v in rangos.items()}, "oficial": sorted(oficial)},
-             tabla(["Plazo (días)", "Dónde aparece", "¿Oficial?"], [(f"{a}-{b}", ", ".join(sorted(v)[:2]), "sí" if (a, b) in oficial else "NO") for (a, b), v in rangos.items()]))
-
-
 REQ = {"policies/returns": ["30", "refund|replace", "damaged|defective", "contact|email"], "policies/shipping": ["tracking|tracked", "business days|days", "free|shipping"], "policies/privacy": ["cookies|analytics", "stripe", "rights|delete|access", "contact|email"],
        "policies/terms": ["new mexico|governing law|jurisdiction", "community16|company", "liability|warranty"], "policies/cookies": ["cookies", "analytics|essential"]}
 
