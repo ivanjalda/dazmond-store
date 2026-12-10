@@ -1,6 +1,6 @@
 {
   "confianza": "pocos_datos",
-  "mensaje": "Pocos datos (77 fichas vistas; hacen falta 100): muestro las cifras pero no saco conclusiones todavía.",
+  "mensaje": "Pocos datos (78 fichas vistas; hacen falta 100): muestro las cifras pero no saco conclusiones todavía.",
   "umbrales": {
     "min_fichas_global": 100,
     "min_vistas_pieza": 30,
@@ -12,7 +12,7 @@
   "global_30d": {
     "visitantes": 106,
     "sesiones": 108,
-    "fichas": 77,
+    "fichas": 78,
     "carritos": 0,
     "clics_comprar": 0,
     "ventas_30d": 0,
@@ -23,7 +23,7 @@
   "global_hoy": {
     "visitantes": 1,
     "sesiones": 1,
-    "fichas": 0,
+    "fichas": 1,
     "carritos": 0,
     "pagar": 0
   },
@@ -57,7 +57,7 @@
       "tasa_clic": 0.0
     },
     "mujer/vestidos-monos-petos": {
-      "vistas": 8,
+      "vistas": 9,
       "clics_comprar": 0,
       "ventas_30d": 0,
       "tasa_clic": 0.0
@@ -304,6 +304,18 @@
       "tasa_clic": 0.0,
       "tasa_compra": null
     },
+    "printful-387730756": {
+      "nombre": "Vestido Midi Estampado DAZ",
+      "seccion": "mujer/vestidos-monos-petos",
+      "vistas": 1,
+      "carritos": 0,
+      "clics_comprar": 0,
+      "ventas_30d": 0,
+      "vistas_7d": 1,
+      "clics_7d": 0,
+      "tasa_clic": 0.0,
+      "tasa_compra": null
+    },
     "printify-6b06675de33616fd220895f7": {
       "nombre": "Chanclas DAZ Black Sole",
       "seccion": "calzado-hombre/sandalias-chanclas-hombre",
@@ -354,7 +366,7 @@
     }
   },
   "claves_ambiguas": 201,
-  "actualizado": "2026-12-10 01:53 UTC",
+  "actualizado": "2026-12-10 02:52 UTC",
   "fecha": "2026-12-10",
   "alerta_pago": {
     "ultimo_aviso": "",
@@ -556,7 +568,7 @@
       "carritos": 0,
       "pagar": 0,
       "prod": {
-        "interestprint-design-mens-long-sleeve-flap-pocket-shirt": [
+        "printify-6b0e261452de3f08940dfef7": [
           1,
           0,
           0
@@ -576,13 +588,13 @@
           0,
           0
         ],
-        "shopify-design-womens-long-sleeve-dress": [
-          5,
+        "interestprint-design-mens-long-sleeve-flap-pocket-shirt": [
+          1,
           0,
           0
         ],
-        "printify-6b0e261452de3f08940dfef7": [
-          1,
+        "shopify-design-womens-long-sleeve-dress": [
+          5,
           0,
           0
         ]
@@ -592,11 +604,17 @@
       "fecha": "2026-12-10",
       "visitantes": 1,
       "sesiones": 1,
-      "paginas": 1,
-      "fichas": 0,
+      "paginas": 2,
+      "fichas": 1,
       "carritos": 0,
       "pagar": 0,
-      "prod": {}
+      "prod": {
+        "printful-387730756": [
+          1,
+          0,
+          0
+        ]
+      }
     }
   ]
 }
