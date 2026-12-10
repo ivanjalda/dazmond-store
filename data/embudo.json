@@ -10,20 +10,20 @@
     "min_clics_reforzar": 2
   },
   "global_30d": {
-    "visitantes": 105,
-    "sesiones": 107,
+    "visitantes": 106,
+    "sesiones": 108,
     "fichas": 77,
     "carritos": 0,
     "clics_comprar": 0,
     "ventas_30d": 0,
     "tasa_ficha_a_clic": 0.0,
     "tasa_clic_a_venta": null,
-    "dias_con_datos": 5
+    "dias_con_datos": 6
   },
   "global_hoy": {
-    "visitantes": 17,
-    "sesiones": 19,
-    "fichas": 10,
+    "visitantes": 1,
+    "sesiones": 1,
+    "fichas": 0,
     "carritos": 0,
     "pagar": 0
   },
@@ -50,18 +50,6 @@
       "ventas_30d": 0,
       "tasa_clic": 0.0
     },
-    "hombre/chandal-sudaderas": {
-      "vistas": 8,
-      "clics_comprar": 0,
-      "ventas_30d": 0,
-      "tasa_clic": 0.0
-    },
-    "mujer/bolsos-carteras": {
-      "vistas": 10,
-      "clics_comprar": 0,
-      "ventas_30d": 0,
-      "tasa_clic": 0.0
-    },
     "mujer/camisetas-blusas-tops": {
       "vistas": 9,
       "clics_comprar": 0,
@@ -69,6 +57,12 @@
       "tasa_clic": 0.0
     },
     "mujer/vestidos-monos-petos": {
+      "vistas": 8,
+      "clics_comprar": 0,
+      "ventas_30d": 0,
+      "tasa_clic": 0.0
+    },
+    "hombre/chandal-sudaderas": {
       "vistas": 8,
       "clics_comprar": 0,
       "ventas_30d": 0,
@@ -82,6 +76,12 @@
     },
     "mujer/pantalones": {
       "vistas": 1,
+      "clics_comprar": 0,
+      "ventas_30d": 0,
+      "tasa_clic": 0.0
+    },
+    "mujer/bolsos-carteras": {
+      "vistas": 10,
       "clics_comprar": 0,
       "ventas_30d": 0,
       "tasa_clic": 0.0
@@ -136,30 +136,6 @@
       "tasa_clic": 0.0,
       "tasa_compra": null
     },
-    "printify-6b0a23775345eefc050c934d": {
-      "nombre": "Sudadera Quiet Power",
-      "seccion": "hombre/chandal-sudaderas",
-      "vistas": 7,
-      "carritos": 0,
-      "clics_comprar": 0,
-      "ventas_30d": 0,
-      "vistas_7d": 7,
-      "clics_7d": 0,
-      "tasa_clic": 0.0,
-      "tasa_compra": null
-    },
-    "printify-6b0a2360aec9e5ff69044e38-oyster": {
-      "nombre": "Bolso Tote Diamond Plaque · Oyster",
-      "seccion": "mujer/bolsos-carteras",
-      "vistas": 5,
-      "carritos": 0,
-      "clics_comprar": 0,
-      "ventas_30d": 0,
-      "vistas_7d": 5,
-      "clics_7d": 0,
-      "tasa_clic": 0.0,
-      "tasa_compra": null
-    },
     "shopify-design-womens-v-neck-zip-top": {
       "nombre": "Túnica Dandelion Breeze Asimétrica",
       "seccion": "mujer/camisetas-blusas-tops",
@@ -192,6 +168,18 @@
       "clics_comprar": 0,
       "ventas_30d": 0,
       "vistas_7d": 5,
+      "clics_7d": 0,
+      "tasa_clic": 0.0,
+      "tasa_compra": null
+    },
+    "printify-6b0a23775345eefc050c934d": {
+      "nombre": "Sudadera Quiet Power",
+      "seccion": "hombre/chandal-sudaderas",
+      "vistas": 7,
+      "carritos": 0,
+      "clics_comprar": 0,
+      "ventas_30d": 0,
+      "vistas_7d": 7,
       "clics_7d": 0,
       "tasa_clic": 0.0,
       "tasa_compra": null
@@ -252,6 +240,18 @@
       "clics_comprar": 0,
       "ventas_30d": 0,
       "vistas_7d": 1,
+      "clics_7d": 0,
+      "tasa_clic": 0.0,
+      "tasa_compra": null
+    },
+    "printify-6b0a2360aec9e5ff69044e38-oyster": {
+      "nombre": "Bolso Tote Diamond Plaque · Oyster",
+      "seccion": "mujer/bolsos-carteras",
+      "vistas": 5,
+      "carritos": 0,
+      "clics_comprar": 0,
+      "ventas_30d": 0,
+      "vistas_7d": 5,
       "clics_7d": 0,
       "tasa_clic": 0.0,
       "tasa_compra": null
@@ -354,8 +354,8 @@
     }
   },
   "claves_ambiguas": 201,
-  "actualizado": "2026-12-09 23:52 UTC",
-  "fecha": "2026-12-09",
+  "actualizado": "2026-12-10 01:01 UTC",
+  "fecha": "2026-12-10",
   "alerta_pago": {
     "ultimo_aviso": "",
     "activa_hoy": false,
@@ -556,12 +556,22 @@
       "carritos": 0,
       "pagar": 0,
       "prod": {
+        "shopify-design-womens-long-sleeve-dress": [
+          5,
+          0,
+          0
+        ],
         "interestprint-design-mens-long-sleeve-flap-pocket-shirt-10": [
           1,
           0,
           0
         ],
-        "interestprint-design-mens-casual-long-sleeve-shirt": [
+        "interestprint-design-mens-long-sleeve-flap-pocket-shirt": [
+          1,
+          0,
+          0
+        ],
+        "printify-6b0e261452de3f08940dfef7": [
           1,
           0,
           0
@@ -571,22 +581,22 @@
           0,
           0
         ],
-        "shopify-design-womens-long-sleeve-dress": [
-          5,
-          0,
-          0
-        ],
-        "printify-6b0e261452de3f08940dfef7": [
-          1,
-          0,
-          0
-        ],
-        "interestprint-design-mens-long-sleeve-flap-pocket-shirt": [
+        "interestprint-design-mens-casual-long-sleeve-shirt": [
           1,
           0,
           0
         ]
       }
+    },
+    {
+      "fecha": "2026-12-10",
+      "visitantes": 1,
+      "sesiones": 1,
+      "paginas": 1,
+      "fichas": 0,
+      "carritos": 0,
+      "pagar": 0,
+      "prod": {}
     }
   ]
 }

@@ -28,9 +28,10 @@
  "available": true,
  "badge": null,
  "categories": [
-  "hombre/abrigo-chaqueta-sueter"
+  "hombre/abrigo-chaqueta-sueter",
+  "mujer/chaqueta-sudadera-sueter"
  ],
- "cats_curador": "2026-12-09",
+ "cats_curador": "2026-12-10",
  "cg": "printful-366725658",
  "color": "White",
  "color_en": "White",
@@ -53,6 +54,7 @@
  "hidden": false,
  "id": "printful-366725658",
  "img_checked": "2026-12-09",
+ "locked_copy": true,
  "look": [
   "printify-6b19f6a17ff30dba3900b6a0",
   "printify-6b0f646dab3469c58701e652-white",
@@ -60,8 +62,8 @@
   "printify-6b0e1810ec79e9c1cb0db86e"
  ],
  "material": "Recycled",
- "name_en": "All-Over Print Track Jacket",
- "name_es": "Chaqueta de Chándal All-Over Print",
+ "name_en": "diamond motif track jacket",
+ "name_es": "chaqueta de chándal con motivo de diamante",
  "needs_review": false,
  "needs_studio": true,
  "offer": {
@@ -74,7 +76,7 @@
  },
  "page": true,
  "price_usd": 105.99,
- "rank": 1192,
+ "rank": 985,
  "shipping_usd": 7.0,
  "shipping_worst_usd": 7.29,
  "shop_category": "Ropa y accesorios > Prendas de vestir > Ropa de abrigo > Chaquetas y abrigos",
@@ -520,5 +522,6 @@
  "stripe_payment_link": "https://buy.stripe.com/00w6oI9becKU9eCdKS1gM3S",
  "supplier": "Printful",
  "supplier_id": "366725658",
+ "titulo_unico": "2026-12-10",
  "visual_verified": true
 }

@@ -1,233 +1,106 @@
 {
-  "fecha": "2026-12-09",
+  "fecha": "2026-12-10",
   "ultimo": {
-    "piezas_revisadas": 1022,
-    "piezas_con_mezcla_antes": 105,
-    "piezas_con_mezcla_despues": 9,
-    "name_en_con_espanol_antes": 17,
-    "name_en_con_espanol_despues": 4,
-    "name_es_con_ingles_antes": 12,
-    "name_es_con_ingles_despues": 3,
+    "piezas_revisadas": 1053,
+    "piezas_con_mezcla_antes": 18,
+    "piezas_con_mezcla_despues": 10,
+    "name_en_con_espanol_antes": 7,
+    "name_en_con_espanol_despues": 5,
+    "name_es_con_ingles_antes": 4,
+    "name_es_con_ingles_despues": 4,
     "desc_en_con_espanol_antes": 0,
     "desc_en_con_espanol_despues": 0,
-    "desc_es_con_ingles_antes": 15,
-    "desc_es_con_ingles_despues": 2,
-    "colores_sin_idioma_antes": 82,
+    "desc_es_con_ingles_antes": 2,
+    "desc_es_con_ingles_despues": 1,
+    "colores_sin_idioma_antes": 8,
     "colores_sin_idioma_despues": 0,
-    "campos_corregidos": 1057,
-    "corregidos_con_ia": 13,
+    "campos_corregidos": 36,
+    "corregidos_con_ia": 1,
     "sin_respuesta_ia": 0,
-    "rechazados": 27,
-    "no_cambiados_por_repetir_nombre": 5
+    "rechazados": 12,
+    "no_cambiados_por_repetir_nombre": 6
   },
   "detalle": {
     "ejemplos": {
       "name_en": [
         {
-          "id": "shopify-design-womens-boxer-briefmade-in-usa",
-          "antes": "Black Sculptural Boxer Briefs · Negro",
-          "despues": "Black Sculptural Boxer Briefs · Black",
+          "id": "shopify-design-womens-seamless-underwearmade-in-usa",
+          "antes": "Black Seamless Bikini Brief · Negro",
+          "despues": "Black Seamless Bikini Brief · Black",
           "via": "diccionario"
         },
         {
-          "id": "shopify-design-knit-beanie-made-in-usa-negro",
-          "antes": "Logo Knit Beanie · Negro",
-          "despues": "Logo Knit Beanie · Black",
-          "via": "diccionario"
-        },
-        {
-          "id": "shopify-camiseta-daz-de-moda-ligera-para-hombre-negro",
-          "antes": "Stealth 150 T-Shirt · Negro",
-          "despues": "Stealth 150 T-Shirt · Black",
-          "via": "diccionario"
-        },
-        {
-          "id": "shopify-tangas-de-mujer-daz-america-black",
-          "antes": "America Flag Print Thong · Negro Y Blanco",
-          "despues": "America Flag Print Thong · Black and White",
-          "via": "diccionario"
-        },
-        {
-          "id": "shopify-chaqueta-un-diamante-con-fondo-blanco-y-lineas-negras-arte-4-removebg-preview-custom-womens-cardigan-model-h73-1",
-          "antes": "Button-front knit cardigan · Blanco",
-          "despues": "Button-front knit cardigan · White",
-          "via": "diccionario"
-        },
-        {
-          "id": "shopify-design-womens-short-sleeve-dress-made-in-usa",
-          "antes": "DAZMond Short Diamond Dress · Negro",
-          "despues": "DAZMond Short Diamond Dress · Black",
-          "via": "diccionario"
-        },
-        {
-          "id": "shopify-camiseta-con-bolsillo-tenido-en-prenda-para-hombre-blanco",
-          "antes": "Signum Pocket T-Shirt · Blanco",
-          "despues": "Signum Pocket T-Shirt · White",
-          "via": "diccionario"
-        },
-        {
-          "id": "shopify-design-womens-swimsuit-set-made-in-usa-azul-profundo",
-          "antes": "Halter Swimsuit Set · Azul Profundo",
-          "despues": "Halter Swimsuit Set · Deep Blue",
+          "id": "shopify-design-womens-seamless-bramade-in-usa-1",
+          "antes": "Essential black seamless bra · Negro",
+          "despues": "Essential black seamless bra · Black",
           "via": "diccionario"
         }
       ],
-      "name_es": [
-        {
-          "id": "shopify-cracked-white-grunge-brick-wall-background-jpg-lace-low-cut-backless-cami-pajama-dress-model-d72",
-          "antes": "Vestido de pijama con encaje · White And Black",
-          "despues": "Vestido de pijama con encaje · Blanco y Negro",
-          "via": "diccionario"
-        },
-        {
-          "id": "shopify-abstract-golden-music-notes-jpg-womens-all-over-print-hawaiian-shirt-model-t58-2made-in-queens",
-          "antes": "Camisa Hawaiana Geométrica Rosa DAZ · White And Gold",
-          "despues": "Camisa Hawaiana Geométrica Rosa DAZ · Blanco y Dorado",
-          "via": "diccionario"
-        },
-        {
-          "id": "shopify-chaqueta-un-diamante-con-fondo-blanco-y-lineas-negras-arte-4-removebg-preview-custom-womens-cardigan-model-h73-2",
-          "antes": "Cárdigan de punto con botones · White And Pink",
-          "despues": "Cárdigan de punto con botones · Blanco y Rosa",
-          "via": "diccionario"
-        },
-        {
-          "id": "shopify-watercolor-hand-drawn-flowers-of-sakura-on-white-background-seamless-393637981-jpg-womens-all-over-print-hawaiian-shirt-model-t58-2made-in-queens",
-          "antes": "Camisa Hawaiana Geométrica Rosa DAZ · White And Pink",
-          "despues": "Camisa Hawaiana Geométrica Rosa DAZ · Blanco y Rosa",
-          "via": "diccionario"
-        },
-        {
-          "id": "shopify-abstract-golden-music-notes-jpg-mens-blazer-model-h64",
-          "antes": "Blazer Estampado de Lujo DAZ · White And Gold",
-          "despues": "Blazer Estampado de Lujo DAZ · Blanco y Dorado",
-          "via": "diccionario"
-        },
-        {
-          "id": "shopify-keyboard-background-in-black-and-white-7609915-jpg-mens-blazer-model-h64",
-          "antes": "Blazer Estampado de Lujo DAZ · Black And White",
-          "despues": "Blazer Estampado de Lujo DAZ · Negro y Blanco",
-          "via": "diccionario"
-        },
-        {
-          "id": "shopify-music-notes-background-jpg-mens-blazer-model-h64",
-          "antes": "Blazer Estampado de Lujo DAZ · White And Black",
-          "despues": "Blazer Estampado de Lujo DAZ · Blanco y Negro",
-          "via": "diccionario"
-        },
-        {
-          "id": "shopify-seamless-pattern-black-silhouette-of-a-pirate-in-a-hat-and-with-a-sword-1089988487-jpg-mens-blazer-model-h64",
-          "antes": "Blazer Estampado de Lujo DAZ · Red And Black",
-          "despues": "Blazer Estampado de Lujo DAZ · Rojo y Negro",
-          "via": "diccionario"
-        }
-      ],
+      "name_es": [],
       "desc_en": [],
       "desc_es": [
         {
-          "id": "interestprint-design-women-s-v-neck-lace-trim-camisole",
-          "antes": "Silueta esencial definida por líneas limpias y una sensual ligereza. Confeccionada en un tejido suave con tacto algodonado. Presenta un favorecedor escote en V realzado con delicados detalles de encaje blanco. Los tirantes ajustables aportan fluidez y versatilidad a la prenda. Diseñada con un corte entallado que acompaña la figura con absoluta comodidad. Una pieza versátil para llevar sola o como capa inferior bajo chaquetas y blazers estructurados. Made-to-order. Worldwide shipping.",
-          "despues": "Silueta esencial definida por líneas limpias y una sensual ligereza. Confeccionada en un tejido suave con tacto algodonado. Presenta un favorecedor escote en V realzado con delicados detalles de encaje blanco. Los tirantes ajustables aportan fluidez y versatilidad a la prenda. Diseñada con un corte entallado que acompaña la figura con absoluta comodidad. Una pieza versátil para llevar sola o como capa inferior bajo chaquetas y blazers estructurados. Made to order. Envío internacional con seguimiento.",
-          "via": "ia"
-        },
-        {
-          "id": "interestprint-design-women-s-ruched-one-piece-swimsuit",
-          "antes": "Esta pieza reinterpreta la elegancia balnearia con una silueta depurada y femenina. Confeccionado en un tejido técnico elástico y suave, presenta un favorecedor diseño frontal fruncido que aporta textura y movimiento. El escote cuadrado se estructura mediante finos tirantes fijos en contraste, creando una estética gráfica y moderna. Diseñado para ofrecer un confort absoluto y un ajuste impecable en cualquier entorno acuático. Made to order. Worldwide shipping available.",
-          "despues": "Esta pieza reinterpreta la elegancia balnearia con una silueta depurada y femenina. Confeccionado en un tejido técnico elástico y suave, presenta un favorecedor diseño frontal fruncido que aporta textura y movimiento. El escote cuadrado se estructura mediante finos tirantes fijos en contraste, creando una estética gráfica y moderna. Diseñado para ofrecer un confort absoluto y un ajuste impecable en cualquier entorno acuático. Made to order. Envío internacional con seguimiento disponible.",
-          "via": "ia"
-        },
-        {
-          "id": "interestprint-design-womens-halter-backless-maxi-dress-with-waist-bow-cutout",
-          "antes": "Fluidez y presencia en cada paso. Este diseño largo combina un favorecedor escote en V con una espalda descubierta y un delicado detalle de lazo en la cintura. Una pieza pensada para moverse con gracia tanto en paseos diurnos como en eventos nocturnos. Confeccionado en un tejido elástico en cuatro direcciones que ofrece una ligereza excepcional y una suavidad envolvente sobre la piel, adaptándose con fluidez a tus movimientos. Made to order and worldwide shipping.",
-          "despues": "Fluidez y presencia en cada paso. Este diseño largo combina un favorecedor escote en V con una espalda descubierta y un delicado detalle de lazo en la cintura. Una pieza pensada para moverse con gracia tanto en paseos diurnos como en eventos nocturnos. Confeccionado en un tejido elástico en cuatro direcciones que ofrece una ligereza excepcional y una suavidad envolvente sobre la piel, adaptándose con fluidez a tus movimientos. Made to order. Envío internacional con seguimiento.",
-          "via": "ia"
-        },
-        {
-          "id": "interestprint-design-women-s-lace-trim-pajama-shorts",
-          "antes": "Eleve sus momentos de descanso con una pieza diseñada para el confort absoluto. Confeccionados en un tejido ligero con tacto similar al algodón, estos shorts combinan funcionalidad y elegancia sutil. El diseño incluye una cintura elástica y bolsillos discretos para mayor comodidad en el hogar. Los delicados detalles de encaje aportan un acabado refinado a la silueta. Made to order. Worldwide shipping available.",
-          "despues": "Eleve sus momentos de descanso con una pieza diseñada para el confort absoluto. Confeccionados en un tejido ligero con tacto similar al algodón, estos shorts combinan funcionalidad y elegancia sutil. El diseño incluye una cintura elástica y bolsillos discretos para mayor comodidad en el hogar. Los delicados detalles de encaje aportan un acabado refinado a la silueta. Made to order. Envío internacional con seguimiento disponible.",
-          "via": "ia"
-        },
-        {
-          "id": "interestprint-design-women-s-one-shoulder-mesh-swimsuit",
-          "antes": "Definido por una silueta asimétrica que enmarca con precisión los hombros. Este bañador combina líneas depuradas con paneles laterales de malla que aportan un contraste sutil. Confeccionado en un tejido técnico flexible que se adapta con suavidad al cuerpo. Una pieza esencial para días de descanso junto al mar. Diseñado para ofrecer una estética depurada sin renunciar al confort. Made to order. Worldwide shipping.",
-          "despues": "Definido por una silueta asimétrica que enmarca con precisión los hombros. Este bañador combina líneas depuradas con paneles laterales de malla que aportan un contraste sutil. Confeccionado en un tejido técnico flexible que se adapta con suavidad al cuerpo. Una pieza esencial para días de descanso junto al mar. Diseñado para ofrecer una estética depurada sin renunciar al confort. Made to order. Envío internacional con seguimiento.",
-          "via": "ia"
-        },
-        {
-          "id": "shopify-copa-de-vino-sin-tallo-11-75-oz",
-          "antes": "Diseñada para quienes aprecian la elegancia contemporánea en cada detalle. Esta copa sin tallo ofrece una claridad absoluta que realza el color y el cuerpo de su vino favorito. Su silueta moderna combina funcionalidad y distinción, reduciendo el riesgo de roturas mientras aporta un acento sofisticado a cualquier mesa. Fabricada con vidrio de alta resistencia y acabada con una impresión brillante de alta definición. Made to order pieces. Worldwide shipping.",
-          "despues": "Diseñada para quienes aprecian la elegancia contemporánea en cada detalle. Esta copa sin tallo ofrece una claridad absoluta que realza el color y el cuerpo de su vino favorito. Su silueta moderna combina funcionalidad y distinción, reduciendo el riesgo de roturas mientras aporta un acento sofisticado a cualquier mesa. Fabricada con vidrio de alta resistencia y acabada con una impresión brillante de alta definición. Made to order. Envío internacional con seguimiento.",
-          "via": "ia"
-        },
-        {
-          "id": "shopify-design-womens-long-sleeve-dress-1",
-          "antes": "Una declaración de intención y elegancia técnica. Este diseño de manga larga presenta un estampado integral inspirado en vetas de mármol en tonos violeta y lavanda sobre fondo negro. Confeccionado para ofrecer una silueta esbelta con una sensación de segunda piel. La pieza se completa con la inicial de la firma bordada en caligrafía plateada sobre el pecho. Made-to-order. Worldwide shipping available.",
-          "despues": "Una declaración de intención y elegancia técnica. Este diseño de manga larga presenta un estampado integral inspirado en vetas de mármol en tonos violeta y lavanda sobre fondo negro. Confeccionado para ofrecer una silueta esbelta con una sensación de segunda piel. La pieza se completa con la inicial de la firma bordada en caligrafía plateada sobre el pecho. Made to order. Envío internacional con seguimiento disponible.",
-          "via": "ia"
-        },
-        {
-          "id": "interestprint-design-3-4-sleeve-jumpsuit-4",
-          "antes": "Esta pieza redefine la silueta contemporánea con un diseño depurado de líneas verticales. Confeccionado en un tejido fluido con ligera elasticidad, ofrece una caída impecable y un confort absoluto. El cuello redondo de estilo minimalista y las mangas de tres cuartos aportan una sofisticación serena. Los bolsillos funcionales y el corte recto de talle medio estructuran la figura con elegancia. Una prenda versátil para transitar entre ocasiones con distinción. Made to order. Worldwide shipping.",
-          "despues": "Esta pieza redefine la silueta contemporánea con un diseño depurado de líneas verticales. Confeccionado en un tejido fluido con ligera elasticidad, ofrece una caída impecable y un confort absoluto. El cuello redondo de estilo minimalista y las mangas de tres cuartos aportan una sofisticación serena. Los bolsillos funcionales y el corte recto de talle medio estructuran la figura con elegancia. Una prenda versátil para transitar entre ocasiones con distinción. Made to order. Envío internacional con seguimiento.",
+          "id": "interestprint-design-women-s-lace-trim-pajama-shorts-1",
+          "antes": "Elevate your private moments with these refined lounge shorts. Designed with a soft lightweight feel and delicate lace trim detailing. Featuring an elastic waistband and functional pockets for effortless comfort. Created for quiet evenings and relaxed mornings at home. Made to order with worldwide shipping.",
+          "despues": "Eleve sus momentos privados con estos refinados pantalones cortos de estar por casa. Diseñados con una sensación suave y ligera y un delicado detalle de ribete de encaje. Con una cintura elástica y bolsillos funcionales para una comodidad sin esfuerzo. Creados para veladas tranquilas y mañanas relajadas en casa. Hechos bajo pedido con envío internacional con seguimiento.",
           "via": "ia"
         }
       ],
       "color": [
         {
-          "id": "printify-6b0f646dab3469c58701e652-white",
-          "antes": "White",
-          "despues": "EN White / ES Blanco",
-          "via": "diccionario"
-        },
-        {
-          "id": "printify-6b0f644d00e40320de0b0c79",
-          "antes": "Black",
-          "despues": "EN Black / ES Negro",
-          "via": "diccionario"
-        },
-        {
-          "id": "printify-6b0f646dab3469c58701e652-black",
-          "antes": "Black",
-          "despues": "EN Black / ES Negro",
-          "via": "diccionario"
-        },
-        {
-          "id": "printify-6b0e1826509affb3c900219b",
-          "antes": "Black",
-          "despues": "EN Black / ES Negro",
-          "via": "diccionario"
-        },
-        {
-          "id": "printify-6b0e1810ec79e9c1cb0db86e",
-          "antes": "Black",
-          "despues": "EN Black / ES Negro",
-          "via": "diccionario"
-        },
-        {
-          "id": "printify-6b0e1800214056452001b447",
-          "antes": "White and Gold",
-          "despues": "EN White and Gold / ES Blanco y Dorado",
-          "via": "diccionario"
-        },
-        {
-          "id": "printify-6b0e181c3e54c7dbe7059ad1",
+          "id": "interestprint-design-sleeveless-v-neck-midi-dress",
           "antes": "white",
           "despues": "EN White / ES Blanco",
           "via": "diccionario"
         },
         {
-          "id": "printify-6b0e182cf8e856821b07e8dd",
-          "antes": "Black",
+          "id": "interestprint-design-sleeveless-mini-dress-1",
+          "antes": "white",
+          "despues": "EN White / ES Blanco",
+          "via": "diccionario"
+        },
+        {
+          "id": "interestprint-design-all-over-print-midi-skirt-5",
+          "antes": "white",
+          "despues": "EN White / ES Blanco",
+          "via": "diccionario"
+        },
+        {
+          "id": "shopify-design-v-neck-three-quarter-sleeve-dress-1",
+          "antes": "Blanco",
+          "despues": "EN White / ES Blanco",
+          "via": "diccionario"
+        },
+        {
+          "id": "shopify-design-v-neck-three-quarter-sleeve-dress-2",
+          "antes": "Morado",
+          "despues": "EN Purple / ES Morado",
+          "via": "diccionario"
+        },
+        {
+          "id": "interestprint-design-fleece-hooded-cape-for-adults",
+          "antes": "white",
+          "despues": "EN White / ES Blanco",
+          "via": "diccionario"
+        },
+        {
+          "id": "shopify-design-baggy-suspender-jumpsuit-2",
+          "antes": "Blanco",
+          "despues": "EN White / ES Blanco",
+          "via": "diccionario"
+        },
+        {
+          "id": "shopify-design-womens-seamless-underwearmade-in-usa",
+          "antes": "Negro",
           "despues": "EN Black / ES Negro",
           "via": "diccionario"
         }
       ]
     },
     "rechazados_por_campo": {
-      "desc_es": 1,
-      "name_en": 16,
-      "name_es": 10
+      "name_en": 7,
+      "name_es": 4,
+      "desc_es": 1
     }
   },
   "historico": [
@@ -251,11 +124,32 @@
       "rechazados": 27,
       "no_cambiados_por_repetir_nombre": 5,
       "fecha": "2026-12-09"
+    },
+    {
+      "piezas_revisadas": 1053,
+      "piezas_con_mezcla_antes": 18,
+      "piezas_con_mezcla_despues": 10,
+      "name_en_con_espanol_antes": 7,
+      "name_en_con_espanol_despues": 5,
+      "name_es_con_ingles_antes": 4,
+      "name_es_con_ingles_despues": 4,
+      "desc_en_con_espanol_antes": 0,
+      "desc_en_con_espanol_despues": 0,
+      "desc_es_con_ingles_antes": 2,
+      "desc_es_con_ingles_despues": 1,
+      "colores_sin_idioma_antes": 8,
+      "colores_sin_idioma_despues": 0,
+      "campos_corregidos": 36,
+      "corregidos_con_ia": 1,
+      "sin_respuesta_ia": 0,
+      "rechazados": 12,
+      "no_cambiados_por_repetir_nombre": 6,
+      "fecha": "2026-12-10"
     }
   ],
   "contadores": {
-    "total_campos_corregidos": 1057,
-    "vueltas": 1
+    "total_campos_corregidos": 1093,
+    "vueltas": 2
   },
   "completo": true
 }

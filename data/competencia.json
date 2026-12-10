@@ -1,94 +1,57 @@
 {
-  "fecha": "2026-12-09",
+  "fecha": "2026-12-10",
   "competidores": [
     {
-      "url": "https://kith.com/",
-      "dominio": "kith.com",
-      "titulo": "Kith – HomepageMenu BarsKith LogoAvatarMagnifying GlassBagKith LogoCloseMagnifying GlassCaretCaretCaretCaretCaretCaretCa",
-      "descripcion": "Apparel, Footwear, Sneakers, Boots, Shoes, Bags, Accessories, Lifestyle, Men's, Women's, Kid's, Ronnie Fieg, Men's Shoes & Footwear, Men's Accessories, Women's Shoes & Footwear, Women's Clothing, Wome",
-      "oferta_primer_bloque": "Kith Women Palette | Active The Tonic Bar by Erewhon at Kith Women Kith Women Palette | Active",
-      "barra_superior": [],
+      "url": "https://fearofgod.com/",
+      "dominio": "fearofgod.com",
+      "titulo": "Fear of God | Official Store",
+      "descripcion": "Fear of God presents The Eternal Order",
+      "oferta_primer_bloque": "Fear of God LAST DAY FOR U.S. GROUND ORDERS GUARANTEED ARRIVAL BY DEC 25 MLB ESSENTIALS Holiday 2026 NBA ESSENTIALS Winter 2026",
+      "barra_superior": [
+        "LAST DAY FOR U.S. GROUND ORDERS GUARANTEED ARRIVAL BY DEC 25"
+      ],
       "llamadas_accion": [
-        "explore kids & baby",
-        "explore mens",
-        "explore womens",
+        "discover",
         "new arrivals",
-        "shop all",
-        "shop all kith home",
-        "shop footwear",
-        "shop kids"
+        "shop"
       ],
       "confianza": {
         "devoluciones": false,
         "envio_gratis": false,
         "pagos": false,
-        "opiniones": true,
-        "garantia": false
+        "opiniones": false,
+        "garantia": true
       },
       "guia_tallas": false,
-      "enlaces_menu": 810,
-      "enlaces_totales": 813,
+      "enlaces_menu": 113,
+      "enlaces_totales": 116,
       "datos_estructurados": [
-        "EntryPoint",
-        "ImageObject",
-        "Organization",
-        "Person",
-        "SearchAction",
-        "WebSite"
+        "Organization"
       ],
       "ficha_con_product_offer": false,
       "precio_visible": false,
       "formato_precio": "",
       "idiomas": [
         "en",
-        "en-at",
-        "en-be",
-        "en-bg",
-        "en-ca",
-        "en-ch",
-        "en-cz",
-        "en-de"
-      ],
-      "tipo": "portada"
-    },
-    {
-      "url": "https://www.reiss.com/us/en/",
-      "dominio": "reiss.com",
-      "titulo": "Reiss US - Womenswear, Menswear, & Accessories",
-      "descripcion": "Discover timeless style with Reiss. Shop premium womenswear, menswear and accessories. Download the Reiss app today and enjoy 15% off your first app order. T&Cs apply.",
-      "oferta_primer_bloque": "THE GIFT GUIDE DRESSES TOPS Get 15% off your first app order* Offer automatically applied at checkout. Excludes markdown items. T&Cs apply. Scan the QR code to download the app.",
-      "barra_superior": [],
-      "llamadas_accion": [
-        "shop men's",
-        "shop women's",
-        "view all"
-      ],
-      "confianza": {
-        "devoluciones": false,
-        "envio_gratis": false,
-        "pagos": false,
-        "opiniones": true,
-        "garantia": false
-      },
-      "guia_tallas": true,
-      "enlaces_menu": 112,
-      "enlaces_totales": 118,
-      "datos_estructurados": [
-        "Organization"
-      ],
-      "ficha_con_product_offer": false,
-      "precio_visible": true,
-      "formato_precio": "$N",
-      "idiomas": [
-        "en-us"
+        "en-ad",
+        "en-ae",
+        "en-ag",
+        "en-ai",
+        "en-al",
+        "en-am",
+        "en-ao"
       ],
       "tipo": "portada"
     }
   ],
   "saltadas": [
     {
-      "url": "https://www.theory.com/",
-      "motivo": "HTTP Error 403: Forbidden"
+      "url": "https://www.ralphlauren.com/",
+      "motivo": "HTTP Error 307: Forbidden"
+    },
+    {
+      "url": "https://www.gucci.com/us/en/",
+      "motivo": "robots.txt no lo permite o no se pudo comprobar"
     }
   ],
   "comparacion": [],
@@ -171,6 +134,13 @@
       "dominios": [
         "kith.com",
         "reiss.com"
+      ]
+    },
+    {
+      "fecha": "2026-12-10",
+      "propuestas": [],
+      "dominios": [
+        "fearofgod.com"
       ]
     }
   ]
