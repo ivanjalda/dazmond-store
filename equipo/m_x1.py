@@ -700,11 +700,11 @@ def plantillas_soporte():
 
 
 # ------------------------------------------------------------------ 30. autopsia del flujo flojo
-@motor("medico_fiabilidad", GU, "Autopsia del flujo del médico", "Analiza las últimas 30 ejecuciones del flujo medico-y-mejora.yml (el que la capa de evolución marcó como el más flojo): fallos, duración y paso que falla; propone reintentos y límites concretos.",
+@motor("medico_fiabilidad", GU, "Autopsia del flujo del médico", "Analiza las últimas 15 ejecuciones del flujo medico-y-mejora.yml (el que la capa de evolución marcó como el más flojo): fallos, duración y paso que falla; propone reintentos y límites concretos.",
        "API de GitHub (ejecuciones y pasos)", "diario", ventas=False)
 def medico_fiabilidad():
     slug = f"ivanjalda/{marca().get('repo')}"
-    d = gh(f"repos/{slug}/actions/workflows/medico-y-mejora.yml/runs?per_page=30")
+    d = gh(f"repos/{slug}/actions/workflows/medico-y-mejora.yml/runs?per_page=15")
     if not d:
         return r("Sin acceso a la API de GitHub en esta vuelta.", [], {"sin_red": True})
     runs = d.get("workflow_runs", [])
@@ -727,6 +727,8 @@ def medico_fiabilidad():
     acc = []
     if fallos:
         acc.append(f"Añadir reintento al paso «{pasos.most_common(1)[0][0]}»" if pasos else "Revisar el último fallo del flujo médico")
+    if med > 30:
+        acc.append(f"El flujo tarda {med:.0f} min de mediana: partirlo en pasos más cortos o bajar timeout-minutes")
     if durs and max(durs) > 3 * max(med, 1):
         acc.append("Poner timeout-minutes más ajustado: hay ejecuciones 3 veces más largas que la mediana")
     return r(f"{len(runs)} ejecuciones: {dict(cc)}; mediana {med:.1f} min, máx. {max(durs, default=0):.1f} min; paso que más falla: {pasos.most_common(1)[0][0] if pasos else 'ninguno'}.", acc, {"conclusiones": dict(cc), "mediana_min": round(med, 1), "pasos_fallidos": dict(pasos)})

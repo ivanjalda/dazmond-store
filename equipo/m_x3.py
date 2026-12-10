@@ -230,7 +230,7 @@ def dominio_salud():
     por_actions = any("deploy-pages" in (leer(f".github/workflows/{f}", "", texto=True) or "") for f in os.listdir(ruta(".github/workflows")))
     chk = {"A apunta a GitHub Pages": bool(set(a) & pages), "las 4 direcciones A": pages <= set(a), "www tiene CNAME": bool(www), "dominio personalizado configurado (archivo CNAME o despliegue por Actions)": cname_archivo == dom or por_actions}
     falta = [k for k, v in chk.items() if not v]
-    return r(f"DNS de {dom}: {len(chk) - len(falta)}/{len(chk)}; falta: {', '.join(falta) or 'nada'}.", [f"DNS: {k}" for k in falta[:2]], {"a": a, "www": www, "comprobaciones": chk}, tabla(["Comprobación", "Resultado"], [(k, "sí" if v else "NO") for k, v in chk.items()]), dueno=[f"En Cloudflare corregir el DNS: {', '.join(falta)}"] if falta else [])
+    return r(f"DNS de {dom}: {len(chk) - len(falta)}/{len(chk)}; falta: {', '.join(falta) or 'nada'}.", [f"DNS: {k}" for k in falta[:2]], {"a": a, "www": www, "comprobaciones": chk}, tabla(["Comprobación", "Resultado"], [(k, "sí" if v else "NO") for k, v in chk.items()]), dueno=[f"En Cloudflare corregir el DNS: {', '.join(k for k in falta if not k.startswith('las 4'))}"] if [k for k in falta if not k.startswith("las 4")] else [])
 
 
 @motor("seguridad_cabeceras", GU, "Revisor de cabeceras de seguridad", "Pide la portada en vivo y comprueba HTTPS con HSTS, tipo de contenido y las etiquetas meta de política de referencia; GitHub Pages no permite cabeceras propias, así que lista lo que sí se puede hacer en la propia página.",
