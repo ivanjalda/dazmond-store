@@ -12,12 +12,12 @@ Para: **BELLATRIX** (dirección de la web) → **RIGEL** (Dirección de Ecommerc
 - **Redactor de textos de publicación**: 20 textos de publicación listos con foto aprobada y logo.
 - **Comparador semanal con la competencia**: 6 categorías comparadas con referencias públicas; diferencia mediana -71 %.
 - **Editor del calendario de 30 días**: Calendario de 30 días listo (26 publicaciones con pieza real); fechas fuertes cercanas: Navidad, Año Nuevo.
-- **Vigilante de la captación de correos**: Formularios configurados: 2; responden: 0; en portada: sí; en fichas: sí.
+- **Vigilante de la captación de correos**: Formularios configurados: 2; responden: 2; en portada: sí; en fichas: sí.
 - **Auditor de las páginas de categoría**: 60 páginas de categoría: 0 con algún fallo; más repetido: ninguno.
 - **Contrastador de fuentes de precio**: Precios coherentes entre catálogo, fichas y XML (7088 artículos contrastados).
 - **Buscador de micro-creadores**: 12 búsquedas y hoja de seguimiento de 20 creadores con enlace UTM propio listos.
 - **Auditor de la confianza de la web**: Confianza: 8/8 señales; falta: nada.
-- **Comprobador de entrega del correo**: Sin acceso al DNS público en esta vuelta.
+- **Comprobador de entrega del correo**: Entrega de correo de dazmond.com: 5/6; falta: SPF incluye Brevo.
 - **Buscador de alianzas**: 4 mensajes de colaboración por segmento + 5 enlaces de directorios de la Dirección.
 - **Auditor de conversión**: Nota media de conversión 9.8/10 en 1074 fichas; lo que más falta: envío (120).
 - **Simulador del cupón de bienvenida**: Cupón CIRCULO10 (10 %): 1042 de 1048 productos quedan bajo las reglas de margen de la propia web y 229 perderían dinero.
@@ -41,7 +41,7 @@ Para: **BELLATRIX** (dirección de la web) → **RIGEL** (Dirección de Ecommerc
 - **Redactor del kit de prensa**: Kit de prensa listo: texto real de marca, 6 fotos aprobadas y 3 correos de presentación.
 - **Redactor de páginas de búsqueda**: 5 borradores de páginas de búsqueda listos con productos reales.
 - **Publicador de páginas de búsqueda**: 5 páginas de búsqueda publicadas en vivo en /find/ (5 nuevas hoy, 0 retiradas); borradores rechazados: ninguno.
-- **Revisor de escaparates gratuitos**: Catálogos sin red en esta vuelta; verificaciones de dominio que faltan: Meta (dominio), TikTok.
+- **Revisor de escaparates gratuitos**: Catálogos accesibles; verificaciones de dominio que faltan: Meta (dominio), TikTok.
 - **Generador de la guía completa para IA**: llms-full.txt actualizado: 300 piezas y 25 categorías.
 - **Guía para buscadores de IA**: llms.txt actualizado con 25 categorías y 15 productos; robots.txt permite rastrear.
 - **Revisor de fichas de marketplaces**: 6 plataformas revisadas; 0 títulos sobre el límite y 0 filas sin imagen.
@@ -86,11 +86,13 @@ Para: **BELLATRIX** (dirección de la web) → **RIGEL** (Dirección de Ecommerc
 - Crear o enlazar el perfil de facebook _(motor presencia_plataformas)_
 - Crear o enlazar el perfil de pinterest _(motor presencia_plataformas)_
 - Crear o enlazar el perfil de youtube _(motor presencia_plataformas)_
+- En Cloudflare, añadir en el DNS de dazmond.com: SPF incluye Brevo _(motor correo_autenticacion)_
 - Revisar con asesoría legal los apartados que faltan en las políticas _(motor politicas_checklist)_
+- En Cloudflare corregir el DNS: archivo CNAME correcto _(motor dominio_salud)_
 
 ## 4. Salud del equipo
 
-- 105 motores OK, 0 con error, 105 ejecutados hoy en 28 s (el resto descansa por rotación semanal).
+- 105 motores OK, 0 con error, 105 ejecutados hoy en 25 s (el resto descansa por rotación semanal).
 
 ## 5. Aplicado en la web hoy / propuestas
 

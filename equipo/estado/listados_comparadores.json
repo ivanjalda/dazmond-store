@@ -1,0 +1,40 @@
+{
+ "motor": "listados_comparadores",
+ "grupo": "ventas",
+ "nombre": "Revisor de escaparates gratuitos",
+ "fecha": "2026-12-10",
+ "ok": true,
+ "seg": 3.5,
+ "ventas": true,
+ "resumen": "Catálogos accesibles; verificaciones de dominio que faltan: Meta (dominio), TikTok.",
+ "acciones": [
+  "Verificar el dominio en Meta (dominio) (gratis) para activar el escaparate gratuito",
+  "Verificar el dominio en TikTok (gratis) para activar el escaparate gratuito"
+ ],
+ "necesita_dueno": [
+  "Verificar el dominio en Meta (dominio)",
+  "Verificar el dominio en TikTok"
+ ],
+ "datos": {
+  "feeds": {
+   "feeds/catalogo-en.xml": {
+    "http": 200,
+    "items_vistos": 115,
+    "ultima_modificacion": "Thu, 10 Dec 2026 05:05:12 GMT"
+   },
+   "feeds/catalogo-es.xml": {
+    "http": 200,
+    "items_vistos": 113,
+    "ultima_modificacion": "Thu, 10 Dec 2026 05:04:58 GMT"
+   }
+  },
+  "verificaciones": {
+   "Google (Search Console)": true,
+   "Bing": true,
+   "Pinterest": true,
+   "Meta (dominio)": false,
+   "TikTok": false
+  }
+ },
+ "firma": "— Maison · Salón de Ventas, equipo de BELLATRIX (DAZMOND)"
+}

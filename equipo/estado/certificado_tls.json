@@ -1,0 +1,18 @@
+{
+ "motor": "certificado_tls",
+ "grupo": "guardia",
+ "nombre": "Vigilante del certificado de seguridad",
+ "fecha": "2026-12-10",
+ "ok": true,
+ "seg": 0.1,
+ "ventas": false,
+ "resumen": "Certificado de dazmond.com: 72 días restantes (emisor Let's Encrypt).",
+ "acciones": [],
+ "necesita_dueno": [],
+ "datos": {
+  "dias": 72,
+  "emisor": "Let's Encrypt",
+  "vence": "2027-02-21"
+ },
+ "firma": "— Maison · Guardia, equipo de BELLATRIX (DAZMOND)"
+}

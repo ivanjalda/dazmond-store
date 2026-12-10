@@ -1,0 +1,22 @@
+{
+ "motor": "movil_estatico",
+ "grupo": "guardia",
+ "nombre": "Revisor de la versión móvil",
+ "fecha": "2026-12-10",
+ "ok": true,
+ "seg": 3.1,
+ "ventas": false,
+ "resumen": "1 páginas sin viewport, 0 con zoom bloqueado, 0 con anchos fijos >500 px, 268 con letra <12 px; el CSS trae 3 reglas móviles.",
+ "acciones": [
+  "Añadir viewport a 1 páginas"
+ ],
+ "necesita_dueno": [],
+ "datos": {
+  "sin_viewport": 1,
+  "zoom": 0,
+  "ancho_fijo": 0,
+  "letra_pequena": 268,
+  "reglas_media": 3
+ },
+ "firma": "— Maison · Guardia, equipo de BELLATRIX (DAZMOND)"
+}

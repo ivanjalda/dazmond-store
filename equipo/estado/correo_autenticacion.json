@@ -1,0 +1,28 @@
+{
+ "motor": "correo_autenticacion",
+ "grupo": "ventas",
+ "nombre": "Comprobador de entrega del correo",
+ "fecha": "2026-12-10",
+ "ok": true,
+ "seg": 0.3,
+ "ventas": true,
+ "resumen": "Entrega de correo de dazmond.com: 5/6; falta: SPF incluye Brevo.",
+ "acciones": [
+  "Añadir SPF incluye Brevo en el DNS de Cloudflare"
+ ],
+ "necesita_dueno": [
+  "En Cloudflare, añadir en el DNS de dazmond.com: SPF incluye Brevo"
+ ],
+ "datos": {
+  "dominio": "dazmond.com",
+  "comprobaciones": {
+   "SPF": true,
+   "SPF incluye Brevo": false,
+   "DMARC": true,
+   "DKIM de Brevo": true,
+   "MX (recibe correo)": true,
+   "código de Brevo": true
+  }
+ },
+ "firma": "— Maison · Salón de Ventas, equipo de BELLATRIX (DAZMOND)"
+}

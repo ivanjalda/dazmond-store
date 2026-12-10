@@ -1,0 +1,38 @@
+{
+ "motor": "hora_optima_redes",
+ "grupo": "ventas",
+ "nombre": "Planificador de la hora de publicar",
+ "fecha": "2026-12-10",
+ "ok": true,
+ "seg": 0.0,
+ "ventas": true,
+ "resumen": "Mejores horas UTC para publicar: [0, 1, 20, 21, 22]; 2 de 5 horas actuales llegan a ≥50 % de la audiencia en horario útil.",
+ "acciones": [
+  "Probar publicar a las 0:00 UTC (llega a 78 % de la audiencia)"
+ ],
+ "necesita_dueno": [],
+ "datos": {
+  "mejores_utc": [
+   0,
+   1,
+   20,
+   21,
+   22
+  ],
+  "actuales": [
+   13,
+   16,
+   19,
+   22,
+   1
+  ],
+  "cobertura": {
+   "0": 78,
+   "1": 78,
+   "20": 83,
+   "21": 82,
+   "22": 78
+  }
+ },
+ "firma": "— Maison · Salón de Ventas, equipo de BELLATRIX (DAZMOND)"
+}

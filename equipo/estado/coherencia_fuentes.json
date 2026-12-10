@@ -1,0 +1,17 @@
+{
+ "motor": "coherencia_fuentes",
+ "grupo": "observatorio",
+ "nombre": "Contrastador de fuentes de precio",
+ "fecha": "2026-12-10",
+ "ok": true,
+ "seg": 0.8,
+ "ventas": true,
+ "resumen": "Precios coherentes entre catálogo, fichas y XML (7088 artículos contrastados).",
+ "acciones": [],
+ "necesita_dueno": [],
+ "datos": {
+  "discrepancias": 0,
+  "xml": 7088
+ },
+ "firma": "— Maison · Observatorio, equipo de BELLATRIX (DAZMOND)"
+}

@@ -1,0 +1,28 @@
+{
+ "motor": "home_conversion",
+ "grupo": "ventas",
+ "nombre": "Auditor de la portada",
+ "fecha": "2026-12-10",
+ "ok": true,
+ "seg": 0.0,
+ "ventas": true,
+ "resumen": "Portada: 8/9 comprobaciones; falta: descripción 70-160.",
+ "acciones": [
+  "Portada: arreglar «descripción 70-160»"
+ ],
+ "necesita_dueno": [],
+ "datos": {
+  "comprobaciones": {
+   "título 30-65 letras": true,
+   "descripción 70-160": false,
+   "canonical": true,
+   "garantías visibles (envío/seguro/devolución)": true,
+   "formulario de correo": true,
+   "enlaces a /shop/ o /tienda/": true,
+   "datos estructurados de empresa": true,
+   "carga diferida del script (defer)": true,
+   "buscador": true
+  }
+ },
+ "firma": "— Maison · Salón de Ventas, equipo de BELLATRIX (DAZMOND)"
+}

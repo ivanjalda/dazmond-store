@@ -1,0 +1,53 @@
+{
+ "motor": "marketplace_limites",
+ "grupo": "ventas",
+ "nombre": "Revisor de fichas de marketplaces",
+ "fecha": "2026-12-10",
+ "ok": true,
+ "seg": 0.2,
+ "ventas": true,
+ "resumen": "6 plataformas revisadas; 0 títulos sobre el límite y 0 filas sin imagen.",
+ "acciones": [],
+ "necesita_dueno": [],
+ "datos": {
+  "plataformas": {
+   "amazon": {
+    "filas": 318,
+    "titulo_sobre_limite": 0,
+    "limite": 200,
+    "sin_imagen": 0
+   },
+   "ebay": {
+    "filas": 4096,
+    "titulo_sobre_limite": 0,
+    "limite": 80,
+    "sin_imagen": 0
+   },
+   "etsy": {
+    "filas": 833,
+    "titulo_sobre_limite": 0,
+    "limite": 140,
+    "sin_imagen": 0
+   },
+   "target": {
+    "filas": 280,
+    "titulo_sobre_limite": 0,
+    "limite": 150,
+    "sin_imagen": 0
+   },
+   "tiktok_shop": {
+    "filas": 6668,
+    "titulo_sobre_limite": 0,
+    "limite": 255,
+    "sin_imagen": 0
+   },
+   "walmart": {
+    "filas": 280,
+    "titulo_sobre_limite": 0,
+    "limite": 200,
+    "sin_imagen": 0
+   }
+  }
+ },
+ "firma": "— Maison · Salón de Ventas, equipo de BELLATRIX (DAZMOND)"
+}

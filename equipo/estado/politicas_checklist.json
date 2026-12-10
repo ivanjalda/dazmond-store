@@ -1,0 +1,41 @@
+{
+ "motor": "politicas_checklist",
+ "grupo": "guardia",
+ "nombre": "Revisor de las políticas legales",
+ "fecha": "2026-12-10",
+ "ok": true,
+ "seg": 0.0,
+ "ventas": false,
+ "resumen": "5 políticas revisadas; apartados que faltan: 1.",
+ "acciones": [
+  "Completar policies/terms: falta: liability|warranty"
+ ],
+ "necesita_dueno": [
+  "Revisar con asesoría legal los apartados que faltan en las políticas"
+ ],
+ "datos": {
+  "filas": [
+   [
+    "policies/returns",
+    "completa"
+   ],
+   [
+    "policies/shipping",
+    "completa"
+   ],
+   [
+    "policies/privacy",
+    "completa"
+   ],
+   [
+    "policies/terms",
+    "falta: liability|warranty"
+   ],
+   [
+    "policies/cookies",
+    "completa"
+   ]
+  ]
+ },
+ "firma": "— Maison · Guardia, equipo de BELLATRIX (DAZMOND)"
+}

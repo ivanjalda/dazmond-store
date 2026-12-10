@@ -1,0 +1,19 @@
+{
+ "motor": "formulario_salida",
+ "grupo": "ventas",
+ "nombre": "Diseñador del mensaje de salida",
+ "fecha": "2026-12-10",
+ "ok": true,
+ "seg": 0.0,
+ "ventas": true,
+ "resumen": "Mensaje de salida listo para pegar con el formulario real de Brevo.",
+ "acciones": [
+  "Pegar `equipo/propuestas/salida_intencion.html` en la portada tras el visto bueno"
+ ],
+ "necesita_dueno": [],
+ "datos": {
+  "formulario": true,
+  "cupon": true
+ },
+ "firma": "— Maison · Salón de Ventas, equipo de BELLATRIX (DAZMOND)"
+}

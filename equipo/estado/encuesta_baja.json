@@ -1,0 +1,25 @@
+{
+ "motor": "encuesta_baja",
+ "grupo": "ventas",
+ "nombre": "Redactor de la encuesta de salida",
+ "fecha": "2026-12-10",
+ "ok": true,
+ "seg": 0.0,
+ "ventas": true,
+ "resumen": "Encuesta de salida lista: 6 motivos con respuesta automática basada en las políticas reales.",
+ "acciones": [
+  "Cargar la encuesta en Brevo (enlace de baja) tras el visto bueno del dueño"
+ ],
+ "necesita_dueno": [],
+ "datos": {
+  "motivos": [
+   "precio",
+   "envio",
+   "talla",
+   "estilo",
+   "correos",
+   "otro"
+  ]
+ },
+ "firma": "— Maison · Salón de Ventas, equipo de BELLATRIX (DAZMOND)"
+}

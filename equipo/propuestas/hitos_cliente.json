@@ -1,0 +1,147 @@
+{
+ "fecha": "2026-12-10",
+ "reglas": [
+  "No enviar sin visto bueno del dueño",
+  "Cada mensaje lleva baja en un clic y la dirección postal",
+  "Solo piezas de este negocio"
+ ],
+ "hitos": [
+  {
+   "dia": 3,
+   "asunto": "Your order is in production",
+   "texto": "Confirmación y qué esperar: Every piece is made to order: 2 to 7 business days to make it, then usually 5 to 15 business days of tracked delivery."
+  },
+  {
+   "dia": 12,
+   "asunto": "Care tips for your new piece",
+   "texto": "Consejo de cuidado según la familia de prenda (ver `piezas`) y cómo contactar: info@dazmond.com"
+  },
+  {
+   "dia": 30,
+   "asunto": "How is it fitting?",
+   "texto": "Pedir reseña honesta (sin incentivo que obligue a opinar bien) y mostrar 3 piezas complementarias de la misma marca."
+  }
+ ],
+ "piezas": {
+  "tops": {
+   "cuidado": "wash cold, inside out, hang dry to keep the print crisp",
+   "recompra": [
+    {
+     "id": "shopify-design-women-long-sleeve-blouse-3",
+     "nombre": "Silk Velvet Blouse",
+     "enlace": "https://dazmond.com/p/shopify-design-women-long-sleeve-blouse-3/?utm_source=email&utm_medium=hito_30&utm_campaign=recompra"
+    },
+    {
+     "id": "shopify-design-womens-asymmetrical-neck-button-up-shirt",
+     "nombre": "Celestial Asymmetry Blouse",
+     "enlace": "https://dazmond.com/p/shopify-design-womens-asymmetrical-neck-button-up-shirt/?utm_source=email&utm_medium=hito_30&utm_campaign=recompra"
+    },
+    {
+     "id": "shopify-design-womens-asymmetrical-neck-button-up-shirt-2",
+     "nombre": "Stellar Nexus Asymmetrical Shirt",
+     "enlace": "https://dazmond.com/p/shopify-design-womens-asymmetrical-neck-button-up-shirt-2/?utm_source=email&utm_medium=hito_30&utm_campaign=recompra"
+    }
+   ]
+  },
+  "outer": {
+   "cuidado": "wash cold, zip up, tumble dry low or hang dry",
+   "recompra": [
+    {
+     "id": "shopify-design-womens-cold-shoulder-sweatshirt",
+     "nombre": "Chromatic Splash Sweatshirt",
+     "enlace": "https://dazmond.com/p/shopify-design-womens-cold-shoulder-sweatshirt/?utm_source=email&utm_medium=hito_30&utm_campaign=recompra"
+    },
+    {
+     "id": "shopify-design-womens-cold-shoulder-sweatshirt-1",
+     "nombre": "Stellar Silhouette Sweatshirt",
+     "enlace": "https://dazmond.com/p/shopify-design-womens-cold-shoulder-sweatshirt-1/?utm_source=email&utm_medium=hito_30&utm_campaign=recompra"
+    },
+    {
+     "id": "shopify-chaqueta-un-diamante-con-fondo-blanco-y-lineas-negras-arte-4-removebg-preview-custom-womens-cardigan-model-h73-1",
+     "nombre": "Button-front knit cardigan · White",
+     "enlace": "https://dazmond.com/p/shopify-chaqueta-un-diamante-con-fondo-blanco-y-lineas-negras-arte-4-removebg-preview-custom-womens-cardigan-model-h73-1/?utm_source=email&utm_medium=hito_30&utm_campaign=recompra"
+    }
+   ]
+  },
+  "dress": {
+   "cuidado": "hand wash or gentle cycle, hang to dry",
+   "recompra": [
+    {
+     "id": "shopify-design-women-s-long-sleeve-v-neck-ruffle-mini-dress-13",
+     "nombre": "Magenta Constellation Mini Dress",
+     "enlace": "https://dazmond.com/p/shopify-design-women-s-long-sleeve-v-neck-ruffle-mini-dress-13/?utm_source=email&utm_medium=hito_30&utm_campaign=recompra"
+    },
+    {
+     "id": "shopify-falda-daz-art-para-mujer",
+     "nombre": "Midnight Botanical Skater Skirt",
+     "enlace": "https://dazmond.com/p/shopify-falda-daz-art-para-mujer/?utm_source=email&utm_medium=hito_30&utm_campaign=recompra"
+    },
+    {
+     "id": "shopify-design-womens-long-sleeve-dress",
+     "nombre": "Marble Long Sleeve Dress",
+     "enlace": "https://dazmond.com/p/shopify-design-womens-long-sleeve-dress/?utm_source=email&utm_medium=hito_30&utm_campaign=recompra"
+    }
+   ]
+  },
+  "acc": {
+   "cuidado": "spot clean and store flat",
+   "recompra": [
+    {
+     "id": "shopify-design-knit-beanie-made-in-usa-negro",
+     "nombre": "Logo Knit Beanie · Black",
+     "enlace": "https://dazmond.com/p/shopify-design-knit-beanie-made-in-usa-negro/?utm_source=email&utm_medium=hito_30&utm_campaign=recompra"
+    },
+    {
+     "id": "shopify-sombrero-de-pescador-daz",
+     "nombre": "Emerald Horizon Hat",
+     "enlace": "https://dazmond.com/p/shopify-sombrero-de-pescador-daz/?utm_source=email&utm_medium=hito_30&utm_campaign=recompra"
+    },
+    {
+     "id": "shopify-tarjetero-daz",
+     "nombre": "Professional Identity Card Holder",
+     "enlace": "https://dazmond.com/p/shopify-tarjetero-daz/?utm_source=email&utm_medium=hito_30&utm_campaign=recompra"
+    }
+   ]
+  },
+  "swim": {
+   "cuidado": "rinse in cold water after use, never tumble dry",
+   "recompra": [
+    {
+     "id": "shopify-purple-stars-sport-top-high-waisted-bikini-swimsuit-model-s07",
+     "nombre": "Dark Stellar Bikini",
+     "enlace": "https://dazmond.com/p/shopify-purple-stars-sport-top-high-waisted-bikini-swimsuit-model-s07/?utm_source=email&utm_medium=hito_30&utm_campaign=recompra"
+    },
+    {
+     "id": "printful-351227753",
+     "nombre": "Golden Zebra Bikini",
+     "enlace": "https://dazmond.com/p/printful-351227753/?utm_source=email&utm_medium=hito_30&utm_campaign=recompra"
+    },
+    {
+     "id": "printful-388766136",
+     "nombre": "All-Over Print Triangle Bikini",
+     "enlace": "https://dazmond.com/p/printful-388766136/?utm_source=email&utm_medium=hito_30&utm_campaign=recompra"
+    }
+   ]
+  },
+  "bottoms": {
+   "cuidado": "wash cold with similar colours, do not wring",
+   "recompra": [
+    {
+     "id": "shopify-falda-daz-premium-art-para-mujer",
+     "nombre": "Botanical Jade and Gold Skater Skirt",
+     "enlace": "https://dazmond.com/p/shopify-falda-daz-premium-art-para-mujer/?utm_source=email&utm_medium=hito_30&utm_campaign=recompra"
+    },
+    {
+     "id": "shopify-short-daz-para-mujer",
+     "nombre": "Crimson Passion Fitted Shorts",
+     "enlace": "https://dazmond.com/p/shopify-short-daz-para-mujer/?utm_source=email&utm_medium=hito_30&utm_campaign=recompra"
+    },
+    {
+     "id": "shopify-short-daz-premium-para-mujer",
+     "nombre": "Electric Lime Fitted Shorts",
+     "enlace": "https://dazmond.com/p/shopify-short-daz-premium-para-mujer/?utm_source=email&utm_medium=hito_30&utm_campaign=recompra"
+    }
+   ]
+  }
+ }
+}

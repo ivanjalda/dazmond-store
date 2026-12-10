@@ -1,0 +1,19 @@
+{
+ "motor": "resenas_preparacion",
+ "grupo": "ventas",
+ "nombre": "Preparador de reseñas",
+ "fecha": "2026-12-10",
+ "ok": true,
+ "seg": 0.0,
+ "ventas": true,
+ "resumen": "1075 fichas con datos de producto; 0 llevan valoraciones en los datos estructurados (deben ser reales).",
+ "acciones": [
+  "Activar la petición de reseña del día 30 cuando haya pedidos entregados"
+ ],
+ "necesita_dueno": [],
+ "datos": {
+  "fichas_producto": 1075,
+  "con_valoraciones": 0
+ },
+ "firma": "— Maison · Salón de Ventas, equipo de BELLATRIX (DAZMOND)"
+}

@@ -1,0 +1,25 @@
+{
+ "motor": "confianza_global",
+ "grupo": "ventas",
+ "nombre": "Auditor de la confianza de la web",
+ "fecha": "2026-12-10",
+ "ok": true,
+ "seg": 0.0,
+ "ventas": true,
+ "resumen": "Confianza: 8/8 señales; falta: nada.",
+ "acciones": [],
+ "necesita_dueno": [],
+ "datos": {
+  "comprobaciones": {
+   "nombre de la empresa": true,
+   "dirección postal": true,
+   "correo de la marca": true,
+   "teléfono publicado": true,
+   "política de devoluciones": true,
+   "política de envío": true,
+   "privacidad": true,
+   "pago seguro (Stripe)": true
+  }
+ },
+ "firma": "— Maison · Salón de Ventas, equipo de BELLATRIX (DAZMOND)"
+}

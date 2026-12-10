@@ -1,8 +1,8 @@
 # Revisor de traducciones
 
-**2 fichas con problema de idioma: español escrito en inglés 2.**
+**1 fichas con problema de idioma: español escrito en inglés 1.**
 
 ## Acciones
-- Revisar idioma: español escrito en inglés (2)
+- Revisar idioma: español escrito en inglés (1)
 
 — Maison · Escaparate (SEO y catálogo), equipo de BELLATRIX (DAZMOND)

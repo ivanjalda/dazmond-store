@@ -1,0 +1,23 @@
+{
+ "motor": "privacidad_coherencia",
+ "grupo": "guardia",
+ "nombre": "Auditor de privacidad",
+ "fecha": "2026-12-10",
+ "ok": true,
+ "seg": 0.0,
+ "ventas": false,
+ "resumen": "5 servicios de terceros en uso (Cloudflare, Firebase, Google Analytics, Google Fonts, Stripe); 0 no aparecen en las políticas.",
+ "acciones": [],
+ "necesita_dueno": [],
+ "datos": {
+  "en_uso": [
+   "Cloudflare",
+   "Firebase",
+   "Google Analytics",
+   "Google Fonts",
+   "Stripe"
+  ],
+  "sin_nombrar": []
+ },
+ "firma": "— Maison · Guardia, equipo de BELLATRIX (DAZMOND)"
+}

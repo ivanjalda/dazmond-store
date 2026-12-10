@@ -1,12 +1,14 @@
 {
- "actualizado": "2026-12-09",
+ "actualizado": "2026-12-10",
  "origen": "RIGEL (propuestas) filtrado por el equipo",
- "aplicados": 312,
+ "aplicados": 285,
  "rechazados": {
-  "la descripción no termina en frase completa": 118,
-  "título repetido en otra ficha": 26,
-  "mezcla español en una página en inglés": 39,
-  "el título no lleva la marca": 5
+  "la descripción no termina en frase completa": 114,
+  "título repetido en otra ficha": 18,
+  "mezcla español en una página en inglés": 27,
+  "el título ya no empieza por el nombre actual del producto": 50,
+  "el título no lleva la marca": 5,
+  "el producto ya no está a la venta": 1
  },
  "productos": {
   "interestprint-10oz-whiskey-glass-ships-from-usa": {
@@ -329,11 +331,6 @@
    "meta": "Golden Zebra Bikini: swimwear by DAZMOND & Co. Made to order for exclusivity, tracked international shipping. From $57.00. Shop now.",
    "alt": "Golden Zebra Bikini - Swimwear - DAZMOND"
   },
-  "printful-351227846": {
-   "title": "Crimson Orchid String Bikini | Swimwear | DAZMOND",
-   "meta": "Crimson Orchid String Bikini: swimwear by DAZMOND & Co. Made to order for exclusivity, tracked international shipping. From $57.00. Shop now.",
-   "alt": "Crimson Orchid String Bikini - Swimwear - DAZMOND"
-  },
   "printful-351239057": {
    "title": "Buffalo Plaid Crest Jewel Swim Trunks | DAZMOND",
    "meta": "Buffalo Plaid Crest Jewel Swim Trunks: men's swimwear by DAZMOND & Co. Made to order for exclusivity, tracked international shipping. From $72.00. Shop now.",
@@ -413,21 +410,6 @@
    "title": "Polyglot All-Over Print Backpack | DAZMOND",
    "meta": "Polyglot All-Over Print Backpack: men's bags & wallets by DAZMOND & Co. Made to order for exclusivity, tracked international shipping. From $59.99. Shop now.",
    "alt": "Polyglot All-Over Print Backpack - Men's Bags & Wallets - DAZMOND"
-  },
-  "printful-353285840": {
-   "title": "All-Over Print Crossbody Bag | Bags & Wallets | DAZMOND",
-   "meta": "All-Over Print Crossbody Bag: bags & wallets by DAZMOND & Co. Made to order for exclusivity, tracked international shipping. From $41.99. Shop now.",
-   "alt": "All-Over Print Crossbody Bag - Bags & Wallets - DAZMOND"
-  },
-  "printful-353286181": {
-   "title": "DAZ All-Over Print Crossbody Bag | Bags & Wallets | DAZMOND",
-   "meta": "DAZ All-Over Print Crossbody Bag: bags & wallets by DAZMOND & Co. Made to order for exclusivity, tracked international shipping. From $41.99. Shop now.",
-   "alt": "DAZ All-Over Print Crossbody Bag - Bags & Wallets - DAZMOND"
-  },
-  "printful-353288950": {
-   "title": "DAZ Luxury Art Crossbody Bag | Bags & Wallets | DAZMOND",
-   "meta": "DAZ Luxury Art Crossbody Bag: bags & wallets by DAZMOND & Co. Made to order for exclusivity, tracked international shipping. From $41.99. Shop now.",
-   "alt": "DAZ Luxury Art Crossbody Bag - Bags & Wallets - DAZMOND"
   },
   "printful-353289556": {
    "title": "DAZ Luxury Crossbody Bag | Bags & Wallets | DAZMOND",
@@ -569,61 +551,6 @@
    "meta": "DAZ Pigment Dyed Sweatpants · Pigment Pink: women's trousers by DAZMOND & Co. Made to order for exclusivity, tracked international shipping. From $71.00.",
    "alt": "DAZ Pigment Dyed Sweatpants · Pigment Pink - Women's Trousers - DAZMOND"
   },
-  "printful-358056692": {
-   "title": "DAZ All-Over Print Joggers | DAZMOND",
-   "meta": "DAZ All-Over Print Joggers: tracksuits & sweatshirts by DAZMOND & Co. Made to order for exclusivity, tracked international shipping. From $64.00. Shop now.",
-   "alt": "DAZ All-Over Print Joggers - Tracksuits & Sweatshirts - DAZMOND"
-  },
-  "printful-359095524": {
-   "title": "All-Over Print Track Pants | DAZMOND",
-   "meta": "All-Over Print Track Pants: tracksuits & sweatshirts by DAZMOND & Co. Made to order for exclusivity, tracked international shipping. From $55.99. Shop now.",
-   "alt": "All-Over Print Track Pants - Tracksuits & Sweatshirts - DAZMOND"
-  },
-  "printful-359396971-black": {
-   "title": "Heavyweight long sleeve shirt · Black | Shirts | DAZMOND",
-   "meta": "Heavyweight long sleeve shirt · Black: shirts by DAZMOND & Co. Made to order for exclusivity, tracked international shipping. From $39.00. Shop now.",
-   "alt": "Heavyweight long sleeve shirt · Black - Shirts - DAZMOND"
-  },
-  "printful-359396971-blue-jean": {
-   "title": "Heavyweight long sleeve shirt · Blue Jean | Shirts | DAZMOND",
-   "meta": "Heavyweight long sleeve shirt · Blue Jean: shirts by DAZMOND & Co. Made to order for exclusivity, tracked international shipping. From $39.00. Shop now.",
-   "alt": "Heavyweight long sleeve shirt · Blue Jean - Shirts - DAZMOND"
-  },
-  "printful-359396971-grey": {
-   "title": "Heavyweight long sleeve shirt · Grey | Shirts | DAZMOND",
-   "meta": "Heavyweight long sleeve shirt · Grey: shirts by DAZMOND & Co. Made to order for exclusivity, tracked international shipping. From $39.00. Shop now.",
-   "alt": "Heavyweight long sleeve shirt · Grey - Shirts - DAZMOND"
-  },
-  "printful-359396971-light-green": {
-   "title": "Heavyweight long sleeve shirt · Light Green | DAZMOND",
-   "meta": "Heavyweight long sleeve shirt · Light Green: shirts by DAZMOND & Co. Made to order for exclusivity, tracked international shipping. From $39.00. Shop now.",
-   "alt": "Heavyweight long sleeve shirt · Light Green - Shirts - DAZMOND"
-  },
-  "printful-359396971-navy": {
-   "title": "Heavyweight long sleeve shirt · Navy | Shirts | DAZMOND",
-   "meta": "Heavyweight long sleeve shirt · Navy: shirts by DAZMOND & Co. Made to order for exclusivity, tracked international shipping. From $39.00. Shop now.",
-   "alt": "Heavyweight long sleeve shirt · Navy - Shirts - DAZMOND"
-  },
-  "printful-359396971-violet": {
-   "title": "Heavyweight long sleeve shirt · Violet | Shirts | DAZMOND",
-   "meta": "Heavyweight long sleeve shirt · Violet: shirts by DAZMOND & Co. Made to order for exclusivity, tracked international shipping. From $39.00. Shop now.",
-   "alt": "Heavyweight long sleeve shirt · Violet - Shirts - DAZMOND"
-  },
-  "printful-359396971-white": {
-   "title": "Heavyweight long sleeve shirt · White | Shirts | DAZMOND",
-   "meta": "Heavyweight long sleeve shirt · White: shirts by DAZMOND & Co. Made to order for exclusivity, tracked international shipping. From $39.00. Shop now.",
-   "alt": "Heavyweight long sleeve shirt · White - Shirts - DAZMOND"
-  },
-  "printful-359397315-black": {
-   "title": "Heavyweight long sleeve shirt · Black | DAZMOND",
-   "meta": "Heavyweight long sleeve shirt · Black: women's shirts by DAZMOND & Co. Made to order for exclusivity, tracked international shipping. From $39.00. Shop now.",
-   "alt": "Heavyweight long sleeve shirt · Black - Women's Shirts - DAZMOND"
-  },
-  "printful-359397315-navy": {
-   "title": "Heavyweight long sleeve shirt · Navy | DAZMOND",
-   "meta": "Heavyweight long sleeve shirt · Navy: women's shirts by DAZMOND & Co. Made to order for exclusivity, tracked international shipping. From $39.00. Shop now.",
-   "alt": "Heavyweight long sleeve shirt · Navy - Women's Shirts - DAZMOND"
-  },
   "printful-359399071-military-green": {
    "title": "Cropped Hooded Sweatshirt · Military Green | DAZMOND",
    "meta": "Cropped Hooded Sweatshirt · Military Green: jackets, sweatshirts & sweaters by DAZMOND & Co. Made to order for exclusivity, tracked international shipping.",
@@ -754,11 +681,6 @@
    "meta": "Vintage Cotton Twill Cap: men's hats & scarves by DAZMOND & Co. Made to order for exclusivity, tracked international shipping. From $31.00. Shop now.",
    "alt": "Vintage Cotton Twill Cap - Men's Hats & Scarves - DAZMOND"
   },
-  "printful-382652539": {
-   "title": "DAZ Luxury Knitted Cardigan | DAZMOND",
-   "meta": "DAZ Luxury Knitted Cardigan: coats, jackets & sweaters by DAZMOND & Co. Made to order for exclusivity, tracked international shipping. From $83.99. Shop now.",
-   "alt": "DAZ Luxury Knitted Cardigan - Coats, Jackets & Sweaters - DAZMOND"
-  },
   "printful-382664039-black": {
    "title": "DAZ Premium Hoodie · Black | DAZMOND",
    "meta": "DAZ Premium Hoodie · Black: tracksuits & sweatshirts by DAZMOND & Co. Made to order for exclusivity, tracked international shipping. From $44.00. Shop now.",
@@ -824,20 +746,10 @@
    "meta": "DAZ Luxury Polo · White: polo shirts by DAZMOND & Co. Made to order for exclusivity, tracked international shipping. From $45.00. Shop now.",
    "alt": "DAZ Luxury Polo · White - Polo Shirts - DAZMOND"
   },
-  "printful-383274831": {
-   "title": "DAZ All-Over Print Shirt | Shirts | DAZMOND",
-   "meta": "DAZ All-Over Print Shirt: shirts by DAZMOND & Co. Made to order for exclusivity, tracked international shipping. From $61.00. Shop now.",
-   "alt": "DAZ All-Over Print Shirt - Shirts - DAZMOND"
-  },
   "printful-383480040": {
    "title": "DAZ All-Over Print T-Shirt | T-Shirts | DAZMOND",
    "meta": "DAZ All-Over Print T-Shirt: t-shirts by DAZMOND & Co. Made to order for exclusivity, tracked international shipping. From $40.00. Shop now.",
    "alt": "DAZ All-Over Print T-Shirt - T-Shirts - DAZMOND"
-  },
-  "printful-384444895": {
-   "title": "Recycled Bandeau Bikini Top | DAZMOND",
-   "meta": "Recycled Bandeau Bikini Top: t-shirts, blouses & tops by DAZMOND & Co. Made to order for exclusivity, tracked international shipping. From $41.99. Shop now.",
-   "alt": "Recycled Bandeau Bikini Top - T-Shirts, Blouses & Tops - DAZMOND"
   },
   "printful-384445016": {
    "title": "DAZ Bandeau Bikini Top | T-Shirts, Blouses & Tops | DAZMOND",
@@ -859,7 +771,7 @@
    "meta": "Recycled V-Cut Bikini Bottom: swimwear by DAZMOND & Co. Made to order for exclusivity, tracked international shipping. From $47.00. Shop now.",
    "alt": "Recycled V-Cut Bikini Bottom - Swimwear - DAZMOND"
   },
-  "printful-384453697": {
+  "printful-384503653": {
    "title": "Recycled Bandeau Bikini | Swimwear | DAZMOND",
    "meta": "Recycled Bandeau Bikini: swimwear by DAZMOND & Co. Made to order for exclusivity, tracked international shipping. From $60.00. Shop now.",
    "alt": "Recycled Bandeau Bikini - Swimwear - DAZMOND"
@@ -1046,12 +958,12 @@
   },
   "printify-6b08d1e9edc552ae3508a8f0": {
    "title": "House Seal II Crewneck | Tracksuits & Sweatshirts | DAZMOND",
-   "meta": "House Seal II Crewneck: tracksuits & sweatshirts by DAZMOND & Co. Made to order for exclusivity, tracked international shipping. From $45.99. Shop now.",
+   "meta": "House Seal II Crewneck: tracksuits & sweatshirts by DAZMOND & Co. Made to order for exclusivity, tracked international shipping. From $43.00. Shop now.",
    "alt": "House Seal II Crewneck - Tracksuits & Sweatshirts - DAZMOND"
   },
   "printify-6b08d1ecf7ed4c973b05978a": {
    "title": "House Seal Ii Mug | Decor | DAZMOND",
-   "meta": "House Seal Ii Mug: decor by DAZMOND & Co. Made to order for exclusivity, tracked international shipping. From $51.99. Shop now.",
+   "meta": "House Seal Ii Mug: decor by DAZMOND & Co. Made to order for exclusivity, tracked international shipping. From $49.00. Shop now.",
    "alt": "House Seal Ii Mug - Decor - DAZMOND"
   },
   "printify-6b0a235d57da105ac506da06": {
@@ -1204,16 +1116,6 @@
    "meta": "Wrinkled Short Sleeve Shirt · Blue: shirts by DAZMOND & Co. Made to order for exclusivity, tracked international shipping. From $29.99. Shop now.",
    "alt": "Wrinkled Short Sleeve Shirt · Blue - Shirts - DAZMOND"
   },
-  "shopify-camiseta-con-bolsillo-tenido-en-prenda-para-hombre-blanco": {
-   "title": "Signum Pocket T-Shirt · Blanco | T-Shirts | DAZMOND",
-   "meta": "Signum Pocket T-Shirt · Blanco: t-shirts by DAZMOND & Co. Made to order for exclusivity, tracked international shipping. From $51.99. Shop now.",
-   "alt": "Signum Pocket T-Shirt · Blanco - T-Shirts - DAZMOND"
-  },
-  "shopify-camiseta-daz-de-moda-ligera-para-hombre-negro": {
-   "title": "Stealth 150 T-Shirt · Negro | T-Shirts | DAZMOND",
-   "meta": "Stealth 150 T-Shirt · Negro: t-shirts by DAZMOND & Co. Made to order for exclusivity, tracked international shipping. From $27.99. Shop now.",
-   "alt": "Stealth 150 T-Shirt · Negro - T-Shirts - DAZMOND"
-  },
   "shopify-camiseta-daz-tenida-en-prenda-para-hombre-marfil": {
    "title": "DAZMOND Summit T-Shirt · Marfil | T-Shirts | DAZMOND",
    "meta": "DAZMOND Summit T-Shirt · Marfil: t-shirts by DAZMOND & Co. Made to order for exclusivity, tracked international shipping. From $43.99. Shop now.",
@@ -1329,11 +1231,6 @@
    "meta": "Championship Monogram Set: sets by DAZMOND & Co. Made to order for exclusivity, tracked international shipping. From $24.99. Shop now.",
    "alt": "Championship Monogram Set - Sets - DAZMOND"
   },
-  "shopify-design-knit-beanie-made-in-usa-negro": {
-   "title": "Logo Knit Beanie · Negro | Men's Hats & Scarves | DAZMOND",
-   "meta": "Logo Knit Beanie · Negro: men's hats & scarves by DAZMOND & Co. Made to order for exclusivity, tracked international shipping. From $26.99. Shop now.",
-   "alt": "Logo Knit Beanie · Negro - Men's Hats & Scarves - DAZMOND"
-  },
   "shopify-design-long-sleeve-high-neck-long-dress": {
    "title": "High-Neck Maxi Dress | DAZMOND",
    "meta": "High-Neck Maxi Dress: dresses, jumpsuits & dungarees by DAZMOND & Co. Made to order for exclusivity, tracked international shipping. From $26.99. Shop now.",
@@ -1394,11 +1291,6 @@
    "meta": "Stellar Nexus Asymmetrical Shirt: women's shirts by DAZMOND & Co. Made to order for exclusivity, tracked international shipping. From $22.99. Shop now.",
    "alt": "Stellar Nexus Asymmetrical Shirt - Women's Shirts - DAZMOND"
   },
-  "shopify-design-womens-boxer-briefmade-in-usa": {
-   "title": "Black Sculptural Boxer Briefs · Negro | DAZMOND",
-   "meta": "Black Sculptural Boxer Briefs · Negro: lingerie & underwear by DAZMOND & Co. Made to order for exclusivity, tracked international shipping. From $28.99.",
-   "alt": "Black Sculptural Boxer Briefs · Negro - Lingerie & Underwear - DAZMOND"
-  },
   "shopify-design-womens-boxer-briefmade-in-usa-2": {
    "title": "Black Sculptural Boxer Briefs · Negro | Sets | DAZMOND",
    "meta": "Black Sculptural Boxer Briefs · Negro: sets by DAZMOND & Co. Made to order for exclusivity, tracked international shipping. From $28.99. Shop now.",
@@ -1423,31 +1315,6 @@
    "title": "Black Bikini Briefs | Lingerie & Underwear | DAZMOND",
    "meta": "Black Bikini Briefs: lingerie & underwear by DAZMOND & Co. Made to order for exclusivity, tracked international shipping. From $28.99. Shop now.",
    "alt": "Black Bikini Briefs - Lingerie & Underwear - DAZMOND"
-  },
-  "shopify-design-womens-swimsuit-set-made-in-usa-azul-profundo": {
-   "title": "Halter Swimsuit Set · Azul Profundo | Sets | DAZMOND",
-   "meta": "Halter Swimsuit Set · Azul Profundo: sets by DAZMOND & Co. Made to order for exclusivity, tracked international shipping. From $43.99. Shop now.",
-   "alt": "Halter Swimsuit Set · Azul Profundo - Sets - DAZMOND"
-  },
-  "shopify-design-womens-swimsuit-set-made-in-usa-negro": {
-   "title": "Halter Swimsuit Set · Negro | Sets | DAZMOND",
-   "meta": "Halter Swimsuit Set · Negro: sets by DAZMOND & Co. Made to order for exclusivity, tracked international shipping. From $43.99. Shop now.",
-   "alt": "Halter Swimsuit Set · Negro - Sets - DAZMOND"
-  },
-  "shopify-design-womens-swimsuit-set-made-in-usa-rojo-anaranjado": {
-   "title": "Halter Swimsuit Set · Rojo Anaranjado | Sets | DAZMOND",
-   "meta": "Halter Swimsuit Set · Rojo Anaranjado: sets by DAZMOND & Co. Made to order for exclusivity, tracked international shipping. From $43.99. Shop now.",
-   "alt": "Halter Swimsuit Set · Rojo Anaranjado - Sets - DAZMOND"
-  },
-  "shopify-design-womens-swimsuit-set-made-in-usa-rosa-fuerte": {
-   "title": "Halter Swimsuit Set · Rosa Fuerte | Sets | DAZMOND",
-   "meta": "Halter Swimsuit Set · Rosa Fuerte: sets by DAZMOND & Co. Made to order for exclusivity, tracked international shipping. From $43.99. Shop now.",
-   "alt": "Halter Swimsuit Set · Rosa Fuerte - Sets - DAZMOND"
-  },
-  "shopify-design-womens-swimsuit-set-made-in-usa-verde-zhonghu": {
-   "title": "Halter Swimsuit Set · Verde Zhonghu | Sets | DAZMOND",
-   "meta": "Halter Swimsuit Set · Verde Zhonghu: sets by DAZMOND & Co. Made to order for exclusivity, tracked international shipping. From $43.99. Shop now.",
-   "alt": "Halter Swimsuit Set · Verde Zhonghu - Sets - DAZMOND"
   },
   "shopify-design-womens-v-neck-zip-top": {
    "title": "Asymmetric Dandelion Breeze Tunic | DAZMOND",

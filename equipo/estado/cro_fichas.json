@@ -2,19 +2,19 @@
  "motor": "cro_fichas",
  "grupo": "ventas",
  "nombre": "Auditor de conversión",
- "fecha": "2026-12-09",
+ "fecha": "2026-12-10",
  "ok": true,
- "seg": 1.7,
+ "seg": 0.9,
  "ventas": true,
- "resumen": "Nota media de conversión 9.9/10 en 1022 fichas; lo que más falta: envío (107).",
+ "resumen": "Nota media de conversión 9.8/10 en 1074 fichas; lo que más falta: envío (120).",
  "acciones": [
-  "Arreglar «envío» en 107 fichas"
+  "Arreglar «envío» en 120 fichas"
  ],
  "necesita_dueno": [],
  "datos": {
-  "media": 9.85,
+  "media": 9.84,
   "faltas": {
-   "envío": 107
+   "envío": 120
   }
  },
  "firma": "— Maison · Salón de Ventas, equipo de BELLATRIX (DAZMOND)"

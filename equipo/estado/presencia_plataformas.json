@@ -1,0 +1,100 @@
+{
+ "motor": "presencia_plataformas",
+ "grupo": "ventas",
+ "nombre": "Controlador de presencia en plataformas",
+ "fecha": "2026-12-10",
+ "ok": true,
+ "seg": 0.1,
+ "ventas": true,
+ "resumen": "12 de 15 puntos de presencia verificables listos; faltan: facebook, pinterest, youtube.",
+ "acciones": [
+  "Presencia: facebook — dueño crea el perfil y pega el enlace en config.social",
+  "Presencia: pinterest — dueño crea el perfil y pega el enlace en config.social",
+  "Presencia: youtube — dueño crea el perfil y pega el enlace en config.social"
+ ],
+ "necesita_dueno": [
+  "Crear o enlazar el perfil de facebook",
+  "Crear o enlazar el perfil de pinterest",
+  "Crear o enlazar el perfil de youtube"
+ ],
+ "datos": {
+  "filas": [
+   [
+    "instagram",
+    "listo",
+    ""
+   ],
+   [
+    "facebook",
+    "FALTA el enlace en la web",
+    "dueño crea el perfil y pega el enlace en config.social"
+   ],
+   [
+    "tiktok",
+    "listo",
+    ""
+   ],
+   [
+    "pinterest",
+    "FALTA el enlace en la web",
+    "dueño crea el perfil y pega el enlace en config.social"
+   ],
+   [
+    "threads",
+    "listo",
+    ""
+   ],
+   [
+    "youtube",
+    "FALTA el enlace en la web",
+    "dueño crea el perfil y pega el enlace en config.social"
+   ],
+   [
+    "Google (listados gratuitos)",
+    "listo",
+    "Search Console + Merchant Center"
+   ],
+   [
+    "Bing",
+    "listo",
+    "Bing Webmaster Tools (se importa desde Google)"
+   ],
+   [
+    "Catálogo para escaparates",
+    "listo",
+    "feeds/catalogo-en.xml"
+   ],
+   [
+    "Marketplace amazon",
+    "CSV listo",
+    "subida manual a la plataforma tras el visto bueno"
+   ],
+   [
+    "Marketplace etsy",
+    "CSV listo",
+    "subida manual a la plataforma tras el visto bueno"
+   ],
+   [
+    "Marketplace ebay",
+    "CSV listo",
+    "subida manual a la plataforma tras el visto bueno"
+   ],
+   [
+    "Marketplace walmart",
+    "CSV listo",
+    "subida manual a la plataforma tras el visto bueno"
+   ],
+   [
+    "Marketplace target",
+    "CSV listo",
+    "subida manual a la plataforma tras el visto bueno"
+   ],
+   [
+    "Marketplace tiktok_shop",
+    "CSV listo",
+    "subida manual a la plataforma tras el visto bueno"
+   ]
+  ]
+ },
+ "firma": "— Maison · Salón de Ventas, equipo de BELLATRIX (DAZMOND)"
+}

@@ -1,0 +1,34 @@
+{
+ "motor": "dominio_salud",
+ "grupo": "guardia",
+ "nombre": "Vigilante del dominio y su DNS",
+ "fecha": "2026-12-10",
+ "ok": true,
+ "seg": 0.1,
+ "ventas": false,
+ "resumen": "DNS de dazmond.com: 3/4; falta: archivo CNAME correcto.",
+ "acciones": [
+  "DNS: archivo CNAME correcto"
+ ],
+ "necesita_dueno": [
+  "En Cloudflare corregir el DNS: archivo CNAME correcto"
+ ],
+ "datos": {
+  "a": [
+   "185.199.108.153",
+   "185.199.111.153",
+   "185.199.109.153",
+   "185.199.110.153"
+  ],
+  "www": [
+   "ivanjalda.github.io."
+  ],
+  "comprobaciones": {
+   "A apunta a GitHub Pages": true,
+   "las 4 direcciones A": true,
+   "www tiene CNAME": true,
+   "archivo CNAME correcto": false
+  }
+ },
+ "firma": "— Maison · Guardia, equipo de BELLATRIX (DAZMOND)"
+}

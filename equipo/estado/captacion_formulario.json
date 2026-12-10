@@ -2,18 +2,16 @@
  "motor": "captacion_formulario",
  "grupo": "ventas",
  "nombre": "Vigilante de la captación de correos",
- "fecha": "2026-12-09",
+ "fecha": "2026-12-10",
  "ok": true,
- "seg": 0.8,
+ "seg": 0.9,
  "ventas": true,
- "resumen": "Formularios configurados: 2; responden: 0; en portada: sí; en fichas: sí.",
- "acciones": [
-  "2 formulario(s) de Brevo no responden"
- ],
+ "resumen": "Formularios configurados: 2; responden: 2; en portada: sí; en fichas: sí.",
+ "acciones": [],
  "necesita_dueno": [],
  "datos": {
   "configurados": 2,
-  "vivos": 0,
+  "vivos": 2,
   "portada": true,
   "ficha": true
  },

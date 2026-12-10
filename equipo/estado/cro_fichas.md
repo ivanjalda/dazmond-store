@@ -1,15 +1,15 @@
 # Auditor de conversión
 
-**Nota media de conversión 9.9/10 en 1022 fichas; lo que más falta: envío (107).**
+**Nota media de conversión 9.8/10 en 1074 fichas; lo que más falta: envío (120).**
 
 ## Acciones
-- Arreglar «envío» en 107 fichas
+- Arreglar «envío» en 120 fichas
 
 | Nota | Ficha más débil | Falta |
 |---|---|---|
 | 8.6 | All-Over Print T-Shirt Dress | envío |
 | 8.6 | All-over Print Tank Top · White | envío |
-| 8.6 | America Flag Print Thong · Negro Y Blanco | envío |
+| 8.6 | America Flag Print Thong · Black and White | envío |
 | 8.6 | Amethyst Dot Shortall | envío |
 | 8.6 | Apex Performance Cap · Grey | envío |
 | 8.6 | Art Kimono Robe · Black | envío |

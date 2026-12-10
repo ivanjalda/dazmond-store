@@ -1,0 +1,29 @@
+{
+ "motor": "surtido_precio",
+ "grupo": "ventas",
+ "nombre": "Analista de escalones de precio",
+ "fecha": "2026-12-10",
+ "ok": true,
+ "seg": 0.2,
+ "ventas": true,
+ "resumen": "1 escalones de precio vacíos entre tramos con ventas; 69 % del catálogo cuesta menos de $50.",
+ "acciones": [
+  "Crear algo de shoes (men) en el tramo $75-100"
+ ],
+ "necesita_dueno": [],
+ "datos": {
+  "huecos": [
+   {
+    "genero": "men",
+    "familia": "shoes",
+    "tramo": "$75-100",
+    "vecinos": [
+     20,
+     4
+    ]
+   }
+  ],
+  "bajo_50_pct": 69
+ },
+ "firma": "— Maison · Salón de Ventas, equipo de BELLATRIX (DAZMOND)"
+}

@@ -1,0 +1,27 @@
+{
+ "motor": "cuadro_datos",
+ "grupo": "observatorio",
+ "nombre": "Cuadro de mando de los datos",
+ "fecha": "2026-12-10",
+ "ok": true,
+ "seg": 0.5,
+ "ventas": false,
+ "resumen": "71 archivos de datos: 0 ilegibles, 0 sin actualizar >7 días, 2 de más de 2 MB.",
+ "acciones": [],
+ "necesita_dueno": [],
+ "datos": {
+  "rotos": [],
+  "viejos": [],
+  "grandes": [
+   [
+    "image_map.json",
+    2.0
+   ],
+   [
+    "products.json",
+    30.4
+   ]
+  ]
+ },
+ "firma": "— Maison · Observatorio, equipo de BELLATRIX (DAZMOND)"
+}

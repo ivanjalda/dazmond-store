@@ -2,11 +2,11 @@
  "motor": "empuje_semana",
  "grupo": "ventas",
  "nombre": "Selector de la semana",
- "fecha": "2026-12-09",
+ "fecha": "2026-12-10",
  "ok": true,
- "seg": 0.3,
+ "seg": 0.2,
  "ventas": true,
- "resumen": "12 productos para empujar esta semana en 7 categorías.",
+ "resumen": "12 productos para empujar esta semana en 8 categorías.",
  "acciones": [
   "Destacar «Magenta Constellation Mini Dress» en portada, correo y redes"
  ],
@@ -21,13 +21,6 @@
     "margen_usd": 1.58
    },
    {
-    "id": "shopify-design-womens-long-sleeve-dress",
-    "nombre": "Marble Long Sleeve Dress",
-    "precio": 24.99,
-    "categoria": "dresses and jumpsuits",
-    "margen_usd": 2.01
-   },
-   {
     "id": "shopify-purple-stars-sport-top-high-waisted-bikini-swimsuit-model-s07",
     "nombre": "Dark Stellar Bikini",
     "precio": 23.99,
@@ -40,6 +33,13 @@
     "precio": 107.99,
     "categoria": "home decor",
     "margen_usd": 18.87
+   },
+   {
+    "id": "shopify-falda-daz-art-para-mujer",
+    "nombre": "Midnight Botanical Skater Skirt",
+    "precio": 43.99,
+    "categoria": "dresses and jumpsuits",
+    "margen_usd": 4.92
    },
    {
     "id": "shopify-design-womens-cold-shoulder-sweatshirt",
@@ -77,6 +77,13 @@
     "margen_usd": 2.27
    },
    {
+    "id": "shopify-design-knit-beanie-made-in-usa-negro",
+    "nombre": "Logo Knit Beanie · Black",
+    "precio": 26.99,
+    "categoria": "hats and scarves",
+    "margen_usd": 1.88
+   },
+   {
     "id": "shopify-balon-de-futbol-daz-luxury",
     "nombre": "DAZ American Football",
     "precio": 46.99,
@@ -89,13 +96,6 @@
     "precio": 21.99,
     "categoria": "underwear",
     "margen_usd": 2.04
-   },
-   {
-    "id": "shopify-design-womens-cold-shoulder-sweatshirt-1",
-    "nombre": "Stellar Silhouette Sweatshirt",
-    "precio": 23.99,
-    "categoria": "jackets and sweaters",
-    "margen_usd": 2.39
    }
   ]
  },

@@ -1,0 +1,64 @@
+{
+ "motor": "duplicados_catalogo",
+ "grupo": "escaparate",
+ "nombre": "Detector de duplicados",
+ "fecha": "2026-12-10",
+ "ok": true,
+ "seg": 1.6,
+ "ventas": false,
+ "resumen": "0 fotos principales repetidas y 60 nombres+color repetidos.",
+ "acciones": [
+  "Revisar 60 nombres repetidos (ejemplo: printify-6b0667586db425f6b50b968e)"
+ ],
+ "necesita_dueno": [],
+ "datos": {
+  "fotos_repetidas": 0,
+  "nombres_repetidos": 60,
+  "ejemplos": [
+   [
+    "printify-6b0667586db425f6b50b968e",
+    "printify-6b06675de33616fd220895f7"
+   ],
+   [
+    "interestprint-design-lace-trim-thong-1",
+    "interestprint-design-lace-trim-thong-7"
+   ],
+   [
+    "interestprint-design-all-over-print-cropped-shirt",
+    "interestprint-design-all-over-print-cropped-shirt-1",
+    "interestprint-design-all-over-print-cropped-shirt-2"
+   ],
+   [
+    "interestprint-design-womens-crop-tank-top",
+    "interestprint-design-womens-crop-tank-top-3",
+    "interestprint-design-womens-crop-tank-top-5"
+   ],
+   [
+    "interestprint-design-all-over-print-tank-top-bkrev1",
+    "interestprint-design-all-over-print-tank-top-bkrev1-2"
+   ],
+   [
+    "interestprint-design-men-s-polo-shirt",
+    "interestprint-design-men-s-polo-shirt-2"
+   ],
+   [
+    "interestprint-design-short-sleeve-ruffle-hem-dress-1",
+    "interestprint-design-short-sleeve-ruffle-hem-dress-2"
+   ],
+   [
+    "interestprint-design-womens-square-neck-long-sleeve-bodysuit",
+    "interestprint-design-womens-square-neck-long-sleeve-bodysuit-1"
+   ],
+   [
+    "interestprint-design-spaghetti-strap-tank-top-4",
+    "interestprint-design-spaghetti-strap-tank-top-5"
+   ],
+   [
+    "interestprint-design-women-s-lightweight-cardigan-1",
+    "interestprint-design-women-s-lightweight-cardigan-3",
+    "interestprint-design-women-s-lightweight-cardigan-5"
+   ]
+  ]
+ },
+ "firma": "— Maison · Escaparate (SEO y catálogo), equipo de BELLATRIX (DAZMOND)"
+}

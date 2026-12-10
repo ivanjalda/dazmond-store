@@ -1,0 +1,28 @@
+{
+ "motor": "huecos_palabras_clave_es",
+ "grupo": "ventas",
+ "nombre": "Cazador de búsquedas en español",
+ "fecha": "2026-12-10",
+ "ok": true,
+ "seg": 0.0,
+ "ventas": true,
+ "resumen": "2 búsquedas en español con ≥4 productos y sin página propia; la mayor: «faldas de mujer» (10).",
+ "acciones": [
+  "Crear página en español «faldas de mujer» (10 productos)",
+  "Crear página en español «botas de hombre» (7 productos)"
+ ],
+ "necesita_dueno": [],
+ "datos": {
+  "huecos": [
+   {
+    "kw": "faldas de mujer",
+    "productos": 10
+   },
+   {
+    "kw": "botas de hombre",
+    "productos": 7
+   }
+  ]
+ },
+ "firma": "— Maison · Salón de Ventas, equipo de BELLATRIX (DAZMOND)"
+}

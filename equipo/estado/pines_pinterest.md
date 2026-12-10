@@ -1,6 +1,6 @@
 # Planificador de Pinterest
 
-**15 pines listos para la semana en 3 tableros; 15 candidatos descartados por calidad o repetición.**
+**15 pines listos para la semana en 3 tableros; 18 candidatos descartados por calidad o repetición.**
 
 ## Acciones
 - Pasar los 3 primeros pines por la revisión de redes y programarlos

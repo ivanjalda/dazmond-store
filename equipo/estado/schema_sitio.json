@@ -1,0 +1,28 @@
+{
+ "motor": "schema_sitio",
+ "grupo": "escaparate",
+ "nombre": "Auditor de datos estructurados del sitio",
+ "fecha": "2026-12-10",
+ "ok": true,
+ "seg": 0.0,
+ "ventas": false,
+ "resumen": "Datos del sitio: 4/7; falta: buscador del sitio (SearchAction), migas (BreadcrumbList) en categorías, FAQPage en /faq/.",
+ "acciones": [
+  "Añadir «buscador del sitio (SearchAction)»",
+  "Añadir «migas (BreadcrumbList) en categorías»",
+  "Añadir «FAQPage en /faq/»"
+ ],
+ "necesita_dueno": [],
+ "datos": {
+  "comprobaciones": {
+   "Organization (portada)": true,
+   "WebSite (portada)": true,
+   "buscador del sitio (SearchAction)": false,
+   "logo y correo en Organization": true,
+   "redes (sameAs)": true,
+   "migas (BreadcrumbList) en categorías": false,
+   "FAQPage en /faq/": false
+  }
+ },
+ "firma": "— Maison · Escaparate (SEO y catálogo), equipo de BELLATRIX (DAZMOND)"
+}

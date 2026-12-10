@@ -2,17 +2,17 @@
  "motor": "precios_coherencia",
  "grupo": "ventas",
  "nombre": "Revisor de precios",
- "fecha": "2026-12-09",
+ "fecha": "2026-12-10",
  "ok": true,
- "seg": 0.0,
+ "seg": 0.1,
  "ventas": true,
- "resumen": "94 precios atípicos frente a su categoría; 0 productos que pierden dinero tras la comisión de Stripe.",
+ "resumen": "114 precios atípicos frente a su categoría; 0 productos que pierden dinero tras la comisión de Stripe.",
  "acciones": [
-  "Revisar 94 precios atípicos"
+  "Revisar 114 precios atípicos"
  ],
  "necesita_dueno": [],
  "datos": {
-  "atipicos": 94,
+  "atipicos": 114,
   "perdida": 0
  },
  "firma": "— Maison · Salón de Ventas, equipo de BELLATRIX (DAZMOND)"

@@ -1,0 +1,145 @@
+{
+ "motor": "afiliados_comision",
+ "grupo": "ventas",
+ "nombre": "Calculador del programa de afiliados",
+ "fecha": "2026-12-10",
+ "ok": true,
+ "seg": 0.0,
+ "ventas": true,
+ "resumen": "17 de 21 categorías permiten una comisión ≥5 % sin perder dinero.",
+ "acciones": [
+  "Ofrecer afiliación en «robes and pajamas» al 6.9 %"
+ ],
+ "necesita_dueno": [],
+ "datos": {
+  "categorias": [
+   {
+    "cat": "robes and pajamas",
+    "n": 28,
+    "margen_pct": 19.7,
+    "comision_pct": 6.9
+   },
+   {
+    "cat": "t-shirts",
+    "n": 100,
+    "margen_pct": 18.4,
+    "comision_pct": 6.4
+   },
+   {
+    "cat": "skirts",
+    "n": 10,
+    "margen_pct": 18.4,
+    "comision_pct": 6.4
+   },
+   {
+    "cat": "swim trunks",
+    "n": 14,
+    "margen_pct": 18.3,
+    "comision_pct": 6.4
+   },
+   {
+    "cat": "pants",
+    "n": 35,
+    "margen_pct": 17.6,
+    "comision_pct": 6.2
+   },
+   {
+    "cat": "tops and blouses",
+    "n": 82,
+    "margen_pct": 17.4,
+    "comision_pct": 6.1
+   },
+   {
+    "cat": "swimwear",
+    "n": 61,
+    "margen_pct": 17.6,
+    "comision_pct": 6.1
+   },
+   {
+    "cat": "shorts",
+    "n": 21,
+    "margen_pct": 17.4,
+    "comision_pct": 6.1
+   },
+   {
+    "cat": "hoodies and sweatshirts",
+    "n": 117,
+    "margen_pct": 17.1,
+    "comision_pct": 6.0
+   },
+   {
+    "cat": "bags and wallets",
+    "n": 32,
+    "margen_pct": 17.2,
+    "comision_pct": 6.0
+   },
+   {
+    "cat": "hats and scarves",
+    "n": 56,
+    "margen_pct": 17.1,
+    "comision_pct": 6.0
+   },
+   {
+    "cat": "sneakers",
+    "n": 7,
+    "margen_pct": 17.2,
+    "comision_pct": 6.0
+   },
+   {
+    "cat": "shirts",
+    "n": 73,
+    "margen_pct": 16.8,
+    "comision_pct": 5.9
+   },
+   {
+    "cat": "polo shirts",
+    "n": 51,
+    "margen_pct": 17.0,
+    "comision_pct": 5.9
+   },
+   {
+    "cat": "home decor",
+    "n": 60,
+    "margen_pct": 16.6,
+    "comision_pct": 5.8
+   },
+   {
+    "cat": "jackets and sweaters",
+    "n": 74,
+    "margen_pct": 16.5,
+    "comision_pct": 5.8
+   },
+   {
+    "cat": "slides and sandals",
+    "n": 32,
+    "margen_pct": 16.3,
+    "comision_pct": 5.7
+   },
+   {
+    "cat": "blazers",
+    "n": 47,
+    "margen_pct": 11.8,
+    "comision_pct": 4.1
+   },
+   {
+    "cat": "matching sets",
+    "n": 16,
+    "margen_pct": 9.6,
+    "comision_pct": 3.3
+   },
+   {
+    "cat": "underwear",
+    "n": 32,
+    "margen_pct": 8.6,
+    "comision_pct": 3.0
+   },
+   {
+    "cat": "dresses and jumpsuits",
+    "n": 83,
+    "margen_pct": 8.0,
+    "comision_pct": 2.8
+   }
+  ]
+ },
+ "firma": "— Maison · Salón de Ventas, equipo de BELLATRIX (DAZMOND)"
+}
