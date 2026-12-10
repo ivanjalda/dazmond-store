@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T23:47:28Z",
+  "updated": "2026-12-10T00:47:33Z",
   "note": "El motor diario rellena este archivo. Ventas: desde Stripe. Visitas y clics: desde Firebase cuando esté conectado.",
   "products": {
     "printful-demo-001": {
@@ -547,7 +547,7 @@
     "shopify-design-womens-long-sleeve-dress": {
       "views": 6,
       "clicks": 0,
-      "views_today": 5,
+      "views_today": 0,
       "sales_30d": 0,
       "sales_today": 0,
       "visual_verified": true,
@@ -32171,6 +32171,15 @@
       "revenue_30d": 0.0
     },
     "printify-6b18b34cf1d10165df06049d": {
+      "views": 0,
+      "clicks": 0,
+      "views_today": 0,
+      "sales_30d": 0,
+      "sales_today": 0,
+      "visual_verified": false,
+      "revenue_30d": 0.0
+    },
+    "printify-6b19f6a17ff30dba3900b6a0": {
       "views": 0,
       "clicks": 0,
       "views_today": 0,

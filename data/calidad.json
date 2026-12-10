@@ -619,14 +619,29 @@
       "fecha": "2026-12-09",
       "ok": true,
       "motivo": null
+    },
+    "printify-6b19f6a17ff30dba3900b6a0": {
+      "fecha": "2026-12-10",
+      "ok": false,
+      "motivo": "El resultado parece una maqueta barata de baja calidad, no apta para una firma de lujo"
+    },
+    "printify-6b18b3514ec5fb41f309d494": {
+      "fecha": "2026-12-10",
+      "ok": false,
+      "motivo": "Aspecto plano de renderizado de baja calidad y confección deficiente que no corresponde al estándar de lujo"
+    },
+    "printify-6b18b34cf1d10165df06049d": {
+      "fecha": "2026-12-10",
+      "ok": false,
+      "motivo": "El producto tiene apariencia de artículo promocional barato de mercadillo y no de lujo."
+    },
+    "printify-6b18a569b845db90f10a5937": {
+      "fecha": "2026-12-10",
+      "ok": true,
+      "motivo": null
     }
   },
   "log": [
-    {
-      "t": "2026-12-02 15:03",
-      "ok": 16,
-      "no": 3
-    },
     {
       "t": "2026-12-02 15:44",
       "ok": 0,
@@ -1626,10 +1641,16 @@
       "t": "2026-12-09 23:48",
       "ok": 0,
       "no": 0
+    },
+    {
+      "t": "2026-12-10 00:55",
+      "ok": 1,
+      "no": 3
     }
   ],
   "envios": {
-    "2026-12-09": 6
+    "2026-12-09": 6,
+    "2026-12-10": 1
   },
   "intentos": {
     "printify-6b08d1dfedc552ae3508a8e1": 1,

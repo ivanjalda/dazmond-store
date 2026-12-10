@@ -1,15 +1,15 @@
 {
   "key": "",
   "owner": "891c8a9d330d7ced174a2a53929b4b26e365eca63e3fd0649e6c10ab07123735",
-  "updated": "2026-12-09 23:47 UTC",
+  "updated": "2026-12-10 00:47 UTC",
   "totals": {
-    "catalogo": 2774,
-    "a_la_vista": 1038,
-    "disenos_a_la_vista": 654,
-    "ocultos": 1736,
-    "ia_revisados": 2708,
+    "catalogo": 2775,
+    "a_la_vista": 1048,
+    "disenos_a_la_vista": 660,
+    "ocultos": 1727,
+    "ia_revisados": 2709,
     "ia_pendientes": 0,
-    "con_boton_de_pago": 1038,
+    "con_boton_de_pago": 1048,
     "sin_boton_de_pago": 0,
     "seccion_dudosa": 0,
     "ventas_30_dias": 0,
@@ -19,46 +19,30 @@
   "reasons": {
     "Oculto": 370,
     "Vigilante": 1,
-    "Archivado": 465,
+    "Archivado": 456,
     "Ya no está en el proveedor": 100,
     "No es un producto (venía de Shopify)": 1,
     "Lo quitaste tú (AGOTADO)": 799
   },
   "suppliers": {
     "Printify": {
-      "visibles": 73,
+      "visibles": 74,
       "ocultos": 350
     },
     "Printful": {
-      "visibles": 631,
-      "ocultos": 138
+      "visibles": 633,
+      "ocultos": 136
     },
     "Shopify": {
-      "visibles": 202,
-      "ocultos": 923
+      "visibles": 208,
+      "ocultos": 917
     },
     "InterestPrint": {
-      "visibles": 132,
-      "ocultos": 325
+      "visibles": 133,
+      "ocultos": 324
     }
   },
   "guard": [
-    {
-      "date": "2026-12-03",
-      "n": 10,
-      "fixes": [
-        "Vestido Midi de Volantes · Blanco: inspección IA: era t-shirt (unisex) → hombre/camiseta, mujer/camisetas-blusas-tops",
-        "Vestido Midi de Volantes · Blanco: inspección IA: era t-shirt (unisex) → hombre/camiseta, mujer/camisetas-blusas-tops",
-        "Camisa Hawaiana Geométrica Rosa DAZ · White And Gold: inspección IA: era shirt (unisex) → hombre/camisas, mujer/camisas",
-        "Camisa Hawaiana Geométrica Rosa DAZ · Multicolor: inspección IA: era shirt (unisex) → hombre/camisas, mujer/camisas",
-        "Camisa Hawaiana Geométrica Rosa DAZ · White / Green / Red: inspección IA: era shirt (unisex) → hombre/camisas, mujer/camisas",
-        "Camisa Hawaiana Geométrica Rosa DAZ · Beige Multi: inspección IA: era shirt (unisex) → hombre/camisas, mujer/camisas",
-        "Camisa Hawaiana Geométrica Rosa DAZ · Multi: inspección IA: era shirt (unisex) → hombre/camisas, mujer/camisas",
-        "Camisa Hawaiana Geométrica Rosa DAZ · Blanco: inspección IA: era shirt (unisex) → hombre/camisas, mujer/camisas",
-        "Camiseta de Manga Larga: inspección IA: era long sleeve t-shirt (men) → hombre/camiseta",
-        "Falda Skater Botánica Nocturna: inspección IA: era dress (women) → mujer/vestidos-monos-petos"
-      ]
-    },
     {
       "date": "2026-12-04",
       "n": 1,
@@ -98,6 +82,11 @@
       "fixes": [
         "Conjunto de Pijama Club Stripe: inspección IA: era tank top (unisex) → hombre/camiseta, mujer/camisetas-blusas-tops"
       ]
+    },
+    {
+      "date": "2026-12-10",
+      "n": 0,
+      "fixes": []
     }
   ],
   "top_sales": [],
@@ -4300,6 +4289,15 @@
       "why": "Archivado: imagen"
     },
     {
+      "id": "printful-361906822",
+      "n": "Gorro Pom-Pom Chalk",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/30c/30cc2d9ff5a8e1a75f4f9dcc11e1e3ee_preview.png",
+      "c": "hombre/gorro-bufanda",
+      "pr": 25.0,
+      "why": "Archivado: imagen"
+    },
+    {
       "id": "printify-6b0db07f510fb7756a042b23",
       "n": "Corbata Estampada Royal Check",
       "s": "Printify",
@@ -4343,15 +4341,6 @@
       "c": "hombre/camiseta",
       "pr": 28.99,
       "why": "Archivado: calidad"
-    },
-    {
-      "id": "printful-361906822",
-      "n": "Gorro Pom-Pom Chalk",
-      "s": "Printful",
-      "img": "https://files.cdn.printful.com/files/30c/30cc2d9ff5a8e1a75f4f9dcc11e1e3ee_preview.png",
-      "c": "hombre/gorro-bufanda",
-      "pr": 25.0,
-      "why": "Archivado: imagen"
     },
     {
       "id": "printify-6b0c821c60a1a77fdc0553b8",
@@ -4658,6 +4647,24 @@
       "c": "calzado-mujer/pantuflas",
       "pr": 30.99,
       "why": "Archivado: retirado"
+    },
+    {
+      "id": "printify-669f83a05ae27e8ca40cccd2",
+      "n": "Chanclas Estampadas Daz",
+      "s": "Printify",
+      "img": "https://images.printify.com/mockup/669f83a05ae27e8ca40cccd2/72175/15337/chancletas-daz.jpg?camera_label=front",
+      "c": "calzado-hombre/sandalias-chanclas-hombre",
+      "pr": 35.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-669f91e867655a12810d4933",
+      "n": "Chanclas Daz Luxury Black",
+      "s": "Printify",
+      "img": "https://images.printify.com/mockup/669f91e867655a12810d4933/72175/15337/chancletas-daz-luxury.jpg?camera_label=front",
+      "c": "calzado-hombre/sandalias-chanclas-hombre",
+      "pr": 35.99,
+      "why": "Ya no está en el proveedor"
     },
     {
       "id": "printify-6b0ca0f9f353bdbec60e5cf4",
@@ -5027,6 +5034,15 @@
       "c": "calzado-mujer/pantuflas",
       "pr": 30.99,
       "why": "Archivado: retirado"
+    },
+    {
+      "id": "shopify-es-package-protection",
+      "n": "Pieza Package Protection",
+      "s": "Shopify",
+      "img": "assets/products/shop/d4bb4fd558c1710d6f0d.jpg",
+      "c": "hombre/camiseta",
+      "pr": 16.99,
+      "why": "No es un producto (venía de Shopify)"
     },
     {
       "id": "printify-6b0b74d7c35b8711590f3b2c",
@@ -5576,69 +5592,6 @@
       "c": "hombre/ropa-interior",
       "pr": 41.99,
       "why": "Archivado: retirado"
-    },
-    {
-      "id": "printify-669f83a05ae27e8ca40cccd2",
-      "n": "Chanclas Estampadas Daz",
-      "s": "Printify",
-      "img": "https://images.printify.com/mockup/669f83a05ae27e8ca40cccd2/72175/15337/chancletas-daz.jpg?camera_label=front",
-      "c": "calzado-hombre/sandalias-chanclas-hombre",
-      "pr": 35.99,
-      "why": "Ya no está en el proveedor"
-    },
-    {
-      "id": "printify-669f91e867655a12810d4933",
-      "n": "Chanclas Daz Luxury Black",
-      "s": "Printify",
-      "img": "https://images.printify.com/mockup/669f91e867655a12810d4933/72175/15337/chancletas-daz-luxury.jpg?camera_label=front",
-      "c": "calzado-hombre/sandalias-chanclas-hombre",
-      "pr": 35.99,
-      "why": "Ya no está en el proveedor"
-    },
-    {
-      "id": "shopify-es-package-protection",
-      "n": "Pieza Package Protection",
-      "s": "Shopify",
-      "img": "assets/products/shop/d4bb4fd558c1710d6f0d.jpg",
-      "c": "hombre/camiseta",
-      "pr": 16.99,
-      "why": "No es un producto (venía de Shopify)"
-    },
-    {
-      "id": "printify-6b0a236f57da105ac506da29",
-      "n": "Sudadera Essential Logo II",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0a236f57da105ac506da29/25459/98502/essential-logo-ii-crewneck.jpg?camera_label=front",
-      "c": "hombre/chandal-sudaderas",
-      "pr": 45.99,
-      "why": "Archivado: calidad"
-    },
-    {
-      "id": "printify-6b0a237acc80e1f59c065604",
-      "n": "Sudadera Quiet Power",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0a237acc80e1f59c065604/25459/98502/quiet-power-crewneck.jpg?camera_label=front",
-      "c": "hombre/chandal-sudaderas",
-      "pr": 45.99,
-      "why": "Archivado: calidad"
-    },
-    {
-      "id": "printify-6b0a235a527d73062d024d93",
-      "n": "Camiseta Diamond Plaque Negra",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0a235a527d73062d024d93/12124/102005/diamond-plaque-tee.jpg?camera_label=front-2",
-      "c": "hombre/camiseta",
-      "pr": 28.99,
-      "why": "Archivado: calidad"
-    },
-    {
-      "id": "printify-6b0a2374cc80e1f59c0655f7",
-      "n": "Camiseta Quiet Power Negra",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0a2374cc80e1f59c0655f7/12124/102005/quiet-power-tee.jpg?camera_label=front-2",
-      "c": "hombre/camiseta",
-      "pr": 28.99,
-      "why": "Archivado: calidad"
     },
     {
       "id": "shopify-braguitas-daz-sin-costuras-para-mujer-10",
@@ -11941,15 +11894,6 @@
       "why": "Archivado: imagen"
     },
     {
-      "id": "printful-357190967",
-      "n": "Pañuelo Rouge Carré",
-      "s": "Printful",
-      "img": "https://files.cdn.printful.com/files/345/345e17fdd9a9445b1771eb7bb231cb98_preview.png",
-      "c": "hombre/gorro-bufanda",
-      "pr": 23.99,
-      "why": "Archivado: imagen"
-    },
-    {
       "id": "printful-374479157-athletic-heather",
       "n": "Camiseta de Manga Larga Athletic Heather · Athletic Heather",
       "s": "Printful",
@@ -12094,46 +12038,10 @@
       "why": "Archivado: imagen"
     },
     {
-      "id": "shopify-halloween-pampkin-skull-jpg-womens-all-over-print-hawaiian-shirt-model-t58-2made-in-queens",
-      "n": "Camisa Hawaiana Geométrica Rosa DAZ · Blanco",
-      "s": "Shopify",
-      "img": "assets/products/shop/83cb44fe4a53627e6f08.jpg",
-      "c": "mujer/camisas",
-      "pr": 37.99,
-      "why": "Archivado: imagen"
-    },
-    {
-      "id": "shopify-illustration-of-pizza-123755812-jpg-womens-all-over-print-hawaiian-shirt-model-t58-2made-in-queens",
-      "n": "Camisa Hawaiana Geométrica Rosa DAZ · Beige Multi",
-      "s": "Shopify",
-      "img": "assets/products/shop/5031af9034afcb93a7aa.jpg",
-      "c": "hombre/camisas",
-      "pr": 37.99,
-      "why": "Archivado: imagen"
-    },
-    {
       "id": "shopify-music-notes-abstract-jpg-womens-all-over-print-hawaiian-shirt-model-t58-2made-in-queens",
       "n": "Camisa Hawaiana Geométrica Rosa DAZ · White And Black",
       "s": "Shopify",
       "img": "assets/products/shop/f5c281e1181239f8f404.jpg",
-      "c": "mujer/camisas",
-      "pr": 37.99,
-      "why": "Archivado: imagen"
-    },
-    {
-      "id": "shopify-pattern-animal-paw-dog-paw-pattern-425380048-jpg-womens-all-over-print-hawaiian-shirt-model-t58-2made-in-queens",
-      "n": "Camisa Hawaiana Geométrica Rosa DAZ · Blanco",
-      "s": "Shopify",
-      "img": "assets/products/shop/6ac48050eefc0aac16c2.jpg",
-      "c": "mujer/camisas",
-      "pr": 37.99,
-      "why": "Archivado: imagen"
-    },
-    {
-      "id": "shopify-seamless-pattern-with-funny-starfishes-65203993-jpg-womens-all-over-print-hawaiian-shirt-model-t58-2made-in-queens",
-      "n": "Camisa Hawaiana Geométrica Rosa DAZ · Multi",
-      "s": "Shopify",
-      "img": "assets/products/shop/c4b987619102b2a8d690.jpg",
       "c": "mujer/camisas",
       "pr": 37.99,
       "why": "Archivado: imagen"
@@ -12238,15 +12146,6 @@
       "why": "Archivado: imagen"
     },
     {
-      "id": "printful-382734259",
-      "n": "Taza DAZ Luxury Blanca",
-      "s": "Printful",
-      "img": "https://files.cdn.printful.com/files/971/9711ddda3d21db7ccaaa9077bcbe9b89_preview.png",
-      "c": "decor",
-      "pr": 22.99,
-      "why": "Archivado: imagen"
-    },
-    {
       "id": "shopify-bolso-daz-luxury-con-forma-de-libro",
       "n": "Bolso Daz Forma · Blanco",
       "s": "Shopify",
@@ -12281,15 +12180,6 @@
       "c": "mujer/bolsos-carteras",
       "pr": 35.99,
       "why": "Lo quitaste tú (AGOTADO)"
-    },
-    {
-      "id": "interestprint-un-diamante-rojo-sobre-un-fondo-negro-arte-lujo-simbolo-dibujo-logo-alma-unico-4-removebg-p-womens-mary-jane-shoes",
-      "n": "Zapatos Colección Privada Zapatos",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/ec20f7b836378c719c9e.jpg",
-      "c": "calzado-mujer/zapatillas",
-      "pr": 33.99,
-      "why": "Archivado: imagen"
     },
     {
       "id": "interestprint-un-diamante-rojo-sobre-un-fondo-negro-arte-lujo-simbolo-dibujo-logo-alma-unico-4-removebg-p-womens-mary-jane-shoes-1",
@@ -12328,24 +12218,6 @@
       "why": "Archivado: imagen"
     },
     {
-      "id": "shopify-design-womens-seamless-bramade-in-usa-1",
-      "n": "Sujetador sin costuras esencial negro · Negro",
-      "s": "Shopify",
-      "img": "assets/products/shop/c905b3722cafeab983e0.jpg",
-      "c": "mujer/ropa-interior",
-      "pr": 30.99,
-      "why": "Archivado: imagen"
-    },
-    {
-      "id": "shopify-design-womens-seamless-bramade-in-usa-2",
-      "n": "Sujetador sin costuras negro",
-      "s": "Shopify",
-      "img": "assets/products/shop/fdb8263d444250a51f15.jpg",
-      "c": "mujer/ropa-interior",
-      "pr": 30.99,
-      "why": "Archivado: imagen"
-    },
-    {
       "id": "printful-368164279-charcoal-black-triblend",
       "n": "Sudadera Ligera de Manga Larga · Charcoal-Black Triblend",
       "s": "Printful",
@@ -12371,33 +12243,6 @@
       "c": "hombre/camiseta",
       "pr": 40.99,
       "why": "Archivado: imagen"
-    },
-    {
-      "id": "printify-6b08d1d6c87e8df47b094892",
-      "n": "Sudadera D Monogram",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b08d1d6c87e8df47b094892/32920/98424/d-monogram-hoodie.jpg?camera_label=front",
-      "c": "hombre/chandal-sudaderas",
-      "pr": 46.99,
-      "why": "Archivado: calidad"
-    },
-    {
-      "id": "printify-6b08d1e755d595d88e0a365f",
-      "n": "Sudadera con capucha House Seal II",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b08d1e755d595d88e0a365f/32920/98424/house-seal-ii-hoodie.jpg?camera_label=front",
-      "c": "hombre/chandal-sudaderas",
-      "pr": 46.99,
-      "why": "Archivado: calidad"
-    },
-    {
-      "id": "printify-6b08d1fb08b8102972074efc",
-      "n": "Sudadera Signature Logo",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b08d1fb08b8102972074efc/32920/98424/signature-logo-hoodie.jpg?camera_label=front",
-      "c": "hombre/chandal-sudaderas",
-      "pr": 46.99,
-      "why": "Archivado: calidad"
     },
     {
       "id": "shopify-taza-de-cafe-negra-daz-luxury-11-oz",
@@ -13228,15 +13073,6 @@
       "why": "Archivado: imagen"
     },
     {
-      "id": "printify-6b08d1dfedc552ae3508a8e1",
-      "n": "Taza Monogram D",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b08d1dfedc552ae3508a8e1/62327/3387/d-monogram-mug.jpg?camera_label=front",
-      "c": "decor",
-      "pr": 51.99,
-      "why": "Archivado: calidad"
-    },
-    {
       "id": "shopify-chaleco-acolchado-ligero-daz-luxury",
       "n": "Chaleco acolchado ligero · Negro",
       "s": "Shopify",
@@ -13498,10 +13334,19 @@
       "why": "Archivado: imagen"
     },
     {
-      "id": "printify-6b08d1fe55d595d88e0a3681",
-      "n": "Sudadera Signature Logo",
+      "id": "printify-6b0a236f57da105ac506da29",
+      "n": "Sudadera Essential Logo II",
       "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b08d1fe55d595d88e0a3681/25459/98502/signature-logo-crewneck.jpg?camera_label=front",
+      "img": "https://images-api.printify.com/mockup/6b0a236f57da105ac506da29/25459/98502/essential-logo-ii-crewneck.jpg?camera_label=front",
+      "c": "hombre/chandal-sudaderas",
+      "pr": 45.99,
+      "why": "Archivado: calidad"
+    },
+    {
+      "id": "printify-6b0a237acc80e1f59c065604",
+      "n": "Sudadera Quiet Power",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0a237acc80e1f59c065604/25459/98502/quiet-power-crewneck.jpg?camera_label=front",
       "c": "hombre/chandal-sudaderas",
       "pr": 45.99,
       "why": "Archivado: calidad"
@@ -13588,15 +13433,6 @@
       "why": "Ya no está en el proveedor"
     },
     {
-      "id": "printify-6b08d1f7c87e8df47b0948ca",
-      "n": "Camiseta Signature Logo Negra",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b08d1f7c87e8df47b0948ca/18102/102044/signature-logo-jersey-tee.jpg?camera_label=front-2",
-      "c": "hombre/camiseta",
-      "pr": 37.99,
-      "why": "Archivado: calidad"
-    },
-    {
       "id": "printful-345437603-black",
       "n": "Polo Elite Piqué · Negro",
       "s": "Printful",
@@ -13633,28 +13469,19 @@
       "why": "Archivado: imagen"
     },
     {
-      "id": "printify-6b08d1d908b8102972074ebe",
-      "n": "Cojín Monograma D",
+      "id": "printify-6b0a235a527d73062d024d93",
+      "n": "Camiseta Diamond Plaque Negra",
       "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b08d1d908b8102972074ebe/41521/47613/d-monogram-cushion.jpg?camera_label=front",
-      "c": "decor",
-      "pr": 82.99,
-      "why": "Archivado: calidad"
-    },
-    {
-      "id": "printify-6b08d1e4d4c50971c203623a",
-      "n": "Camiseta House Seal II",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b08d1e4d4c50971c203623a/12124/102005/house-seal-ii-tee.jpg?camera_label=front-2",
+      "img": "https://images-api.printify.com/mockup/6b0a235a527d73062d024d93/12124/102005/diamond-plaque-tee.jpg?camera_label=front-2",
       "c": "hombre/camiseta",
       "pr": 28.99,
       "why": "Archivado: calidad"
     },
     {
-      "id": "printify-6b08d1f4c87e8df47b0948c2",
-      "n": "Camiseta Signature Logo Black",
+      "id": "printify-6b0a2374cc80e1f59c0655f7",
+      "n": "Camiseta Quiet Power Negra",
       "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b08d1f4c87e8df47b0948c2/12124/102005/signature-logo-tee.jpg?camera_label=front-2",
+      "img": "https://images-api.printify.com/mockup/6b0a2374cc80e1f59c0655f7/12124/102005/quiet-power-tee.jpg?camera_label=front-2",
       "c": "hombre/camiseta",
       "pr": 28.99,
       "why": "Archivado: calidad"
@@ -14587,24 +14414,6 @@
       "why": "Archivado: imagen"
     },
     {
-      "id": "printify-6b08d1dcedc552ae3508a8dd-black",
-      "n": "Bolso Tote Monogram D · Negro",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b08d1dcedc552ae3508a8dd/119445/109797/d-monogram-tote.jpg?camera_label=front",
-      "c": "mujer/bolsos-carteras",
-      "pr": 27.99,
-      "why": "Archivado: calidad"
-    },
-    {
-      "id": "printify-6b08d1dcedc552ae3508a8dd-oyster",
-      "n": "Bolso Tote Monogram D · Oyster",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b08d1dcedc552ae3508a8dd/119446/109797/d-monogram-tote.jpg?camera_label=front",
-      "c": "mujer/bolsos-carteras",
-      "pr": 27.99,
-      "why": "Archivado: calidad"
-    },
-    {
       "id": "shopify-polo-negro-de-hombre-dazmond-luxury-con-estampado",
       "n": "Polo Estampado Edición Limitada",
       "s": "Shopify",
@@ -14765,6 +14574,105 @@
       "c": "calzado-hombre/sandalias-chanclas-hombre",
       "pr": 35.99,
       "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-6b08d1d6c87e8df47b094892",
+      "n": "Sudadera D Monogram",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b08d1d6c87e8df47b094892/32920/98424/d-monogram-hoodie.jpg?camera_label=front",
+      "c": "hombre/chandal-sudaderas",
+      "pr": 46.99,
+      "why": "Archivado: calidad"
+    },
+    {
+      "id": "printify-6b08d1e755d595d88e0a365f",
+      "n": "Sudadera con capucha House Seal II",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b08d1e755d595d88e0a365f/32920/98424/house-seal-ii-hoodie.jpg?camera_label=front",
+      "c": "hombre/chandal-sudaderas",
+      "pr": 46.99,
+      "why": "Archivado: calidad"
+    },
+    {
+      "id": "printify-6b08d1fb08b8102972074efc",
+      "n": "Sudadera Signature Logo",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b08d1fb08b8102972074efc/32920/98424/signature-logo-hoodie.jpg?camera_label=front",
+      "c": "hombre/chandal-sudaderas",
+      "pr": 46.99,
+      "why": "Archivado: calidad"
+    },
+    {
+      "id": "printify-6b08d1dfedc552ae3508a8e1",
+      "n": "Taza Monogram D",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b08d1dfedc552ae3508a8e1/62327/3387/d-monogram-mug.jpg?camera_label=front",
+      "c": "decor",
+      "pr": 51.99,
+      "why": "Archivado: calidad"
+    },
+    {
+      "id": "printify-6b08d1fe55d595d88e0a3681",
+      "n": "Sudadera Signature Logo",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b08d1fe55d595d88e0a3681/25459/98502/signature-logo-crewneck.jpg?camera_label=front",
+      "c": "hombre/chandal-sudaderas",
+      "pr": 45.99,
+      "why": "Archivado: calidad"
+    },
+    {
+      "id": "printify-6b08d1f7c87e8df47b0948ca",
+      "n": "Camiseta Signature Logo Negra",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b08d1f7c87e8df47b0948ca/18102/102044/signature-logo-jersey-tee.jpg?camera_label=front-2",
+      "c": "hombre/camiseta",
+      "pr": 37.99,
+      "why": "Archivado: calidad"
+    },
+    {
+      "id": "printify-6b08d1d908b8102972074ebe",
+      "n": "Cojín Monograma D",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b08d1d908b8102972074ebe/41521/47613/d-monogram-cushion.jpg?camera_label=front",
+      "c": "decor",
+      "pr": 82.99,
+      "why": "Archivado: calidad"
+    },
+    {
+      "id": "printify-6b08d1e4d4c50971c203623a",
+      "n": "Camiseta House Seal II",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b08d1e4d4c50971c203623a/12124/102005/house-seal-ii-tee.jpg?camera_label=front-2",
+      "c": "hombre/camiseta",
+      "pr": 28.99,
+      "why": "Archivado: calidad"
+    },
+    {
+      "id": "printify-6b08d1f4c87e8df47b0948c2",
+      "n": "Camiseta Signature Logo Black",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b08d1f4c87e8df47b0948c2/12124/102005/signature-logo-tee.jpg?camera_label=front-2",
+      "c": "hombre/camiseta",
+      "pr": 28.99,
+      "why": "Archivado: calidad"
+    },
+    {
+      "id": "printify-6b08d1dcedc552ae3508a8dd-black",
+      "n": "Bolso Tote Monogram D · Negro",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b08d1dcedc552ae3508a8dd/119445/109797/d-monogram-tote.jpg?camera_label=front",
+      "c": "mujer/bolsos-carteras",
+      "pr": 27.99,
+      "why": "Archivado: calidad"
+    },
+    {
+      "id": "printify-6b08d1dcedc552ae3508a8dd-oyster",
+      "n": "Bolso Tote Monogram D · Oyster",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b08d1dcedc552ae3508a8dd/119446/109797/d-monogram-tote.jpg?camera_label=front",
+      "c": "mujer/bolsos-carteras",
+      "pr": 27.99,
+      "why": "Archivado: calidad"
     },
     {
       "id": "shopify-botas-daz-luxury-de-piel-sintetica",
@@ -15825,32 +15733,26 @@
     "CSV leído: nuevos_productos.csv",
     "CSV leído: shopify_productos.csv",
     "CSV leído: telegram.csv",
-    "Printify: 185 piezas leídas",
-    "Printful: 769 piezas (0 actualizadas ahora)",
-    "⏱ lectura de proveedores: 23 s",
-    "Productos en catálogo: 2774 · a la vista: 1039 · archivados: 1365",
+    "Printify: 186 piezas leídas",
+    "Printful: 769 piezas (459 actualizadas ahora)",
+    "⏱ lectura de proveedores: 375 s",
+    "Productos en catálogo: 2775 · a la vista: 1049 · archivados: 1356",
     "⏱ catálogo, precios y limpieza: 0 s",
     "Stripe: ventas leídas de 0 productos",
     "Firebase: visitas leídas de 2667 piezas",
     "⏱ ventas, visitas y cupones: 4 s",
-    "Campaña activa: gala-invierno · 543 ofertas · 24 regalos",
-    "⏱ revisión con IA: 0 s",
-    "⏱ vigilante: 0 s",
+    "Campaña activa: gala-invierno · 545 ofertas · 24 regalos",
+    "IA: 1 productos revisados (fotos, guía de tallas y textos) · quedan 0",
+    "⏱ revisión con IA: 76 s",
+    "⏱ vigilante: 5 s",
+    "Estudio de fotos: Google no permite crear imágenes con esta clave gratuita hoy. Se reintenta mañana.",
+    "Estudio de fotos: 0 fotos de campaña nuevas (de 1 intentos)",
     "⏱ estudio de fotos: 0 s",
-    "Stripe: enlace normal listo para printify-6b066744255f2587670ee018",
-    "Stripe: enlace normal listo para printify-6b066740eca3203e09098ed4",
-    "Stripe: enlace normal listo para printify-6b06674262f038c4f00afba4",
-    "Stripe: enlace normal listo para printify-6b0667499a7ef0f8180ceea5",
-    "Stripe: enlace normal listo para printify-6b066a4d58dd70255e0d3563",
-    "Stripe: enlace normal listo para printify-6b066a4f71915c76bb02aa5e",
-    "Stripe: enlace normal listo para printify-6b066a51255f2587670ee398",
-    "Stripe: enlace normal listo para printify-6b066a5662f038c4f00b002f",
-    "Stripe: enlace normal listo para printify-6b0667479a7ef0f8180ceea2",
-    "Stripe: enlace normal listo para printify-6b06674c255f2587670ee022",
-    "Stripe: enlace normal listo para printify-6b066a54eca3203e09099343",
-    "Stripe: enlace normal listo para printify-6b066a5862f038c4f00b0031",
-    "Stripe: 12 productos con enlace de pago nuevo en esta hora",
-    "⏱ enlaces de pago: 8 s",
+    "Stripe: enlace normal listo para printify-6b19f6a17ff30dba3900b6a0",
+    "Stripe: enlace de oferta listo para printify-6b08d1ecf7ed4c973b05978a",
+    "Stripe: enlace de oferta listo para printify-6b08d1e9edc552ae3508a8f0",
+    "Stripe: 3 productos con enlace de pago nuevo en esta hora",
+    "⏱ enlaces de pago: 2 s",
     "Cambio actualizado: 1 USD = 0.9191 EUR",
     "Listo."
   ]
