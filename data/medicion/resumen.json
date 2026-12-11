@@ -1,11 +1,11 @@
 {
-  "actualizado": "2026-12-11 02:48 UTC",
+  "actualizado": "2026-12-11 03:48 UTC",
   "desde": "20261205",
   "hoy": {
-    "visitantes": 1,
-    "visitantes_nuevos": 1,
-    "sesiones": 1,
-    "paginas": 1,
+    "visitantes": 2,
+    "visitantes_nuevos": 2,
+    "sesiones": 2,
+    "paginas": 2,
     "fichas": 0,
     "carritos": 0,
     "pagar_web": 0,
@@ -14,26 +14,26 @@
     "sesiones_con_carrito": 0,
     "sesiones_con_pagar": 0,
     "procedencia": {
-      "directo": 1
+      "directo": 2
     },
     "dispositivo": {
-      "ordenador": 1
+      "ordenador": 2
     },
     "idioma": {
-      "en": 1
+      "en": 2
     },
     "zona_horaria": {
-      "America/New_York": 1
+      "America/New_York": 2
     },
     "productos_mas_vistos": [],
     "productos_en_carrito": [],
     "productos_a_pagar": []
   },
   "ultimos_7_dias": {
-    "visitantes": 117,
-    "visitantes_nuevos": 117,
-    "sesiones": 119,
-    "paginas": 126,
+    "visitantes": 118,
+    "visitantes_nuevos": 118,
+    "sesiones": 120,
+    "paginas": 127,
     "fichas": 86,
     "carritos": 0,
     "pagar_web": 0,
@@ -42,22 +42,22 @@
     "sesiones_con_carrito": 0,
     "sesiones_con_pagar": 0,
     "procedencia": {
+      "directo": 57,
       "facebook": 57,
-      "directo": 56,
       "google": 5,
       "utm_threads": 1
     },
     "dispositivo": {
-      "ordenador": 71,
+      "ordenador": 72,
       "movil": 48
     },
     "idioma": {
-      "en": 112,
+      "en": 113,
       "es": 7
     },
     "zona_horaria": {
       "America/Los_Angeles": 62,
-      "America/New_York": 21,
+      "America/New_York": 22,
       "Asia/Shanghai": 21,
       "UTC": 4,
       "America/Caracas": 3,
@@ -65,9 +65,9 @@
       "Europe/Berlin": 1,
       "America/Phoenix": 1,
       "Asia/Oral": 1,
-      "Europe/Madrid": 1,
       "America/Toronto": 1,
-      "America/Bogota": 1
+      "America/Bogota": 1,
+      "Europe/Madrid": 1
     },
     "productos_mas_vistos": [
       [
@@ -91,15 +91,15 @@
         5
       ],
       [
-        "Camiseta Sin Mangas Gráfica",
-        4
-      ],
-      [
         "Blusa de Terciopelo de Seda Golden Heraldry",
         4
       ],
       [
         "Túnica Dandelion Breeze Asimétrica",
+        4
+      ],
+      [
+        "Camiseta Sin Mangas Gráfica",
         4
       ],
       [
