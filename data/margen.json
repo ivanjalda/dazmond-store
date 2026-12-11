@@ -1,11 +1,11 @@
 {
   "resumen": {
-    "fecha": "2026-12-10",
-    "a_la_venta": 1075,
+    "fecha": "2026-12-11",
+    "a_la_venta": 1076,
     "sin_datos_de_coste": 26,
     "en_perdida": 0,
     "margen_bajo": 367,
-    "sanas": 682,
+    "sanas": 683,
     "margen_mediano_pct": 12.1
   },
   "en_perdida": [],
@@ -30,7 +30,7 @@
     },
     {
       "id": "printify-6b0667586db425f6b50b968e",
-      "nombre": "Chanclas Daz Black Sole",
+      "nombre": "Chanclas grafiti diamante",
       "precio": 35.99,
       "beneficio": 1.05,
       "margen_pct": 2.9,
@@ -2234,15 +2234,6 @@
       "campana": false
     },
     {
-      "id": "printify-6b0a236acefbb1b2e9077a38",
-      "nombre": "Polo Esencial Logo II",
-      "precio": 52.99,
-      "beneficio": 1.24,
-      "margen_pct": 2.3,
-      "suelo": 57.99,
-      "campana": false
-    },
-    {
       "id": "interestprint-un-diamante-con-fondo-blanco-y-lineas-negras-arte-4-removebg-preview-womens-cotton-padded-shoes-model-19291",
       "nombre": "Botines Estilizados de Tiro Alto · Multicolor",
       "precio": 45.99,
@@ -2709,6 +2700,15 @@
       "margen_pct": 6.1,
       "suelo": 46.99,
       "campana": false
+    },
+    {
+      "id": "shopify-design-womens-swimsuit-set-made-in-usa-rojo-anaranjado",
+      "nombre": "Conjunto de Baño Halter · Rojo Anaranjado",
+      "precio": 43.99,
+      "beneficio": 2.68,
+      "margen_pct": 6.1,
+      "suelo": 46.99,
+      "campana": false
     }
   ],
   "historico": [
@@ -2737,6 +2737,15 @@
       "en_perdida": 0,
       "margen_bajo": 367,
       "sanas": 682,
+      "margen_mediano_pct": 12.1
+    },
+    {
+      "fecha": "2026-12-11",
+      "a_la_venta": 1076,
+      "sin_datos_de_coste": 26,
+      "en_perdida": 0,
+      "margen_bajo": 367,
+      "sanas": 683,
       "margen_mediano_pct": 12.1
     }
   ]

@@ -1,9 +1,9 @@
 {
-  "fecha": "2026-12-10",
+  "fecha": "2026-12-11",
   "ultimo": {
-    "textos_revisados": 1357,
+    "textos_revisados": 1358,
     "promesas_graves": 0,
-    "avisos": 465,
+    "avisos": 462,
     "corregidos_archivos": 0,
     "corregidas_fichas": 0
   },
@@ -12,46 +12,46 @@
       "origen_artesania": {
         "grave": false,
         "explicacion": "dice dónde o cómo se fabrica y no hay dato que lo respalde (las piezas se hacen bajo pedido con proveedores)",
-        "frases_distintas": 10,
-        "paginas": 10,
+        "frases_distintas": 9,
+        "paginas": 9,
         "ejemplos": [
           {
-            "archivo": "p/printful-353391864-black/index.html",
-            "texto": "e bajo pedido en un proceso que prioriza el rigor artesanal. Disponibles con envío internacional para asegura",
-            "clave": "6fb599020c87"
+            "archivo": "p/printful-358048607-pigment-light-blue/index.html",
+            "texto": "d sin concesiones. Cada pieza refleja la maestría artesanal de nuestra casa, ofreciendo una caída fluida y un",
+            "clave": "d5e38903beed"
           },
           {
-            "archivo": "p/printful-350905712-black/index.html",
-            "texto": "imiento. El diseño esencial se une a la precisión artesanal. More from this collection · Más de esta colecció",
-            "clave": "99afd64dabbe"
+            "archivo": "p/printful-351226999/index.html",
+            "texto": "ncia en la costa. Confeccionado mediante procesos artesanales bajo demanda, cada pieza ofrece un ajuste preciso",
+            "clave": "efa9c186da83"
           },
           {
-            "archivo": "p/printful-351239571/index.html",
-            "texto": "eados para la elegancia junto al agua. Confección artesanal bajo demanda con envíos internacionales con segui",
-            "clave": "b75e4dfcbd0a"
+            "archivo": "p/shopify-zapatillas-de-cana-alta-dazmond-luxury-art-blanco/index.html",
+            "texto": "cable entre confort contemporáneo y sofisticación artesanal. Cada par se elabora exclusivamente bajo pedido p",
+            "clave": "00849cd6a949"
           }
         ]
       },
       "precio_desde": {
         "grave": false,
-        "explicacion": "«desde $21» no coincide con la pieza más barata ($14.99)",
-        "frases_distintas": 455,
-        "paginas": 407,
+        "explicacion": "«desde $30» no coincide con la pieza más barata ($14.99)",
+        "frases_distintas": 453,
+        "paginas": 398,
         "ejemplos": [
           {
-            "archivo": "p/printful-365090873/index.html",
-            "texto": "acked international shipping. From $21.00.0. Shop now. product DAZMOND",
-            "clave": "c34b8aa51378"
+            "archivo": "p/printful-337439868-black/index.html",
+            "texto": "acked international shipping. From $30.00. Shop now. product DAZMOND &",
+            "clave": "ae4671756ab8"
           },
           {
-            "archivo": "p/printful-365090873/index.html",
-            "texto": "acked international shipping. From $21.00.0. Shop now. en_US es_US http",
-            "clave": "cef7924cdf59"
+            "archivo": "p/printful-337439868-black/index.html",
+            "texto": "acked international shipping. From $30.00. Shop now. en_US es_US https:",
+            "clave": "f671e5a85702"
           },
           {
-            "archivo": "p/printful-355673037/index.html",
-            "texto": "acked international shipping. From $61.00. Shop now. product DAZMOND &",
-            "clave": "3c55f6c710ab"
+            "archivo": "p/printful-382447883/index.html",
+            "texto": "acked international shipping. From $31.00. Shop now. product DAZMOND &",
+            "clave": "e257690195c2"
           }
         ]
       }
@@ -66,6 +66,14 @@
       "corregidos_archivos": 0,
       "corregidas_fichas": 0,
       "fecha": "2026-12-10"
+    },
+    {
+      "textos_revisados": 1358,
+      "promesas_graves": 0,
+      "avisos": 462,
+      "corregidos_archivos": 0,
+      "corregidas_fichas": 0,
+      "fecha": "2026-12-11"
     }
   ]
 }
