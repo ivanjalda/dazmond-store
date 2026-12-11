@@ -20,7 +20,7 @@
     "tasa_clic_a_venta": null,
     "intentos_sin_talla": 0,
     "dias_con_datos": 7,
-    "robots_30d": 0
+    "robots_30d": 1
   },
   "global_hoy": {
     "visitantes": 1,
@@ -435,7 +435,7 @@
     }
   },
   "claves_ambiguas": 201,
-  "actualizado": "2026-12-11 02:00 UTC",
+  "actualizado": "2026-12-11 02:49 UTC",
   "fecha": "2026-12-11",
   "alerta_pago": {
     "ultimo_aviso": "",
@@ -681,22 +681,7 @@
       "pagar": 0,
       "intentos": 0,
       "prod": {
-        "printify-6b0f646dab3469c58701e652-white": [
-          1,
-          0,
-          0
-        ],
-        "printful-387730756": [
-          1,
-          0,
-          0
-        ],
-        "printify-6b0a23625345eefc050c9328": [
-          1,
-          0,
-          0
-        ],
-        "printify-6b0e17ec214056452001b42a": [
+        "shopify-chaqueta-un-diamante-con-fondo-blanco-y-lineas-negras-arte-4-removebg-preview-custom-womens-cardigan-model-h73-2": [
           1,
           0,
           0
@@ -706,7 +691,22 @@
           0,
           0
         ],
-        "shopify-chaqueta-un-diamante-con-fondo-blanco-y-lineas-negras-arte-4-removebg-preview-custom-womens-cardigan-model-h73-2": [
+        "interestprint-design-all-over-print-mens-dress-pants-1": [
+          1,
+          0,
+          0
+        ],
+        "printify-6b0a23625345eefc050c9328": [
+          1,
+          0,
+          0
+        ],
+        "printful-387730756": [
+          1,
+          0,
+          0
+        ],
+        "printify-6b0e17ec214056452001b42a": [
           1,
           0,
           0
@@ -716,12 +716,12 @@
           0,
           0
         ],
-        "printify-6b0e181c3e54c7dbe7059ad1": [
+        "printify-6b0f646dab3469c58701e652-white": [
           1,
           0,
           0
         ],
-        "interestprint-design-all-over-print-mens-dress-pants-1": [
+        "printify-6b0e181c3e54c7dbe7059ad1": [
           1,
           0,
           0
@@ -739,7 +739,7 @@
       "pagar": 0,
       "intentos": 0,
       "prod": {},
-      "robots": 0
+      "robots": 1
     }
   ]
 }
