@@ -23,9 +23,9 @@
     "robots_30d": 0
   },
   "global_hoy": {
-    "visitantes": 11,
-    "sesiones": 11,
-    "fichas": 9,
+    "visitantes": 0,
+    "sesiones": 0,
+    "fichas": 0,
     "carritos": 0,
     "pagar": 0,
     "intentos": 0
@@ -71,12 +71,6 @@
       "ventas_30d": 0,
       "tasa_clic": 0.0
     },
-    "hombre/chandal-sudaderas": {
-      "vistas": 9,
-      "clics_comprar": 0,
-      "ventas_30d": 0,
-      "tasa_clic": 0.0
-    },
     "mujer/batas-pijamas": {
       "vistas": 1,
       "clics_comprar": 0,
@@ -91,6 +85,12 @@
     },
     "mujer/bolsos-carteras": {
       "vistas": 10,
+      "clics_comprar": 0,
+      "ventas_30d": 0,
+      "tasa_clic": 0.0
+    },
+    "hombre/chandal-sudaderas": {
+      "vistas": 9,
       "clics_comprar": 0,
       "ventas_30d": 0,
       "tasa_clic": 0.0
@@ -217,18 +217,6 @@
       "tasa_clic": 0.0,
       "tasa_compra": null
     },
-    "printify-6b0a23775345eefc050c934d": {
-      "nombre": "Sudadera Quiet Power",
-      "seccion": "hombre/chandal-sudaderas",
-      "vistas": 7,
-      "carritos": 0,
-      "clics_comprar": 0,
-      "ventas_30d": 0,
-      "vistas_7d": 7,
-      "clics_7d": 0,
-      "tasa_clic": 0.0,
-      "tasa_compra": null
-    },
     "printify-6b066744255f2587670ee018": {
       "nombre": "Conjunto Pijama Corto DAZ Art",
       "seccion": "mujer/batas-pijamas",
@@ -289,18 +277,6 @@
       "tasa_clic": 0.0,
       "tasa_compra": null
     },
-    "printify-6b0a2360aec9e5ff69044e38-oyster": {
-      "nombre": "Bolso Tote Diamond Plaque · Oyster",
-      "seccion": "mujer/bolsos-carteras",
-      "vistas": 5,
-      "carritos": 0,
-      "clics_comprar": 0,
-      "ventas_30d": 0,
-      "vistas_7d": 5,
-      "clics_7d": 0,
-      "tasa_clic": 0.0,
-      "tasa_compra": null
-    },
     "printful-353285840": {
       "nombre": "Bolso cruzado emblema diamante",
       "seccion": "mujer/bolsos-carteras",
@@ -349,18 +325,6 @@
       "tasa_clic": 0.0,
       "tasa_compra": null
     },
-    "printify-6b0a23625345eefc050c9328": {
-      "nombre": "Taza Diamond Plaque",
-      "seccion": "decor",
-      "vistas": 1,
-      "carritos": 0,
-      "clics_comprar": 0,
-      "ventas_30d": 0,
-      "vistas_7d": 1,
-      "clics_7d": 0,
-      "tasa_clic": 0.0,
-      "tasa_compra": null
-    },
     "printful-359095524": {
       "nombre": "pantalón de chándal con salpicaduras de pintura",
       "seccion": "hombre/chandal-sudaderas",
@@ -393,6 +357,42 @@
       "clics_comprar": 0,
       "ventas_30d": 0,
       "vistas_7d": 2,
+      "clics_7d": 0,
+      "tasa_clic": 0.0,
+      "tasa_compra": null
+    },
+    "printify-6b0a23775345eefc050c934d": {
+      "nombre": "Sudadera Quiet Power",
+      "seccion": "hombre/chandal-sudaderas",
+      "vistas": 7,
+      "carritos": 0,
+      "clics_comprar": 0,
+      "ventas_30d": 0,
+      "vistas_7d": 7,
+      "clics_7d": 0,
+      "tasa_clic": 0.0,
+      "tasa_compra": null
+    },
+    "printify-6b0a2360aec9e5ff69044e38-oyster": {
+      "nombre": "Bolso Tote Diamond Plaque · Oyster",
+      "seccion": "mujer/bolsos-carteras",
+      "vistas": 5,
+      "carritos": 0,
+      "clics_comprar": 0,
+      "ventas_30d": 0,
+      "vistas_7d": 5,
+      "clics_7d": 0,
+      "tasa_clic": 0.0,
+      "tasa_compra": null
+    },
+    "printify-6b0a23625345eefc050c9328": {
+      "nombre": "Taza Diamond Plaque",
+      "seccion": "decor",
+      "vistas": 1,
+      "carritos": 0,
+      "clics_comprar": 0,
+      "ventas_30d": 0,
+      "vistas_7d": 1,
       "clics_7d": 0,
       "tasa_clic": 0.0,
       "tasa_compra": null
@@ -435,8 +435,8 @@
     }
   },
   "claves_ambiguas": 201,
-  "actualizado": "2026-12-10 23:49 UTC",
-  "fecha": "2026-12-10",
+  "actualizado": "2026-12-11 01:15 UTC",
+  "fecha": "2026-12-11",
   "alerta_pago": {
     "ultimo_aviso": "",
     "activa_hoy": false,
@@ -681,27 +681,7 @@
       "pagar": 0,
       "intentos": 0,
       "prod": {
-        "printify-6b0e17ec214056452001b42a": [
-          1,
-          0,
-          0
-        ],
-        "printful-387730756": [
-          1,
-          0,
-          0
-        ],
-        "printify-6b0f646dab3469c58701e652-white": [
-          1,
-          0,
-          0
-        ],
         "interestprint-design-all-over-print-mens-dress-pants-1": [
-          1,
-          0,
-          0
-        ],
-        "printify-6b0e1800214056452001b447": [
           1,
           0,
           0
@@ -711,7 +691,17 @@
           0,
           0
         ],
+        "printful-387730756": [
+          1,
+          0,
+          0
+        ],
         "printify-6b0a23625345eefc050c9328": [
+          1,
+          0,
+          0
+        ],
+        "printful-382664306-heather-grey": [
           1,
           0,
           0
@@ -721,7 +711,17 @@
           0,
           0
         ],
-        "printful-382664306-heather-grey": [
+        "printify-6b0f646dab3469c58701e652-white": [
+          1,
+          0,
+          0
+        ],
+        "printify-6b0e17ec214056452001b42a": [
+          1,
+          0,
+          0
+        ],
+        "printify-6b0e1800214056452001b447": [
           1,
           0,
           0

@@ -1,112 +1,112 @@
 {
-  "fecha": "2026-12-10",
+  "fecha": "2026-12-11",
   "ultimo": {
-    "piezas_repetidas_antes": 224,
-    "piezas_repetidas_despues": 179,
+    "piezas_repetidas_antes": 181,
+    "piezas_repetidas_despues": 146,
     "disenos_renombrados": 30,
-    "piezas_renombradas": 45,
-    "nombres_por_ia": 27,
-    "nombres_de_apoyo": 2,
-    "nombres_con_numero": 1,
-    "pendientes": 119,
-    "nombres_repetidos_antes": 145
+    "piezas_renombradas": 33,
+    "nombres_por_ia": 24,
+    "nombres_de_apoyo": 3,
+    "nombres_con_numero": 0,
+    "pendientes": 91,
+    "nombres_repetidos_antes": 125
   },
   "detalle": {
     "ejemplos": [
       {
-        "id": "printful-358793215",
-        "antes_en": "All-Over Print Joggers",
-        "despues_en": "wild animal print pants",
-        "antes_es": "Pantalón de chándal All-Over Print",
-        "despues_es": "pantalón con estampado animal salvaje",
+        "id": "printful-384503653",
+        "antes_en": "Recycled Bandeau Bikini",
+        "despues_en": "Starlight Print Bandeau Bikini",
+        "antes_es": "Bikini Bandeau Reciclado",
+        "despues_es": "Bikini bandeau estampado estelar",
         "via": "ia"
       },
       {
-        "id": "printful-358793289",
-        "antes_en": "DAZ All-Over Joggers",
-        "despues_en": "graphic print joggers",
-        "antes_es": "Pantalón de chándal All-Over DAZ",
-        "despues_es": "pantalón de chándal estampado",
+        "id": "printful-384504359",
+        "antes_en": "Recycled Bandeau Bikini",
+        "despues_en": "Minimalist Recycled Bandeau Bikini",
+        "antes_es": "Bikini Bandeau Reciclado",
+        "despues_es": "Bikini bandeau minimalista reciclado",
         "via": "ia"
       },
       {
-        "id": "printful-358793469",
-        "antes_en": "All-Over Print Joggers",
-        "despues_en": "tropical leaf print joggers",
-        "antes_es": "Pantalón de chándal All-Over Print",
-        "despues_es": "pantalón de chándal con estampado de hojas tropicales",
+        "id": "printful-388766136",
+        "antes_en": "All-Over Print Triangle Bikini",
+        "despues_en": "Botanical Print Triangle Bikini",
+        "antes_es": "Bikini de Triángulo All-Over Print",
+        "despues_es": "Bikini de triángulo estampado botánico",
         "via": "ia"
       },
       {
-        "id": "printful-358793701",
-        "antes_en": "DAZ All-Over Joggers",
-        "despues_en": "vibrant wave print sweatpants",
-        "antes_es": "Pantalón de chándal DAZ All-Over",
-        "despues_es": "pantalones de chándal estampado ondas",
+        "id": "printful-388854972",
+        "antes_en": "All-over print triangle bikini",
+        "despues_en": "Pinecone Motif Triangle Bikini",
+        "antes_es": "Bikini de triángulo all-over print",
+        "despues_es": "Bikini de triángulo motivo piña",
         "via": "ia"
       },
       {
-        "id": "printful-358793792",
-        "antes_en": "All-Over Print Joggers",
-        "despues_en": "geometric graphic print joggers",
-        "antes_es": "Pantalón de chándal All-Over Print",
-        "despues_es": "pantalón de chándal con estampado gráfico geométrico",
+        "id": "printful-389620058-black",
+        "antes_en": "DAZ Luxury Boxy T-Shirt · Black",
+        "despues_en": "Men's DAZ Luxury Boxy T-shirt · Black",
+        "antes_es": "Camiseta Boxy DAZ Luxury · Negro",
+        "despues_es": "Camiseta Boxy DAZ Luxury para hombre · Negro",
+        "via": "apoyo"
+      },
+      {
+        "id": "printful-389620568-black",
+        "antes_en": "DAZ Luxury Boxy T-Shirt · Black",
+        "despues_en": "Daz Script Boxy T-shirt · Black",
+        "antes_es": "Camiseta Boxy DAZ Luxury · Negro",
+        "despues_es": "Camiseta boxy tipografía daz · Negro",
         "via": "ia"
       },
       {
-        "id": "printful-358796935",
-        "antes_en": "All-Over Print Track Pants",
-        "despues_en": "heart motif track pants",
-        "antes_es": "Pantalón de chándal estampado All-Over",
-        "despues_es": "pantalón de chándal con motivo de corazones",
+        "id": "printful-400730106",
+        "antes_en": "All-Over Print Cotton T-Shirt",
+        "despues_en": "Men's All-over Print Cotton T-shirt",
+        "antes_es": "Camiseta de Algodón All-Over Print",
+        "despues_es": "Camiseta de Algodón All-Over Print para hombre",
+        "via": "apoyo"
+      },
+      {
+        "id": "printful-400736605",
+        "antes_en": "All-Over Print Cotton T-Shirt",
+        "despues_en": "Women's All-over Print Cotton T-shirt",
+        "antes_es": "Camiseta de Algodón All-Over Print",
+        "despues_es": "Camiseta de Algodón All-Over Print para mujer",
+        "via": "apoyo"
+      },
+      {
+        "id": "printify-6b06673510baa70da607305e",
+        "antes_en": "Gatsby Fan Art Print",
+        "despues_en": "Gatsby Fan Art Print",
+        "antes_es": "Lámina Artística Gatsby Fan",
+        "despues_es": "Lámina Artística Gatsby Fan",
         "via": "ia"
       },
       {
-        "id": "printful-358797146",
-        "antes_en": "All-Over Print Track Pants",
-        "despues_en": "smiley face track pants",
-        "antes_es": "Pantalón de chándal estampado All-Over",
-        "despues_es": "pantalón de chándal con caras sonrientes",
+        "id": "printify-6b06673962f038c4f00afb93",
+        "antes_en": "Gatsby Fan Cushion",
+        "despues_en": "Gatsby Fan Print Cushion",
+        "antes_es": "Cojín Gatsby Fan",
+        "despues_es": "Cojín estampado abanico Gatsby",
         "via": "ia"
       },
       {
-        "id": "printful-358797556",
-        "antes_en": "All-Over Print Track Pants",
-        "despues_en": "celestial star track pants",
-        "antes_es": "Pantalón de chándal estampado All-Over",
-        "despues_es": "pantalón de chándal con estrellas celestes",
+        "id": "printify-6b06673cfb3b556d1c05158f",
+        "antes_en": "Baroque Mirror Cushion",
+        "despues_en": "Structured Golden Line Cushion",
+        "antes_es": "Cojín Baroque Mirror",
+        "despues_es": "Cojín de líneas doradas",
         "via": "ia"
       },
       {
-        "id": "printful-358797822",
-        "antes_en": "All-Over Print Track Pants",
-        "despues_en": "brush stroke track pants",
-        "antes_es": "Pantalón de chándal estampado All-Over",
-        "despues_es": "pantalón de chándal con trazos de pincel",
-        "via": "ia"
-      },
-      {
-        "id": "printful-359095524",
-        "antes_en": "All-Over Print Track Pants",
-        "despues_en": "paint splatter track pants",
-        "antes_es": "Pantalón de chándal estampado All-Over",
-        "despues_es": "pantalón de chándal con salpicaduras de pintura",
-        "via": "ia"
-      },
-      {
-        "id": "printful-359097459",
-        "antes_en": "All-Over Print Track Pants",
-        "despues_en": "solid luxury track pants",
-        "antes_es": "Pantalón de Chándal All-Over Print",
-        "despues_es": "pantalón de chándal lujo liso",
-        "via": "ia"
-      },
-      {
-        "id": "printful-359097537",
-        "antes_en": "All-Over Print Track Pants",
-        "despues_en": "argyle diamond track pants",
-        "antes_es": "Pantalón de Chándal All-Over Print",
-        "despues_es": "pantalón de chándal rombos argyle",
+        "id": "printify-6b06674262f038c4f00afba4",
+        "antes_en": "Short Pajama Set",
+        "despues_en": "Whimsical Fox Pajama Set",
+        "antes_es": "Conjunto de Pijama Corto",
+        "despues_es": "Conjunto de Pijama Zorro",
         "via": "ia"
       }
     ]
@@ -135,11 +135,23 @@
       "pendientes": 119,
       "nombres_repetidos_antes": 145,
       "fecha": "2026-12-10"
+    },
+    {
+      "piezas_repetidas_antes": 181,
+      "piezas_repetidas_despues": 146,
+      "disenos_renombrados": 30,
+      "piezas_renombradas": 33,
+      "nombres_por_ia": 24,
+      "nombres_de_apoyo": 3,
+      "nombres_con_numero": 0,
+      "pendientes": 91,
+      "nombres_repetidos_antes": 125,
+      "fecha": "2026-12-11"
     }
   ],
   "contadores": {
-    "total_piezas_renombradas": 82,
-    "vueltas": 2
+    "total_piezas_renombradas": 115,
+    "vueltas": 3
   },
   "completo": true
 }

@@ -1,79 +1,108 @@
 {
-  "fecha": "2026-12-10",
+  "fecha": "2026-12-11",
   "competidores": [
     {
-      "url": "https://fearofgod.com/",
-      "dominio": "fearofgod.com",
-      "titulo": "Fear of God | Official Store",
-      "descripcion": "Fear of God presents The Eternal Order",
-      "oferta_primer_bloque": "Fear of God LAST DAY FOR U.S. GROUND ORDERS GUARANTEED ARRIVAL BY DEC 25 MLB ESSENTIALS Holiday 2026 NBA ESSENTIALS Winter 2026",
-      "barra_superior": [
-        "LAST DAY FOR U.S. GROUND ORDERS GUARANTEED ARRIVAL BY DEC 25"
-      ],
+      "url": "https://www.prada.com/us/en.html",
+      "dominio": "prada.com",
+      "titulo": "PRADA United States Official Website and Online Store | PRADA - United States",
+      "descripcion": "undefined",
+      "oferta_primer_bloque": "You are visiting Prada.com from . Would you like to update your localization? Free shipping and returns extended to January 31st, 2027. Free shipping and returns extended to January 31st, 2027.",
+      "barra_superior": [],
       "llamadas_accion": [
         "discover",
+        "discover special items",
+        "men's new arrivals",
         "new arrivals",
-        "shop"
+        "prada explore",
+        "view all",
+        "women's new arrivals"
       ],
       "confianza": {
         "devoluciones": false,
-        "envio_gratis": false,
+        "envio_gratis": true,
         "pagos": false,
         "opiniones": false,
         "garantia": true
       },
       "guia_tallas": false,
-      "enlaces_menu": 113,
-      "enlaces_totales": 116,
+      "enlaces_menu": 318,
+      "enlaces_totales": 359,
       "datos_estructurados": [
+        "BreadcrumbList",
+        "ContactPoint",
+        "ListItem",
         "Organization"
       ],
       "ficha_con_product_offer": false,
       "precio_visible": false,
       "formato_precio": "",
       "idiomas": [
-        "en",
-        "en-ad",
+        "ar-ae",
+        "ar-kw",
+        "ar-sa",
+        "de-at",
+        "de-ch",
+        "de-de",
         "en-ae",
-        "en-ag",
-        "en-ai",
-        "en-al",
-        "en-am",
-        "en-ao"
+        "en-at"
       ],
       "tipo": "portada"
     }
   ],
   "saltadas": [
     {
-      "url": "https://www.ralphlauren.com/",
-      "motivo": "HTTP Error 307: Forbidden"
+      "url": "https://us.louisvuitton.com/eng-us/homepage",
+      "motivo": "HTTP Error 403: Forbidden"
     },
     {
-      "url": "https://www.gucci.com/us/en/",
-      "motivo": "robots.txt no lo permite o no se pudo comprobar"
+      "url": "https://www.toddsnyder.com/",
+      "motivo": "HTTP Error 403: Forbidden"
     }
   ],
-  "comparacion": [],
-  "propuestas": [],
+  "comparacion": [
+    "Prada utiliza una estructura de navegación mucho más profunda y escalable que la nuestra.",
+    "Nuestra política de envío gratis es una ventaja competitiva, pero no la comunicamos con la misma claridad que ellos.",
+    "Ellos priorizan la experiencia de usuario con localizadores dinámicos, mientras que nosotros tenemos una oferta estática y redundante."
+  ],
+  "propuestas": [
+    {
+      "mejora": "Incluir un banner de confianza en la barra superior que indique explícitamente 'Envío gratuito incluido' y 'Garantía de reposición 30 días'.",
+      "donde": "barra",
+      "medida": "Aumento del 5% en la tasa de clics (CTR) desde la barra superior hacia las páginas de producto.",
+      "motivo": "Nuestra señal actual no comunica la garantía de reposición, lo cual es vital al no aceptar cambios por opinión."
+    },
+    {
+      "mejora": "Implementar el marcado de datos estructurados 'Product' y 'Offer' en las fichas para mostrar disponibilidad y tiempos de entrega en Google.",
+      "donde": "datos",
+      "medida": "Incremento del 10% en el tráfico orgánico cualificado mediante la visualización de fragmentos enriquecidos.",
+      "motivo": "Nuestros competidores usan datos estructurados complejos; optimizar los nuestros mejorará nuestra visibilidad técnica."
+    },
+    {
+      "mejora": "Reducir la redundancia en el primer bloque de la portada y añadir un enlace directo a la guía de tallas.",
+      "donde": "portada",
+      "medida": "Reducción del 15% en la tasa de rebote en la página de inicio.",
+      "motivo": "La repetición del texto de la oferta genera ruido visual y dificulta la navegación hacia la información técnica necesaria para la compra."
+    }
+  ],
   "nuestras": {
     "portada": {
       "dominio": "",
       "titulo": "DAZMOND & Co. — American Luxury House",
-      "oferta_primer_bloque": "Sin mínimos en todas las órdenes Protección SSL de alta seguridad Diseño de autor confeccionado bajo pedido",
+      "oferta_primer_bloque": "American luxury fashion, made to order for you American luxury fashion, made to order for you Original designs for women and men, footwear and decor. Every piece is made to order. Free tracked shipping in the US, prices in USD and secure ch",
       "barra_superior": [
         "ES | EN",
         "USD $"
       ],
       "llamadas_accion": [
         "comprar por colección",
+        "new arrivals",
         "shop by collection"
       ],
       "confianza": {
         "devoluciones": false,
         "envio_gratis": false,
         "pagos": true,
-        "opiniones": false,
+        "opiniones": true,
         "garantia": false
       },
       "guia_tallas": false,
@@ -83,7 +112,7 @@
         "PostalAddress",
         "WebSite"
       ],
-      "precio_visible": false,
+      "precio_visible": true,
       "idiomas": [
         "en",
         "es",
@@ -141,6 +170,32 @@
       "propuestas": [],
       "dominios": [
         "fearofgod.com"
+      ]
+    },
+    {
+      "fecha": "2026-12-11",
+      "propuestas": [
+        {
+          "mejora": "Incluir un banner de confianza en la barra superior que indique explícitamente 'Envío gratuito incluido' y 'Garantía de reposición 30 días'.",
+          "donde": "barra",
+          "medida": "Aumento del 5% en la tasa de clics (CTR) desde la barra superior hacia las páginas de producto.",
+          "motivo": "Nuestra señal actual no comunica la garantía de reposición, lo cual es vital al no aceptar cambios por opinión."
+        },
+        {
+          "mejora": "Implementar el marcado de datos estructurados 'Product' y 'Offer' en las fichas para mostrar disponibilidad y tiempos de entrega en Google.",
+          "donde": "datos",
+          "medida": "Incremento del 10% en el tráfico orgánico cualificado mediante la visualización de fragmentos enriquecidos.",
+          "motivo": "Nuestros competidores usan datos estructurados complejos; optimizar los nuestros mejorará nuestra visibilidad técnica."
+        },
+        {
+          "mejora": "Reducir la redundancia en el primer bloque de la portada y añadir un enlace directo a la guía de tallas.",
+          "donde": "portada",
+          "medida": "Reducción del 15% en la tasa de rebote en la página de inicio.",
+          "motivo": "La repetición del texto de la oferta genera ruido visual y dificulta la navegación hacia la información técnica necesaria para la compra."
+        }
+      ],
+      "dominios": [
+        "prada.com"
       ]
     }
   ]
