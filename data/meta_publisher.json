@@ -52,7 +52,8 @@
     "2026-12-10-16",
     "2026-12-10-19",
     "2026-12-10-22",
-    "2026-12-11-1"
+    "2026-12-11-1",
+    "2026-12-11-13"
   ],
   "used": [
     "printful-345759651",
@@ -213,7 +214,10 @@
     "shopify-design-long-sleeve-high-neck-long-dress-2",
     "shopify-design-womens-seamless-underwearmade-in-usa",
     "shopify-design-women-s-long-sleeve-v-neck-ruffle-mini-dress-6",
-    "shopify-design-all-over-print-womens-cotton-underwear-4"
+    "shopify-design-all-over-print-womens-cotton-underwear-4",
+    "shopify-design-long-sleeve-high-neck-long-dress",
+    "shopify-design-womens-seamless-underwearmade-in-usa-2",
+    "shopify-zuecos-de-espuma-daz"
   ],
   "log": [
     {
@@ -758,8 +762,18 @@
       "reel_error": "{\"error\":{\"message\":\"Unsupported post request. Object with ID '1379434155262838' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph ",
       "instagram_error": "{\"error\":{\"message\":\"You cannot access the app till you log in to www.facebook.com and follow the instructions given.\",\"code\":190,\"type\":\"OAuthException\",\"error_data\":\"{\\\"checkpoint_url\\\":\\\"https:\\\\/\\\\/www.facebook.com\\\"}\",\"error_subcode\":459,\"fbtrace_id\":\"AYAbl0ACcl3nQkSFEyt-7lM\"}}",
       "facebook_error": "{\"error\":{\"message\":\"Unsupported post request. Object with ID '1379434155262838' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https:\\/\\/developers.facebook.com\\/docs\\/graph-api\",\"type\":\"GraphMethodExceptio"
+    },
+    {
+      "slot": "2026-12-11-13",
+      "ids": [
+        "shopify-design-long-sleeve-high-neck-long-dress",
+        "shopify-design-womens-seamless-underwearmade-in-usa-2",
+        "shopify-zuecos-de-espuma-daz"
+      ],
+      "instagram_error": "{\"error\":{\"message\":\"You cannot access the app till you log in to www.facebook.com and follow the instructions given.\",\"code\":190,\"type\":\"OAuthException\",\"error_data\":\"{\\\"checkpoint_url\\\":\\\"https:\\\\/\\\\/www.facebook.com\\\"}\",\"error_subcode\":459,\"fbtrace_id\":\"AUZnO2bVFd-FzU3yHKXKhYU\"}}",
+      "facebook_error": "{\"error\":{\"message\":\"Unsupported post request. Object with ID '1379434155262838' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https:\\/\\/developers.facebook.com\\/docs\\/graph-api\",\"type\":\"GraphMethodExceptio"
     }
   ],
-  "last_ts": 1796954371.0205863,
-  "last_err": "reel_error: {\"error\":{\"message\":\"Unsupported post request. Object with ID '1379434155262838' does not exist, cannot be loaded due to missing permissions, or does ; instagram_error: {\"error\":{\"message\":\"You cannot access the app till you log in to www.facebook.com and follow the instructions given.\",\"code\":190,\"type\":\"OAuthExcepti; facebook_error: {\"error\":{\"message\":\"Unsupported post request. Object with ID '1379434155262838' does not exist, cannot be loaded due to missing permissions, or does "
+  "last_ts": 1796996953.3877192,
+  "last_err": "instagram_error: {\"error\":{\"message\":\"You cannot access the app till you log in to www.facebook.com and follow the instructions given.\",\"code\":190,\"type\":\"OAuthExcepti; facebook_error: {\"error\":{\"message\":\"Unsupported post request. Object with ID '1379434155262838' does not exist, cannot be loaded due to missing permissions, or does "
 }
