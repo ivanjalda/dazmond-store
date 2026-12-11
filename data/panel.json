@@ -1,15 +1,15 @@
 {
   "key": "",
   "owner": "891c8a9d330d7ced174a2a53929b4b26e365eca63e3fd0649e6c10ab07123735",
-  "updated": "2026-12-10 23:47 UTC",
+  "updated": "2026-12-11 00:50 UTC",
   "totals": {
-    "catalogo": 2775,
-    "a_la_vista": 1075,
-    "disenos_a_la_vista": 682,
+    "catalogo": 2821,
+    "a_la_vista": 1121,
+    "disenos_a_la_vista": 692,
     "ocultos": 1700,
-    "ia_revisados": 2709,
+    "ia_revisados": 2755,
     "ia_pendientes": 0,
-    "con_boton_de_pago": 1075,
+    "con_boton_de_pago": 1121,
     "sin_boton_de_pago": 0,
     "seccion_dudosa": 0,
     "ventas_30_dias": 0,
@@ -26,7 +26,7 @@
   },
   "suppliers": {
     "Printify": {
-      "visibles": 86,
+      "visibles": 132,
       "ocultos": 338
     },
     "Printful": {
@@ -43,13 +43,6 @@
     }
   },
   "guard": [
-    {
-      "date": "2026-12-04",
-      "n": 1,
-      "fixes": [
-        "Zapatillas Zapatilla Daz: inspección IA: era slippers (unisex) → calzado-hombre/zapatillas-hogar, calzado-mujer/zapatillas-casa"
-      ]
-    },
     {
       "date": "2026-12-05",
       "n": 1,
@@ -90,6 +83,11 @@
         "Traje de baño halter Dazmond · Negro: oculto: repetido de shopify-design-swimsuit-set-front-side-printingmade-in-usa-azul-medio-profundo",
         "Traje de baño halter Dazmond · Verde Medio Intenso: oculto: repetido de shopify-design-swimsuit-set-front-side-printingmade-in-usa-azul-medio-profundo"
       ]
+    },
+    {
+      "date": "2026-12-11",
+      "n": 0,
+      "fixes": []
     }
   ],
   "top_sales": [],
@@ -4319,6 +4317,15 @@
       "why": "Archivado: calidad"
     },
     {
+      "id": "printful-361906822",
+      "n": "Gorro Pom-Pom Chalk",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/30c/30cc2d9ff5a8e1a75f4f9dcc11e1e3ee_preview.png",
+      "c": "hombre/gorro-bufanda",
+      "pr": 25.0,
+      "why": "Archivado: imagen"
+    },
+    {
       "id": "printify-6b0e17df52de3f08940de921",
       "n": "Corbata Crest Medallion",
       "s": "Printify",
@@ -4334,15 +4341,6 @@
       "img": "https://images-api.printify.com/mockup/6b0f6452ce19445fe00c3c5d/403971/147924/classic-logo-polo.jpg?camera_label=left-chest",
       "c": "hombre/polos",
       "pr": 52.99,
-      "why": "Archivado: imagen"
-    },
-    {
-      "id": "printful-361906822",
-      "n": "Gorro Pom-Pom Chalk",
-      "s": "Printful",
-      "img": "https://files.cdn.printful.com/files/30c/30cc2d9ff5a8e1a75f4f9dcc11e1e3ee_preview.png",
-      "c": "hombre/gorro-bufanda",
-      "pr": 25.0,
       "why": "Archivado: imagen"
     },
     {
@@ -4389,6 +4387,24 @@
       "c": "hombre/camiseta",
       "pr": 28.99,
       "why": "Archivado: calidad"
+    },
+    {
+      "id": "printify-669f83a05ae27e8ca40cccd2",
+      "n": "Chanclas Estampadas Daz",
+      "s": "Printify",
+      "img": "https://images.printify.com/mockup/669f83a05ae27e8ca40cccd2/72175/15337/chancletas-daz.jpg?camera_label=front",
+      "c": "calzado-hombre/sandalias-chanclas-hombre",
+      "pr": 35.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-669f91e867655a12810d4933",
+      "n": "Chanclas Daz Luxury Black",
+      "s": "Printify",
+      "img": "https://images.printify.com/mockup/669f91e867655a12810d4933/72175/15337/chancletas-daz-luxury.jpg?camera_label=front",
+      "c": "calzado-hombre/sandalias-chanclas-hombre",
+      "pr": 35.99,
+      "why": "Ya no está en el proveedor"
     },
     {
       "id": "printify-6b0c821c60a1a77fdc0553b8",
@@ -4461,6 +4477,15 @@
       "c": "hombre/albornoz-pijama",
       "pr": 31.99,
       "why": "Archivado: retirado"
+    },
+    {
+      "id": "shopify-es-package-protection",
+      "n": "Pieza Package Protection",
+      "s": "Shopify",
+      "img": "assets/products/shop/d4bb4fd558c1710d6f0d.jpg",
+      "c": "hombre/camiseta",
+      "pr": 16.99,
+      "why": "No es un producto (venía de Shopify)"
     },
     {
       "id": "printify-6b0cc66ff353bdbec60e9118",
@@ -4658,987 +4683,6 @@
       "img": "https://images-api.printify.com/mockup/6b0dcd6ecc3e868dfb081ee9/77592/34138/royal-check-202611303-pattern-resort-shirt.jpg?camera_label=front",
       "c": "hombre/camisas",
       "pr": 63.99,
-      "why": "Archivado: retirado"
-    },
-    {
-      "id": "printify-6b0ca0d8f353bdbec60e5cbd",
-      "n": "Falda Tubo Diamond Lattice",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0ca0d8f353bdbec60e5cbd/43187/698/diamond-lattice-bordeaux-pattern-pencil-skirt.jpg?camera_label=front",
-      "c": "mujer/falda",
-      "pr": 36.99,
-      "why": "Archivado: retirado"
-    },
-    {
-      "id": "printify-6b0ca3fe00d0f80543061540",
-      "n": "Falda Lápiz Burdeos Diamond Lattice",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0ca3fe00d0f80543061540/43187/698/diamond-lattice-bordeaux-pattern-pencil-skirt.jpg?camera_label=front",
-      "c": "mujer/falda",
-      "pr": 36.99,
-      "why": "Archivado: retirado"
-    },
-    {
-      "id": "printify-6b0caa47f353bdbec60e6a38",
-      "n": "Falda Lápiz Maison Monogram Marfil",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0caa47f353bdbec60e6a38/43187/698/maison-monogram-ivory-pencil-skirt.jpg?camera_label=front",
-      "c": "mujer/falda",
-      "pr": 36.99,
-      "why": "Archivado: retirado"
-    },
-    {
-      "id": "printify-6b0c8246ef831803ba051dbe",
-      "n": "Mाइन Monogram Bordeaux Slipper",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0c8246ef831803ba051dbe/76881/42316/maison-monogram-bordeaux-slipper-slippers.jpg?camera_label=left-and-right-slipper",
-      "c": "calzado-mujer/pantuflas",
-      "pr": 30.99,
-      "why": "Archivado: retirado"
-    },
-    {
-      "id": "printify-669f83a05ae27e8ca40cccd2",
-      "n": "Chanclas Estampadas Daz",
-      "s": "Printify",
-      "img": "https://images.printify.com/mockup/669f83a05ae27e8ca40cccd2/72175/15337/chancletas-daz.jpg?camera_label=front",
-      "c": "calzado-hombre/sandalias-chanclas-hombre",
-      "pr": 35.99,
-      "why": "Ya no está en el proveedor"
-    },
-    {
-      "id": "printify-669f91e867655a12810d4933",
-      "n": "Chanclas Daz Luxury Black",
-      "s": "Printify",
-      "img": "https://images.printify.com/mockup/669f91e867655a12810d4933/72175/15337/chancletas-daz-luxury.jpg?camera_label=front",
-      "c": "calzado-hombre/sandalias-chanclas-hombre",
-      "pr": 35.99,
-      "why": "Ya no está en el proveedor"
-    },
-    {
-      "id": "printify-6b0ca0f9f353bdbec60e5cf4",
-      "n": "Falda Corta Gatsby Deco Noir",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0ca0f9f353bdbec60e5cf4/43199/699/gatsby-deco-pattern-noir-skater-skirt.jpg?camera_label=front",
-      "c": "mujer/falda",
-      "pr": 47.99,
-      "why": "Archivado: retirado"
-    },
-    {
-      "id": "printify-6b0ca41dd27742f2290108b8",
-      "n": "Falda Corta Gatsby Deco",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0ca41dd27742f2290108b8/43199/699/gatsby-deco-pattern-noir-skater-skirt.jpg?camera_label=front",
-      "c": "mujer/falda",
-      "pr": 47.99,
-      "why": "Archivado: retirado"
-    },
-    {
-      "id": "printify-6b0caa4c082f56f43a0f876e",
-      "n": "Falda Skater Maison Monogram",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0caa4c082f56f43a0f876e/43199/699/maison-monogram-ivory-skater-skirt.jpg?camera_label=front",
-      "c": "mujer/falda",
-      "pr": 47.99,
-      "why": "Archivado: retirado"
-    },
-    {
-      "id": "printify-6b0c82341e447343f20d24a1",
-      "n": "Pantuflas Maison Lattice Noir",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0c82341e447343f20d24a1/76881/42316/maison-lattice-noir-slipper-slippers.jpg?camera_label=left-and-right-slipper",
-      "c": "calzado-mujer/pantuflas",
-      "pr": 30.99,
-      "why": "Archivado: retirado"
-    },
-    {
-      "id": "printify-6b0c823945fbfa325208e308",
-      "n": "Zapatilla Maison Lattice Noir",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0c823945fbfa325208e308/81807/51857/maison-lattice-noir-slipper-slippers.jpg?camera_label=left-and-right-slipper",
-      "c": "calzado-mujer/pantuflas",
-      "pr": 30.99,
-      "why": "Archivado: retirado"
-    },
-    {
-      "id": "printify-6b0c824a3537f93c80067289",
-      "n": "Mocasín Maison Monogram Burdeos",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0c824a3537f93c80067289/81807/51857/maison-monogram-bordeaux-slipper-slippers.jpg?camera_label=left-and-right-slipper",
-      "c": "calzado-mujer/pantuflas",
-      "pr": 30.99,
-      "why": "Archivado: retirado"
-    },
-    {
-      "id": "printify-6b0c8e1a78a4245a520df89a",
-      "n": "Maison Lattice Noir Slipper",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0c8e1a78a4245a520df89a/76881/42316/maison-lattice-noir-slipper-slippers.jpg?camera_label=left-and-right-slipper",
-      "c": "calzado-mujer/pantuflas",
-      "pr": 30.99,
-      "why": "Archivado: retirado"
-    },
-    {
-      "id": "printify-6b0c8e20071efe07a406fc68",
-      "n": "Maison Lattice Noir",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0c8e20071efe07a406fc68/81807/51857/maison-lattice-noir-slipper-slippers.jpg?camera_label=left-and-right-slipper",
-      "c": "calzado-mujer/pantuflas",
-      "pr": 30.99,
-      "why": "Archivado: retirado"
-    },
-    {
-      "id": "printify-6b0c8e2c981a4f08b00f19cc",
-      "n": "MSlippers Maison Monogram Burdeos",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0c8e2c981a4f08b00f19cc/76881/42316/maison-monogram-bordeaux-slipper-slippers.jpg?camera_label=left-and-right-slipper",
-      "c": "calzado-mujer/pantuflas",
-      "pr": 30.99,
-      "why": "Archivado: retirado"
-    },
-    {
-      "id": "printify-6b0c8e3078a4245a520df8c1",
-      "n": "Milla Monogram Bordeaux Slipper",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0c8e3078a4245a520df8c1/81807/51857/maison-monogram-bordeaux-slipper-slippers.jpg?camera_label=left-and-right-slipper",
-      "c": "calzado-mujer/pantuflas",
-      "pr": 30.99,
-      "why": "Archivado: retirado"
-    },
-    {
-      "id": "printify-6b0c8e3d66c9fb5412020e70",
-      "n": "Maison Monogram Noir Slipper",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0c8e3d66c9fb5412020e70/76881/42316/maison-monogram-noir-slipper-slippers.jpg?camera_label=left-and-right-slipper",
-      "c": "calzado-mujer/pantuflas",
-      "pr": 30.99,
-      "why": "Archivado: retirado"
-    },
-    {
-      "id": "printify-6b0c8e41ad1e50676208b573",
-      "n": "Maison Monogram Noir Slipper",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0c8e41ad1e50676208b573/81807/51857/maison-monogram-noir-slipper-slippers.jpg?camera_label=left-and-right-slipper",
-      "c": "calzado-mujer/pantuflas",
-      "pr": 30.99,
-      "why": "Archivado: retirado"
-    },
-    {
-      "id": "printify-6b0c90c8dbfd1f3d4f0a4e9c",
-      "n": "Maison Lattice Noir Slipper",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0c90c8dbfd1f3d4f0a4e9c/76881/42316/maison-lattice-noir-slipper-slippers.jpg?camera_label=left-and-right-slipper",
-      "c": "calzado-mujer/pantuflas",
-      "pr": 30.99,
-      "why": "Archivado: retirado"
-    },
-    {
-      "id": "printify-6b0c90cd1e447343f20d3af8",
-      "n": "Pantufla Maison Lattice Noir",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0c90cd1e447343f20d3af8/81807/51857/maison-lattice-noir-slipper-slippers.jpg?camera_label=left-and-right-slipper",
-      "c": "calzado-mujer/pantuflas",
-      "pr": 30.99,
-      "why": "Archivado: retirado"
-    },
-    {
-      "id": "printify-6b0c90d93537f93c8006888f",
-      "n": "Maison Monogram Bordeaux Slipper",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0c90d93537f93c8006888f/76881/42316/maison-monogram-bordeaux-slipper-slippers.jpg?camera_label=left-and-right-slipper",
-      "c": "calzado-mujer/pantuflas",
-      "pr": 30.99,
-      "why": "Archivado: retirado"
-    },
-    {
-      "id": "printify-6b0c90dd66c9fb541202126c",
-      "n": "Mule Maison Monogram Burdeos",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0c90dd66c9fb541202126c/81807/51857/maison-monogram-bordeaux-slipper-slippers.jpg?camera_label=left-and-right-slipper",
-      "c": "calzado-mujer/pantuflas",
-      "pr": 30.99,
-      "why": "Archivado: retirado"
-    },
-    {
-      "id": "printify-6b0c90e966c9fb541202127f",
-      "n": "Maison Monogram Noir Slipper",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0c90e966c9fb541202127f/76881/42316/maison-monogram-noir-slipper-slippers.jpg?camera_label=left-and-right-slipper",
-      "c": "calzado-mujer/pantuflas",
-      "pr": 30.99,
-      "why": "Archivado: retirado"
-    },
-    {
-      "id": "printify-6b0c90ef981a4f08b00f1e28",
-      "n": "Zapatilla Maison Monogram Noir",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0c90ef981a4f08b00f1e28/81807/51857/maison-monogram-noir-slipper-slippers.jpg?camera_label=left-and-right-slipper",
-      "c": "calzado-mujer/pantuflas",
-      "pr": 30.99,
-      "why": "Archivado: retirado"
-    },
-    {
-      "id": "printify-6b0c922ba1a9e69c94097c5d",
-      "n": "Zapatilla Maison Lattice Noir",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0c922ba1a9e69c94097c5d/76881/42316/maison-lattice-noir-slipper-slippers.jpg?camera_label=left-and-right-slipper",
-      "c": "calzado-mujer/pantuflas",
-      "pr": 30.99,
-      "why": "Archivado: retirado"
-    },
-    {
-      "id": "printify-6b0c922fa1a9e69c94097c64",
-      "n": "Maison Lattice Noir Slipper",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0c922fa1a9e69c94097c64/81807/51857/maison-lattice-noir-slipper-slippers.jpg?camera_label=left-and-right-slipper",
-      "c": "calzado-mujer/pantuflas",
-      "pr": 30.99,
-      "why": "Archivado: retirado"
-    },
-    {
-      "id": "printify-6b0c923a78a4245a520dfebc",
-      "n": "Zapatilla Maison Monogram Bordeaux",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0c923a78a4245a520dfebc/76881/42316/maison-monogram-bordeaux-slipper-slippers.jpg?camera_label=left-and-right-slipper",
-      "c": "calzado-mujer/pantuflas",
-      "pr": 30.99,
-      "why": "Archivado: retirado"
-    },
-    {
-      "id": "printify-6b0c923e3537f93c80068a38",
-      "n": "Mocasín Maison Monogram Burdeos",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0c923e3537f93c80068a38/81807/51857/maison-monogram-bordeaux-slipper-slippers.jpg?camera_label=left-and-right-slipper",
-      "c": "calzado-mujer/pantuflas",
-      "pr": 30.99,
-      "why": "Archivado: retirado"
-    },
-    {
-      "id": "printify-6b0c924aad1e50676208bb51",
-      "n": "Maison Monogram Noir Slipper",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0c924aad1e50676208bb51/76881/42316/maison-monogram-noir-slipper-slippers.jpg?camera_label=left-and-right-slipper",
-      "c": "calzado-mujer/pantuflas",
-      "pr": 30.99,
-      "why": "Archivado: retirado"
-    },
-    {
-      "id": "printify-6b0c924def831803ba053560",
-      "n": "Maison Monogram Slipper",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0c924def831803ba053560/81807/51857/maison-monogram-noir-slipper-slippers.jpg?camera_label=left-and-right-slipper",
-      "c": "calzado-mujer/pantuflas",
-      "pr": 30.99,
-      "why": "Archivado: retirado"
-    },
-    {
-      "id": "printify-6b0c9c2b082f56f43a0f73c4",
-      "n": "Pantufla Maison Lattice Noir",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0c9c2b082f56f43a0f73c4/76881/42316/maison-lattice-noir-slipper-slippers.jpg?camera_label=left-and-right-slipper",
-      "c": "calzado-mujer/pantuflas",
-      "pr": 30.99,
-      "why": "Archivado: retirado"
-    },
-    {
-      "id": "printify-6b0c9c315593bee60b0bd2b7",
-      "n": "Zapatilla Maison Lattice Noir",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0c9c315593bee60b0bd2b7/81807/51857/maison-lattice-noir-slipper-slippers.jpg?camera_label=left-and-right-slipper",
-      "c": "calzado-mujer/pantuflas",
-      "pr": 30.99,
-      "why": "Archivado: retirado"
-    },
-    {
-      "id": "printify-6b0c9c3c60a1a77fdc0577a1",
-      "n": "Zapatilla Maison Monogram Burdeos",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0c9c3c60a1a77fdc0577a1/76881/42316/maison-monogram-bordeaux-slipper-slippers.jpg?camera_label=left-and-right-slipper",
-      "c": "calzado-mujer/pantuflas",
-      "pr": 30.99,
-      "why": "Archivado: retirado"
-    },
-    {
-      "id": "printify-6b0c9c404d4072425d0c5d8a",
-      "n": "Zapatilla Maison Monogram Bordeaux",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0c9c404d4072425d0c5d8a/81807/51857/maison-monogram-bordeaux-slipper-slippers.jpg?camera_label=left-and-right-slipper",
-      "c": "calzado-mujer/pantuflas",
-      "pr": 30.99,
-      "why": "Archivado: retirado"
-    },
-    {
-      "id": "printify-6b0c9c4cc7f6f7cf93038a33",
-      "n": "Zapatilla Maison Monogram Noir",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0c9c4cc7f6f7cf93038a33/76881/42316/maison-monogram-noir-slipper-slippers.jpg?camera_label=left-and-right-slipper",
-      "c": "calzado-mujer/pantuflas",
-      "pr": 30.99,
-      "why": "Archivado: retirado"
-    },
-    {
-      "id": "printify-6b0c9c503537f93c800697d4",
-      "n": "Zapatilla Maison Monogram Noir",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0c9c503537f93c800697d4/81807/51857/maison-monogram-noir-slipper-slippers.jpg?camera_label=left-and-right-slipper",
-      "c": "calzado-mujer/pantuflas",
-      "pr": 30.99,
-      "why": "Archivado: retirado"
-    },
-    {
-      "id": "printify-6b0ca1073537f93c80069f16",
-      "n": "Zapatilla Maison Lattice Noir",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0ca1073537f93c80069f16/76881/42316/maison-lattice-noir-slipper-slippers.jpg?camera_label=left-and-right-slipper",
-      "c": "calzado-mujer/pantuflas",
-      "pr": 30.99,
-      "why": "Archivado: retirado"
-    },
-    {
-      "id": "printify-6b0ca10d78a4245a520e1260",
-      "n": "Pantufla Maison Lattice Noir",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0ca10d78a4245a520e1260/81807/51857/maison-lattice-noir-slipper-slippers.jpg?camera_label=left-and-right-slipper",
-      "c": "calzado-mujer/pantuflas",
-      "pr": 30.99,
-      "why": "Archivado: retirado"
-    },
-    {
-      "id": "printify-6b0ca118ef831803ba054932",
-      "n": "Zapatilla Maison Monogram Burdeos",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0ca118ef831803ba054932/76881/42316/maison-monogram-bordeaux-slipper-slippers.jpg?camera_label=left-and-right-slipper",
-      "c": "calzado-mujer/pantuflas",
-      "pr": 30.99,
-      "why": "Archivado: retirado"
-    },
-    {
-      "id": "printify-6b0ca42cb322007ecc01cb67",
-      "n": "Maison Lattice Noir Slipper",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0ca42cb322007ecc01cb67/76881/42316/maison-lattice-noir-slipper-slippers.jpg?camera_label=left-and-right-slipper",
-      "c": "calzado-mujer/pantuflas",
-      "pr": 30.99,
-      "why": "Archivado: retirado"
-    },
-    {
-      "id": "printify-6b0ca43078a4245a520e17d1",
-      "n": "Zapatilla Maison Lattice Noir",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0ca43078a4245a520e17d1/81807/51857/maison-lattice-noir-slipper-slippers.jpg?camera_label=left-and-right-slipper",
-      "c": "calzado-mujer/pantuflas",
-      "pr": 30.99,
-      "why": "Archivado: retirado"
-    },
-    {
-      "id": "printify-6b0caa3df353bdbec60e6a28",
-      "n": "MSlippers Maison Monogram Burdeos",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0caa3df353bdbec60e6a28/76881/42316/maison-monogram-bordeaux-slipper-slippers.jpg?camera_label=left-and-right-slipper",
-      "c": "calzado-mujer/pantuflas",
-      "pr": 30.99,
-      "why": "Archivado: retirado"
-    },
-    {
-      "id": "printify-6b0caa413537f93c8006aba6",
-      "n": "Mocasín Maison Monogram Burdeos",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0caa413537f93c8006aba6/81807/51857/maison-monogram-bordeaux-slipper-slippers.jpg?camera_label=left-and-right-slipper",
-      "c": "calzado-mujer/pantuflas",
-      "pr": 30.99,
-      "why": "Archivado: retirado"
-    },
-    {
-      "id": "printify-6b0caa58082f56f43a0f879b",
-      "n": "Zapatilla Maison Monogram Noir",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0caa58082f56f43a0f879b/76881/42316/maison-monogram-noir-slipper-slippers.jpg?camera_label=left-and-right-slipper",
-      "c": "calzado-mujer/pantuflas",
-      "pr": 30.99,
-      "why": "Archivado: retirado"
-    },
-    {
-      "id": "printify-6b0caa5d7b9582003b056e68",
-      "n": "Maison Monogram Noir Slipper",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0caa5d7b9582003b056e68/81807/51857/maison-monogram-noir-slipper-slippers.jpg?camera_label=left-and-right-slipper",
-      "c": "calzado-mujer/pantuflas",
-      "pr": 30.99,
-      "why": "Archivado: retirado"
-    },
-    {
-      "id": "printify-6b0caa6c45fbfa32520918fc",
-      "n": "Milla Slipper Maison Stripe",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0caa6c45fbfa32520918fc/76881/42316/maison-stripe-navy-slipper-slippers.jpg?camera_label=left-and-right-slipper",
-      "c": "calzado-mujer/pantuflas",
-      "pr": 30.99,
-      "why": "Archivado: retirado"
-    },
-    {
-      "id": "printify-6b0cb848b322007ecc01e867",
-      "n": "Zapatilla Maison Stripe Navy",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0cb848b322007ecc01e867/81807/51857/maison-stripe-navy-slipper-slippers.jpg?camera_label=left-and-right-slipper",
-      "c": "calzado-mujer/pantuflas",
-      "pr": 30.99,
-      "why": "Archivado: retirado"
-    },
-    {
-      "id": "shopify-es-package-protection",
-      "n": "Pieza Package Protection",
-      "s": "Shopify",
-      "img": "assets/products/shop/d4bb4fd558c1710d6f0d.jpg",
-      "c": "hombre/camiseta",
-      "pr": 16.99,
-      "why": "No es un producto (venía de Shopify)"
-    },
-    {
-      "id": "printify-6b0b74d7c35b8711590f3b2c",
-      "n": "Sudadera Bold Logo Negra",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0b74d7c35b8711590f3b2c/32920/98424/bold-logo-hoodie.jpg?camera_label=front",
-      "c": "hombre/chandal-sudaderas",
-      "pr": 46.99,
-      "why": "Archivado: retirado"
-    },
-    {
-      "id": "printify-6b0b74e1dd73b80fc2039883",
-      "n": "Sudadera Royal Emblem",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0b74e1dd73b80fc2039883/32920/98424/royal-emblem-hoodie.jpg?camera_label=front",
-      "c": "hombre/chandal-sudaderas",
-      "pr": 46.99,
-      "why": "Archivado: retirado"
-    },
-    {
-      "id": "printify-6b0b74eaf51c10d4b50c907e",
-      "n": "Sudadera Monogram Signature",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0b74eaf51c10d4b50c907e/32920/98424/signature-monogram-hoodie.jpg?camera_label=front",
-      "c": "hombre/chandal-sudaderas",
-      "pr": 46.99,
-      "why": "Archivado: retirado"
-    },
-    {
-      "id": "printify-6b0b74e603aa4f85b606b71e",
-      "n": "Taza Royal Emblem",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0b74e603aa4f85b606b71e/62327/3387/royal-emblem-mug.jpg?camera_label=front",
-      "c": "decor",
-      "pr": 51.99,
-      "why": "Archivado: retirado"
-    },
-    {
-      "id": "printify-6b0b74f27ae538fa620761d3",
-      "n": "Taza Monogram Signature",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0b74f27ae538fa620761d3/62327/3387/signature-monogram-mug.jpg?camera_label=front",
-      "c": "decor",
-      "pr": 51.99,
-      "why": "Archivado: retirado"
-    },
-    {
-      "id": "printify-6b0ca0ead27742f229010369",
-      "n": "Bañador Gatsby Deco Emerald",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0ca0ead27742f229010369/72768/15957/gatsby-deco-pattern-emerald-swim-trunks.jpg?camera_label=front",
-      "c": "hombre/banador",
-      "pr": 68.99,
-      "why": "Archivado: retirado"
-    },
-    {
-      "id": "printify-6b0ca41345fbfa32520910ac",
-      "n": "Bañador Gatsby Deco Emerald",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0ca41345fbfa32520910ac/72768/15957/gatsby-deco-pattern-emerald-swim-trunks.jpg?camera_label=front",
-      "c": "hombre/banador",
-      "pr": 68.99,
-      "why": "Archivado: retirado"
-    },
-    {
-      "id": "printify-6b0b74d9797173f43107832c",
-      "n": "Sudadera Bold Logo Negra",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0b74d9797173f43107832c/25459/98502/bold-logo-crewneck.jpg?camera_label=front",
-      "c": "hombre/chandal-sudaderas",
-      "pr": 45.99,
-      "why": "Archivado: retirado"
-    },
-    {
-      "id": "printify-6b0b74e47ae538fa620761bc",
-      "n": "Sudadera Royal Emblem",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0b74e47ae538fa620761bc/25459/98502/royal-emblem-crewneck.jpg?camera_label=front",
-      "c": "hombre/chandal-sudaderas",
-      "pr": 45.99,
-      "why": "Archivado: retirado"
-    },
-    {
-      "id": "printify-6b0b74d33c85bf6ee2015bab",
-      "n": "Camiseta Bold Logo",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0b74d33c85bf6ee2015bab/18102/102044/bold-logo-jersey-tee.jpg?camera_label=front-2",
-      "c": "hombre/camiseta",
-      "pr": 37.99,
-      "why": "Archivado: retirado"
-    },
-    {
-      "id": "printify-6b0b74d03c85bf6ee2015ba5",
-      "n": "Camiseta Bold Logo Negra",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0b74d03c85bf6ee2015ba5/12124/102005/bold-logo-tee.jpg?camera_label=front-2",
-      "c": "hombre/camiseta",
-      "pr": 28.99,
-      "why": "Archivado: retirado"
-    },
-    {
-      "id": "printify-6b0b74dec35b8711590f3b37",
-      "n": "Camiseta Royal Emblem",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0b74dec35b8711590f3b37/12124/102005/royal-emblem-tee.jpg?camera_label=front-2",
-      "c": "hombre/camiseta",
-      "pr": 28.99,
-      "why": "Archivado: retirado"
-    },
-    {
-      "id": "printify-6b0b74ed26d8079555088bc4",
-      "n": "Cojín Signature Monogram",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0b74ed26d8079555088bc4/41521/47613/signature-monogram-cushion.jpg?camera_label=front",
-      "c": "decor",
-      "pr": 82.99,
-      "why": "Archivado: retirado"
-    },
-    {
-      "id": "printify-6b0c82271e447343f20d2471",
-      "n": "Bota Maison Lattice Noir",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0c82271e447343f20d2471/148231/119021/maison-lattice-noir-boot-boots.jpg?camera_label=both-angle",
-      "c": "calzado-hombre/botas-botines-hombre",
-      "pr": 113.99,
-      "why": "Archivado: retirado"
-    },
-    {
-      "id": "printify-6b0c822b5593bee60b0bad3b",
-      "n": "Bota Maison Lattice Noir",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0c822b5593bee60b0bad3b/148240/119020/maison-lattice-noir-boot-boots.jpg?camera_label=both-angle",
-      "c": "calzado-hombre/botas-botines-hombre",
-      "pr": 113.99,
-      "why": "Archivado: retirado"
-    },
-    {
-      "id": "printify-6b0c823d1e447343f20d24b9",
-      "n": "Bota Maison Monogram Burdeos",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0c823d1e447343f20d24b9/148231/119021/maison-monogram-bordeaux-boot-boots.jpg?camera_label=both-angle",
-      "c": "calzado-hombre/botas-botines-hombre",
-      "pr": 113.99,
-      "why": "Archivado: retirado"
-    },
-    {
-      "id": "printify-6b0c8241c7f6f7cf93036391",
-      "n": "Bota Maison Monogram Burdeos",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0c8241c7f6f7cf93036391/148240/119020/maison-monogram-bordeaux-boot-boots.jpg?camera_label=both-angle",
-      "c": "calzado-hombre/botas-botines-hombre",
-      "pr": 113.99,
-      "why": "Archivado: retirado"
-    },
-    {
-      "id": "printify-6b0c824e78a4245a520de882",
-      "n": "Botas Maison Monogram Noir",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0c824e78a4245a520de882/148231/119021/maison-monogram-noir-boot-boots.jpg?camera_label=both-angle",
-      "c": "calzado-hombre/botas-botines-hombre",
-      "pr": 113.99,
-      "why": "Archivado: retirado"
-    },
-    {
-      "id": "printify-6b0c8251ef831803ba051ddf",
-      "n": "Botas Maison Monogram Noir",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0c8251ef831803ba051ddf/148240/119020/maison-monogram-noir-boot-boots.jpg?camera_label=both-angle",
-      "c": "calzado-hombre/botas-botines-hombre",
-      "pr": 113.99,
-      "why": "Archivado: retirado"
-    },
-    {
-      "id": "printify-6b0c8e11a1a9e69c940975f2",
-      "n": "Bota Maison Lattice Noir",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0c8e11a1a9e69c940975f2/148231/119021/maison-lattice-noir-boot-boots.jpg?camera_label=both-angle",
-      "c": "calzado-hombre/botas-botines-hombre",
-      "pr": 113.99,
-      "why": "Archivado: retirado"
-    },
-    {
-      "id": "printify-6b0c8e155593bee60b0bbf13",
-      "n": "Bota Maison Lattice Noir",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0c8e155593bee60b0bbf13/148240/119020/maison-lattice-noir-boot-boots.jpg?camera_label=both-angle",
-      "c": "calzado-hombre/botas-botines-hombre",
-      "pr": 113.99,
-      "why": "Archivado: retirado"
-    },
-    {
-      "id": "printify-6b0c8e245593bee60b0bbf27",
-      "n": "Bota Maison Monogram Burdeos",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0c8e245593bee60b0bbf27/148231/119021/maison-monogram-bordeaux-boot-boots.jpg?camera_label=both-angle",
-      "c": "calzado-hombre/botas-botines-hombre",
-      "pr": 113.99,
-      "why": "Archivado: retirado"
-    },
-    {
-      "id": "printify-6b0c8e2866c9fb5412020e4f",
-      "n": "Bota Maison Monogram Bordeaux",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0c8e2866c9fb5412020e4f/148240/119020/maison-monogram-bordeaux-boot-boots.jpg?camera_label=both-angle",
-      "c": "calzado-hombre/botas-botines-hombre",
-      "pr": 113.99,
-      "why": "Archivado: retirado"
-    },
-    {
-      "id": "printify-6b0c8e34dbfd1f3d4f0a4a71",
-      "n": "Bota Maison Monogram Noir",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0c8e34dbfd1f3d4f0a4a71/148231/119021/maison-monogram-noir-boot-boots.jpg?camera_label=both-angle",
-      "c": "calzado-hombre/botas-botines-hombre",
-      "pr": 113.99,
-      "why": "Archivado: retirado"
-    },
-    {
-      "id": "printify-6b0c8e37dbfd1f3d4f0a4a76",
-      "n": "Bota Maison Monogram Noir",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0c8e37dbfd1f3d4f0a4a76/148240/119020/maison-monogram-noir-boot-boots.jpg?camera_label=both-angle",
-      "c": "calzado-hombre/botas-botines-hombre",
-      "pr": 113.99,
-      "why": "Archivado: retirado"
-    },
-    {
-      "id": "printify-6b0c90be66c9fb541202122e",
-      "n": "Botas Maison Lattice Noir",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0c90be66c9fb541202122e/148231/119021/maison-lattice-noir-boot-boots.jpg?camera_label=both-angle",
-      "c": "calzado-hombre/botas-botines-hombre",
-      "pr": 113.99,
-      "why": "Archivado: retirado"
-    },
-    {
-      "id": "printify-6b0c90c23537f93c8006886c",
-      "n": "Bota Maison Lattice Noir",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0c90c23537f93c8006886c/148240/119020/maison-lattice-noir-boot-boots.jpg?camera_label=both-angle",
-      "c": "calzado-hombre/botas-botines-hombre",
-      "pr": 113.99,
-      "why": "Archivado: retirado"
-    },
-    {
-      "id": "printify-6b0c90d160a1a77fdc0568f6",
-      "n": "Bota Maison Monogram Burdeos",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0c90d160a1a77fdc0568f6/148231/119021/maison-monogram-bordeaux-boot-boots.jpg?camera_label=both-angle",
-      "c": "calzado-hombre/botas-botines-hombre",
-      "pr": 113.99,
-      "why": "Archivado: retirado"
-    },
-    {
-      "id": "printify-6b0c90d545fbfa325208f7bf",
-      "n": "Bota Maison Monogram Burdeos",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0c90d545fbfa325208f7bf/148240/119020/maison-monogram-bordeaux-boot-boots.jpg?camera_label=both-angle",
-      "c": "calzado-hombre/botas-botines-hombre",
-      "pr": 113.99,
-      "why": "Archivado: retirado"
-    },
-    {
-      "id": "printify-6b0c90e160a1a77fdc056905",
-      "n": "Bota Maison Monogram Noir",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0c90e160a1a77fdc056905/148231/119021/maison-monogram-noir-boot-boots.jpg?camera_label=both-angle",
-      "c": "calzado-hombre/botas-botines-hombre",
-      "pr": 113.99,
-      "why": "Archivado: retirado"
-    },
-    {
-      "id": "printify-6b0c90e4ad1e50676208b98d",
-      "n": "Bota Maison Monogram Noir",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0c90e4ad1e50676208b98d/148240/119020/maison-monogram-noir-boot-boots.jpg?camera_label=both-angle",
-      "c": "calzado-hombre/botas-botines-hombre",
-      "pr": 113.99,
-      "why": "Archivado: retirado"
-    },
-    {
-      "id": "printify-6b0c9222071efe07a407025a",
-      "n": "Botas Maison Lattice Noir",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0c9222071efe07a407025a/148231/119021/maison-lattice-noir-boot-boots.jpg?camera_label=both-angle",
-      "c": "calzado-hombre/botas-botines-hombre",
-      "pr": 113.99,
-      "why": "Archivado: retirado"
-    },
-    {
-      "id": "printify-6b0c922666c9fb541202145c",
-      "n": "Bota Maison Lattice Noir",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0c922666c9fb541202145c/148240/119020/maison-lattice-noir-boot-boots.jpg?camera_label=both-angle",
-      "c": "calzado-hombre/botas-botines-hombre",
-      "pr": 113.99,
-      "why": "Archivado: retirado"
-    },
-    {
-      "id": "printify-6b0c923378a4245a520dfeb0",
-      "n": "Bota Maison Monogram Burdeos",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0c923378a4245a520dfeb0/148231/119021/maison-monogram-bordeaux-boot-boots.jpg?camera_label=both-angle",
-      "c": "calzado-hombre/botas-botines-hombre",
-      "pr": 113.99,
-      "why": "Archivado: retirado"
-    },
-    {
-      "id": "printify-6b0c923660a1a77fdc056a8a",
-      "n": "Bota Maison Monogram Burdeos",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0c923660a1a77fdc056a8a/148240/119020/maison-monogram-bordeaux-boot-boots.jpg?camera_label=both-angle",
-      "c": "calzado-hombre/botas-botines-hombre",
-      "pr": 113.99,
-      "why": "Archivado: retirado"
-    },
-    {
-      "id": "printify-6b0c924278a4245a520dfecb",
-      "n": "Bota Maison Monogram Noir",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0c924278a4245a520dfecb/148231/119021/maison-monogram-noir-boot-boots.jpg?camera_label=both-angle",
-      "c": "calzado-hombre/botas-botines-hombre",
-      "pr": 113.99,
-      "why": "Archivado: retirado"
-    },
-    {
-      "id": "printify-6b0c9245ad1e50676208bb4a",
-      "n": "Bota Maison Monogram Noir",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0c9245ad1e50676208bb4a/148240/119020/maison-monogram-noir-boot-boots.jpg?camera_label=both-angle",
-      "c": "calzado-hombre/botas-botines-hombre",
-      "pr": 113.99,
-      "why": "Archivado: retirado"
-    },
-    {
-      "id": "printify-6b0c9c215593bee60b0bd29f",
-      "n": "Bota Maison Lattice Noir",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0c9c215593bee60b0bd29f/148231/119021/maison-lattice-noir-boot-boots.jpg?camera_label=both-angle",
-      "c": "calzado-hombre/botas-botines-hombre",
-      "pr": 113.99,
-      "why": "Archivado: retirado"
-    },
-    {
-      "id": "printify-6b0c9c2660a1a77fdc057778",
-      "n": "Bota Maison Lattice Noir",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0c9c2660a1a77fdc057778/148240/119020/maison-lattice-noir-boot-boots.jpg?camera_label=both-angle",
-      "c": "calzado-hombre/botas-botines-hombre",
-      "pr": 113.99,
-      "why": "Archivado: retirado"
-    },
-    {
-      "id": "printify-6b0c9c344d4072425d0c5d7e",
-      "n": "Bota Maison Monogram Burdeos",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0c9c344d4072425d0c5d7e/148231/119021/maison-monogram-bordeaux-boot-boots.jpg?camera_label=both-angle",
-      "c": "calzado-hombre/botas-botines-hombre",
-      "pr": 113.99,
-      "why": "Archivado: retirado"
-    },
-    {
-      "id": "printify-6b0c9c38082f56f43a0f73de",
-      "n": "Bota Maison Monogram Burdeos",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0c9c38082f56f43a0f73de/148240/119020/maison-monogram-bordeaux-boot-boots.jpg?camera_label=both-angle",
-      "c": "calzado-hombre/botas-botines-hombre",
-      "pr": 113.99,
-      "why": "Archivado: retirado"
-    },
-    {
-      "id": "printify-6b0c9c44082f56f43a0f73ed",
-      "n": "Bota Maison Monogram Noir",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0c9c44082f56f43a0f73ed/148231/119021/maison-monogram-noir-boot-boots.jpg?camera_label=both-angle",
-      "c": "calzado-hombre/botas-botines-hombre",
-      "pr": 113.99,
-      "why": "Archivado: retirado"
-    },
-    {
-      "id": "printify-6b0c9c4760a1a77fdc0577b3",
-      "n": "Bota Maison Monogram Noir",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0c9c4760a1a77fdc0577b3/148240/119020/maison-monogram-noir-boot-boots.jpg?camera_label=both-angle",
-      "c": "calzado-hombre/botas-botines-hombre",
-      "pr": 113.99,
-      "why": "Archivado: retirado"
-    },
-    {
-      "id": "printify-6b0ca0fe4d4072425d0c6444",
-      "n": "Bota Maison Lattice Noir",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0ca0fe4d4072425d0c6444/148231/119021/maison-lattice-noir-boot-boots.jpg?camera_label=both-angle",
-      "c": "calzado-hombre/botas-botines-hombre",
-      "pr": 113.99,
-      "why": "Archivado: retirado"
-    },
-    {
-      "id": "printify-6b0ca102c7f6f7cf930391ae",
-      "n": "Bota Maison Lattice Noir",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0ca102c7f6f7cf930391ae/148240/119020/maison-lattice-noir-boot-boots.jpg?camera_label=both-angle",
-      "c": "calzado-hombre/botas-botines-hombre",
-      "pr": 113.99,
-      "why": "Archivado: retirado"
-    },
-    {
-      "id": "printify-6b0ca110082f56f43a0f7b27",
-      "n": "Bota Maison Monogram Burdeos",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0ca110082f56f43a0f7b27/148231/119021/maison-monogram-bordeaux-boot-boots.jpg?camera_label=both-angle",
-      "c": "calzado-hombre/botas-botines-hombre",
-      "pr": 113.99,
-      "why": "Archivado: retirado"
-    },
-    {
-      "id": "printify-6b0ca114ef831803ba05492d",
-      "n": "Bota Maison Monogram Burdeos",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0ca114ef831803ba05492d/148240/119020/maison-monogram-bordeaux-boot-boots.jpg?camera_label=both-angle",
-      "c": "calzado-hombre/botas-botines-hombre",
-      "pr": 113.99,
-      "why": "Archivado: retirado"
-    },
-    {
-      "id": "printify-6b0ca422b322007ecc01cb4f",
-      "n": "Bota Maison Lattice Noir",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0ca422b322007ecc01cb4f/148231/119021/maison-lattice-noir-boot-boots.jpg?camera_label=both-angle",
-      "c": "calzado-hombre/botas-botines-hombre",
-      "pr": 113.99,
-      "why": "Archivado: retirado"
-    },
-    {
-      "id": "printify-6b0ca427d27742f2290108cb",
-      "n": "Bota Maison Lattice Noir",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0ca427d27742f2290108cb/148240/119020/maison-lattice-noir-boot-boots.jpg?camera_label=both-angle",
-      "c": "calzado-hombre/botas-botines-hombre",
-      "pr": 113.99,
-      "why": "Archivado: retirado"
-    },
-    {
-      "id": "printify-6b0ca43445fbfa32520910f0",
-      "n": "Bota Maison Monogram Burdeos",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0ca43445fbfa32520910f0/148231/119021/maison-monogram-bordeaux-boot-boots.jpg?camera_label=both-angle",
-      "c": "calzado-hombre/botas-botines-hombre",
-      "pr": 113.99,
-      "why": "Archivado: retirado"
-    },
-    {
-      "id": "printify-6b0caa383537f93c8006ab9d",
-      "n": "Bota Maison Monogram Burdeos",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0caa383537f93c8006ab9d/148240/119020/maison-monogram-bordeaux-boot-boots.jpg?camera_label=both-angle",
-      "c": "calzado-hombre/botas-botines-hombre",
-      "pr": 113.99,
-      "why": "Archivado: retirado"
-    },
-    {
-      "id": "printify-6b0caa50082f56f43a0f8777",
-      "n": "Botín Maison Monogram Noir",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0caa50082f56f43a0f8777/148231/119021/maison-monogram-noir-boot-boots.jpg?camera_label=both-angle",
-      "c": "calzado-hombre/botas-botines-hombre",
-      "pr": 113.99,
-      "why": "Archivado: retirado"
-    },
-    {
-      "id": "printify-6b0caa54082f56f43a0f877f",
-      "n": "Bota Maison Monogram Noir",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0caa54082f56f43a0f877f/148240/119020/maison-monogram-noir-boot-boots.jpg?camera_label=both-angle",
-      "c": "calzado-hombre/botas-botines-hombre",
-      "pr": 113.99,
-      "why": "Archivado: retirado"
-    },
-    {
-      "id": "printify-6b0caa623537f93c8006abe5",
-      "n": "Bota Maison Stripe Navy",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0caa623537f93c8006abe5/148231/119021/maison-stripe-navy-boot-boots.jpg?camera_label=both-angle",
-      "c": "calzado-hombre/botas-botines-hombre",
-      "pr": 113.99,
-      "why": "Archivado: retirado"
-    },
-    {
-      "id": "printify-6b0caa663537f93c8006abea",
-      "n": "Botas Maison Stripe Navy",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0caa663537f93c8006abea/148240/119020/maison-stripe-navy-boot-boots.jpg?camera_label=both-angle",
-      "c": "calzado-hombre/botas-botines-hombre",
-      "pr": 113.99,
-      "why": "Archivado: retirado"
-    },
-    {
-      "id": "printify-6b0b74f0797173f431078356-black",
-      "n": "Bolso Tote Signature Monogram · Negro",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0b74f0797173f431078356/119445/109797/signature-monogram-tote.jpg?camera_label=front",
-      "c": "mujer/bolsos-carteras",
-      "pr": 27.99,
-      "why": "Archivado: retirado"
-    },
-    {
-      "id": "printify-6b0b74f0797173f431078356-oyster",
-      "n": "Bolso Tote Signature Monogram · Oyster",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0b74f0797173f431078356/119446/109797/signature-monogram-tote.jpg?camera_label=front",
-      "c": "mujer/bolsos-carteras",
-      "pr": 27.99,
-      "why": "Archivado: retirado"
-    },
-    {
-      "id": "printify-6b0ca0e0c7f6f7cf93039169",
-      "n": "Bañador Gatsby Deco Pattern Emerald",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0ca0e0c7f6f7cf93039169/76804/24869/gatsby-deco-pattern-emerald-board-shorts.jpg?camera_label=front",
-      "c": "hombre/pantalones-cortos",
-      "pr": 36.99,
-      "why": "Archivado: retirado"
-    },
-    {
-      "id": "printify-6b0ca0f078a4245a520e1215",
-      "n": "Calzoncillo Bóxer Gatsby Deco Esmeralda",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0ca0f078a4245a520e1215/61882/2577/gatsby-deco-pattern-emerald-boxer-briefs.jpg?camera_label=front",
-      "c": "hombre/ropa-interior",
-      "pr": 41.99,
-      "why": "Archivado: retirado"
-    },
-    {
-      "id": "printify-6b0ca40cf353bdbec60e61a8",
-      "n": "Bermudas Gatsby Deco Emerald",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0ca40cf353bdbec60e61a8/76804/24869/gatsby-deco-pattern-emerald-board-shorts.jpg?camera_label=front",
-      "c": "hombre/pantalones-cortos",
-      "pr": 36.99,
-      "why": "Archivado: retirado"
-    },
-    {
-      "id": "printify-6b0ca41766c9fb5412022dc1",
-      "n": "Bóxer Gatsby Deco Esmeralda",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0ca41766c9fb5412022dc1/61882/2577/gatsby-deco-pattern-emerald-boxer-briefs.jpg?camera_label=front",
-      "c": "hombre/ropa-interior",
-      "pr": 41.99,
       "why": "Archivado: retirado"
     },
     {
@@ -6018,6 +5062,33 @@
       "c": "hombre/ropa-interior",
       "pr": 18.99,
       "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "printify-6b0ca0d8f353bdbec60e5cbd",
+      "n": "Falda Tubo Diamond Lattice",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0ca0d8f353bdbec60e5cbd/43187/698/diamond-lattice-bordeaux-pattern-pencil-skirt.jpg?camera_label=front",
+      "c": "mujer/falda",
+      "pr": 36.99,
+      "why": "Archivado: retirado"
+    },
+    {
+      "id": "printify-6b0ca3fe00d0f80543061540",
+      "n": "Falda Lápiz Burdeos Diamond Lattice",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0ca3fe00d0f80543061540/43187/698/diamond-lattice-bordeaux-pattern-pencil-skirt.jpg?camera_label=front",
+      "c": "mujer/falda",
+      "pr": 36.99,
+      "why": "Archivado: retirado"
+    },
+    {
+      "id": "printify-6b0caa47f353bdbec60e6a38",
+      "n": "Falda Lápiz Maison Monogram Marfil",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0caa47f353bdbec60e6a38/43187/698/maison-monogram-ivory-pencil-skirt.jpg?camera_label=front",
+      "c": "mujer/falda",
+      "pr": 36.99,
+      "why": "Archivado: retirado"
     },
     {
       "id": "interestprint-design-lace-trim-thong",
@@ -9071,6 +8142,15 @@
       "why": "Archivado: imagen"
     },
     {
+      "id": "printify-6b0c8246ef831803ba051dbe",
+      "n": "Mाइन Monogram Bordeaux Slipper",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0c8246ef831803ba051dbe/76881/42316/maison-monogram-bordeaux-slipper-slippers.jpg?camera_label=left-and-right-slipper",
+      "c": "calzado-mujer/pantuflas",
+      "pr": 30.99,
+      "why": "Archivado: retirado"
+    },
+    {
       "id": "shopify-mens-minimalist-pu-leather-wallet-paper-folded-wallet",
       "n": "Billetera Minimalista de Piel Sintética",
       "s": "Shopify",
@@ -9935,6 +9015,33 @@
       "why": "Lo quitaste tú (AGOTADO)"
     },
     {
+      "id": "printify-6b0ca0f9f353bdbec60e5cf4",
+      "n": "Falda Corta Gatsby Deco Noir",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0ca0f9f353bdbec60e5cf4/43199/699/gatsby-deco-pattern-noir-skater-skirt.jpg?camera_label=front",
+      "c": "mujer/falda",
+      "pr": 47.99,
+      "why": "Archivado: retirado"
+    },
+    {
+      "id": "printify-6b0ca41dd27742f2290108b8",
+      "n": "Falda Corta Gatsby Deco",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0ca41dd27742f2290108b8/43199/699/gatsby-deco-pattern-noir-skater-skirt.jpg?camera_label=front",
+      "c": "mujer/falda",
+      "pr": 47.99,
+      "why": "Archivado: retirado"
+    },
+    {
+      "id": "printify-6b0caa4c082f56f43a0f876e",
+      "n": "Falda Skater Maison Monogram",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0caa4c082f56f43a0f876e/43199/699/maison-monogram-ivory-skater-skirt.jpg?camera_label=front",
+      "c": "mujer/falda",
+      "pr": 47.99,
+      "why": "Archivado: retirado"
+    },
+    {
       "id": "interestprint-design-all-over-print-midi-skirt-11",
       "n": "Falda Midi Estampada Caution · Blanco",
       "s": "InterestPrint",
@@ -10347,6 +9454,348 @@
       "c": "mujer/vestidos-monos-petos",
       "pr": 24.99,
       "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "printify-6b0c82341e447343f20d24a1",
+      "n": "Pantuflas Maison Lattice Noir",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0c82341e447343f20d24a1/76881/42316/maison-lattice-noir-slipper-slippers.jpg?camera_label=left-and-right-slipper",
+      "c": "calzado-mujer/pantuflas",
+      "pr": 30.99,
+      "why": "Archivado: retirado"
+    },
+    {
+      "id": "printify-6b0c823945fbfa325208e308",
+      "n": "Zapatilla Maison Lattice Noir",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0c823945fbfa325208e308/81807/51857/maison-lattice-noir-slipper-slippers.jpg?camera_label=left-and-right-slipper",
+      "c": "calzado-mujer/pantuflas",
+      "pr": 30.99,
+      "why": "Archivado: retirado"
+    },
+    {
+      "id": "printify-6b0c824a3537f93c80067289",
+      "n": "Mocasín Maison Monogram Burdeos",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0c824a3537f93c80067289/81807/51857/maison-monogram-bordeaux-slipper-slippers.jpg?camera_label=left-and-right-slipper",
+      "c": "calzado-mujer/pantuflas",
+      "pr": 30.99,
+      "why": "Archivado: retirado"
+    },
+    {
+      "id": "printify-6b0c8e1a78a4245a520df89a",
+      "n": "Maison Lattice Noir Slipper",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0c8e1a78a4245a520df89a/76881/42316/maison-lattice-noir-slipper-slippers.jpg?camera_label=left-and-right-slipper",
+      "c": "calzado-mujer/pantuflas",
+      "pr": 30.99,
+      "why": "Archivado: retirado"
+    },
+    {
+      "id": "printify-6b0c8e20071efe07a406fc68",
+      "n": "Maison Lattice Noir",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0c8e20071efe07a406fc68/81807/51857/maison-lattice-noir-slipper-slippers.jpg?camera_label=left-and-right-slipper",
+      "c": "calzado-mujer/pantuflas",
+      "pr": 30.99,
+      "why": "Archivado: retirado"
+    },
+    {
+      "id": "printify-6b0c8e2c981a4f08b00f19cc",
+      "n": "MSlippers Maison Monogram Burdeos",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0c8e2c981a4f08b00f19cc/76881/42316/maison-monogram-bordeaux-slipper-slippers.jpg?camera_label=left-and-right-slipper",
+      "c": "calzado-mujer/pantuflas",
+      "pr": 30.99,
+      "why": "Archivado: retirado"
+    },
+    {
+      "id": "printify-6b0c8e3078a4245a520df8c1",
+      "n": "Milla Monogram Bordeaux Slipper",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0c8e3078a4245a520df8c1/81807/51857/maison-monogram-bordeaux-slipper-slippers.jpg?camera_label=left-and-right-slipper",
+      "c": "calzado-mujer/pantuflas",
+      "pr": 30.99,
+      "why": "Archivado: retirado"
+    },
+    {
+      "id": "printify-6b0c8e3d66c9fb5412020e70",
+      "n": "Maison Monogram Noir Slipper",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0c8e3d66c9fb5412020e70/76881/42316/maison-monogram-noir-slipper-slippers.jpg?camera_label=left-and-right-slipper",
+      "c": "calzado-mujer/pantuflas",
+      "pr": 30.99,
+      "why": "Archivado: retirado"
+    },
+    {
+      "id": "printify-6b0c8e41ad1e50676208b573",
+      "n": "Maison Monogram Noir Slipper",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0c8e41ad1e50676208b573/81807/51857/maison-monogram-noir-slipper-slippers.jpg?camera_label=left-and-right-slipper",
+      "c": "calzado-mujer/pantuflas",
+      "pr": 30.99,
+      "why": "Archivado: retirado"
+    },
+    {
+      "id": "printify-6b0c90c8dbfd1f3d4f0a4e9c",
+      "n": "Maison Lattice Noir Slipper",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0c90c8dbfd1f3d4f0a4e9c/76881/42316/maison-lattice-noir-slipper-slippers.jpg?camera_label=left-and-right-slipper",
+      "c": "calzado-mujer/pantuflas",
+      "pr": 30.99,
+      "why": "Archivado: retirado"
+    },
+    {
+      "id": "printify-6b0c90cd1e447343f20d3af8",
+      "n": "Pantufla Maison Lattice Noir",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0c90cd1e447343f20d3af8/81807/51857/maison-lattice-noir-slipper-slippers.jpg?camera_label=left-and-right-slipper",
+      "c": "calzado-mujer/pantuflas",
+      "pr": 30.99,
+      "why": "Archivado: retirado"
+    },
+    {
+      "id": "printify-6b0c90d93537f93c8006888f",
+      "n": "Maison Monogram Bordeaux Slipper",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0c90d93537f93c8006888f/76881/42316/maison-monogram-bordeaux-slipper-slippers.jpg?camera_label=left-and-right-slipper",
+      "c": "calzado-mujer/pantuflas",
+      "pr": 30.99,
+      "why": "Archivado: retirado"
+    },
+    {
+      "id": "printify-6b0c90dd66c9fb541202126c",
+      "n": "Mule Maison Monogram Burdeos",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0c90dd66c9fb541202126c/81807/51857/maison-monogram-bordeaux-slipper-slippers.jpg?camera_label=left-and-right-slipper",
+      "c": "calzado-mujer/pantuflas",
+      "pr": 30.99,
+      "why": "Archivado: retirado"
+    },
+    {
+      "id": "printify-6b0c90e966c9fb541202127f",
+      "n": "Maison Monogram Noir Slipper",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0c90e966c9fb541202127f/76881/42316/maison-monogram-noir-slipper-slippers.jpg?camera_label=left-and-right-slipper",
+      "c": "calzado-mujer/pantuflas",
+      "pr": 30.99,
+      "why": "Archivado: retirado"
+    },
+    {
+      "id": "printify-6b0c90ef981a4f08b00f1e28",
+      "n": "Zapatilla Maison Monogram Noir",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0c90ef981a4f08b00f1e28/81807/51857/maison-monogram-noir-slipper-slippers.jpg?camera_label=left-and-right-slipper",
+      "c": "calzado-mujer/pantuflas",
+      "pr": 30.99,
+      "why": "Archivado: retirado"
+    },
+    {
+      "id": "printify-6b0c922ba1a9e69c94097c5d",
+      "n": "Zapatilla Maison Lattice Noir",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0c922ba1a9e69c94097c5d/76881/42316/maison-lattice-noir-slipper-slippers.jpg?camera_label=left-and-right-slipper",
+      "c": "calzado-mujer/pantuflas",
+      "pr": 30.99,
+      "why": "Archivado: retirado"
+    },
+    {
+      "id": "printify-6b0c922fa1a9e69c94097c64",
+      "n": "Maison Lattice Noir Slipper",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0c922fa1a9e69c94097c64/81807/51857/maison-lattice-noir-slipper-slippers.jpg?camera_label=left-and-right-slipper",
+      "c": "calzado-mujer/pantuflas",
+      "pr": 30.99,
+      "why": "Archivado: retirado"
+    },
+    {
+      "id": "printify-6b0c923a78a4245a520dfebc",
+      "n": "Zapatilla Maison Monogram Bordeaux",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0c923a78a4245a520dfebc/76881/42316/maison-monogram-bordeaux-slipper-slippers.jpg?camera_label=left-and-right-slipper",
+      "c": "calzado-mujer/pantuflas",
+      "pr": 30.99,
+      "why": "Archivado: retirado"
+    },
+    {
+      "id": "printify-6b0c923e3537f93c80068a38",
+      "n": "Mocasín Maison Monogram Burdeos",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0c923e3537f93c80068a38/81807/51857/maison-monogram-bordeaux-slipper-slippers.jpg?camera_label=left-and-right-slipper",
+      "c": "calzado-mujer/pantuflas",
+      "pr": 30.99,
+      "why": "Archivado: retirado"
+    },
+    {
+      "id": "printify-6b0c924aad1e50676208bb51",
+      "n": "Maison Monogram Noir Slipper",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0c924aad1e50676208bb51/76881/42316/maison-monogram-noir-slipper-slippers.jpg?camera_label=left-and-right-slipper",
+      "c": "calzado-mujer/pantuflas",
+      "pr": 30.99,
+      "why": "Archivado: retirado"
+    },
+    {
+      "id": "printify-6b0c924def831803ba053560",
+      "n": "Maison Monogram Slipper",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0c924def831803ba053560/81807/51857/maison-monogram-noir-slipper-slippers.jpg?camera_label=left-and-right-slipper",
+      "c": "calzado-mujer/pantuflas",
+      "pr": 30.99,
+      "why": "Archivado: retirado"
+    },
+    {
+      "id": "printify-6b0c9c2b082f56f43a0f73c4",
+      "n": "Pantufla Maison Lattice Noir",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0c9c2b082f56f43a0f73c4/76881/42316/maison-lattice-noir-slipper-slippers.jpg?camera_label=left-and-right-slipper",
+      "c": "calzado-mujer/pantuflas",
+      "pr": 30.99,
+      "why": "Archivado: retirado"
+    },
+    {
+      "id": "printify-6b0c9c315593bee60b0bd2b7",
+      "n": "Zapatilla Maison Lattice Noir",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0c9c315593bee60b0bd2b7/81807/51857/maison-lattice-noir-slipper-slippers.jpg?camera_label=left-and-right-slipper",
+      "c": "calzado-mujer/pantuflas",
+      "pr": 30.99,
+      "why": "Archivado: retirado"
+    },
+    {
+      "id": "printify-6b0c9c3c60a1a77fdc0577a1",
+      "n": "Zapatilla Maison Monogram Burdeos",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0c9c3c60a1a77fdc0577a1/76881/42316/maison-monogram-bordeaux-slipper-slippers.jpg?camera_label=left-and-right-slipper",
+      "c": "calzado-mujer/pantuflas",
+      "pr": 30.99,
+      "why": "Archivado: retirado"
+    },
+    {
+      "id": "printify-6b0c9c404d4072425d0c5d8a",
+      "n": "Zapatilla Maison Monogram Bordeaux",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0c9c404d4072425d0c5d8a/81807/51857/maison-monogram-bordeaux-slipper-slippers.jpg?camera_label=left-and-right-slipper",
+      "c": "calzado-mujer/pantuflas",
+      "pr": 30.99,
+      "why": "Archivado: retirado"
+    },
+    {
+      "id": "printify-6b0c9c4cc7f6f7cf93038a33",
+      "n": "Zapatilla Maison Monogram Noir",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0c9c4cc7f6f7cf93038a33/76881/42316/maison-monogram-noir-slipper-slippers.jpg?camera_label=left-and-right-slipper",
+      "c": "calzado-mujer/pantuflas",
+      "pr": 30.99,
+      "why": "Archivado: retirado"
+    },
+    {
+      "id": "printify-6b0c9c503537f93c800697d4",
+      "n": "Zapatilla Maison Monogram Noir",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0c9c503537f93c800697d4/81807/51857/maison-monogram-noir-slipper-slippers.jpg?camera_label=left-and-right-slipper",
+      "c": "calzado-mujer/pantuflas",
+      "pr": 30.99,
+      "why": "Archivado: retirado"
+    },
+    {
+      "id": "printify-6b0ca1073537f93c80069f16",
+      "n": "Zapatilla Maison Lattice Noir",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0ca1073537f93c80069f16/76881/42316/maison-lattice-noir-slipper-slippers.jpg?camera_label=left-and-right-slipper",
+      "c": "calzado-mujer/pantuflas",
+      "pr": 30.99,
+      "why": "Archivado: retirado"
+    },
+    {
+      "id": "printify-6b0ca10d78a4245a520e1260",
+      "n": "Pantufla Maison Lattice Noir",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0ca10d78a4245a520e1260/81807/51857/maison-lattice-noir-slipper-slippers.jpg?camera_label=left-and-right-slipper",
+      "c": "calzado-mujer/pantuflas",
+      "pr": 30.99,
+      "why": "Archivado: retirado"
+    },
+    {
+      "id": "printify-6b0ca118ef831803ba054932",
+      "n": "Zapatilla Maison Monogram Burdeos",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0ca118ef831803ba054932/76881/42316/maison-monogram-bordeaux-slipper-slippers.jpg?camera_label=left-and-right-slipper",
+      "c": "calzado-mujer/pantuflas",
+      "pr": 30.99,
+      "why": "Archivado: retirado"
+    },
+    {
+      "id": "printify-6b0ca42cb322007ecc01cb67",
+      "n": "Maison Lattice Noir Slipper",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0ca42cb322007ecc01cb67/76881/42316/maison-lattice-noir-slipper-slippers.jpg?camera_label=left-and-right-slipper",
+      "c": "calzado-mujer/pantuflas",
+      "pr": 30.99,
+      "why": "Archivado: retirado"
+    },
+    {
+      "id": "printify-6b0ca43078a4245a520e17d1",
+      "n": "Zapatilla Maison Lattice Noir",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0ca43078a4245a520e17d1/81807/51857/maison-lattice-noir-slipper-slippers.jpg?camera_label=left-and-right-slipper",
+      "c": "calzado-mujer/pantuflas",
+      "pr": 30.99,
+      "why": "Archivado: retirado"
+    },
+    {
+      "id": "printify-6b0caa3df353bdbec60e6a28",
+      "n": "MSlippers Maison Monogram Burdeos",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0caa3df353bdbec60e6a28/76881/42316/maison-monogram-bordeaux-slipper-slippers.jpg?camera_label=left-and-right-slipper",
+      "c": "calzado-mujer/pantuflas",
+      "pr": 30.99,
+      "why": "Archivado: retirado"
+    },
+    {
+      "id": "printify-6b0caa413537f93c8006aba6",
+      "n": "Mocasín Maison Monogram Burdeos",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0caa413537f93c8006aba6/81807/51857/maison-monogram-bordeaux-slipper-slippers.jpg?camera_label=left-and-right-slipper",
+      "c": "calzado-mujer/pantuflas",
+      "pr": 30.99,
+      "why": "Archivado: retirado"
+    },
+    {
+      "id": "printify-6b0caa58082f56f43a0f879b",
+      "n": "Zapatilla Maison Monogram Noir",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0caa58082f56f43a0f879b/76881/42316/maison-monogram-noir-slipper-slippers.jpg?camera_label=left-and-right-slipper",
+      "c": "calzado-mujer/pantuflas",
+      "pr": 30.99,
+      "why": "Archivado: retirado"
+    },
+    {
+      "id": "printify-6b0caa5d7b9582003b056e68",
+      "n": "Maison Monogram Noir Slipper",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0caa5d7b9582003b056e68/81807/51857/maison-monogram-noir-slipper-slippers.jpg?camera_label=left-and-right-slipper",
+      "c": "calzado-mujer/pantuflas",
+      "pr": 30.99,
+      "why": "Archivado: retirado"
+    },
+    {
+      "id": "printify-6b0caa6c45fbfa32520918fc",
+      "n": "Milla Slipper Maison Stripe",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0caa6c45fbfa32520918fc/76881/42316/maison-stripe-navy-slipper-slippers.jpg?camera_label=left-and-right-slipper",
+      "c": "calzado-mujer/pantuflas",
+      "pr": 30.99,
+      "why": "Archivado: retirado"
+    },
+    {
+      "id": "printify-6b0cb848b322007ecc01e867",
+      "n": "Zapatilla Maison Stripe Navy",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0cb848b322007ecc01e867/81807/51857/maison-stripe-navy-slipper-slippers.jpg?camera_label=left-and-right-slipper",
+      "c": "calzado-mujer/pantuflas",
+      "pr": 30.99,
+      "why": "Archivado: retirado"
     },
     {
       "id": "interestprint-design-fleece-hooded-cape-for-adults-1",
@@ -12284,6 +11733,33 @@
       "why": "Archivado: imagen"
     },
     {
+      "id": "printify-6b0b74d7c35b8711590f3b2c",
+      "n": "Sudadera Bold Logo Negra",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0b74d7c35b8711590f3b2c/32920/98424/bold-logo-hoodie.jpg?camera_label=front",
+      "c": "hombre/chandal-sudaderas",
+      "pr": 46.99,
+      "why": "Archivado: retirado"
+    },
+    {
+      "id": "printify-6b0b74e1dd73b80fc2039883",
+      "n": "Sudadera Royal Emblem",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0b74e1dd73b80fc2039883/32920/98424/royal-emblem-hoodie.jpg?camera_label=front",
+      "c": "hombre/chandal-sudaderas",
+      "pr": 46.99,
+      "why": "Archivado: retirado"
+    },
+    {
+      "id": "printify-6b0b74eaf51c10d4b50c907e",
+      "n": "Sudadera Monogram Signature",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0b74eaf51c10d4b50c907e/32920/98424/signature-monogram-hoodie.jpg?camera_label=front",
+      "c": "hombre/chandal-sudaderas",
+      "pr": 46.99,
+      "why": "Archivado: retirado"
+    },
+    {
       "id": "shopify-taza-de-cafe-negra-daz-luxury-11-oz",
       "n": "Taza DAZ Luxury Negra",
       "s": "Shopify",
@@ -13094,6 +12570,42 @@
       "why": "Archivado: imagen"
     },
     {
+      "id": "printify-6b0b74e603aa4f85b606b71e",
+      "n": "Taza Royal Emblem",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0b74e603aa4f85b606b71e/62327/3387/royal-emblem-mug.jpg?camera_label=front",
+      "c": "decor",
+      "pr": 51.99,
+      "why": "Archivado: retirado"
+    },
+    {
+      "id": "printify-6b0b74f27ae538fa620761d3",
+      "n": "Taza Monogram Signature",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0b74f27ae538fa620761d3/62327/3387/signature-monogram-mug.jpg?camera_label=front",
+      "c": "decor",
+      "pr": 51.99,
+      "why": "Archivado: retirado"
+    },
+    {
+      "id": "printify-6b0ca0ead27742f229010369",
+      "n": "Bañador Gatsby Deco Emerald",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0ca0ead27742f229010369/72768/15957/gatsby-deco-pattern-emerald-swim-trunks.jpg?camera_label=front",
+      "c": "hombre/banador",
+      "pr": 68.99,
+      "why": "Archivado: retirado"
+    },
+    {
+      "id": "printify-6b0ca41345fbfa32520910ac",
+      "n": "Bañador Gatsby Deco Emerald",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0ca41345fbfa32520910ac/72768/15957/gatsby-deco-pattern-emerald-swim-trunks.jpg?camera_label=front",
+      "c": "hombre/banador",
+      "pr": 68.99,
+      "why": "Archivado: retirado"
+    },
+    {
       "id": "shopify-chaleco-acolchado-ligero-daz-luxury",
       "n": "Chaleco acolchado ligero · Negro",
       "s": "Shopify",
@@ -13337,22 +12849,22 @@
       "why": "Archivado: imagen"
     },
     {
-      "id": "printify-6b0a236f57da105ac506da29",
-      "n": "Sudadera Essential Logo II",
+      "id": "printify-6b0b74d9797173f43107832c",
+      "n": "Sudadera Bold Logo Negra",
       "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0a236f57da105ac506da29/25459/98502/essential-logo-ii-crewneck.jpg?camera_label=front",
+      "img": "https://images-api.printify.com/mockup/6b0b74d9797173f43107832c/25459/98502/bold-logo-crewneck.jpg?camera_label=front",
       "c": "hombre/chandal-sudaderas",
       "pr": 45.99,
-      "why": "Archivado: calidad"
+      "why": "Archivado: retirado"
     },
     {
-      "id": "printify-6b0a237acc80e1f59c065604",
-      "n": "Sudadera Quiet Power",
+      "id": "printify-6b0b74e47ae538fa620761bc",
+      "n": "Sudadera Royal Emblem",
       "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0a237acc80e1f59c065604/25459/98502/quiet-power-crewneck.jpg?camera_label=front",
+      "img": "https://images-api.printify.com/mockup/6b0b74e47ae538fa620761bc/25459/98502/royal-emblem-crewneck.jpg?camera_label=front",
       "c": "hombre/chandal-sudaderas",
       "pr": 45.99,
-      "why": "Archivado: calidad"
+      "why": "Archivado: retirado"
     },
     {
       "id": "shopify-cartera-de-cuero-de-grano-superior-daz-luxury-para-hombre",
@@ -13436,6 +12948,15 @@
       "why": "Ya no está en el proveedor"
     },
     {
+      "id": "printify-6b0b74d33c85bf6ee2015bab",
+      "n": "Camiseta Bold Logo",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0b74d33c85bf6ee2015bab/18102/102044/bold-logo-jersey-tee.jpg?camera_label=front-2",
+      "c": "hombre/camiseta",
+      "pr": 37.99,
+      "why": "Archivado: retirado"
+    },
+    {
       "id": "printful-345437603-black",
       "n": "Polo Elite Piqué · Negro",
       "s": "Printful",
@@ -13472,22 +12993,31 @@
       "why": "Archivado: imagen"
     },
     {
-      "id": "printify-6b0a235a527d73062d024d93",
-      "n": "Camiseta Diamond Plaque Negra",
+      "id": "printify-6b0b74d03c85bf6ee2015ba5",
+      "n": "Camiseta Bold Logo Negra",
       "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0a235a527d73062d024d93/12124/102005/diamond-plaque-tee.jpg?camera_label=front-2",
+      "img": "https://images-api.printify.com/mockup/6b0b74d03c85bf6ee2015ba5/12124/102005/bold-logo-tee.jpg?camera_label=front-2",
       "c": "hombre/camiseta",
       "pr": 28.99,
-      "why": "Archivado: calidad"
+      "why": "Archivado: retirado"
     },
     {
-      "id": "printify-6b0a2374cc80e1f59c0655f7",
-      "n": "Camiseta Quiet Power Negra",
+      "id": "printify-6b0b74dec35b8711590f3b37",
+      "n": "Camiseta Royal Emblem",
       "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0a2374cc80e1f59c0655f7/12124/102005/quiet-power-tee.jpg?camera_label=front-2",
+      "img": "https://images-api.printify.com/mockup/6b0b74dec35b8711590f3b37/12124/102005/royal-emblem-tee.jpg?camera_label=front-2",
       "c": "hombre/camiseta",
       "pr": 28.99,
-      "why": "Archivado: calidad"
+      "why": "Archivado: retirado"
+    },
+    {
+      "id": "printify-6b0b74ed26d8079555088bc4",
+      "n": "Cojín Signature Monogram",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0b74ed26d8079555088bc4/41521/47613/signature-monogram-cushion.jpg?camera_label=front",
+      "c": "decor",
+      "pr": 82.99,
+      "why": "Archivado: retirado"
     },
     {
       "id": "shopify-abstract-art-jpg-mens-blazer-model-h64-10",
@@ -14300,6 +13830,384 @@
       "why": "Ya no está en el proveedor"
     },
     {
+      "id": "printify-6b0c82271e447343f20d2471",
+      "n": "Bota Maison Lattice Noir",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0c82271e447343f20d2471/148231/119021/maison-lattice-noir-boot-boots.jpg?camera_label=both-angle",
+      "c": "calzado-hombre/botas-botines-hombre",
+      "pr": 113.99,
+      "why": "Archivado: retirado"
+    },
+    {
+      "id": "printify-6b0c822b5593bee60b0bad3b",
+      "n": "Bota Maison Lattice Noir",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0c822b5593bee60b0bad3b/148240/119020/maison-lattice-noir-boot-boots.jpg?camera_label=both-angle",
+      "c": "calzado-hombre/botas-botines-hombre",
+      "pr": 113.99,
+      "why": "Archivado: retirado"
+    },
+    {
+      "id": "printify-6b0c823d1e447343f20d24b9",
+      "n": "Bota Maison Monogram Burdeos",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0c823d1e447343f20d24b9/148231/119021/maison-monogram-bordeaux-boot-boots.jpg?camera_label=both-angle",
+      "c": "calzado-hombre/botas-botines-hombre",
+      "pr": 113.99,
+      "why": "Archivado: retirado"
+    },
+    {
+      "id": "printify-6b0c8241c7f6f7cf93036391",
+      "n": "Bota Maison Monogram Burdeos",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0c8241c7f6f7cf93036391/148240/119020/maison-monogram-bordeaux-boot-boots.jpg?camera_label=both-angle",
+      "c": "calzado-hombre/botas-botines-hombre",
+      "pr": 113.99,
+      "why": "Archivado: retirado"
+    },
+    {
+      "id": "printify-6b0c824e78a4245a520de882",
+      "n": "Botas Maison Monogram Noir",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0c824e78a4245a520de882/148231/119021/maison-monogram-noir-boot-boots.jpg?camera_label=both-angle",
+      "c": "calzado-hombre/botas-botines-hombre",
+      "pr": 113.99,
+      "why": "Archivado: retirado"
+    },
+    {
+      "id": "printify-6b0c8251ef831803ba051ddf",
+      "n": "Botas Maison Monogram Noir",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0c8251ef831803ba051ddf/148240/119020/maison-monogram-noir-boot-boots.jpg?camera_label=both-angle",
+      "c": "calzado-hombre/botas-botines-hombre",
+      "pr": 113.99,
+      "why": "Archivado: retirado"
+    },
+    {
+      "id": "printify-6b0c8e11a1a9e69c940975f2",
+      "n": "Bota Maison Lattice Noir",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0c8e11a1a9e69c940975f2/148231/119021/maison-lattice-noir-boot-boots.jpg?camera_label=both-angle",
+      "c": "calzado-hombre/botas-botines-hombre",
+      "pr": 113.99,
+      "why": "Archivado: retirado"
+    },
+    {
+      "id": "printify-6b0c8e155593bee60b0bbf13",
+      "n": "Bota Maison Lattice Noir",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0c8e155593bee60b0bbf13/148240/119020/maison-lattice-noir-boot-boots.jpg?camera_label=both-angle",
+      "c": "calzado-hombre/botas-botines-hombre",
+      "pr": 113.99,
+      "why": "Archivado: retirado"
+    },
+    {
+      "id": "printify-6b0c8e245593bee60b0bbf27",
+      "n": "Bota Maison Monogram Burdeos",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0c8e245593bee60b0bbf27/148231/119021/maison-monogram-bordeaux-boot-boots.jpg?camera_label=both-angle",
+      "c": "calzado-hombre/botas-botines-hombre",
+      "pr": 113.99,
+      "why": "Archivado: retirado"
+    },
+    {
+      "id": "printify-6b0c8e2866c9fb5412020e4f",
+      "n": "Bota Maison Monogram Bordeaux",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0c8e2866c9fb5412020e4f/148240/119020/maison-monogram-bordeaux-boot-boots.jpg?camera_label=both-angle",
+      "c": "calzado-hombre/botas-botines-hombre",
+      "pr": 113.99,
+      "why": "Archivado: retirado"
+    },
+    {
+      "id": "printify-6b0c8e34dbfd1f3d4f0a4a71",
+      "n": "Bota Maison Monogram Noir",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0c8e34dbfd1f3d4f0a4a71/148231/119021/maison-monogram-noir-boot-boots.jpg?camera_label=both-angle",
+      "c": "calzado-hombre/botas-botines-hombre",
+      "pr": 113.99,
+      "why": "Archivado: retirado"
+    },
+    {
+      "id": "printify-6b0c8e37dbfd1f3d4f0a4a76",
+      "n": "Bota Maison Monogram Noir",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0c8e37dbfd1f3d4f0a4a76/148240/119020/maison-monogram-noir-boot-boots.jpg?camera_label=both-angle",
+      "c": "calzado-hombre/botas-botines-hombre",
+      "pr": 113.99,
+      "why": "Archivado: retirado"
+    },
+    {
+      "id": "printify-6b0c90be66c9fb541202122e",
+      "n": "Botas Maison Lattice Noir",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0c90be66c9fb541202122e/148231/119021/maison-lattice-noir-boot-boots.jpg?camera_label=both-angle",
+      "c": "calzado-hombre/botas-botines-hombre",
+      "pr": 113.99,
+      "why": "Archivado: retirado"
+    },
+    {
+      "id": "printify-6b0c90c23537f93c8006886c",
+      "n": "Bota Maison Lattice Noir",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0c90c23537f93c8006886c/148240/119020/maison-lattice-noir-boot-boots.jpg?camera_label=both-angle",
+      "c": "calzado-hombre/botas-botines-hombre",
+      "pr": 113.99,
+      "why": "Archivado: retirado"
+    },
+    {
+      "id": "printify-6b0c90d160a1a77fdc0568f6",
+      "n": "Bota Maison Monogram Burdeos",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0c90d160a1a77fdc0568f6/148231/119021/maison-monogram-bordeaux-boot-boots.jpg?camera_label=both-angle",
+      "c": "calzado-hombre/botas-botines-hombre",
+      "pr": 113.99,
+      "why": "Archivado: retirado"
+    },
+    {
+      "id": "printify-6b0c90d545fbfa325208f7bf",
+      "n": "Bota Maison Monogram Burdeos",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0c90d545fbfa325208f7bf/148240/119020/maison-monogram-bordeaux-boot-boots.jpg?camera_label=both-angle",
+      "c": "calzado-hombre/botas-botines-hombre",
+      "pr": 113.99,
+      "why": "Archivado: retirado"
+    },
+    {
+      "id": "printify-6b0c90e160a1a77fdc056905",
+      "n": "Bota Maison Monogram Noir",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0c90e160a1a77fdc056905/148231/119021/maison-monogram-noir-boot-boots.jpg?camera_label=both-angle",
+      "c": "calzado-hombre/botas-botines-hombre",
+      "pr": 113.99,
+      "why": "Archivado: retirado"
+    },
+    {
+      "id": "printify-6b0c90e4ad1e50676208b98d",
+      "n": "Bota Maison Monogram Noir",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0c90e4ad1e50676208b98d/148240/119020/maison-monogram-noir-boot-boots.jpg?camera_label=both-angle",
+      "c": "calzado-hombre/botas-botines-hombre",
+      "pr": 113.99,
+      "why": "Archivado: retirado"
+    },
+    {
+      "id": "printify-6b0c9222071efe07a407025a",
+      "n": "Botas Maison Lattice Noir",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0c9222071efe07a407025a/148231/119021/maison-lattice-noir-boot-boots.jpg?camera_label=both-angle",
+      "c": "calzado-hombre/botas-botines-hombre",
+      "pr": 113.99,
+      "why": "Archivado: retirado"
+    },
+    {
+      "id": "printify-6b0c922666c9fb541202145c",
+      "n": "Bota Maison Lattice Noir",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0c922666c9fb541202145c/148240/119020/maison-lattice-noir-boot-boots.jpg?camera_label=both-angle",
+      "c": "calzado-hombre/botas-botines-hombre",
+      "pr": 113.99,
+      "why": "Archivado: retirado"
+    },
+    {
+      "id": "printify-6b0c923378a4245a520dfeb0",
+      "n": "Bota Maison Monogram Burdeos",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0c923378a4245a520dfeb0/148231/119021/maison-monogram-bordeaux-boot-boots.jpg?camera_label=both-angle",
+      "c": "calzado-hombre/botas-botines-hombre",
+      "pr": 113.99,
+      "why": "Archivado: retirado"
+    },
+    {
+      "id": "printify-6b0c923660a1a77fdc056a8a",
+      "n": "Bota Maison Monogram Burdeos",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0c923660a1a77fdc056a8a/148240/119020/maison-monogram-bordeaux-boot-boots.jpg?camera_label=both-angle",
+      "c": "calzado-hombre/botas-botines-hombre",
+      "pr": 113.99,
+      "why": "Archivado: retirado"
+    },
+    {
+      "id": "printify-6b0c924278a4245a520dfecb",
+      "n": "Bota Maison Monogram Noir",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0c924278a4245a520dfecb/148231/119021/maison-monogram-noir-boot-boots.jpg?camera_label=both-angle",
+      "c": "calzado-hombre/botas-botines-hombre",
+      "pr": 113.99,
+      "why": "Archivado: retirado"
+    },
+    {
+      "id": "printify-6b0c9245ad1e50676208bb4a",
+      "n": "Bota Maison Monogram Noir",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0c9245ad1e50676208bb4a/148240/119020/maison-monogram-noir-boot-boots.jpg?camera_label=both-angle",
+      "c": "calzado-hombre/botas-botines-hombre",
+      "pr": 113.99,
+      "why": "Archivado: retirado"
+    },
+    {
+      "id": "printify-6b0c9c215593bee60b0bd29f",
+      "n": "Bota Maison Lattice Noir",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0c9c215593bee60b0bd29f/148231/119021/maison-lattice-noir-boot-boots.jpg?camera_label=both-angle",
+      "c": "calzado-hombre/botas-botines-hombre",
+      "pr": 113.99,
+      "why": "Archivado: retirado"
+    },
+    {
+      "id": "printify-6b0c9c2660a1a77fdc057778",
+      "n": "Bota Maison Lattice Noir",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0c9c2660a1a77fdc057778/148240/119020/maison-lattice-noir-boot-boots.jpg?camera_label=both-angle",
+      "c": "calzado-hombre/botas-botines-hombre",
+      "pr": 113.99,
+      "why": "Archivado: retirado"
+    },
+    {
+      "id": "printify-6b0c9c344d4072425d0c5d7e",
+      "n": "Bota Maison Monogram Burdeos",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0c9c344d4072425d0c5d7e/148231/119021/maison-monogram-bordeaux-boot-boots.jpg?camera_label=both-angle",
+      "c": "calzado-hombre/botas-botines-hombre",
+      "pr": 113.99,
+      "why": "Archivado: retirado"
+    },
+    {
+      "id": "printify-6b0c9c38082f56f43a0f73de",
+      "n": "Bota Maison Monogram Burdeos",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0c9c38082f56f43a0f73de/148240/119020/maison-monogram-bordeaux-boot-boots.jpg?camera_label=both-angle",
+      "c": "calzado-hombre/botas-botines-hombre",
+      "pr": 113.99,
+      "why": "Archivado: retirado"
+    },
+    {
+      "id": "printify-6b0c9c44082f56f43a0f73ed",
+      "n": "Bota Maison Monogram Noir",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0c9c44082f56f43a0f73ed/148231/119021/maison-monogram-noir-boot-boots.jpg?camera_label=both-angle",
+      "c": "calzado-hombre/botas-botines-hombre",
+      "pr": 113.99,
+      "why": "Archivado: retirado"
+    },
+    {
+      "id": "printify-6b0c9c4760a1a77fdc0577b3",
+      "n": "Bota Maison Monogram Noir",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0c9c4760a1a77fdc0577b3/148240/119020/maison-monogram-noir-boot-boots.jpg?camera_label=both-angle",
+      "c": "calzado-hombre/botas-botines-hombre",
+      "pr": 113.99,
+      "why": "Archivado: retirado"
+    },
+    {
+      "id": "printify-6b0ca0fe4d4072425d0c6444",
+      "n": "Bota Maison Lattice Noir",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0ca0fe4d4072425d0c6444/148231/119021/maison-lattice-noir-boot-boots.jpg?camera_label=both-angle",
+      "c": "calzado-hombre/botas-botines-hombre",
+      "pr": 113.99,
+      "why": "Archivado: retirado"
+    },
+    {
+      "id": "printify-6b0ca102c7f6f7cf930391ae",
+      "n": "Bota Maison Lattice Noir",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0ca102c7f6f7cf930391ae/148240/119020/maison-lattice-noir-boot-boots.jpg?camera_label=both-angle",
+      "c": "calzado-hombre/botas-botines-hombre",
+      "pr": 113.99,
+      "why": "Archivado: retirado"
+    },
+    {
+      "id": "printify-6b0ca110082f56f43a0f7b27",
+      "n": "Bota Maison Monogram Burdeos",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0ca110082f56f43a0f7b27/148231/119021/maison-monogram-bordeaux-boot-boots.jpg?camera_label=both-angle",
+      "c": "calzado-hombre/botas-botines-hombre",
+      "pr": 113.99,
+      "why": "Archivado: retirado"
+    },
+    {
+      "id": "printify-6b0ca114ef831803ba05492d",
+      "n": "Bota Maison Monogram Burdeos",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0ca114ef831803ba05492d/148240/119020/maison-monogram-bordeaux-boot-boots.jpg?camera_label=both-angle",
+      "c": "calzado-hombre/botas-botines-hombre",
+      "pr": 113.99,
+      "why": "Archivado: retirado"
+    },
+    {
+      "id": "printify-6b0ca422b322007ecc01cb4f",
+      "n": "Bota Maison Lattice Noir",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0ca422b322007ecc01cb4f/148231/119021/maison-lattice-noir-boot-boots.jpg?camera_label=both-angle",
+      "c": "calzado-hombre/botas-botines-hombre",
+      "pr": 113.99,
+      "why": "Archivado: retirado"
+    },
+    {
+      "id": "printify-6b0ca427d27742f2290108cb",
+      "n": "Bota Maison Lattice Noir",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0ca427d27742f2290108cb/148240/119020/maison-lattice-noir-boot-boots.jpg?camera_label=both-angle",
+      "c": "calzado-hombre/botas-botines-hombre",
+      "pr": 113.99,
+      "why": "Archivado: retirado"
+    },
+    {
+      "id": "printify-6b0ca43445fbfa32520910f0",
+      "n": "Bota Maison Monogram Burdeos",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0ca43445fbfa32520910f0/148231/119021/maison-monogram-bordeaux-boot-boots.jpg?camera_label=both-angle",
+      "c": "calzado-hombre/botas-botines-hombre",
+      "pr": 113.99,
+      "why": "Archivado: retirado"
+    },
+    {
+      "id": "printify-6b0caa383537f93c8006ab9d",
+      "n": "Bota Maison Monogram Burdeos",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0caa383537f93c8006ab9d/148240/119020/maison-monogram-bordeaux-boot-boots.jpg?camera_label=both-angle",
+      "c": "calzado-hombre/botas-botines-hombre",
+      "pr": 113.99,
+      "why": "Archivado: retirado"
+    },
+    {
+      "id": "printify-6b0caa50082f56f43a0f8777",
+      "n": "Botín Maison Monogram Noir",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0caa50082f56f43a0f8777/148231/119021/maison-monogram-noir-boot-boots.jpg?camera_label=both-angle",
+      "c": "calzado-hombre/botas-botines-hombre",
+      "pr": 113.99,
+      "why": "Archivado: retirado"
+    },
+    {
+      "id": "printify-6b0caa54082f56f43a0f877f",
+      "n": "Bota Maison Monogram Noir",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0caa54082f56f43a0f877f/148240/119020/maison-monogram-noir-boot-boots.jpg?camera_label=both-angle",
+      "c": "calzado-hombre/botas-botines-hombre",
+      "pr": 113.99,
+      "why": "Archivado: retirado"
+    },
+    {
+      "id": "printify-6b0caa623537f93c8006abe5",
+      "n": "Bota Maison Stripe Navy",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0caa623537f93c8006abe5/148231/119021/maison-stripe-navy-boot-boots.jpg?camera_label=both-angle",
+      "c": "calzado-hombre/botas-botines-hombre",
+      "pr": 113.99,
+      "why": "Archivado: retirado"
+    },
+    {
+      "id": "printify-6b0caa663537f93c8006abea",
+      "n": "Botas Maison Stripe Navy",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0caa663537f93c8006abea/148240/119020/maison-stripe-navy-boot-boots.jpg?camera_label=both-angle",
+      "c": "calzado-hombre/botas-botines-hombre",
+      "pr": 113.99,
+      "why": "Archivado: retirado"
+    },
+    {
       "id": "shopify-bolso-tote-comodo-daz-luxury",
       "n": "Bolso Tote Estampado Lotus · Blanco",
       "s": "Shopify",
@@ -14379,6 +14287,60 @@
       "c": "hombre/gorro-bufanda",
       "pr": 26.99,
       "why": "Archivado: imagen"
+    },
+    {
+      "id": "printify-6b0b74f0797173f431078356-black",
+      "n": "Bolso Tote Signature Monogram · Negro",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0b74f0797173f431078356/119445/109797/signature-monogram-tote.jpg?camera_label=front",
+      "c": "mujer/bolsos-carteras",
+      "pr": 27.99,
+      "why": "Archivado: retirado"
+    },
+    {
+      "id": "printify-6b0b74f0797173f431078356-oyster",
+      "n": "Bolso Tote Signature Monogram · Oyster",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0b74f0797173f431078356/119446/109797/signature-monogram-tote.jpg?camera_label=front",
+      "c": "mujer/bolsos-carteras",
+      "pr": 27.99,
+      "why": "Archivado: retirado"
+    },
+    {
+      "id": "printify-6b0ca0e0c7f6f7cf93039169",
+      "n": "Bañador Gatsby Deco Pattern Emerald",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0ca0e0c7f6f7cf93039169/76804/24869/gatsby-deco-pattern-emerald-board-shorts.jpg?camera_label=front",
+      "c": "hombre/pantalones-cortos",
+      "pr": 36.99,
+      "why": "Archivado: retirado"
+    },
+    {
+      "id": "printify-6b0ca0f078a4245a520e1215",
+      "n": "Calzoncillo Bóxer Gatsby Deco Esmeralda",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0ca0f078a4245a520e1215/61882/2577/gatsby-deco-pattern-emerald-boxer-briefs.jpg?camera_label=front",
+      "c": "hombre/ropa-interior",
+      "pr": 41.99,
+      "why": "Archivado: retirado"
+    },
+    {
+      "id": "printify-6b0ca40cf353bdbec60e61a8",
+      "n": "Bermudas Gatsby Deco Emerald",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0ca40cf353bdbec60e61a8/76804/24869/gatsby-deco-pattern-emerald-board-shorts.jpg?camera_label=front",
+      "c": "hombre/pantalones-cortos",
+      "pr": 36.99,
+      "why": "Archivado: retirado"
+    },
+    {
+      "id": "printify-6b0ca41766c9fb5412022dc1",
+      "n": "Bóxer Gatsby Deco Esmeralda",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0ca41766c9fb5412022dc1/61882/2577/gatsby-deco-pattern-emerald-boxer-briefs.jpg?camera_label=front",
+      "c": "hombre/ropa-interior",
+      "pr": 41.99,
+      "why": "Archivado: retirado"
     },
     {
       "id": "shopify-polo-negro-de-hombre-dazmond-luxury-con-estampado",
@@ -14507,102 +14469,39 @@
       "why": "Ya no está en el proveedor"
     },
     {
-      "id": "printify-6b08d1d6c87e8df47b094892",
-      "n": "Sudadera D Monogram",
+      "id": "printify-6b0a236f57da105ac506da29",
+      "n": "Sudadera Essential Logo II",
       "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b08d1d6c87e8df47b094892/32920/98424/d-monogram-hoodie.jpg?camera_label=front",
-      "c": "hombre/chandal-sudaderas",
-      "pr": 46.99,
-      "why": "Archivado: calidad"
-    },
-    {
-      "id": "printify-6b08d1e755d595d88e0a365f",
-      "n": "Sudadera con capucha House Seal II",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b08d1e755d595d88e0a365f/32920/98424/house-seal-ii-hoodie.jpg?camera_label=front",
-      "c": "hombre/chandal-sudaderas",
-      "pr": 46.99,
-      "why": "Archivado: calidad"
-    },
-    {
-      "id": "printify-6b08d1fb08b8102972074efc",
-      "n": "Sudadera Signature Logo",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b08d1fb08b8102972074efc/32920/98424/signature-logo-hoodie.jpg?camera_label=front",
-      "c": "hombre/chandal-sudaderas",
-      "pr": 46.99,
-      "why": "Archivado: calidad"
-    },
-    {
-      "id": "printify-6b08d1dfedc552ae3508a8e1",
-      "n": "Taza Monogram D",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b08d1dfedc552ae3508a8e1/62327/3387/d-monogram-mug.jpg?camera_label=front",
-      "c": "decor",
-      "pr": 51.99,
-      "why": "Archivado: calidad"
-    },
-    {
-      "id": "printify-6b08d1fe55d595d88e0a3681",
-      "n": "Sudadera Signature Logo",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b08d1fe55d595d88e0a3681/25459/98502/signature-logo-crewneck.jpg?camera_label=front",
+      "img": "https://images-api.printify.com/mockup/6b0a236f57da105ac506da29/25459/98502/essential-logo-ii-crewneck.jpg?camera_label=front",
       "c": "hombre/chandal-sudaderas",
       "pr": 45.99,
       "why": "Archivado: calidad"
     },
     {
-      "id": "printify-6b08d1f7c87e8df47b0948ca",
-      "n": "Camiseta Signature Logo Negra",
+      "id": "printify-6b0a237acc80e1f59c065604",
+      "n": "Sudadera Quiet Power",
       "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b08d1f7c87e8df47b0948ca/18102/102044/signature-logo-jersey-tee.jpg?camera_label=front-2",
-      "c": "hombre/camiseta",
-      "pr": 37.99,
+      "img": "https://images-api.printify.com/mockup/6b0a237acc80e1f59c065604/25459/98502/quiet-power-crewneck.jpg?camera_label=front",
+      "c": "hombre/chandal-sudaderas",
+      "pr": 45.99,
       "why": "Archivado: calidad"
     },
     {
-      "id": "printify-6b08d1d908b8102972074ebe",
-      "n": "Cojín Monograma D",
+      "id": "printify-6b0a235a527d73062d024d93",
+      "n": "Camiseta Diamond Plaque Negra",
       "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b08d1d908b8102972074ebe/41521/47613/d-monogram-cushion.jpg?camera_label=front",
-      "c": "decor",
-      "pr": 82.99,
-      "why": "Archivado: calidad"
-    },
-    {
-      "id": "printify-6b08d1e4d4c50971c203623a",
-      "n": "Camiseta House Seal II",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b08d1e4d4c50971c203623a/12124/102005/house-seal-ii-tee.jpg?camera_label=front-2",
+      "img": "https://images-api.printify.com/mockup/6b0a235a527d73062d024d93/12124/102005/diamond-plaque-tee.jpg?camera_label=front-2",
       "c": "hombre/camiseta",
       "pr": 28.99,
       "why": "Archivado: calidad"
     },
     {
-      "id": "printify-6b08d1f4c87e8df47b0948c2",
-      "n": "Camiseta Signature Logo Black",
+      "id": "printify-6b0a2374cc80e1f59c0655f7",
+      "n": "Camiseta Quiet Power Negra",
       "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b08d1f4c87e8df47b0948c2/12124/102005/signature-logo-tee.jpg?camera_label=front-2",
+      "img": "https://images-api.printify.com/mockup/6b0a2374cc80e1f59c0655f7/12124/102005/quiet-power-tee.jpg?camera_label=front-2",
       "c": "hombre/camiseta",
       "pr": 28.99,
-      "why": "Archivado: calidad"
-    },
-    {
-      "id": "printify-6b08d1dcedc552ae3508a8dd-black",
-      "n": "Bolso Tote Monogram D · Negro",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b08d1dcedc552ae3508a8dd/119445/109797/d-monogram-tote.jpg?camera_label=front",
-      "c": "mujer/bolsos-carteras",
-      "pr": 27.99,
-      "why": "Archivado: calidad"
-    },
-    {
-      "id": "printify-6b08d1dcedc552ae3508a8dd-oyster",
-      "n": "Bolso Tote Monogram D · Oyster",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b08d1dcedc552ae3508a8dd/119446/109797/d-monogram-tote.jpg?camera_label=front",
-      "c": "mujer/bolsos-carteras",
-      "pr": 27.99,
       "why": "Archivado: calidad"
     },
     {
@@ -14939,6 +14838,33 @@
       "why": "Ya no está en el proveedor"
     },
     {
+      "id": "printify-6b08d1d6c87e8df47b094892",
+      "n": "Sudadera D Monogram",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b08d1d6c87e8df47b094892/32920/98424/d-monogram-hoodie.jpg?camera_label=front",
+      "c": "hombre/chandal-sudaderas",
+      "pr": 46.99,
+      "why": "Archivado: calidad"
+    },
+    {
+      "id": "printify-6b08d1e755d595d88e0a365f",
+      "n": "Sudadera con capucha House Seal II",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b08d1e755d595d88e0a365f/32920/98424/house-seal-ii-hoodie.jpg?camera_label=front",
+      "c": "hombre/chandal-sudaderas",
+      "pr": 46.99,
+      "why": "Archivado: calidad"
+    },
+    {
+      "id": "printify-6b08d1fb08b8102972074efc",
+      "n": "Sudadera Signature Logo",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b08d1fb08b8102972074efc/32920/98424/signature-logo-hoodie.jpg?camera_label=front",
+      "c": "hombre/chandal-sudaderas",
+      "pr": 46.99,
+      "why": "Archivado: calidad"
+    },
+    {
       "id": "printify-66a38c1595711701b7019b15-black",
       "n": "Camiseta Daz Teñida Prenda · Negro",
       "s": "Printify",
@@ -15182,6 +15108,15 @@
       "why": "Ya no está en el proveedor"
     },
     {
+      "id": "printify-6b08d1dfedc552ae3508a8e1",
+      "n": "Taza Monogram D",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b08d1dfedc552ae3508a8e1/62327/3387/d-monogram-mug.jpg?camera_label=front",
+      "c": "decor",
+      "pr": 51.99,
+      "why": "Archivado: calidad"
+    },
+    {
       "id": "printify-667fea2b304632c52403deaa",
       "n": "Jarra de Cerveza Jarra Cerveza Vidrio",
       "s": "Printify",
@@ -15263,6 +15198,15 @@
       "why": "Ya no está en el proveedor"
     },
     {
+      "id": "printify-6b08d1fe55d595d88e0a3681",
+      "n": "Sudadera Signature Logo",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b08d1fe55d595d88e0a3681/25459/98502/signature-logo-crewneck.jpg?camera_label=front",
+      "c": "hombre/chandal-sudaderas",
+      "pr": 45.99,
+      "why": "Archivado: calidad"
+    },
+    {
       "id": "printify-667fef28e7d326f1ba036b17",
       "n": "Manta con Capucha Cream",
       "s": "Printify",
@@ -15326,6 +15270,15 @@
       "why": "Ya no está en el proveedor"
     },
     {
+      "id": "printify-6b08d1f7c87e8df47b0948ca",
+      "n": "Camiseta Signature Logo Negra",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b08d1f7c87e8df47b0948ca/18102/102044/signature-logo-jersey-tee.jpg?camera_label=front-2",
+      "c": "hombre/camiseta",
+      "pr": 37.99,
+      "why": "Archivado: calidad"
+    },
+    {
       "id": "printify-668e993080086c43e900712d",
       "n": "Pijama Pantalones Pijama Daz · Blanco",
       "s": "Printify",
@@ -15378,6 +15331,33 @@
       "c": "hombre/camiseta",
       "pr": 28.99,
       "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-6b08d1d908b8102972074ebe",
+      "n": "Cojín Monograma D",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b08d1d908b8102972074ebe/41521/47613/d-monogram-cushion.jpg?camera_label=front",
+      "c": "decor",
+      "pr": 82.99,
+      "why": "Archivado: calidad"
+    },
+    {
+      "id": "printify-6b08d1e4d4c50971c203623a",
+      "n": "Camiseta House Seal II",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b08d1e4d4c50971c203623a/12124/102005/house-seal-ii-tee.jpg?camera_label=front-2",
+      "c": "hombre/camiseta",
+      "pr": 28.99,
+      "why": "Archivado: calidad"
+    },
+    {
+      "id": "printify-6b08d1f4c87e8df47b0948c2",
+      "n": "Camiseta Signature Logo Black",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b08d1f4c87e8df47b0948c2/12124/102005/signature-logo-tee.jpg?camera_label=front-2",
+      "c": "hombre/camiseta",
+      "pr": 28.99,
+      "why": "Archivado: calidad"
     },
     {
       "id": "printify-667ff286278e297032061cca",
@@ -15461,6 +15441,24 @@
       "why": "Ya no está en el proveedor"
     },
     {
+      "id": "printify-6b08d1dcedc552ae3508a8dd-black",
+      "n": "Bolso Tote Monogram D · Negro",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b08d1dcedc552ae3508a8dd/119445/109797/d-monogram-tote.jpg?camera_label=front",
+      "c": "mujer/bolsos-carteras",
+      "pr": 27.99,
+      "why": "Archivado: calidad"
+    },
+    {
+      "id": "printify-6b08d1dcedc552ae3508a8dd-oyster",
+      "n": "Bolso Tote Monogram D · Oyster",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b08d1dcedc552ae3508a8dd/119446/109797/d-monogram-tote.jpg?camera_label=front",
+      "c": "mujer/bolsos-carteras",
+      "pr": 27.99,
+      "why": "Archivado: calidad"
+    },
+    {
       "id": "printify-667fe56e597a232084000452",
       "n": "Vaso Whisky",
       "s": "Printify",
@@ -15489,23 +15487,64 @@
     }
   ],
   "log": [
-    "Dirección de la tienda: https://dazmond.com",
-    "CSV leído: nuevos_productos.csv",
-    "CSV leído: shopify_productos.csv",
-    "CSV leído: telegram.csv",
-    "Printify: 186 piezas leídas",
-    "Printful: 769 piezas (0 actualizadas ahora)",
-    "⏱ lectura de proveedores: 23 s",
-    "Productos en catálogo: 2775 · a la vista: 1078 · archivados: 1319",
-    "⏱ catálogo, precios y limpieza: 0 s",
-    "Stripe: ventas leídas de 0 productos",
-    "Firebase: visitas leídas de 2673 piezas",
-    "⏱ ventas, visitas y cupones: 3 s",
-    "Campaña activa: gala-invierno · 545 ofertas · 24 regalos",
-    "⏱ revisión con IA: 0 s",
-    "⏱ vigilante: 0 s",
+    "⏱ revisión con IA: 921 s",
+    "⏱ vigilante: 185 s",
+    "Estudio de fotos: Google no permite crear imágenes con esta clave gratuita hoy. Se reintenta mañana.",
+    "Estudio de fotos: 0 fotos de campaña nuevas (de 1 intentos)",
     "⏱ estudio de fotos: 0 s",
-    "⏱ enlaces de pago: 0 s",
+    "Stripe: enlace normal listo para printify-6b1b4818cdca08b7c60b6b20-black",
+    "Stripe: enlace normal listo para printify-6b1b4818cdca08b7c60b6b20-butter",
+    "Stripe: enlace normal listo para printify-6b1b4818cdca08b7c60b6b20-caribbean",
+    "Stripe: enlace normal listo para printify-6b1b4818cdca08b7c60b6b20-heather",
+    "Stripe: enlace normal listo para printify-6b1b4818cdca08b7c60b6b20-hot-pink",
+    "Stripe: enlace normal listo para printify-6b1b4818cdca08b7c60b6b20-natural",
+    "Stripe: enlace normal listo para printify-6b1b4818cdca08b7c60b6b20-pink",
+    "Stripe: enlace normal listo para printify-6b1b4818cdca08b7c60b6b20-red",
+    "Stripe: enlace normal listo para printify-6b1b4818cdca08b7c60b6b20-royal",
+    "Stripe: enlace normal listo para printify-6b1b4818cdca08b7c60b6b20-white",
+    "Stripe: enlace normal listo para printify-6b1b48a9641b94df8402d8f5-black",
+    "Stripe: enlace normal listo para printify-6b1b48a9641b94df8402d8f5-butter",
+    "Stripe: enlace normal listo para printify-6b1b48a9641b94df8402d8f5-caribbean",
+    "Stripe: enlace normal listo para printify-6b1b48a9641b94df8402d8f5-heather",
+    "Stripe: enlace normal listo para printify-6b1b48a9641b94df8402d8f5-hot-pink",
+    "Stripe: enlace normal listo para printify-6b1b48a9641b94df8402d8f5-natural",
+    "Stripe: enlace normal listo para printify-6b1b48a9641b94df8402d8f5-pink",
+    "Stripe: enlace normal listo para printify-6b1b48a9641b94df8402d8f5-red",
+    "Stripe: enlace normal listo para printify-6b1b48a9641b94df8402d8f5-royal",
+    "Stripe: enlace normal listo para printify-6b1b48a9641b94df8402d8f5-white",
+    "Stripe: enlace normal listo para printify-6b1b48218bc9ba6e370af996-black",
+    "Stripe: enlace normal listo para printify-6b1b48218bc9ba6e370af996-light-pink",
+    "Stripe: enlace normal listo para printify-6b1b48218bc9ba6e370af996-navy",
+    "Stripe: enlace normal listo para printify-6b1b48218bc9ba6e370af996-ocean",
+    "Stripe: enlace normal listo para printify-6b1b48218bc9ba6e370af996-orange",
+    "Stripe: enlace normal listo para printify-6b1b48218bc9ba6e370af996-pink",
+    "Stripe: enlace normal listo para printify-6b1b48218bc9ba6e370af996-purple",
+    "Stripe: enlace normal listo para printify-6b1b48218bc9ba6e370af996-red",
+    "Stripe: enlace normal listo para printify-6b1b48218bc9ba6e370af996-white",
+    "Stripe: enlace normal listo para printify-6b1b48218bc9ba6e370af996-yellow",
+    "Stripe: enlace normal listo para printify-6b1b48bf995361c54803248e-black",
+    "Stripe: enlace normal listo para printify-6b1b48bf995361c54803248e-light-pink",
+    "Stripe: enlace normal listo para printify-6b1b48bf995361c54803248e-navy",
+    "Stripe: enlace normal listo para printify-6b1b48bf995361c54803248e-ocean",
+    "Stripe: enlace normal listo para printify-6b1b48bf995361c54803248e-orange",
+    "Stripe: enlace normal listo para printify-6b1b48bf995361c54803248e-pink",
+    "Stripe: enlace normal listo para printify-6b1b48bf995361c54803248e-purple",
+    "Stripe: enlace normal listo para printify-6b1b48bf995361c54803248e-red",
+    "Stripe: enlace normal listo para printify-6b1b48bf995361c54803248e-white",
+    "Stripe: enlace normal listo para printify-6b1b48bf995361c54803248e-yellow",
+    "Stripe: enlace normal listo para printify-6b1b4895c72db32beb0fac0c",
+    "Stripe: enlace normal listo para printify-6b1b483b995361c548032407",
+    "Stripe: enlace normal listo para printify-6b1b484e9f0ecac006086c52",
+    "Stripe: enlace normal listo para printify-6b1b48668bc9ba6e370af9e5",
+    "Stripe: enlace normal listo para printify-6b1b48778bc9ba6e370af9f4",
+    "Stripe: enlace normal listo para printify-6b1b48a4d547ab7e5e0b6302",
+    "Stripe: enlace de oferta listo para printify-6b0a23775345eefc050c934d",
+    "Stripe: enlace de oferta listo para printify-6b0a235d57da105ac506da06",
+    "Stripe: enlace de oferta listo para printify-6b0a236caec9e5ff69044e4b",
+    "Stripe: enlace de oferta listo para printify-6b0a23625345eefc050c9328",
+    "Stripe: enlace de oferta listo para printify-6b0a2366527d73062d024da8",
+    "Stripe: 51 productos con enlace de pago nuevo en esta hora",
+    "⏱ enlaces de pago: 34 s",
     "Cambio actualizado: 1 USD = 0.9212 EUR",
     "Listo."
   ]

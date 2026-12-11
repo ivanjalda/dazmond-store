@@ -1,6 +1,6 @@
 # Canales RSS para Pinterest (DAZMOND)
 
-Aquí tienes 116 canales listos. Cada uno reúne las piezas de una sección o colección con su foto, título, precio y enlace a la ficha.
+Aquí tienes 117 canales listos. Cada uno reúne las piezas de una sección o colección con su foto, título, precio y enlace a la ficha.
 Se actualizan solos cada vez que la tienda se actualiza.
 
 ## Qué falta (solo tú puedes hacerlo, con tu cuenta de empresa de Pinterest)
@@ -22,6 +22,7 @@ Este paquete solo prepara los canales. Hasta que tú los conectes en Pinterest, 
 - Men's T-Shirts (48 piezas): https://dazmond.com/feeds/rss/shop-mens-t-shirts.xml
 - Men's Shorts (13 piezas): https://dazmond.com/feeds/rss/shop-mens-shorts.xml
 - Men's Tracksuits & Sweatshirts (50 piezas): https://dazmond.com/feeds/rss/shop-mens-tracksuits-and-sweatshirts.xml
+- Men's Underwear (7 piezas): https://dazmond.com/feeds/rss/shop-mens-underwear.xml
 - Men's Swimwear (14 piezas): https://dazmond.com/feeds/rss/shop-mens-swimwear.xml
 - Men's Bags & Wallets (11 piezas): https://dazmond.com/feeds/rss/shop-mens-bags-and-wallets.xml
 - Men's Hats & Scarves (14 piezas): https://dazmond.com/feeds/rss/shop-mens-hats-and-scarves.xml
