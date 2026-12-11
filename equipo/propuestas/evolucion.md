@@ -1,16 +1,21 @@
-# Evolución del equipo de motores · 2026-12-09
+# Evolución del equipo de motores · 2026-12-11
 
 > PROPUESTA (no se aplica sola, no se borra ningún motor). — Maison · equipo de BELLATRIX (DAZMOND)
 
 Basado en `estado/aprendizaje.json` (puntuación de utilidad en las últimas 30 ejecuciones).
 
 ## Sustituciones y reformas (10 % peor de cada grupo)
-- **medico-y-mejora.yml** (workflow, 70/100, área: Fiabilidad y coste). Arreglar primero la fiabilidad: revisar el último error, añadir reintentos y degradar con elegancia si falla la fuente.
+- **motor-diario.yml** (workflow, 73/100, área: Datos y producto). Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.
+  - Sustituto posible `fuente_alternativa`: Añadir una segunda fuente de datos gratuita para contrastar la principal y avisar de discrepancias
+  - Sustituto posible `cuadro_de_mando_datos`: Panel único con frescura, cobertura y errores de cada conjunto de datos
 
 ## Motores nuevos propuestos hoy para los huecos
 - Todas las áreas tienen al menos 3 motores.
 
 ## Propuestas anteriores que siguen pendientes de aprobar
-- Ninguna.
+- `encuesta_baja` (2026-12-09): Encuesta de una pregunta para quien cancela o deja de abrir mensajes
+- `hitos_cliente` (2026-12-09): Mensajes de hito (primer mes, tercer mes) con un consejo útil
+- `presupuesto_minutos` (2026-12-09): Medir los minutos de Actions por workflow y proponer qué agrupar o espaciar
+- `pruebas_de_humo` (2026-12-09): Prueba de humo semanal de las páginas clave en móvil
 
 — Maison · equipo de BELLATRIX (DAZMOND)

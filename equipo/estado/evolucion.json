@@ -1,35 +1,44 @@
 {
  "motor": "evolucion",
- "fecha": "2026-12-09",
+ "fecha": "2026-12-11",
  "firma": "— Maison · equipo de BELLATRIX (DAZMOND)",
  "estado": "ok",
  "resumen": "1 reformas/sustituciones propuestas · 0 motores nuevos propuestos para huecos (nada se aplica solo)",
  "sustituciones": [
   {
-   "unidad": "medico-y-mejora.yml",
+   "unidad": "motor-diario.yml",
    "tipo": "workflow",
-   "score": 70,
-   "area": "Fiabilidad y coste",
-   "punto_flojo": "fiab",
-   "reforma": "Arreglar primero la fiabilidad: revisar el último error, añadir reintentos y degradar con elegancia si falla la fuente.",
-   "sustitutos": [],
+   "score": 73,
+   "area": "Datos y producto",
+   "punto_flojo": "prod",
+   "reforma": "Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.",
+   "sustitutos": [
+    {
+     "id": "fuente_alternativa",
+     "idea": "Añadir una segunda fuente de datos gratuita para contrastar la principal y avisar de discrepancias"
+    },
+    {
+     "id": "cuadro_de_mando_datos",
+     "idea": "Panel único con frescura, cobertura y errores de cada conjunto de datos"
+    }
+   ],
    "accion": "PROPUESTA: conservar el actual hasta aprobar; no se apaga ni se borra solo."
   }
  ],
  "huecos": [],
  "cobertura_por_area": {
-  "SEO y páginas nuevas": 20,
-  "Ventas y conversión": 40,
-  "Captación por email": 9,
-  "Redes sociales": 20,
-  "Marketplaces y afiliados": 4,
-  "Comunidad y soporte": 14,
-  "Datos y producto": 12,
-  "Calidad y cumplimiento": 14,
-  "Fiabilidad y coste": 28,
-  "Analítica y competencia": 16,
-  "Retención y recuperación": 1,
-  "Mercados e idiomas": 6
+  "SEO y páginas nuevas": 61,
+  "Ventas y conversión": 106,
+  "Captación por email": 24,
+  "Redes sociales": 44,
+  "Marketplaces y afiliados": 10,
+  "Comunidad y soporte": 22,
+  "Datos y producto": 40,
+  "Calidad y cumplimiento": 25,
+  "Fiabilidad y coste": 51,
+  "Analítica y competencia": 22,
+  "Retención y recuperación": 8,
+  "Mercados e idiomas": 18
  },
  "solo_propone": true
 }
