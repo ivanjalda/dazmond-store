@@ -1,7 +1,7 @@
 {
   "key": "",
   "owner": "891c8a9d330d7ced174a2a53929b4b26e365eca63e3fd0649e6c10ab07123735",
-  "updated": "2026-12-11 22:46 UTC",
+  "updated": "2026-12-11 23:47 UTC",
   "totals": {
     "catalogo": 2821,
     "a_la_vista": 1076,
@@ -4353,6 +4353,24 @@
       "why": "Archivado: calidad"
     },
     {
+      "id": "printify-6b10bbe5d975bbaf0310595c",
+      "n": "Vestido skater estampado diamante",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b10bbe5d975bbaf0310595c/95203/94573/diamond-lattice-bordeaux-pattern-skater-dress.jpg?camera_label=front",
+      "c": "mujer/vestidos-monos-petos",
+      "pr": 66.99,
+      "why": "Archivado: calidad"
+    },
+    {
+      "id": "printify-6b10c91234cb734f740312e0",
+      "n": "Vestido Skater Maison Monogram",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b10c91234cb734f740312e0/95203/94573/maison-monogram-ivory-skater-dress.jpg?camera_label=front",
+      "c": "mujer/vestidos-monos-petos",
+      "pr": 66.99,
+      "why": "Archivado: calidad"
+    },
+    {
       "id": "printify-6b10bb3124970dfabc071312-black",
       "n": "Traje de baño Club Stripe · Negro",
       "s": "Printify",
@@ -4701,24 +4719,6 @@
       "img": "https://images-api.printify.com/mockup/6b10bbcc9168ead975106b2a/76804/24869/diamond-lattice-202612031-pattern-board-shorts.jpg?camera_label=front",
       "c": "hombre/pantalones-cortos",
       "pr": 36.99,
-      "why": "Archivado: calidad"
-    },
-    {
-      "id": "printify-6b10bbe5d975bbaf0310595c",
-      "n": "Vestido skater estampado diamante",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b10bbe5d975bbaf0310595c/95203/94573/diamond-lattice-bordeaux-pattern-skater-dress.jpg?camera_label=front",
-      "c": "mujer/vestidos-monos-petos",
-      "pr": 56.99,
-      "why": "Archivado: calidad"
-    },
-    {
-      "id": "printify-6b10c91234cb734f740312e0",
-      "n": "Vestido Skater Maison Monogram",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b10c91234cb734f740312e0/95203/94573/maison-monogram-ivory-skater-dress.jpg?camera_label=front",
-      "c": "mujer/vestidos-monos-petos",
-      "pr": 56.99,
       "why": "Archivado: calidad"
     },
     {
@@ -15898,12 +15898,12 @@
     "CSV leído: telegram.csv",
     "Printify: 232 piezas leídas",
     "Printful: 769 piezas (0 actualizadas ahora)",
-    "⏱ lectura de proveedores: 34 s",
+    "⏱ lectura de proveedores: 22 s",
     "Productos en catálogo: 2821 · a la vista: 1079 · archivados: 1364",
     "⏱ catálogo, precios y limpieza: 0 s",
     "Stripe: ventas leídas de 0 productos",
     "Firebase: visitas leídas de 2674 piezas",
-    "⏱ ventas, visitas y cupones: 4 s",
+    "⏱ ventas, visitas y cupones: 3 s",
     "Campaña activa: gala-invierno · 550 ofertas · 24 regalos",
     "⏱ revisión con IA: 0 s",
     "⏱ vigilante: 0 s",
@@ -15911,7 +15911,7 @@
     "Stripe: enlace normal listo para printify-6b10bbe5d975bbaf0310595c",
     "Stripe: enlace normal listo para printify-6b10c91234cb734f740312e0",
     "Stripe: 2 productos con enlace de pago nuevo en esta hora",
-    "⏱ enlaces de pago: 2 s",
+    "⏱ enlaces de pago: 1 s",
     "Cambio actualizado: 1 USD = 0.9242 EUR",
     "Listo."
   ]
