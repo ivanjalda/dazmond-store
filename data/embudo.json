@@ -10,8 +10,8 @@
     "min_clics_reforzar": 2
   },
   "global_30d": {
-    "visitantes": 120,
-    "sesiones": 122,
+    "visitantes": 121,
+    "sesiones": 123,
     "fichas": 86,
     "carritos": 0,
     "clics_comprar": 0,
@@ -23,8 +23,8 @@
     "robots_30d": 4
   },
   "global_hoy": {
-    "visitantes": 4,
-    "sesiones": 4,
+    "visitantes": 5,
+    "sesiones": 5,
     "fichas": 0,
     "carritos": 0,
     "pagar": 0,
@@ -435,7 +435,7 @@
     }
   },
   "claves_ambiguas": 201,
-  "actualizado": "2026-12-11 22:46 UTC",
+  "actualizado": "2026-12-11 22:49 UTC",
   "fecha": "2026-12-11",
   "alerta_pago": {
     "ultimo_aviso": "",
@@ -681,22 +681,12 @@
       "pagar": 0,
       "intentos": 0,
       "prod": {
-        "printify-6b0e1800214056452001b447": [
-          1,
-          0,
-          0
-        ],
         "printify-6b0e181c3e54c7dbe7059ad1": [
           1,
           0,
           0
         ],
-        "printify-6b0e17ec214056452001b42a": [
-          1,
-          0,
-          0
-        ],
-        "interestprint-design-all-over-print-mens-dress-pants-1": [
+        "printify-6b0e1800214056452001b447": [
           1,
           0,
           0
@@ -706,12 +696,22 @@
           0,
           0
         ],
+        "interestprint-design-all-over-print-mens-dress-pants-1": [
+          1,
+          0,
+          0
+        ],
         "printify-6b0f646dab3469c58701e652-white": [
           1,
           0,
           0
         ],
-        "printify-6b0a23625345eefc050c9328": [
+        "printful-382664306-heather-grey": [
+          1,
+          0,
+          0
+        ],
+        "printify-6b0e17ec214056452001b42a": [
           1,
           0,
           0
@@ -721,7 +721,7 @@
           0,
           0
         ],
-        "printful-382664306-heather-grey": [
+        "printify-6b0a23625345eefc050c9328": [
           1,
           0,
           0
@@ -731,9 +731,9 @@
     },
     {
       "fecha": "2026-12-11",
-      "visitantes": 4,
-      "sesiones": 4,
-      "paginas": 5,
+      "visitantes": 5,
+      "sesiones": 5,
+      "paginas": 6,
       "fichas": 0,
       "carritos": 0,
       "pagar": 0,
