@@ -2,18 +2,16 @@
  "motor": "sitemap_equipo",
  "grupo": "escaparate",
  "nombre": "Generador del mapa de páginas del equipo",
- "fecha": "2026-12-10",
+ "fecha": "2026-12-11",
  "ok": true,
- "seg": 0.2,
+ "seg": 3.1,
  "ventas": false,
- "resumen": "sitemap-equipo.xml con 6 páginas; robots.txt aún no lo enlaza (lo añade el generador de la tienda en su próxima vuelta).",
- "acciones": [
-  "Esperar a la próxima vuelta horaria del generador para que robots.txt enlace el mapa"
- ],
+ "resumen": "sitemap-equipo.xml con 6 páginas; robots.txt lo enlaza.",
+ "acciones": [],
  "necesita_dueno": [],
  "datos": {
   "urls": 6,
-  "enlazado": false
+  "enlazado": true
  },
  "firma": "— Maison · Escaparate (SEO y catálogo), equipo de BELLATRIX (DAZMOND)"
 }

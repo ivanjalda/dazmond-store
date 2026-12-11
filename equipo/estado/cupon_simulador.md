@@ -1,6 +1,6 @@
 # Simulador del cupón de bienvenida
 
-**Cupón CIRCULO10 (10 %): 1042 de 1048 productos quedan bajo las reglas de margen de la propia web y 229 perderían dinero.**
+**Cupón CIRCULO10 (10 %): 1043 de 1049 productos quedan bajo las reglas de margen de la propia web y 229 perderían dinero.**
 
 ## Acciones
 - Excluir del cupón hoodies and sweatshirts (117 de 117 piezas bajo el mínimo)

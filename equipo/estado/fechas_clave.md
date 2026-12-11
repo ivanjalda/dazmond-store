@@ -1,6 +1,6 @@
 # Calendario de ventas
 
-**Próxima fecha fuerte: Navidad en 15 días; 2 fechas en los próximos 60 días.**
+**Próxima fecha fuerte: Navidad en 14 días; 2 fechas en los próximos 60 días.**
 
 ## Acciones
 - Navidad: ya no llega con entrega física; cambiar el mensaje
@@ -8,15 +8,15 @@
 
 | Fecha | Días | Fecha límite de pedido |
 |---|---|---|
-| Navidad | 15 | ya no llega: vender como «regalo digital» o «próxima temporada» |
-| Año Nuevo | 22 | ya no llega: vender como «regalo digital» o «próxima temporada» |
-| San Valentín | 66 | faltan 44 días |
-| Día de la Madre (EE. UU.) | 151 | faltan 129 días |
-| Día del Padre (EE. UU.) | 193 | faltan 171 días |
-| 4 de julio | 206 | faltan 184 días |
-| Vuelta al cole | 248 | faltan 226 días |
-| Halloween | 325 | faltan 303 días |
-| Acción de Gracias | 351 | faltan 329 días |
-| Black Friday / Cyber Monday | 352 | faltan 330 días |
+| Navidad | 14 | ya no llega: vender como «regalo digital» o «próxima temporada» |
+| Año Nuevo | 21 | ya no llega: vender como «regalo digital» o «próxima temporada» |
+| San Valentín | 65 | faltan 43 días |
+| Día de la Madre (EE. UU.) | 150 | faltan 128 días |
+| Día del Padre (EE. UU.) | 192 | faltan 170 días |
+| 4 de julio | 205 | faltan 183 días |
+| Vuelta al cole | 247 | faltan 225 días |
+| Halloween | 324 | faltan 302 días |
+| Acción de Gracias | 350 | faltan 328 días |
+| Black Friday / Cyber Monday | 351 | faltan 329 días |
 
 — Maison · Salón de Ventas, equipo de BELLATRIX (DAZMOND)

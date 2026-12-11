@@ -2,39 +2,38 @@
  "motor": "profundidad_clics",
  "grupo": "escaparate",
  "nombre": "Medidor de profundidad de clics",
- "fecha": "2026-12-10",
+ "fecha": "2026-12-11",
  "ok": true,
- "seg": 16.4,
+ "seg": 17.4,
  "ventas": false,
- "resumen": "1133 de 1353 páginas se alcanzan por enlaces HTML; 377 a más de 3 clics y 220 solo por el mapa del sitio o JavaScript.",
+ "resumen": "1147 de 1363 páginas se alcanzan por enlaces HTML; 35 a más de 3 clics y 216 solo por el mapa del sitio o JavaScript.",
  "acciones": [
-  "Enlazar desde categorías las 220 páginas no alcanzables"
+  "Enlazar desde categorías las 216 páginas no alcanzables"
  ],
  "necesita_dueno": [],
  "datos": {
-  "alcanzables": 1133,
-  "total": 1353,
-  "mas_de_3": 377,
-  "sin_ruta": 220,
+  "alcanzables": 1147,
+  "total": 1363,
+  "mas_de_3": 35,
+  "sin_ruta": 216,
   "distribucion": {
    "0": 1,
-   "1": 8,
-   "2": 61,
-   "3": 686,
-   "4": 176,
-   "5": 201
+   "1": 86,
+   "2": 911,
+   "3": 114,
+   "4": 35
   },
   "ejemplos": [
    "/colecciones/",
    "/collections/",
+   "/find/",
+   "/find/mens-white-jackets-and-sweaters/",
+   "/find/white-home-decor/",
+   "/find/womens-white-dresses-and-jumpsuits/",
+   "/find/womens-white-jackets-and-sweaters/",
+   "/find/womens-white-tops-and-blouses/",
    "/gifts/",
-   "/p/",
-   "/p/interestprint-design-3-4-sleeve-jumpsuit-4/",
-   "/p/interestprint-design-all-over-print-cropped-shirt-2/",
-   "/p/interestprint-design-all-over-print-tank-top-bkrev1-2/",
-   "/p/interestprint-design-bikini-set-2070/",
-   "/p/interestprint-design-criss-cross-back-one-piece-swimsuit-1/",
-   "/p/interestprint-design-criss-cross-back-one-piece-swimsuit-2/"
+   "/p/"
   ]
  },
  "firma": "— Maison · Escaparate (SEO y catálogo), equipo de BELLATRIX (DAZMOND)"

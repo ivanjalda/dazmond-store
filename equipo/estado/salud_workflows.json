@@ -2,13 +2,38 @@
  "motor": "salud_workflows",
  "grupo": "guardia",
  "nombre": "Médico de las ejecuciones",
- "fecha": "2026-12-10",
+ "fecha": "2026-12-11",
  "ok": true,
- "seg": 1.1,
+ "seg": 0.9,
  "ventas": false,
- "resumen": "No se pudo leer la API de ejecuciones (sin red o sin permiso); se reintenta mañana.",
- "acciones": [],
+ "resumen": "23 ejecuciones recientes: 2 fallidas en 1 flujos.",
+ "acciones": [
+  "Tienda cada hora (bot, diseños, productos y pedidos): 2 fallos (último 2026-12-10T20:41)"
+ ],
  "necesita_dueno": [],
- "datos": {},
+ "datos": {
+  "flujos": {
+   "Tienda cada hora (bot, diseños, productos y pedidos)": [
+    11,
+    2,
+    "2026-12-10T20:41"
+   ],
+   "Médico (mantenimiento cada hora) y mejora diaria": [
+    10,
+    0,
+    ""
+   ],
+   "Director DAZMOND (coordina motores e informa a YARVIS)": [
+    1,
+    0,
+    ""
+   ],
+   "Motor diario DAZMOND": [
+    1,
+    0,
+    ""
+   ]
+  }
+ },
  "firma": "— Maison · Guardia, equipo de BELLATRIX (DAZMOND)"
 }

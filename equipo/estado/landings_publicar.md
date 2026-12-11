@@ -1,6 +1,6 @@
 # Publicador de páginas de búsqueda
 
-**5 páginas de búsqueda publicadas en vivo en /find/ (5 nuevas hoy, 0 retiradas); borradores rechazados: ninguno.**
+**5 páginas de búsqueda publicadas en vivo en /find/ (0 nuevas hoy, 0 retiradas); borradores rechazados: ninguno.**
 
 | Página | Productos |
 |---|---|

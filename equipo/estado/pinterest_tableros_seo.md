@@ -7,8 +7,8 @@
 
 | Tablero | Piezas reales | Secciones |
 |---|---|---|
-| Luxury Menswear | 561 | Hoodies And Sweatshirts, T-Shirts, Hats And Scarves |
-| Luxury Womenswear | 438 | Dresses And Jumpsuits, Tops And Blouses, Swimwear |
+| Luxury Menswear | 564 | Hoodies And Sweatshirts, T-Shirts, Hats And Scarves |
+| Luxury Womenswear | 439 | Dresses And Jumpsuits, Tops And Blouses, Swimwear |
 | Gift Ideas for Him | 0 |  |
 | Gift Ideas for Her | 0 |  |
 | Winter Gala Holiday Style | 0 |  |

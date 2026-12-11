@@ -31,18 +31,18 @@
 | Daz Crystal Shot Glass | 22.99 | 44.99 | decor |
 | Essential White Comforter | 181.99 | 44.99 | decor |
 | DAZ Luxury Knitted T-Shirt | 74.99 | 36.0 | hombre/camiseta |
-| DAZMOND Baseball Cap | 23.99 | 61.0 | hombre/camisas |
-| Casual Long Sleeve Shirt · White | 24.99 | 61.0 | hombre/camisas |
-| Casual Long Sleeve Shirt · White | 24.99 | 61.0 | hombre/camisas |
-| Casual Long Sleeve Shirt · White | 24.99 | 61.0 | hombre/camisas |
-| Monogram Privé Long Sleeve Shirt | 24.99 | 61.0 | hombre/camisas |
-| Pure Rhythm Long Sleeve Shirt | 24.99 | 61.0 | hombre/camisas |
-| Noble Horizon Shirt | 24.99 | 61.0 | hombre/camisas |
-| Wrinkled Short Sleeve Shirt · White | 29.99 | 61.0 | hombre/camisas |
-| Wrinkled Short Sleeve Shirt · Blanco | 29.99 | 61.0 | hombre/camisas |
-| Wrinkled Short Sleeve Shirt · Black | 29.99 | 61.0 | hombre/camisas |
-| Wrinkled Short Sleeve Shirt · Verde | 29.99 | 61.0 | hombre/camisas |
-| Wrinkled Short Sleeve Shirt · Green | 29.99 | 61.0 | hombre/camisas |
+| Monogram Signature Cotton Briefs | 21.99 | 40.0 | hombre/ropa-interior |
+| Black Softshell Jacket | 21.0 | 66.0 | hombre/abrigo-chaqueta-sueter |
+| Classic Tailored Vest · White | 28.99 | 66.0 | hombre/abrigo-chaqueta-sueter |
+| Classic Tailored Vest · White | 28.99 | 66.0 | hombre/abrigo-chaqueta-sueter |
+| Classic Tailored Vest · White | 28.99 | 66.0 | hombre/abrigo-chaqueta-sueter |
+| Monogram Heritage Windbreaker Jacket | 33.99 | 66.0 | hombre/abrigo-chaqueta-sueter |
+| Golden Heritage Jacket · White | 35.99 | 66.0 | hombre/abrigo-chaqueta-sueter |
+| Gold Crest Polo · Collegiate Navy | 21.0 | 45.0 | hombre/polos |
+| Gold Crest Polo · Collegiate Royal | 21.0 | 45.0 | hombre/polos |
+| Gold Crest Polo · Black | 21.0 | 45.0 | hombre/polos |
+| Gold Crest Polo · Grey Three | 21.0 | 45.0 | hombre/polos |
+| Gold Crest Polo · White | 21.0 | 45.0 | hombre/polos |
 
 ## Venta con pérdida tras Stripe
 | Producto | Precio | Coste + envío |

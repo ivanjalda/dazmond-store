@@ -1,35 +1,35 @@
-# INFORME AL DIRECTOR — DAZMOND & Co. (2026-12-10)
+# INFORME AL DIRECTOR — DAZMOND & Co. (2026-12-11)
 
 Para: **BELLATRIX** (dirección de la web) → **RIGEL** (Dirección de Ecommerce, Marca y Monetización). De: equipo «Maison».
 
-**Motores reales: 182** (77 que ya tenía la web + 105 del equipo, de los cuales 64 empujan ventas o captación). Ola 150: ver MOTORES.md.
+**Motores reales: 188** (83 que ya tenía la web + 105 del equipo, de los cuales 64 empujan ventas o captación). Ola 150: ver MOTORES.md.
 
 ## 1. Ventas y captación de clientes (lo primero)
 
 - **Calculador del programa de afiliados**: 17 de 21 categorías permiten una comisión ≥5 % sin perder dinero.
 - **Planificador de artículos de compra**: 3 artículos de intención de compra planificados con piezas reales.
-- **Atribuidor de visitas por canal**: 112 visitas en 7 días; canal principal: facebook (51 %); 1 % llega con UTM propia.
+- **Atribuidor de visitas por canal**: 119 visitas en 7 días; canal principal: facebook (48 %); 1 % llega con UTM propia.
 - **Redactor de textos de publicación**: 20 textos de publicación listos con foto aprobada y logo.
 - **Comparador semanal con la competencia**: 6 categorías comparadas con referencias públicas; diferencia mediana -71 %.
 - **Editor del calendario de 30 días**: Calendario de 30 días listo (26 publicaciones con pieza real); fechas fuertes cercanas: Navidad, Año Nuevo.
 - **Vigilante de la captación de correos**: Formularios configurados: 2; responden: 2; en portada: sí; en fichas: sí.
 - **Auditor de las páginas de categoría**: 60 páginas de categoría: 0 con algún fallo; más repetido: ninguno.
-- **Contrastador de fuentes de precio**: Precios coherentes entre catálogo, fichas y XML (7088 artículos contrastados).
+- **Contrastador de fuentes de precio**: Precios coherentes entre catálogo, fichas y XML (7085 artículos contrastados).
 - **Buscador de micro-creadores**: 12 búsquedas y hoja de seguimiento de 20 creadores con enlace UTM propio listos.
 - **Auditor de la confianza de la web**: Confianza: 8/8 señales; falta: nada.
 - **Comprobador de entrega del correo**: Entrega de correo de dazmond.com: 5/6; falta: SPF incluye Brevo.
 - **Buscador de alianzas**: 4 mensajes de colaboración por segmento + 5 enlaces de directorios de la Dirección.
-- **Auditor de conversión**: Nota media de conversión 9.8/10 en 1074 fichas; lo que más falta: envío (120).
-- **Simulador del cupón de bienvenida**: Cupón CIRCULO10 (10 %): 1042 de 1048 productos quedan bajo las reglas de margen de la propia web y 229 perderían dinero.
+- **Auditor de conversión**: Nota media de conversión 9.8/10 en 1075 fichas; lo que más falta: envío (123).
+- **Simulador del cupón de bienvenida**: Cupón CIRCULO10 (10 %): 1043 de 1049 productos quedan bajo las reglas de margen de la propia web y 229 perderían dinero.
 - **Redactor de asuntos de correo**: 18 asuntos válidos (2 descartados por largo o spam).
-- **Analista de fugas del embudo**: Embudo 7 días: 112 sesiones → 81 fichas → 0 carritos → 0 pagos; la mayor fuga: ficha→carrito.
+- **Analista de fugas del embudo**: Embudo 7 días: 119 sesiones → 86 fichas → 0 carritos → 0 pagos; la mayor fuga: ficha→carrito.
 - **Selector de la semana**: 12 productos para empujar esta semana en 8 categorías.
 - **Redactor de la encuesta de salida**: Encuesta de salida lista: 6 motivos con respuesta automática basada en las políticas reales.
 - **Tejedor de enlaces hacia lo mejor**: 15 fichas muy vistas con 3 enlaces propuestos hacia lo mejor de su categoría.
 - **Tejedor de enlaces internos**: 0 fichas de 1074 sin ningún enlace interno desde otras páginas (solo el mapa del sitio las apunta).
 - **Vigilante de la temporada**: 138 de 1059 piezas fuera de temporada en el mes 12; 1 de las 15 que se empujan hoy están fuera de temporada.
-- **Calendario de ventas**: Próxima fecha fuerte: Navidad en 15 días; 2 fechas en los próximos 60 días.
-- **Inspector de catálogos para buscadores**: 14176 artículos en 2 catálogos; 0 problemas; catálogo propio: 1074 productos.
+- **Calendario de ventas**: Próxima fecha fuerte: Navidad en 14 días; 2 fechas en los próximos 60 días.
+- **Inspector de catálogos para buscadores**: 14170 artículos en 2 catálogos; 0 problemas; catálogo propio: 1075 productos.
 - **Diseñador del mensaje de salida**: Mensaje de salida listo para pegar con el formulario real de Brevo.
 - **Revisor de fotos con modelo**: 0 de 84 fichas con fotos etiquetadas tienen modelo o estilo de vida (0 %); 975 fichas no traen etiquetas para saberlo.
 - **Guionista de TikTok y Reels**: 12 guiones nuevos de 15 s (los productos con guion de la Dirección no se repiten).
@@ -40,12 +40,12 @@ Para: **BELLATRIX** (dirección de la web) → **RIGEL** (Dirección de Ecommerc
 - **Cazador de búsquedas en español**: 2 búsquedas en español con ≥4 productos y sin página propia; la mayor: «faldas de mujer» (10).
 - **Redactor del kit de prensa**: Kit de prensa listo: texto real de marca, 6 fotos aprobadas y 3 correos de presentación.
 - **Redactor de páginas de búsqueda**: 5 borradores de páginas de búsqueda listos con productos reales.
-- **Publicador de páginas de búsqueda**: 5 páginas de búsqueda publicadas en vivo en /find/ (5 nuevas hoy, 0 retiradas); borradores rechazados: ninguno.
+- **Publicador de páginas de búsqueda**: 5 páginas de búsqueda publicadas en vivo en /find/ (0 nuevas hoy, 0 retiradas); borradores rechazados: ninguno.
 - **Revisor de escaparates gratuitos**: Catálogos accesibles; verificaciones de dominio que faltan: Meta (dominio), TikTok.
 - **Generador de la guía completa para IA**: llms-full.txt actualizado: 300 piezas y 25 categorías.
-- **Guía para buscadores de IA**: llms.txt actualizado con 25 categorías y 15 productos; robots.txt permite rastrear.
+- **Guía para buscadores de IA**: llms.txt al día con 25 categorías y 15 productos; robots.txt permite rastrear.
 - **Revisor de fichas de marketplaces**: 6 plataformas revisadas; 0 títulos sobre el límite y 0 filas sin imagen.
-- **Preparador de Google Merchant**: 100 % de los productos listos para listados gratuitos de Google; faltas más frecuentes: material (562), color (1).
+- **Preparador de Google Merchant**: 100 % de los productos listos para listados gratuitos de Google; faltas más frecuentes: material (563), color (1).
 - **Redactor de respuestas a objeciones**: Respuestas a 3 objeciones listas para 12 categorías con las políticas reales.
 - **Diseñador de recursos de entrada**: 2 recursos gratuitos de captación diseñados con piezas reales.
 - **Rescatador de visitas perdidas**: 404.html al día con 8 productos destacados.
@@ -64,7 +64,7 @@ Para: **BELLATRIX** (dirección de la web) → **RIGEL** (Dirección de Ecommerc
 - **Redactor de reenganche**: 3 correos de reenganche listos con 4 novedades reales.
 - **Redactor de secuencias de correo**: 6 correos de la secuencia actualizados con 4 productos de hoy; cupón detectado.
 - **Segmentador de intereses**: 3 segmentos propuestos con piezas reales; el mayor: mens (561 productos).
-- **Aplicador de títulos SEO**: 285 fichas con título/descripción/alt reescritos y verificados en vivo; 215 rechazadas por calidad.
+- **Aplicador de títulos SEO**: 276 fichas con título/descripción/alt reescritos y verificados en vivo; 224 rechazadas por calidad.
 - **Analista de escalones de precio**: 1 escalones de precio vacíos entre tramos con ventas; 69 % del catálogo cuesta menos de $50.
 - **Revisor de textos de venta**: 638 de 1059 descripciones puntúan ≤2 de 5 en ayuda para decidir; 0 borradores nuevos para revisar.
 - **Revisor de títulos para escaparates**: 1038 de 1059 títulos no llevan la fórmula completa de escaparate ({'género': 991, 'color': 405, 'largo': 503}).
@@ -92,7 +92,7 @@ Para: **BELLATRIX** (dirección de la web) → **RIGEL** (Dirección de Ecommerc
 
 ## 4. Salud del equipo
 
-- 105 motores OK, 0 con error, 105 ejecutados hoy en 25 s (el resto descansa por rotación semanal).
+- 105 motores OK, 0 con error, 105 ejecutados hoy en 24 s (el resto descansa por rotación semanal).
 
 ## 5. Aplicado en la web hoy / propuestas
 

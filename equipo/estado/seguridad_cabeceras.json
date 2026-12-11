@@ -2,9 +2,9 @@
  "motor": "seguridad_cabeceras",
  "grupo": "guardia",
  "nombre": "Revisor de cabeceras de seguridad",
- "fecha": "2026-12-10",
+ "fecha": "2026-12-11",
  "ok": true,
- "seg": 0.2,
+ "seg": 0.5,
  "ventas": false,
  "resumen": "Cabeceras de dazmond.com: 3/5; falta: HSTS (Strict-Transport-Security), meta referrer.",
  "acciones": [
@@ -19,7 +19,7 @@
    "meta referrer": false,
    "tiempo de respuesta < 1500 ms": true
   },
-  "ms": 212
+  "ms": 382
  },
  "firma": "— Maison · Guardia, equipo de BELLATRIX (DAZMOND)"
 }
