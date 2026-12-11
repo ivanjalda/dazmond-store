@@ -521,7 +521,7 @@
         ],
         "razon": "guía de temporada con página propia"
       },
-      "estado": "programado",
+      "estado": "caducado",
       "revisado": "2026-12-09T22:21+00:00",
       "publicar_desde": "2026-12-10T01:00+00:00",
       "msg": 3949,
@@ -619,7 +619,8 @@
       "estado": "programado",
       "revisado": "2026-12-10T22:49+00:00",
       "publicar_desde": "2026-12-11T01:00+00:00",
-      "msg": 4028
+      "msg": 4028,
+      "intentos": 1
     }
   }
 }

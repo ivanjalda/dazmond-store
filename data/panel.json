@@ -1,15 +1,15 @@
 {
   "key": "",
   "owner": "891c8a9d330d7ced174a2a53929b4b26e365eca63e3fd0649e6c10ab07123735",
-  "updated": "2026-12-11 00:50 UTC",
+  "updated": "2026-12-11 01:47 UTC",
   "totals": {
     "catalogo": 2821,
-    "a_la_vista": 1121,
-    "disenos_a_la_vista": 692,
-    "ocultos": 1700,
+    "a_la_vista": 1076,
+    "disenos_a_la_vista": 683,
+    "ocultos": 1745,
     "ia_revisados": 2755,
     "ia_pendientes": 0,
-    "con_boton_de_pago": 1121,
+    "con_boton_de_pago": 1076,
     "sin_boton_de_pago": 0,
     "seccion_dudosa": 0,
     "ventas_30_dias": 0,
@@ -19,15 +19,15 @@
   "reasons": {
     "Oculto": 378,
     "Vigilante": 3,
-    "Archivado": 419,
+    "Archivado": 464,
     "Ya no está en el proveedor": 100,
     "No es un producto (venía de Shopify)": 1,
     "Lo quitaste tú (AGOTADO)": 799
   },
   "suppliers": {
     "Printify": {
-      "visibles": 132,
-      "ocultos": 338
+      "visibles": 87,
+      "ocultos": 383
     },
     "Printful": {
       "visibles": 634,
@@ -130,7 +130,7 @@
     },
     {
       "id": "printify-6b066744255f2587670ee018",
-      "n": "Conjunto Pijama Corto DAZ Art",
+      "n": "Conjunto Pijama Corto Glitch",
       "s": "Printify",
       "img": "https://images-api.printify.com/mockup/6b066744255f2587670ee018/75685/24428/conjunto-de-pijama-corto-daz-art-para-mujer.jpg?camera_label=front",
       "c": "mujer/batas-pijamas",
@@ -3615,6 +3615,420 @@
       "why": "Oculto"
     },
     {
+      "id": "printify-6b1b4818cdca08b7c60b6b20-black",
+      "n": "Body Barroco Medallion · Negro",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b1b4818cdca08b7c60b6b20/70824/137312/baroque-medallion-202612050-pattern-bodysuit.jpg?camera_label=neck-label-inner",
+      "c": "mujer/bodies",
+      "pr": 40.99,
+      "why": "Archivado: calidad"
+    },
+    {
+      "id": "printify-6b1b4818cdca08b7c60b6b20-butter",
+      "n": "Body Barroco Medallion · Butter",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b1b4818cdca08b7c60b6b20/71321/137312/baroque-medallion-202612050-pattern-bodysuit.jpg?camera_label=neck-label-inner",
+      "c": "mujer/bodies",
+      "pr": 40.99,
+      "why": "Archivado: calidad"
+    },
+    {
+      "id": "printify-6b1b4818cdca08b7c60b6b20-caribbean",
+      "n": "Body Barroco Medallion · Caribbean",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b1b4818cdca08b7c60b6b20/71322/137312/baroque-medallion-202612050-pattern-bodysuit.jpg?camera_label=neck-label-inner",
+      "c": "mujer/bodies",
+      "pr": 40.99,
+      "why": "Archivado: calidad"
+    },
+    {
+      "id": "printify-6b1b4818cdca08b7c60b6b20-heather",
+      "n": "Body Barroco Medallion · Heather",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b1b4818cdca08b7c60b6b20/70825/137312/baroque-medallion-202612050-pattern-bodysuit.jpg?camera_label=neck-label-inner",
+      "c": "mujer/bodies",
+      "pr": 40.99,
+      "why": "Archivado: calidad"
+    },
+    {
+      "id": "printify-6b1b4818cdca08b7c60b6b20-hot-pink",
+      "n": "Body Barroco Medallion · Hot Pink",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b1b4818cdca08b7c60b6b20/71323/137312/baroque-medallion-202612050-pattern-bodysuit.jpg?camera_label=neck-label-inner",
+      "c": "mujer/bodies",
+      "pr": 40.99,
+      "why": "Archivado: calidad"
+    },
+    {
+      "id": "printify-6b1b4818cdca08b7c60b6b20-natural",
+      "n": "Body Barroco Medallion · Natural",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b1b4818cdca08b7c60b6b20/71324/137312/baroque-medallion-202612050-pattern-bodysuit.jpg?camera_label=neck-label-inner",
+      "c": "mujer/bodies",
+      "pr": 40.99,
+      "why": "Archivado: calidad"
+    },
+    {
+      "id": "printify-6b1b4818cdca08b7c60b6b20-pink",
+      "n": "Body Barroco Medallion · Rosa",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b1b4818cdca08b7c60b6b20/70828/137312/baroque-medallion-202612050-pattern-bodysuit.jpg?camera_label=neck-label-inner",
+      "c": "mujer/bodies",
+      "pr": 40.99,
+      "why": "Archivado: calidad"
+    },
+    {
+      "id": "printify-6b1b4818cdca08b7c60b6b20-red",
+      "n": "Body Barroco Medallion · Rojo",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b1b4818cdca08b7c60b6b20/70829/137312/baroque-medallion-202612050-pattern-bodysuit.jpg?camera_label=neck-label-inner",
+      "c": "mujer/bodies",
+      "pr": 40.99,
+      "why": "Archivado: calidad"
+    },
+    {
+      "id": "printify-6b1b4818cdca08b7c60b6b20-royal",
+      "n": "Body Barroco Medallion · Royal",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b1b4818cdca08b7c60b6b20/70830/108571/baroque-medallion-202612050-pattern-bodysuit.jpg?camera_label=front",
+      "c": "mujer/bodies",
+      "pr": 40.99,
+      "why": "Archivado: calidad"
+    },
+    {
+      "id": "printify-6b1b4818cdca08b7c60b6b20-white",
+      "n": "Body Barroco Medallion · Blanco",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b1b4818cdca08b7c60b6b20/70831/137312/baroque-medallion-202612050-pattern-bodysuit.jpg?camera_label=neck-label-inner",
+      "c": "mujer/bodies",
+      "pr": 40.99,
+      "why": "Archivado: calidad"
+    },
+    {
+      "id": "printify-6b1b48a9641b94df8402d8f5-black",
+      "n": "Bodysuit Riviera Deco · Negro",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b1b48a9641b94df8402d8f5/70824/137312/riviera-deco-202612010-pattern-bodysuit.jpg?camera_label=neck-label-inner",
+      "c": "mujer/bodies",
+      "pr": 40.99,
+      "why": "Archivado: calidad"
+    },
+    {
+      "id": "printify-6b1b48a9641b94df8402d8f5-butter",
+      "n": "Bodysuit Riviera Deco · Butter",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b1b48a9641b94df8402d8f5/71321/108571/riviera-deco-202612010-pattern-bodysuit.jpg?camera_label=front",
+      "c": "mujer/bodies",
+      "pr": 40.99,
+      "why": "Archivado: calidad"
+    },
+    {
+      "id": "printify-6b1b48a9641b94df8402d8f5-caribbean",
+      "n": "Bodysuit Riviera Deco · Caribbean",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b1b48a9641b94df8402d8f5/71322/137312/riviera-deco-202612010-pattern-bodysuit.jpg?camera_label=neck-label-inner",
+      "c": "mujer/bodies",
+      "pr": 40.99,
+      "why": "Archivado: calidad"
+    },
+    {
+      "id": "printify-6b1b48a9641b94df8402d8f5-heather",
+      "n": "Bodysuit Riviera Deco · Heather",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b1b48a9641b94df8402d8f5/70825/137312/riviera-deco-202612010-pattern-bodysuit.jpg?camera_label=neck-label-inner",
+      "c": "mujer/bodies",
+      "pr": 40.99,
+      "why": "Archivado: calidad"
+    },
+    {
+      "id": "printify-6b1b48a9641b94df8402d8f5-hot-pink",
+      "n": "Bodysuit Riviera Deco · Hot Pink",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b1b48a9641b94df8402d8f5/71323/137312/riviera-deco-202612010-pattern-bodysuit.jpg?camera_label=neck-label-inner",
+      "c": "mujer/bodies",
+      "pr": 40.99,
+      "why": "Archivado: calidad"
+    },
+    {
+      "id": "printify-6b1b48a9641b94df8402d8f5-natural",
+      "n": "Bodysuit Riviera Deco · Natural",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b1b48a9641b94df8402d8f5/71324/108571/riviera-deco-202612010-pattern-bodysuit.jpg?camera_label=front",
+      "c": "mujer/bodies",
+      "pr": 40.99,
+      "why": "Archivado: calidad"
+    },
+    {
+      "id": "printify-6b1b48a9641b94df8402d8f5-pink",
+      "n": "Bodysuit Riviera Deco · Rosa",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b1b48a9641b94df8402d8f5/70828/137312/riviera-deco-202612010-pattern-bodysuit.jpg?camera_label=neck-label-inner",
+      "c": "mujer/bodies",
+      "pr": 40.99,
+      "why": "Archivado: calidad"
+    },
+    {
+      "id": "printify-6b1b48a9641b94df8402d8f5-red",
+      "n": "Bodysuit Riviera Deco · Rojo",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b1b48a9641b94df8402d8f5/70829/137312/riviera-deco-202612010-pattern-bodysuit.jpg?camera_label=neck-label-inner",
+      "c": "mujer/bodies",
+      "pr": 40.99,
+      "why": "Archivado: calidad"
+    },
+    {
+      "id": "printify-6b1b48a9641b94df8402d8f5-royal",
+      "n": "Bodysuit Riviera Deco · Royal",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b1b48a9641b94df8402d8f5/70830/108571/riviera-deco-202612010-pattern-bodysuit.jpg?camera_label=front",
+      "c": "mujer/bodies",
+      "pr": 40.99,
+      "why": "Archivado: calidad"
+    },
+    {
+      "id": "printify-6b1b48a9641b94df8402d8f5-white",
+      "n": "Bodysuit Riviera Deco · Blanco",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b1b48a9641b94df8402d8f5/70831/108571/riviera-deco-202612010-pattern-bodysuit.jpg?camera_label=front",
+      "c": "mujer/bodies",
+      "pr": 40.99,
+      "why": "Archivado: calidad"
+    },
+    {
+      "id": "printify-6b1b48218bc9ba6e370af996-black",
+      "n": "Bañador Medallón Barroco · Negro",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b1b48218bc9ba6e370af996/44479/969/baroque-medallion-202612050-pattern-swimsuit.jpg?camera_label=front",
+      "c": "mujer/trajes-bano",
+      "pr": 33.99,
+      "why": "Archivado: calidad"
+    },
+    {
+      "id": "printify-6b1b48218bc9ba6e370af996-light-pink",
+      "n": "Bañador Medallón Barroco · Light Pink",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b1b48218bc9ba6e370af996/44480/977/baroque-medallion-202612050-pattern-swimsuit.jpg?camera_label=front",
+      "c": "mujer/trajes-bano",
+      "pr": 33.99,
+      "why": "Archivado: calidad"
+    },
+    {
+      "id": "printify-6b1b48218bc9ba6e370af996-navy",
+      "n": "Bañador Medallón Barroco · Azul Marino",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b1b48218bc9ba6e370af996/44481/973/baroque-medallion-202612050-pattern-swimsuit.jpg?camera_label=front",
+      "c": "mujer/trajes-bano",
+      "pr": 33.99,
+      "why": "Archivado: calidad"
+    },
+    {
+      "id": "printify-6b1b48218bc9ba6e370af996-ocean",
+      "n": "Bañador Medallón Barroco · Ocean",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b1b48218bc9ba6e370af996/44482/972/baroque-medallion-202612050-pattern-swimsuit.jpg?camera_label=front",
+      "c": "mujer/trajes-bano",
+      "pr": 33.99,
+      "why": "Archivado: calidad"
+    },
+    {
+      "id": "printify-6b1b48218bc9ba6e370af996-orange",
+      "n": "Bañador Medallón Barroco · Orange",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b1b48218bc9ba6e370af996/44483/970/baroque-medallion-202612050-pattern-swimsuit.jpg?camera_label=front",
+      "c": "mujer/trajes-bano",
+      "pr": 33.99,
+      "why": "Archivado: calidad"
+    },
+    {
+      "id": "printify-6b1b48218bc9ba6e370af996-pink",
+      "n": "Bañador Medallón Barroco · Rosa",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b1b48218bc9ba6e370af996/44484/976/baroque-medallion-202612050-pattern-swimsuit.jpg?camera_label=front",
+      "c": "mujer/trajes-bano",
+      "pr": 33.99,
+      "why": "Archivado: revision"
+    },
+    {
+      "id": "printify-6b1b48218bc9ba6e370af996-purple",
+      "n": "Bañador Medallón Barroco · Púrpura",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b1b48218bc9ba6e370af996/44485/975/baroque-medallion-202612050-pattern-swimsuit.jpg?camera_label=front",
+      "c": "mujer/trajes-bano",
+      "pr": 33.99,
+      "why": "Archivado: revision"
+    },
+    {
+      "id": "printify-6b1b48218bc9ba6e370af996-red",
+      "n": "Bañador Medallón Barroco · Rojo",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b1b48218bc9ba6e370af996/44486/968/baroque-medallion-202612050-pattern-swimsuit.jpg?camera_label=front",
+      "c": "mujer/trajes-bano",
+      "pr": 33.99,
+      "why": "Archivado: revision"
+    },
+    {
+      "id": "printify-6b1b48218bc9ba6e370af996-white",
+      "n": "Bañador Medallón Barroco · Blanco",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b1b48218bc9ba6e370af996/44487/964/baroque-medallion-202612050-pattern-swimsuit.jpg?camera_label=front",
+      "c": "mujer/trajes-bano",
+      "pr": 33.99,
+      "why": "Archivado: revision"
+    },
+    {
+      "id": "printify-6b1b48218bc9ba6e370af996-yellow",
+      "n": "Bañador Medallón Barroco · Yellow",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b1b48218bc9ba6e370af996/44488/971/baroque-medallion-202612050-pattern-swimsuit.jpg?camera_label=front",
+      "c": "mujer/trajes-bano",
+      "pr": 33.99,
+      "why": "Archivado: revision"
+    },
+    {
+      "id": "printify-6b1b48bf995361c54803248e-black",
+      "n": "Bañador Riviera Deco · Negro",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b1b48bf995361c54803248e/44479/969/riviera-deco-202612010-pattern-swimsuit.jpg?camera_label=front",
+      "c": "mujer/trajes-bano",
+      "pr": 33.99,
+      "why": "Archivado: revision"
+    },
+    {
+      "id": "printify-6b1b48bf995361c54803248e-light-pink",
+      "n": "Bañador Riviera Deco · Light Pink",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b1b48bf995361c54803248e/44480/977/riviera-deco-202612010-pattern-swimsuit.jpg?camera_label=front",
+      "c": "mujer/trajes-bano",
+      "pr": 33.99,
+      "why": "Archivado: revision"
+    },
+    {
+      "id": "printify-6b1b48bf995361c54803248e-navy",
+      "n": "Bañador Riviera Deco · Azul Marino",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b1b48bf995361c54803248e/44481/973/riviera-deco-202612010-pattern-swimsuit.jpg?camera_label=front",
+      "c": "mujer/trajes-bano",
+      "pr": 33.99,
+      "why": "Archivado: revision"
+    },
+    {
+      "id": "printify-6b1b48bf995361c54803248e-ocean",
+      "n": "Bañador Riviera Deco · Ocean",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b1b48bf995361c54803248e/44482/972/riviera-deco-202612010-pattern-swimsuit.jpg?camera_label=front",
+      "c": "mujer/trajes-bano",
+      "pr": 33.99,
+      "why": "Archivado: revision"
+    },
+    {
+      "id": "printify-6b1b48bf995361c54803248e-orange",
+      "n": "Bañador Riviera Deco · Orange",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b1b48bf995361c54803248e/44483/970/riviera-deco-202612010-pattern-swimsuit.jpg?camera_label=front",
+      "c": "mujer/trajes-bano",
+      "pr": 33.99,
+      "why": "Archivado: revision"
+    },
+    {
+      "id": "printify-6b1b48bf995361c54803248e-pink",
+      "n": "Bañador Riviera Deco · Rosa",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b1b48bf995361c54803248e/44484/976/riviera-deco-202612010-pattern-swimsuit.jpg?camera_label=front",
+      "c": "mujer/trajes-bano",
+      "pr": 33.99,
+      "why": "Archivado: revision"
+    },
+    {
+      "id": "printify-6b1b48bf995361c54803248e-purple",
+      "n": "Bañador Riviera Deco · Púrpura",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b1b48bf995361c54803248e/44485/975/riviera-deco-202612010-pattern-swimsuit.jpg?camera_label=front",
+      "c": "mujer/trajes-bano",
+      "pr": 33.99,
+      "why": "Archivado: revision"
+    },
+    {
+      "id": "printify-6b1b48bf995361c54803248e-red",
+      "n": "Bañador Riviera Deco · Rojo",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b1b48bf995361c54803248e/44486/968/riviera-deco-202612010-pattern-swimsuit.jpg?camera_label=front",
+      "c": "mujer/trajes-bano",
+      "pr": 33.99,
+      "why": "Archivado: revision"
+    },
+    {
+      "id": "printify-6b1b48bf995361c54803248e-white",
+      "n": "Bañador Riviera Deco · Blanco",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b1b48bf995361c54803248e/44487/964/riviera-deco-202612010-pattern-swimsuit.jpg?camera_label=front",
+      "c": "mujer/trajes-bano",
+      "pr": 33.99,
+      "why": "Archivado: revision"
+    },
+    {
+      "id": "printify-6b1b48bf995361c54803248e-yellow",
+      "n": "Bañador Riviera Deco · Yellow",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b1b48bf995361c54803248e/44488/971/riviera-deco-202612010-pattern-swimsuit.jpg?camera_label=front",
+      "c": "mujer/trajes-bano",
+      "pr": 33.99,
+      "why": "Archivado: revision"
+    },
+    {
+      "id": "printify-6b1b4895c72db32beb0fac0c",
+      "n": "Conjunto de Pijama Gilded Trellis",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b1b4895c72db32beb0fac0c/107695/105029/gilded-trellis-202612053-pattern-pajama-set.jpg?camera_label=front",
+      "c": "hombre/albornoz-pijama",
+      "pr": 61.99,
+      "why": "Archivado: revision"
+    },
+    {
+      "id": "printify-6b1b483b995361c548032407",
+      "n": "Joggers Sastre Club Stripe",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b1b483b995361c548032407/74413/21128/club-stripe-202612051-pattern-tailored-joggers.jpg?camera_label=front",
+      "c": "hombre/chandal-sudaderas",
+      "pr": 55.99,
+      "why": "Archivado: revision"
+    },
+    {
+      "id": "printify-6b1b484e9f0ecac006086c52",
+      "n": "Bermudas Club Stripe",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b1b484e9f0ecac006086c52/76804/24869/club-stripe-202612051-pattern-board-shorts.jpg?camera_label=front",
+      "c": "hombre/pantalones-cortos",
+      "pr": 36.99,
+      "why": "Archivado: revision"
+    },
+    {
+      "id": "printify-6b1b48668bc9ba6e370af9e5",
+      "n": "Joggers Gilded Trellis",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b1b48668bc9ba6e370af9e5/74413/21128/gilded-trellis-202612011-pattern-tailored-joggers.jpg?camera_label=front",
+      "c": "hombre/chandal-sudaderas",
+      "pr": 55.99,
+      "why": "Archivado: revision"
+    },
+    {
+      "id": "printify-6b1b48778bc9ba6e370af9f4",
+      "n": "Bermudas Gilded Trellis",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b1b48778bc9ba6e370af9f4/76804/24869/gilded-trellis-202612011-pattern-board-shorts.jpg?camera_label=front",
+      "c": "hombre/pantalones-cortos",
+      "pr": 36.99,
+      "why": "Archivado: revision"
+    },
+    {
+      "id": "printify-6b1b48a4d547ab7e5e0b6302",
+      "n": "Bóxer Gilded Trellis",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b1b48a4d547ab7e5e0b6302/61882/2577/gilded-trellis-202612053-pattern-boxer-briefs.jpg?camera_label=front",
+      "c": "hombre/ropa-interior",
+      "pr": 41.99,
+      "why": "Archivado: revision"
+    },
+    {
       "id": "printify-6b18b3514ec5fb41f309d494",
       "n": "Corbata de patron celosía",
       "s": "Printify",
@@ -3703,15 +4117,6 @@
       "c": "hombre/camiseta",
       "pr": 28.99,
       "why": "Archivado: calidad"
-    },
-    {
-      "id": "printify-6b18a569b845db90f10a5937",
-      "n": "Bóxer Club Stripe",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b18a569b845db90f10a5937/61882/2577/club-stripe-202612043-pattern-boxer-briefs.jpg?camera_label=front",
-      "c": "hombre/ropa-interior",
-      "pr": 41.99,
-      "why": "Archivado: aprobacion"
     },
     {
       "id": "printify-6b1753910b3945659f0eb3be-black",
@@ -15487,64 +15892,23 @@
     }
   ],
   "log": [
-    "⏱ revisión con IA: 921 s",
-    "⏱ vigilante: 185 s",
-    "Estudio de fotos: Google no permite crear imágenes con esta clave gratuita hoy. Se reintenta mañana.",
-    "Estudio de fotos: 0 fotos de campaña nuevas (de 1 intentos)",
+    "Dirección de la tienda: https://dazmond.com",
+    "CSV leído: nuevos_productos.csv",
+    "CSV leído: shopify_productos.csv",
+    "CSV leído: telegram.csv",
+    "Printify: 232 piezas leídas",
+    "Printful: 769 piezas (0 actualizadas ahora)",
+    "⏱ lectura de proveedores: 25 s",
+    "Productos en catálogo: 2821 · a la vista: 1079 · archivados: 1364",
+    "⏱ catálogo, precios y limpieza: 0 s",
+    "Stripe: ventas leídas de 0 productos",
+    "Firebase: visitas leídas de 2673 piezas",
+    "⏱ ventas, visitas y cupones: 4 s",
+    "Campaña activa: gala-invierno · 550 ofertas · 24 regalos",
+    "⏱ revisión con IA: 0 s",
+    "⏱ vigilante: 17 s",
     "⏱ estudio de fotos: 0 s",
-    "Stripe: enlace normal listo para printify-6b1b4818cdca08b7c60b6b20-black",
-    "Stripe: enlace normal listo para printify-6b1b4818cdca08b7c60b6b20-butter",
-    "Stripe: enlace normal listo para printify-6b1b4818cdca08b7c60b6b20-caribbean",
-    "Stripe: enlace normal listo para printify-6b1b4818cdca08b7c60b6b20-heather",
-    "Stripe: enlace normal listo para printify-6b1b4818cdca08b7c60b6b20-hot-pink",
-    "Stripe: enlace normal listo para printify-6b1b4818cdca08b7c60b6b20-natural",
-    "Stripe: enlace normal listo para printify-6b1b4818cdca08b7c60b6b20-pink",
-    "Stripe: enlace normal listo para printify-6b1b4818cdca08b7c60b6b20-red",
-    "Stripe: enlace normal listo para printify-6b1b4818cdca08b7c60b6b20-royal",
-    "Stripe: enlace normal listo para printify-6b1b4818cdca08b7c60b6b20-white",
-    "Stripe: enlace normal listo para printify-6b1b48a9641b94df8402d8f5-black",
-    "Stripe: enlace normal listo para printify-6b1b48a9641b94df8402d8f5-butter",
-    "Stripe: enlace normal listo para printify-6b1b48a9641b94df8402d8f5-caribbean",
-    "Stripe: enlace normal listo para printify-6b1b48a9641b94df8402d8f5-heather",
-    "Stripe: enlace normal listo para printify-6b1b48a9641b94df8402d8f5-hot-pink",
-    "Stripe: enlace normal listo para printify-6b1b48a9641b94df8402d8f5-natural",
-    "Stripe: enlace normal listo para printify-6b1b48a9641b94df8402d8f5-pink",
-    "Stripe: enlace normal listo para printify-6b1b48a9641b94df8402d8f5-red",
-    "Stripe: enlace normal listo para printify-6b1b48a9641b94df8402d8f5-royal",
-    "Stripe: enlace normal listo para printify-6b1b48a9641b94df8402d8f5-white",
-    "Stripe: enlace normal listo para printify-6b1b48218bc9ba6e370af996-black",
-    "Stripe: enlace normal listo para printify-6b1b48218bc9ba6e370af996-light-pink",
-    "Stripe: enlace normal listo para printify-6b1b48218bc9ba6e370af996-navy",
-    "Stripe: enlace normal listo para printify-6b1b48218bc9ba6e370af996-ocean",
-    "Stripe: enlace normal listo para printify-6b1b48218bc9ba6e370af996-orange",
-    "Stripe: enlace normal listo para printify-6b1b48218bc9ba6e370af996-pink",
-    "Stripe: enlace normal listo para printify-6b1b48218bc9ba6e370af996-purple",
-    "Stripe: enlace normal listo para printify-6b1b48218bc9ba6e370af996-red",
-    "Stripe: enlace normal listo para printify-6b1b48218bc9ba6e370af996-white",
-    "Stripe: enlace normal listo para printify-6b1b48218bc9ba6e370af996-yellow",
-    "Stripe: enlace normal listo para printify-6b1b48bf995361c54803248e-black",
-    "Stripe: enlace normal listo para printify-6b1b48bf995361c54803248e-light-pink",
-    "Stripe: enlace normal listo para printify-6b1b48bf995361c54803248e-navy",
-    "Stripe: enlace normal listo para printify-6b1b48bf995361c54803248e-ocean",
-    "Stripe: enlace normal listo para printify-6b1b48bf995361c54803248e-orange",
-    "Stripe: enlace normal listo para printify-6b1b48bf995361c54803248e-pink",
-    "Stripe: enlace normal listo para printify-6b1b48bf995361c54803248e-purple",
-    "Stripe: enlace normal listo para printify-6b1b48bf995361c54803248e-red",
-    "Stripe: enlace normal listo para printify-6b1b48bf995361c54803248e-white",
-    "Stripe: enlace normal listo para printify-6b1b48bf995361c54803248e-yellow",
-    "Stripe: enlace normal listo para printify-6b1b4895c72db32beb0fac0c",
-    "Stripe: enlace normal listo para printify-6b1b483b995361c548032407",
-    "Stripe: enlace normal listo para printify-6b1b484e9f0ecac006086c52",
-    "Stripe: enlace normal listo para printify-6b1b48668bc9ba6e370af9e5",
-    "Stripe: enlace normal listo para printify-6b1b48778bc9ba6e370af9f4",
-    "Stripe: enlace normal listo para printify-6b1b48a4d547ab7e5e0b6302",
-    "Stripe: enlace de oferta listo para printify-6b0a23775345eefc050c934d",
-    "Stripe: enlace de oferta listo para printify-6b0a235d57da105ac506da06",
-    "Stripe: enlace de oferta listo para printify-6b0a236caec9e5ff69044e4b",
-    "Stripe: enlace de oferta listo para printify-6b0a23625345eefc050c9328",
-    "Stripe: enlace de oferta listo para printify-6b0a2366527d73062d024da8",
-    "Stripe: 51 productos con enlace de pago nuevo en esta hora",
-    "⏱ enlaces de pago: 34 s",
+    "⏱ enlaces de pago: 0 s",
     "Cambio actualizado: 1 USD = 0.9212 EUR",
     "Listo."
   ]

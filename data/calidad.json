@@ -764,14 +764,114 @@
       "fecha": "2026-12-11",
       "ok": false,
       "motivo": "El diseño no corresponde al nombre 'Medallón Barroco' y presenta una apariencia de baja calidad."
+    },
+    "printify-6b1b48218bc9ba6e370af996-pink": {
+      "fecha": "2026-12-11",
+      "ok": false,
+      "motivo": "El diseño con logos D&Co no corresponde a un medallón barroco."
+    },
+    "printify-6b1b48218bc9ba6e370af996-purple": {
+      "fecha": "2026-12-11",
+      "ok": false,
+      "motivo": "Los logotipos y medallones están cortados en los bordes y el acabado de los tirantes parece de baja calidad"
+    },
+    "printify-6b1b48218bc9ba6e370af996-red": {
+      "fecha": "2026-12-11",
+      "ok": false,
+      "motivo": "El acabado parece de baja calidad, con tirantes que desentonan y logos cortados en los bordes"
+    },
+    "printify-6b1b48218bc9ba6e370af996-white": {
+      "fecha": "2026-12-11",
+      "ok": false,
+      "motivo": "El nombre indica color blanco pero el producto es granate, y los medallones aparecen cortados de forma poco cuidada."
+    },
+    "printify-6b1b48218bc9ba6e370af996-yellow": {
+      "fecha": "2026-12-11",
+      "ok": false,
+      "motivo": "El diseño del estampado se ve cortado y mal alineado en los bordes de la prenda, lo cual no cumple con los estándares de"
+    },
+    "printify-6b1b48bf995361c54803248e-black": {
+      "fecha": "2026-12-11",
+      "ok": false,
+      "motivo": "foto por debajo del nivel lujo (nota 5.7/10: Mano derecha con dedos deformados y poco naturales; Mano izquierda con dedo"
+    },
+    "printify-6b1b48bf995361c54803248e-light-pink": {
+      "fecha": "2026-12-11",
+      "ok": false,
+      "motivo": "El estampado presenta cortes abruptos y falta de continuidad en las costuras laterales, lo cual no cumple con los estánd"
+    },
+    "printify-6b1b48bf995361c54803248e-navy": {
+      "fecha": "2026-12-11",
+      "ok": false,
+      "motivo": "El diseño es blanco y negro y no corresponde con el color azul marino indicado."
+    },
+    "printify-6b1b48bf995361c54803248e-ocean": {
+      "fecha": "2026-12-11",
+      "ok": false,
+      "motivo": "Los tirantes y remates en azul celeste contrastan de forma discordante con el patrón art déco, dando una apariencia bara"
+    },
+    "printify-6b1b48bf995361c54803248e-orange": {
+      "fecha": "2026-12-11",
+      "ok": false,
+      "motivo": "Presentación de mockup genérico y combinación de tirantes que da un aspecto de baja calidad"
+    },
+    "printify-6b1b48bf995361c54803248e-pink": {
+      "fecha": "2026-12-11",
+      "ok": false,
+      "motivo": "El estampado presenta cortes abruptos y falta de continuidad en las costuras laterales, lo cual no cumple con los estánd"
+    },
+    "printify-6b1b48bf995361c54803248e-purple": {
+      "fecha": "2026-12-11",
+      "ok": false,
+      "motivo": "acabado de baja calidad y aspecto de producto print-on-demand no apto para el segmento de lujo"
+    },
+    "printify-6b1b48bf995361c54803248e-red": {
+      "fecha": "2026-12-11",
+      "ok": false,
+      "motivo": "El acabado general y los tirantes contrastantes dan una apariencia de producto básico de catálogo o print-on-demand, lej"
+    },
+    "printify-6b1b48bf995361c54803248e-white": {
+      "fecha": "2026-12-11",
+      "ok": false,
+      "motivo": "Acabado de tirantes y ribete plano de baja calidad, aspecto de mockup genérico que no transmite lujo"
+    },
+    "printify-6b1b48bf995361c54803248e-yellow": {
+      "fecha": "2026-12-11",
+      "ok": false,
+      "motivo": "El estampado presenta cortes abruptos y falta de continuidad en las costuras laterales, lo cual no cumple con los estánd"
+    },
+    "printify-6b1b4895c72db32beb0fac0c": {
+      "fecha": "2026-12-11",
+      "ok": false,
+      "motivo": "Es un patrón o dibujo plano y no un producto terminado de lujo"
+    },
+    "printify-6b1b483b995361c548032407": {
+      "fecha": "2026-12-11",
+      "ok": false,
+      "motivo": "El patrón de rayas presenta una discontinuidad evidente en la costura central, lo cual es inaceptable en una prenda de l"
+    },
+    "printify-6b1b484e9f0ecac006086c52": {
+      "fecha": "2026-12-11",
+      "ok": false,
+      "motivo": "El patrón de rayas no coincide en la costura central, lo cual es inaceptable en una prenda de lujo."
+    },
+    "printify-6b1b48668bc9ba6e370af9e5": {
+      "fecha": "2026-12-11",
+      "ok": false,
+      "motivo": "El patrón de rejilla presenta cortes abruptos y falta de continuidad en las costuras laterales, lo cual es inaceptable e"
+    },
+    "printify-6b1b48778bc9ba6e370af9f4": {
+      "fecha": "2026-12-11",
+      "ok": false,
+      "motivo": "El estampado geométrico no coincide en la costura central y el producto parece de baja calidad."
+    },
+    "printify-6b1b48a4d547ab7e5e0b6302": {
+      "fecha": "2026-12-11",
+      "ok": false,
+      "motivo": "El patrón presenta una discontinuidad evidente en la costura central, lo cual es inaceptable para un producto de lujo."
     }
   },
   "log": [
-    {
-      "t": "2026-12-03 14:49",
-      "ok": 0,
-      "no": 0
-    },
     {
       "t": "2026-12-03 15:51",
       "ok": 0,
@@ -1771,6 +1871,11 @@
       "t": "2026-12-11 01:09",
       "ok": 0,
       "no": 25
+    },
+    {
+      "t": "2026-12-11 01:47",
+      "ok": 0,
+      "no": 21
     }
   ],
   "envios": {

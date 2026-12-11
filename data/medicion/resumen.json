@@ -1,11 +1,11 @@
 {
-  "actualizado": "2026-12-11 01:14 UTC",
+  "actualizado": "2026-12-11 01:59 UTC",
   "desde": "20261205",
   "hoy": {
-    "visitantes": 0,
-    "visitantes_nuevos": 0,
-    "sesiones": 0,
-    "paginas": 0,
+    "visitantes": 1,
+    "visitantes_nuevos": 1,
+    "sesiones": 1,
+    "paginas": 1,
     "fichas": 0,
     "carritos": 0,
     "pagar_web": 0,
@@ -13,19 +13,27 @@
     "sesiones_con_ficha": 0,
     "sesiones_con_carrito": 0,
     "sesiones_con_pagar": 0,
-    "procedencia": {},
-    "dispositivo": {},
-    "idioma": {},
-    "zona_horaria": {},
+    "procedencia": {
+      "directo": 1
+    },
+    "dispositivo": {
+      "ordenador": 1
+    },
+    "idioma": {
+      "en": 1
+    },
+    "zona_horaria": {
+      "America/New_York": 1
+    },
     "productos_mas_vistos": [],
     "productos_en_carrito": [],
     "productos_a_pagar": []
   },
   "ultimos_7_dias": {
-    "visitantes": 116,
-    "visitantes_nuevos": 116,
-    "sesiones": 118,
-    "paginas": 125,
+    "visitantes": 117,
+    "visitantes_nuevos": 117,
+    "sesiones": 119,
+    "paginas": 126,
     "fichas": 86,
     "carritos": 0,
     "pagar_web": 0,
@@ -35,22 +43,22 @@
     "sesiones_con_pagar": 0,
     "procedencia": {
       "facebook": 57,
-      "directo": 55,
+      "directo": 56,
       "google": 5,
       "utm_threads": 1
     },
     "dispositivo": {
-      "movil": 48,
-      "ordenador": 70
+      "ordenador": 71,
+      "movil": 48
     },
     "idioma": {
-      "en": 111,
+      "en": 112,
       "es": 7
     },
     "zona_horaria": {
       "America/Los_Angeles": 62,
+      "America/New_York": 21,
       "Asia/Shanghai": 21,
-      "America/New_York": 20,
       "UTC": 4,
       "America/Caracas": 3,
       "Etc/Unknown": 2,
@@ -83,10 +91,6 @@
         5
       ],
       [
-        "Vestido Mini Crimson Nebula",
-        4
-      ],
-      [
         "Blusa de Terciopelo de Seda Golden Heraldry",
         4
       ],
@@ -96,6 +100,10 @@
       ],
       [
         "Túnica Dandelion Breeze Asimétrica",
+        4
+      ],
+      [
+        "Vestido Mini Crimson Nebula",
         4
       ],
       [
