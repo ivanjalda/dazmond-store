@@ -43,11 +43,19 @@
  "name_es": "Edredón Essential Blanco",
  "needs_review": false,
  "needs_studio": false,
+ "offer": {
+  "campaign": "gala-invierno",
+  "ends": "2026-12-31",
+  "payment_link": "https://buy.stripe.com/8x228sbjmdOY2QegX41hd47",
+  "pct": 6,
+  "price_usd": 137.0,
+  "ref_price_usd": 144.99
+ },
  "page": true,
- "price_usd": 181.99,
- "rank": 204,
- "shipping_usd": 33.59,
- "shipping_worst_usd": 53.49,
+ "price_usd": 144.99,
+ "rank": 1456,
+ "shipping_usd": 6.0,
+ "shipping_worst_usd": 6.0,
  "shop_category": "",
  "shop_verified": false,
  "size_chart": null,
@@ -65,7 +73,8 @@
   "25548084610944591715"
  ],
  "source_title": "Edredón DAZ",
- "stripe_payment_link": "https://buy.stripe.com/14A7sM87abGQ62q22a1gV1u",
+ "stripe_offer_link": "https://buy.stripe.com/8x228sbjmdOY2QegX41hd47",
+ "stripe_payment_link": "https://buy.stripe.com/7sYdRa3QUcKUfD0fT01hd46",
  "supplier": "Printify",
  "supplier_id": "6b06755f10baa70da60745d5",
  "visual_verified": false

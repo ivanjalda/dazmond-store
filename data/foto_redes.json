@@ -524,6 +524,55 @@
       "motivo": "La imagen muestra una prenda puesta en un entorno real con iluminación profesional y alta calidad fotográfica.",
       "puntos": 8.4,
       "fecha": "2026-12-11"
+    },
+    "https://dazmond.com/assets/products/shop/90b7dc6707721b052c2d.jpg": {
+      "ok": true,
+      "tipo": "foto_prenda_puesta",
+      "motivo": "La imagen presenta una composición profesional con iluminación natural y texturas realistas en la prenda.",
+      "puntos": 9.0,
+      "fecha": "2026-12-11"
+    },
+    "https://dazmond.com/assets/products/shop/540e717bb4330666e968.jpg": {
+      "ok": true,
+      "tipo": "foto_prenda_puesta",
+      "motivo": "La imagen presenta una modelo real con iluminación profesional y una composición de alta calidad, aunque el patrón de la prenda sugiere un o",
+      "puntos": 8.4,
+      "fecha": "2026-12-11"
+    },
+    "https://dazmond.com/assets/products/shop/bf65196d2d0c65ad00b1.jpg": {
+      "ok": true,
+      "tipo": "foto_prenda_puesta",
+      "motivo": "La imagen muestra una modelo real con iluminación profesional y una composición de alta calidad.",
+      "puntos": 9.0,
+      "fecha": "2026-12-11"
+    },
+    "https://dazmond.com/assets/products/shop/4c7596a10fc0ec5f389d.jpg": {
+      "ok": true,
+      "tipo": "foto_prenda_puesta",
+      "motivo": "Es una fotografía profesional de una modelo vistiendo la prenda con iluminación y texturas naturales.",
+      "puntos": 8.6,
+      "fecha": "2026-12-11"
+    },
+    "https://dazmond.com/assets/products/shop/86f3cf07095f495f1598.jpg": {
+      "ok": true,
+      "tipo": "foto_prenda_puesta",
+      "motivo": "La imagen presenta una composición fotográfica profesional con iluminación atmosférica y texturas realistas.",
+      "puntos": 9.0,
+      "fecha": "2026-12-11"
+    },
+    "https://dazmond.com/assets/products/shop/2bdbceebafb67cd5102b.jpg": {
+      "ok": true,
+      "tipo": "foto_prenda_puesta",
+      "motivo": "Es una fotografía profesional de alta calidad con iluminación natural y texturas realistas.",
+      "puntos": 10.0,
+      "fecha": "2026-12-11"
+    },
+    "https://dazmond.com/assets/products/shop/3be34b46733a7b36e26e.jpg": {
+      "ok": true,
+      "tipo": "foto_prenda_puesta",
+      "motivo": "La imagen muestra una modelo real con iluminación profesional y texturas naturales en la prenda.",
+      "puntos": 9.0,
+      "fecha": "2026-12-11"
     }
   },
   "rechazadas": {
@@ -1835,6 +1884,160 @@
       "motivo": "La textura de los shorts neón carece de pliegues naturales y parece superpuesta digitalmente sobre la modelo.",
       "puntos": 6.4,
       "fecha": "2026-12-11"
+    },
+    "https://files.cdn.printful.com/files/098/09894ee51ffe47af6fe54ba00be93229_preview.png": {
+      "ok": false,
+      "tipo": "mockup_digital",
+      "motivo": "Es un mockup digital estándar donde el diseño está superpuesto artificialmente sobre la prenda.",
+      "puntos": 3.6,
+      "fecha": "2026-12-11"
+    },
+    "https://files.cdn.printful.com/files/de4/de4d038476b8b7b5fff6304518e5d282_preview.png": {
+      "ok": false,
+      "tipo": "mockup_digital",
+      "motivo": "La camiseta presenta una textura artificial y plana, típica de un mockup digital donde el diseño ha sido superpuesto sobre una base genérica",
+      "puntos": 4.0,
+      "fecha": "2026-12-11"
+    },
+    "https://files.cdn.printful.com/files/c60/c6066cee8e0aafb6f4ed95a8cb75c1f8_preview.png": {
+      "ok": false,
+      "tipo": "mockup_digital",
+      "motivo": "Es un mockup digital evidente con un recorte poco natural y falta de integración realista de la prenda sobre el cuerpo.",
+      "puntos": 3.6,
+      "fecha": "2026-12-11"
+    },
+    "https://files.cdn.printful.com/files/7f1/7f1f01438458d427b6a26f0868a3281c_preview.png": {
+      "ok": false,
+      "tipo": "mockup_digital",
+      "motivo": "Es un mockup estándar donde el diseño del diamante se ve artificialmente superpuesto sobre la camiseta.",
+      "puntos": 5.6,
+      "fecha": "2026-12-11"
+    },
+    "https://files.cdn.printful.com/files/a2c/a2cda22a261a6203f6105321be7ed1bd_preview.png": {
+      "ok": false,
+      "tipo": "mockup_digital",
+      "motivo": "Es un mockup digital estándar con una iluminación artificial y plana que carece de la textura y profundidad de una fotografía real.",
+      "puntos": 3.4,
+      "fecha": "2026-12-11"
+    },
+    "https://files.cdn.printful.com/files/4cf/4cffbb7e990376ab5b0b9460cb3c72c2_preview.png": {
+      "ok": false,
+      "tipo": "mockup_digital",
+      "motivo": "Es un mockup digital plano sin texturas reales, pliegues ni iluminación fotográfica.",
+      "puntos": 2.0,
+      "fecha": "2026-12-11"
+    },
+    "https://files.cdn.printful.com/files/bc6/bc67f82b8888acaa4d5545d36e060d79_preview.png": {
+      "ok": false,
+      "tipo": "mockup_digital",
+      "motivo": "La camiseta presenta un diseño gráfico superpuesto que carece de la textura y las arrugas naturales de la tela.",
+      "puntos": 6.4,
+      "fecha": "2026-12-11"
+    },
+    "https://files.cdn.printful.com/files/e99/e99bac9c051614b92d08340f587bac75_preview.png": {
+      "ok": false,
+      "tipo": "mockup_digital",
+      "motivo": "Es un mockup digital plano que carece de texturas reales, pliegues naturales y profundidad fotográfica.",
+      "puntos": 2.0,
+      "fecha": "2026-12-11"
+    },
+    "https://dazmond.com/assets/products/shop/6ae3ae56dc672821aa36.jpg": {
+      "ok": false,
+      "tipo": "mockup_digital",
+      "motivo": "La prenda presenta un estampado artificialmente superpuesto que no sigue las arrugas ni la textura real de la tela.",
+      "puntos": 3.4,
+      "fecha": "2026-12-11"
+    },
+    "https://dazmond.com/assets/products/shop/73180da6fad97e1c351c.jpg": {
+      "ok": false,
+      "tipo": "mockup_digital",
+      "motivo": "Es un mockup digital plano con bordes recortados artificialmente y falta de texturas reales.",
+      "puntos": 2.0,
+      "fecha": "2026-12-11"
+    },
+    "https://dazmond.com/assets/products/shop/f2e3af41a92f29ea531b.jpg": {
+      "ok": false,
+      "tipo": "mockup_digital",
+      "motivo": "Es un render digital plano sin texturas reales, sombras ni volumen que denoten una fotografía.",
+      "puntos": 2.0,
+      "fecha": "2026-12-11"
+    },
+    "https://dazmond.com/assets/products/shop/99fba184c6adae437de2.jpg": {
+      "ok": false,
+      "tipo": "mockup_digital",
+      "motivo": "La prenda está claramente superpuesta de forma digital sobre la modelo, sin seguir la perspectiva ni las sombras naturales del cuerpo.",
+      "puntos": 2.0,
+      "fecha": "2026-12-11"
+    },
+    "https://images-api.printify.com/mockup/6b18a57c376416e7e3089f93/62327/3387/d-monogram-ii-mug.jpg?camera_label=front": {
+      "ok": false,
+      "tipo": "mockup_digital",
+      "motivo": "Es un render digital estándar de una taza con un patrón repetitivo aplicado artificialmente.",
+      "puntos": 2.6,
+      "fecha": "2026-12-11"
+    },
+    "https://images-api.printify.com/mockup/6b18a57c376416e7e3089f93/62327/3389/d-monogram-ii-mug.jpg?camera_label=right": {
+      "ok": false,
+      "tipo": "mockup_digital",
+      "motivo": "Es un render digital estándar de una taza con un patrón aplicado artificialmente.",
+      "puntos": 3.0,
+      "fecha": "2026-12-11"
+    },
+    "https://images-api.printify.com/mockup/6b18a57c376416e7e3089f93/62327/3391/d-monogram-ii-mug.jpg?camera_label=left": {
+      "ok": false,
+      "tipo": "mockup_digital",
+      "motivo": "Es un render digital estándar de una taza con un patrón repetitivo aplicado artificialmente.",
+      "puntos": 2.6,
+      "fecha": "2026-12-11"
+    },
+    "https://images-api.printify.com/mockup/6b18a57c376416e7e3089f93/62328/3388/d-monogram-ii-mug.jpg?camera_label=front": {
+      "ok": false,
+      "tipo": "mockup_digital",
+      "motivo": "Es un render digital estándar de un producto sin iluminación ni entorno real.",
+      "puntos": 2.0,
+      "fecha": "2026-12-11"
+    },
+    "https://files.cdn.printful.com/files/ad5/ad5d1a5e466d827e26eb5dad88781288_preview.png": {
+      "ok": false,
+      "tipo": "mockup_digital",
+      "motivo": "Es un mockup digital estándar donde el diseño del logo se ve artificialmente superpuesto sobre la prenda sin texturas ni pliegues realistas.",
+      "puntos": 3.6,
+      "fecha": "2026-12-11"
+    },
+    "https://dazmond.com/assets/products/shop/8815d7c7c4ceb5d93eb5.jpg": {
+      "ok": false,
+      "tipo": "mockup_digital",
+      "motivo": "Es un mockup digital plano y sintético que carece de texturas reales, pliegues naturales o iluminación fotográfica.",
+      "puntos": 2.0,
+      "fecha": "2026-12-11"
+    },
+    "https://dazmond.com/assets/products/shop/eb4937fbb0d91fd3a745.jpg": {
+      "ok": false,
+      "tipo": "mockup_digital",
+      "motivo": "Es un render digital plano sin texturas reales, pliegues naturales ni iluminación fotográfica.",
+      "puntos": 2.0,
+      "fecha": "2026-12-11"
+    },
+    "https://dazmond.com/assets/products/shop/0dcd07c9f66059196daa.jpg": {
+      "ok": false,
+      "tipo": "mockup_digital",
+      "motivo": "Es un mockup digital evidente donde el diseño de la prenda está superpuesto artificialmente sobre el cuerpo.",
+      "puntos": 2.6,
+      "fecha": "2026-12-11"
+    },
+    "https://dazmond.com/assets/products/shop/5898391e516e671fc699.jpg": {
+      "ok": false,
+      "tipo": "mockup_digital",
+      "motivo": "La prenda presenta una textura artificial y una integración poco realista con el cuerpo, típica de un mockup digital.",
+      "puntos": 3.6,
+      "fecha": "2026-12-11"
+    },
+    "https://dazmond.com/assets/products/shop/73865bac5faa5ad3f3b4.jpg": {
+      "ok": false,
+      "tipo": "otra",
+      "motivo": "La imagen es una creación generada por inteligencia artificial, no una fotografía real de una prenda física.",
+      "puntos": 6.4,
+      "fecha": "2026-12-11"
     }
   },
   "piezas": {
@@ -2830,6 +3033,135 @@
         "https://dazmond.com/assets/products/shop/18d7f558a99e2f2e4f24.jpg"
       ],
       "fecha": "2026-12-11"
+    },
+    "printful-357300210-black": {
+      "estado": "sin_foto",
+      "motivo": "Es un mockup digital estándar donde el diseño está superpuesto artific",
+      "fotos": [
+        "https://files.cdn.printful.com/files/098/09894ee51ffe47af6fe54ba00be93229_preview.png"
+      ],
+      "fecha": "2026-12-11"
+    },
+    "printful-351975513-black": {
+      "estado": "sin_foto",
+      "motivo": "La camiseta presenta una textura artificial y plana, típica de un mock",
+      "fotos": [
+        "https://files.cdn.printful.com/files/de4/de4d038476b8b7b5fff6304518e5d282_preview.png"
+      ],
+      "fecha": "2026-12-11"
+    },
+    "printful-374546151-black": {
+      "estado": "sin_foto",
+      "motivo": "Es un mockup digital evidente con un recorte poco natural y falta de i",
+      "fotos": [
+        "https://files.cdn.printful.com/files/c60/c6066cee8e0aafb6f4ed95a8cb75c1f8_preview.png"
+      ],
+      "fecha": "2026-12-11"
+    },
+    "printful-374547366-black": {
+      "estado": "sin_foto",
+      "motivo": "Es un mockup estándar donde el diseño del diamante se ve artificialmen",
+      "fotos": [
+        "https://files.cdn.printful.com/files/7f1/7f1f01438458d427b6a26f0868a3281c_preview.png"
+      ],
+      "fecha": "2026-12-11"
+    },
+    "printful-382652279-black": {
+      "estado": "sin_foto",
+      "motivo": "Es un mockup digital estándar con una iluminación artificial y plana q",
+      "fotos": [
+        "https://files.cdn.printful.com/files/a2c/a2cda22a261a6203f6105321be7ed1bd_preview.png"
+      ],
+      "fecha": "2026-12-11"
+    },
+    "printful-397235572-white-black": {
+      "estado": "sin_foto",
+      "motivo": "Es un mockup digital plano sin texturas reales, pliegues ni iluminació",
+      "fotos": [
+        "https://files.cdn.printful.com/files/4cf/4cffbb7e990376ab5b0b9460cb3c72c2_preview.png"
+      ],
+      "fecha": "2026-12-11"
+    },
+    "printful-374546782-solid-black-blend": {
+      "estado": "sin_foto",
+      "motivo": "La camiseta presenta un diseño gráfico superpuesto que carece de la te",
+      "fotos": [
+        "https://files.cdn.printful.com/files/bc6/bc67f82b8888acaa4d5545d36e060d79_preview.png"
+      ],
+      "fecha": "2026-12-11"
+    },
+    "printful-368904495-solid-black-blend": {
+      "estado": "sin_foto",
+      "motivo": "Es un mockup digital plano que carece de texturas reales, pliegues nat",
+      "fotos": [
+        "https://files.cdn.printful.com/files/e99/e99bac9c051614b92d08340f587bac75_preview.png"
+      ],
+      "fecha": "2026-12-11"
+    },
+    "shopify-ropa-interior-femenina-daz-art": {
+      "estado": "sin_foto",
+      "motivo": "La prenda presenta un estampado artificialmente superpuesto que no sig; Es un mockup digital plano con bordes recortados artificialmente y fal; Es un render digital plano sin texturas reales, sombras ni volumen que; La prenda está clarament",
+      "fotos": [
+        "https://dazmond.com/assets/products/shop/6ae3ae56dc672821aa36.jpg",
+        "https://dazmond.com/assets/products/shop/73180da6fad97e1c351c.jpg",
+        "https://dazmond.com/assets/products/shop/f2e3af41a92f29ea531b.jpg",
+        "https://dazmond.com/assets/products/shop/99fba184c6adae437de2.jpg"
+      ],
+      "fecha": "2026-12-11"
+    },
+    "shopify-design-women-s-long-sleeve-v-neck-ruffle-mini-dress-11": {
+      "estado": "ok",
+      "elegida": "https://dazmond.com/assets/products/shop/90b7dc6707721b052c2d.jpg",
+      "puntos": 9.0,
+      "fotos": [
+        "https://dazmond.com/assets/products/shop/90b7dc6707721b052c2d.jpg",
+        "https://dazmond.com/assets/products/shop/540e717bb4330666e968.jpg",
+        "https://dazmond.com/assets/products/shop/bf65196d2d0c65ad00b1.jpg",
+        "https://dazmond.com/assets/products/shop/4c7596a10fc0ec5f389d.jpg"
+      ],
+      "fecha": "2026-12-11"
+    },
+    "printify-6b18a57c376416e7e3089f93": {
+      "estado": "sin_foto",
+      "motivo": "Es un render digital estándar de una taza con un patrón repetitivo apl; Es un render digital estándar de una taza con un patrón aplicado artif; Es un render digital estándar de una taza con un patrón repetitivo apl; Es un render digital est",
+      "fotos": [
+        "https://images-api.printify.com/mockup/6b18a57c376416e7e3089f93/62327/3387/d-monogram-ii-mug.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b18a57c376416e7e3089f93/62327/3389/d-monogram-ii-mug.jpg?camera_label=right",
+        "https://images-api.printify.com/mockup/6b18a57c376416e7e3089f93/62327/3391/d-monogram-ii-mug.jpg?camera_label=left",
+        "https://images-api.printify.com/mockup/6b18a57c376416e7e3089f93/62328/3388/d-monogram-ii-mug.jpg?camera_label=front"
+      ],
+      "fecha": "2026-12-11"
+    },
+    "printful-357300009-black": {
+      "estado": "sin_foto",
+      "motivo": "Es un mockup digital estándar donde el diseño del logo se ve artificia",
+      "fotos": [
+        "https://files.cdn.printful.com/files/ad5/ad5d1a5e466d827e26eb5dad88781288_preview.png"
+      ],
+      "fecha": "2026-12-11"
+    },
+    "shopify-ropa-interior-femenina-daz-art-color": {
+      "estado": "sin_foto",
+      "motivo": "Es un mockup digital plano y sintético que carece de texturas reales, ; Es un render digital plano sin texturas reales, pliegues naturales ni ; Es un mockup digital evidente donde el diseño de la prenda está superp; La prenda presenta una t",
+      "fotos": [
+        "https://dazmond.com/assets/products/shop/8815d7c7c4ceb5d93eb5.jpg",
+        "https://dazmond.com/assets/products/shop/eb4937fbb0d91fd3a745.jpg",
+        "https://dazmond.com/assets/products/shop/0dcd07c9f66059196daa.jpg",
+        "https://dazmond.com/assets/products/shop/5898391e516e671fc699.jpg"
+      ],
+      "fecha": "2026-12-11"
+    },
+    "shopify-design-womens-cropped-fleece-jacket-2": {
+      "estado": "ok",
+      "elegida": "https://dazmond.com/assets/products/shop/2bdbceebafb67cd5102b.jpg",
+      "puntos": 10.0,
+      "fotos": [
+        "https://dazmond.com/assets/products/shop/86f3cf07095f495f1598.jpg",
+        "https://dazmond.com/assets/products/shop/2bdbceebafb67cd5102b.jpg",
+        "https://dazmond.com/assets/products/shop/3be34b46733a7b36e26e.jpg",
+        "https://dazmond.com/assets/products/shop/73865bac5faa5ad3f3b4.jpg"
+      ],
+      "fecha": "2026-12-11"
     }
   },
   "dias": {
@@ -2852,20 +3184,20 @@
       "sin_ia": 0
     },
     "2026-12-11": {
-      "miradas": 81,
-      "aprobadas": 27,
-      "rechazadas": 54,
-      "piezas_ok": 11,
-      "piezas_sin_foto": 22,
+      "miradas": 110,
+      "aprobadas": 34,
+      "rechazadas": 76,
+      "piezas_ok": 13,
+      "piezas_sin_foto": 34,
       "pendientes": 0,
       "sin_ia": 0
     }
   },
   "actualizado": "2026-12-11",
   "resumen": {
-    "aprobadas": 75,
-    "rechazadas": 187,
-    "piezas_con_foto": 31,
-    "piezas_sin_foto": 69
+    "aprobadas": 82,
+    "rechazadas": 209,
+    "piezas_con_foto": 33,
+    "piezas_sin_foto": 81
   }
 }
