@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-11 21:48 UTC",
+  "actualizado": "2026-12-11 22:33 UTC",
   "resumen": {
     "ok": 5,
     "bloqueado": 2,
@@ -30,29 +30,29 @@
     },
     "catalogo_google": {
       "estado": "ok",
-      "detalle": "Catálogo publicado con 7085 artículos por idioma; Google lee el mismo archivo. La auditoría (2026-12-11) dejó 3 fuera por errores graves.",
+      "detalle": "Catálogo publicado con 7050 artículos por idioma; Google lee el mismo archivo. La auditoría (2026-12-11) dejó 8 fuera por errores graves.",
       "solucion": "",
-      "desde": "2026-12-11T20:48Z",
-      "_huella": "494f52fb2797cf74|238890f999816932",
-      "_cambio": "2026-12-11T20:48Z",
+      "desde": "2026-12-11T22:33Z",
+      "_huella": "ea0e53f5e14ff04f|b781cb2c18bec763",
+      "_cambio": "2026-12-11T22:33Z",
       "nombre": "Catálogo de Google",
       "aviso": {}
     },
     "catalogo_bing": {
       "estado": "ok",
-      "detalle": "Catálogo publicado con 7085 artículos por idioma; Bing lee el mismo archivo. La auditoría (2026-12-11) dejó 3 fuera por errores graves.",
+      "detalle": "Catálogo publicado con 7050 artículos por idioma; Bing lee el mismo archivo. La auditoría (2026-12-11) dejó 8 fuera por errores graves.",
       "solucion": "",
-      "desde": "2026-12-11T20:48Z",
-      "_huella": "494f52fb2797cf74|238890f999816932",
-      "_cambio": "2026-12-11T20:48Z",
+      "desde": "2026-12-11T22:33Z",
+      "_huella": "ea0e53f5e14ff04f|b781cb2c18bec763",
+      "_cambio": "2026-12-11T22:33Z",
       "nombre": "Catálogo de Bing",
       "aviso": {}
     },
     "indexnow": {
       "estado": "ok",
-      "detalle": "Último aviso correcto el 10/12 (1352 páginas).",
+      "detalle": "Último aviso correcto el 11/12 (1287 páginas).",
       "solucion": "",
-      "desde": "2026-12-10T00:00Z",
+      "desde": "2026-12-11T00:00Z",
       "nombre": "Aviso a buscadores (IndexNow)",
       "aviso": {}
     },
@@ -66,9 +66,9 @@
     },
     "enlaces_pago": {
       "estado": "ok",
-      "detalle": "1572 enlaces vigentes; ninguno con problema.",
+      "detalle": "1578 enlaces vigentes; ninguno con problema.",
       "solucion": "",
-      "desde": "2026-12-10T21:13Z",
+      "desde": "2026-12-11T21:58Z",
       "nombre": "Enlaces de pago",
       "aviso": {}
     },
