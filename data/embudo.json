@@ -10,8 +10,8 @@
     "min_clics_reforzar": 2
   },
   "global_30d": {
-    "visitantes": 123,
-    "sesiones": 125,
+    "visitantes": 124,
+    "sesiones": 126,
     "fichas": 86,
     "carritos": 0,
     "clics_comprar": 0,
@@ -20,11 +20,11 @@
     "tasa_clic_a_venta": null,
     "intentos_sin_talla": 0,
     "dias_con_datos": 8,
-    "robots_30d": 8
+    "robots_30d": 9
   },
   "global_hoy": {
-    "visitantes": 2,
-    "sesiones": 2,
+    "visitantes": 3,
+    "sesiones": 3,
     "fichas": 0,
     "carritos": 0,
     "pagar": 0,
@@ -435,7 +435,7 @@
     }
   },
   "claves_ambiguas": 201,
-  "actualizado": "2026-12-12 21:49 UTC",
+  "actualizado": "2026-12-12 22:51 UTC",
   "fecha": "2026-12-12",
   "alerta_pago": {
     "ultimo_aviso": "",
@@ -743,15 +743,15 @@
     },
     {
       "fecha": "2026-12-12",
-      "visitantes": 2,
-      "sesiones": 2,
-      "paginas": 2,
+      "visitantes": 3,
+      "sesiones": 3,
+      "paginas": 3,
       "fichas": 0,
       "carritos": 0,
       "pagar": 0,
       "intentos": 0,
       "prod": {},
-      "robots": 4
+      "robots": 5
     }
   ]
 }
