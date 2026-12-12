@@ -1,9 +1,9 @@
 {
   "fecha": "2026-12-12",
   "totales": {
-    "productos_a_la_venta": 1075,
-    "articulos_catalogo_en": 7104,
-    "articulos_catalogo_es": 7104,
+    "productos_a_la_venta": 1078,
+    "articulos_catalogo_en": 7128,
+    "articulos_catalogo_es": 7128,
     "productos_con_error_grave": 8,
     "excluidos_del_catalogo": 8,
     "tipos_de_error_grave": 2,
@@ -137,7 +137,7 @@
     }
   },
   "redes": {
-    "revisadas_en_cola": 6,
+    "revisadas_en_cola": 5,
     "problemas": [
       {
         "cola": "2026-12-11-13",
@@ -148,7 +148,7 @@
       {
         "cola": "2026-12-12-1",
         "tipo": "revision_redes",
-        "detalle": "falta el nombre en inglés o en español de «Conjunto Deportivo Logo Firma · Negro»",
+        "detalle": "«Conjunto Deportivo Logo Firma · Negro» ya no está a la venta",
         "gravedad": "grave"
       }
     ]

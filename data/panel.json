@@ -1,15 +1,15 @@
 {
   "key": "",
   "owner": "891c8a9d330d7ced174a2a53929b4b26e365eca63e3fd0649e6c10ab07123735",
-  "updated": "2026-12-12 01:47 UTC",
+  "updated": "2026-12-12 02:47 UTC",
   "totals": {
     "catalogo": 2821,
-    "a_la_vista": 1076,
+    "a_la_vista": 1079,
     "disenos_a_la_vista": 683,
-    "ocultos": 1745,
+    "ocultos": 1742,
     "ia_revisados": 2755,
     "ia_pendientes": 0,
-    "con_boton_de_pago": 1076,
+    "con_boton_de_pago": 1079,
     "sin_boton_de_pago": 0,
     "seccion_dudosa": 0,
     "ventas_30_dias": 0,
@@ -17,7 +17,7 @@
     "fotos_de_campana": 0
   },
   "reasons": {
-    "Oculto": 378,
+    "Oculto": 375,
     "Vigilante": 3,
     "Archivado": 464,
     "Ya no está en el proveedor": 100,
@@ -38,8 +38,8 @@
       "ocultos": 904
     },
     "InterestPrint": {
-      "visibles": 134,
-      "ocultos": 323
+      "visibles": 137,
+      "ocultos": 320
     }
   },
   "guard": [
@@ -364,15 +364,6 @@
       "why": "Oculto"
     },
     {
-      "id": "interestprint-design-all-over-print-cropped-shirt-3",
-      "n": "Camiseta corta logo gema · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/7f3f55765e34da66e621.jpg",
-      "c": "mujer/camisas",
-      "pr": 21.99,
-      "why": "Oculto"
-    },
-    {
       "id": "interestprint-design-womens-crop-tank-top-4",
       "n": "Top corto monograma en blanco · Blanco",
       "s": "InterestPrint",
@@ -422,15 +413,6 @@
       "n": "Camiseta sin mangas Dazmond · Blanco",
       "s": "InterestPrint",
       "img": "assets/products/shop/debf27e718a1c9f25a6d.jpg",
-      "c": "hombre/camiseta",
-      "pr": 21.99,
-      "why": "Oculto"
-    },
-    {
-      "id": "interestprint-design-all-over-print-tank-top-bkrev1-3",
-      "n": "Camiseta sin mangas Dazmond · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/b602fb2d4059aa759a54.jpg",
       "c": "hombre/camiseta",
       "pr": 21.99,
       "why": "Oculto"
@@ -1651,15 +1633,6 @@
       "why": "Oculto"
     },
     {
-      "id": "interestprint-design-bikini-set-2071",
-      "n": "Bikini de lazo monograma · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/13a50048f1c64668a715.jpg",
-      "c": "mujer/conjuntos",
-      "pr": 25.99,
-      "why": "Oculto"
-    },
-    {
       "id": "interestprint-design-womens-lace-trim-bodycon-mini-dress",
       "n": "Vestido Mini Encaje Silueta",
       "s": "InterestPrint",
@@ -2047,6 +2020,15 @@
       "why": "Oculto"
     },
     {
+      "id": "shopify-design-womens-boxer-briefmade-in-usa-2",
+      "n": "Conjunto Deportivo Logo Firma · Negro",
+      "s": "Shopify",
+      "img": "assets/products/shop/5a66843cbe90378815bb.jpg",
+      "c": "mujer/conjuntos",
+      "pr": 28.99,
+      "why": "Oculto"
+    },
+    {
       "id": "interestprint-design-mens-sleeveless-suit-vest-2",
       "n": "Chaleco de Sastrería Clásico · Blanco",
       "s": "InterestPrint",
@@ -2303,15 +2285,6 @@
       "n": "Camisa Hawaiana Geométrica Rosa DAZ para hombre · Beige",
       "s": "Shopify",
       "img": "assets/products/shop/7f3de926248c7367b3ff.jpg",
-      "c": "mujer/camisas",
-      "pr": 37.99,
-      "why": "Oculto"
-    },
-    {
-      "id": "shopify-watercolor-hand-drawn-flowers-of-sakura-on-white-background-seamless-393637981-jpg-womens-all-over-print-hawaiian-shirt-model-t58-2made-in-queens",
-      "n": "Camisa Hawaiana Geométrica Rosa DAZ · Blanco y Rosa",
-      "s": "Shopify",
-      "img": "assets/products/shop/985f4b772c00d1129665.jpg",
       "c": "mujer/camisas",
       "pr": 37.99,
       "why": "Oculto"
@@ -15896,12 +15869,12 @@
     "CSV leído: telegram.csv",
     "Printify: 232 piezas leídas",
     "Printful: 769 piezas (0 actualizadas ahora)",
-    "⏱ lectura de proveedores: 22 s",
-    "Productos en catálogo: 2821 · a la vista: 1079 · archivados: 1364",
+    "⏱ lectura de proveedores: 23 s",
+    "Productos en catálogo: 2821 · a la vista: 1082 · archivados: 1364",
     "⏱ catálogo, precios y limpieza: 0 s",
     "Stripe: ventas leídas de 0 productos",
     "Firebase: visitas leídas de 2674 piezas",
-    "⏱ ventas, visitas y cupones: 3 s",
+    "⏱ ventas, visitas y cupones: 4 s",
     "Campaña activa: gala-invierno · 550 ofertas · 24 regalos",
     "⏱ revisión con IA: 0 s",
     "⏱ vigilante: 0 s",
