@@ -56,7 +56,7 @@ Este paquete solo prepara los canales. Hasta que tú los conectes en Pinterest, 
 - Women's Matching Sets (23 piezas): https://dazmond.com/feeds/rss/collection-matching-sets-women.xml
 - Men's Hoodies & Sweatshirts (44 piezas): https://dazmond.com/feeds/rss/collection-hoodies-men.xml
 - Women's Hoodies & Sweatshirts (8 piezas): https://dazmond.com/feeds/rss/collection-hoodies-women.xml
-- Women's T-Shirts & Tops (29 piezas): https://dazmond.com/feeds/rss/collection-t-shirts-women.xml
+- Women's T-Shirts & Tops (28 piezas): https://dazmond.com/feeds/rss/collection-t-shirts-women.xml
 - Women's Shirts (7 piezas): https://dazmond.com/feeds/rss/collection-shirts-women.xml
 - Men's Joggers & Sweatpants (23 piezas): https://dazmond.com/feeds/rss/collection-joggers-men.xml
 - Women's Joggers & Sweatpants (17 piezas): https://dazmond.com/feeds/rss/collection-joggers-women.xml
@@ -74,7 +74,7 @@ Este paquete solo prepara los canales. Hasta que tú los conectes en Pinterest, 
 - Men's Black T-Shirts (32 piezas): https://dazmond.com/feeds/rss/collection-black-t-shirts-men.xml
 - Men's White T-Shirts (27 piezas): https://dazmond.com/feeds/rss/collection-white-t-shirts-men.xml
 - Women's Black T-Shirts & Tops (10 piezas): https://dazmond.com/feeds/rss/collection-black-t-shirts-women.xml
-- Women's White T-Shirts & Tops (24 piezas): https://dazmond.com/feeds/rss/collection-white-t-shirts-women.xml
+- Women's White T-Shirts & Tops (23 piezas): https://dazmond.com/feeds/rss/collection-white-t-shirts-women.xml
 - Men's White Shirts (33 piezas): https://dazmond.com/feeds/rss/collection-white-shirts-men.xml
 - Men's Black Polo Shirts (11 piezas): https://dazmond.com/feeds/rss/collection-black-polos-men.xml
 - Men's White Polo Shirts (9 piezas): https://dazmond.com/feeds/rss/collection-white-polos-men.xml

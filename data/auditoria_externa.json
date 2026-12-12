@@ -88,8 +88,8 @@
     },
     "titulo_idioma_dudoso": {
       "gravedad": "aviso",
-      "articulos": 91,
-      "productos": 16,
+      "articulos": 82,
+      "productos": 15,
       "ids": [
         "printful-382149130",
         "shopify-vaso-de-chupito-daz-1-5-oz",
@@ -105,8 +105,7 @@
         "printful-355648860-denim-blue",
         "printful-355648860-garnet-red",
         "shopify-abstract-rainbow-art-jpg-mens-blazer-model-h64",
-        "shopify-un-logo-de-diamante-en-negro-y-dorado-lujo-arte-simple-complejo-removebg-preview-mens-blazer-model-h64",
-        "shopify-white-marble-wall-texture-background-jpg-mens-blazer-model-h64"
+        "shopify-un-logo-de-diamante-en-negro-y-dorado-lujo-arte-simple-complejo-removebg-preview-mens-blazer-model-h64"
       ],
       "ejemplos": [
         {
@@ -139,7 +138,20 @@
   },
   "redes": {
     "revisadas_en_cola": 6,
-    "problemas": []
+    "problemas": [
+      {
+        "cola": "2026-12-11-13",
+        "tipo": "revision_redes",
+        "detalle": "falta el nombre en inglés o en español de «Vestido Maxi de Cuello Alto Mármol»",
+        "gravedad": "grave"
+      },
+      {
+        "cola": "2026-12-12-1",
+        "tipo": "revision_redes",
+        "detalle": "falta el nombre en inglés o en español de «Conjunto Deportivo Logo Firma · Negro»",
+        "gravedad": "grave"
+      }
+    ]
   },
   "excluir_feed": [
     "printify-6b08d1e9edc552ae3508a8f0",
