@@ -1,9 +1,9 @@
 {
   "fecha": "2026-12-12",
   "totales": {
-    "productos_a_la_venta": 1078,
-    "articulos_catalogo_en": 7128,
-    "articulos_catalogo_es": 7128,
+    "productos_a_la_venta": 1079,
+    "articulos_catalogo_en": 7134,
+    "articulos_catalogo_es": 7134,
     "productos_con_error_grave": 8,
     "excluidos_del_catalogo": 8,
     "tipos_de_error_grave": 2,
@@ -139,6 +139,12 @@
   "redes": {
     "revisadas_en_cola": 5,
     "problemas": [
+      {
+        "cola": "2026-12-11-13",
+        "tipo": "revision_redes",
+        "detalle": "«Calzoncillo Estilo Bikini Negro» ya no está a la venta",
+        "gravedad": "grave"
+      },
       {
         "cola": "2026-12-11-13",
         "tipo": "revision_redes",

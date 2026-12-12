@@ -1,15 +1,36 @@
 {
   "fecha": "2026-12-12",
   "ultimo": {
-    "paginas_revisadas": 1344,
-    "enlaces_locales": 44728,
-    "enlaces_rotos": 0,
-    "destinos_rotos": 0,
+    "paginas_revisadas": 1345,
+    "enlaces_locales": 44741,
+    "enlaces_rotos": 4,
+    "destinos_rotos": 4,
     "sitemap_quitadas": 0,
-    "sitemap_total": 1361
+    "sitemap_total": 1362
   },
   "detalle": {
-    "destinos_rotos": {}
+    "destinos_rotos": {
+      "shop/womens-polo-shirts": {
+        "tipo": "a",
+        "paginas": 1,
+        "ejemplo": "index.html"
+      },
+      "collections/shorts-women": {
+        "tipo": "a",
+        "paginas": 1,
+        "ejemplo": "index.html"
+      },
+      "collections/hats-men": {
+        "tipo": "a",
+        "paginas": 1,
+        "ejemplo": "index.html"
+      },
+      "collections/pajamas-women": {
+        "tipo": "a",
+        "paginas": 1,
+        "ejemplo": "index.html"
+      }
+    }
   },
   "historico": [
     {
@@ -49,12 +70,12 @@
       "fecha": "2026-12-11"
     },
     {
-      "paginas_revisadas": 1344,
-      "enlaces_locales": 44728,
-      "enlaces_rotos": 0,
-      "destinos_rotos": 0,
+      "paginas_revisadas": 1345,
+      "enlaces_locales": 44741,
+      "enlaces_rotos": 4,
+      "destinos_rotos": 4,
       "sitemap_quitadas": 0,
-      "sitemap_total": 1361,
+      "sitemap_total": 1362,
       "fecha": "2026-12-12"
     }
   ]

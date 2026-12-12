@@ -636,6 +636,41 @@
       "motivo": "La imagen presenta una modelo real con iluminación profesional y una composición de alta calidad, aunque el patrón de estrellas sugiere un o",
       "puntos": 8.4,
       "fecha": "2026-12-11"
+    },
+    "https://dazmond.com/assets/products/shop/91f00ed006a5e3313796.jpg": {
+      "ok": true,
+      "tipo": "foto_prenda_puesta",
+      "motivo": "La imagen presenta una composición profesional con iluminación natural y texturas realistas que cumplen con los estándares de la marca.",
+      "puntos": 9.0,
+      "fecha": "2026-12-12"
+    },
+    "https://dazmond.com/assets/products/shop/9e76932bde9f1f6caff2.jpg": {
+      "ok": true,
+      "tipo": "foto_prenda_puesta",
+      "motivo": "La imagen muestra una modelo real con iluminación profesional y una composición de alta calidad.",
+      "puntos": 9.0,
+      "fecha": "2026-12-12"
+    },
+    "https://dazmond.com/assets/products/shop/071a92ba2732b8aecb68.jpg": {
+      "ok": true,
+      "tipo": "foto_prenda_puesta",
+      "motivo": "Es una fotografía profesional de alta calidad que muestra el producto de manera natural sobre una modelo.",
+      "puntos": 9.0,
+      "fecha": "2026-12-12"
+    },
+    "https://dazmond.com/assets/products/shop/a59f33d88e1997853f29.jpg": {
+      "ok": true,
+      "tipo": "foto_prenda_puesta",
+      "motivo": "La imagen presenta una composición profesional con iluminación natural coherente y una integración realista de la prenda sobre la modelo.",
+      "puntos": 9.0,
+      "fecha": "2026-12-12"
+    },
+    "https://dazmond.com/assets/products/shop/0d7f12ab89759e461512.jpg": {
+      "ok": true,
+      "tipo": "foto_prenda_puesta",
+      "motivo": "La imagen muestra una prenda puesta en una modelo con una iluminación y entorno realistas.",
+      "puntos": 8.0,
+      "fecha": "2026-12-12"
     }
   },
   "rechazadas": {
@@ -2234,6 +2269,195 @@
       "motivo": "La imagen presenta una iluminación artificial y una textura de tela poco realista, típica de una generación por IA.",
       "puntos": 3.6,
       "fecha": "2026-12-11"
+    },
+    "https://images-api.printify.com/mockup/6b06674262f038c4f00afba4/75685/24428/conjunto-de-pijama-corto-daz-para-mujer.jpg?camera_label=front": {
+      "ok": false,
+      "tipo": "render_plano",
+      "motivo": "Es un render digital plano que carece de texturas reales, sombras naturales y volumen de una prenda física.",
+      "puntos": 1.4,
+      "fecha": "2026-12-12"
+    },
+    "https://images-api.printify.com/mockup/6b06674262f038c4f00afba4/75685/24433/conjunto-de-pijama-corto-daz-para-mujer.jpg?camera_label=back": {
+      "ok": false,
+      "tipo": "mockup_digital",
+      "motivo": "Es un mockup digital evidente con una disposición plana y artificial de las prendas.",
+      "puntos": 2.0,
+      "fecha": "2026-12-12"
+    },
+    "https://images-api.printify.com/mockup/6b06674262f038c4f00afba4/75685/24404/conjunto-de-pijama-corto-daz-para-mujer.jpg?camera_label=close-up": {
+      "ok": false,
+      "tipo": "mockup_digital",
+      "motivo": "Es un mockup digital evidente donde el diseño está superpuesto artificialmente sobre la prenda sin texturas ni pliegues reales.",
+      "puntos": 2.0,
+      "fecha": "2026-12-12"
+    },
+    "https://images-api.printify.com/mockup/6b06674262f038c4f00afba4/75685/24390/conjunto-de-pijama-corto-daz-para-mujer.jpg?camera_label=on-person-front": {
+      "ok": false,
+      "tipo": "mockup_digital",
+      "motivo": "Es un mockup digital evidente donde el diseño está superpuesto artificialmente sobre la ropa sin seguir las arrugas ni la textura real de la",
+      "puntos": 2.6,
+      "fecha": "2026-12-12"
+    },
+    "https://images-api.printify.com/mockup/6b0667499a7ef0f8180ceea5/75685/24428/conjunto-de-pijama-corto-daz-para-mujer.jpg?camera_label=front": {
+      "ok": false,
+      "tipo": "mockup_digital",
+      "motivo": "Es un mockup digital evidente con una textura de tela artificial y falta de volumen real.",
+      "puntos": 2.0,
+      "fecha": "2026-12-12"
+    },
+    "https://images-api.printify.com/mockup/6b0667499a7ef0f8180ceea5/75685/24433/conjunto-de-pijama-corto-daz-para-mujer.jpg?camera_label=back": {
+      "ok": false,
+      "tipo": "render_plano",
+      "motivo": "Es un render digital plano sin texturas reales, pliegues naturales ni iluminación fotográfica.",
+      "puntos": 2.0,
+      "fecha": "2026-12-12"
+    },
+    "https://images-api.printify.com/mockup/6b0667499a7ef0f8180ceea5/75685/24404/conjunto-de-pijama-corto-daz-para-mujer.jpg?camera_label=close-up": {
+      "ok": false,
+      "tipo": "mockup_digital",
+      "motivo": "Es un mockup digital evidente con un patrón de mariposas aplicado artificialmente sobre una plantilla de ropa sin texturas ni pliegues reale",
+      "puntos": 2.0,
+      "fecha": "2026-12-12"
+    },
+    "https://images-api.printify.com/mockup/6b0667499a7ef0f8180ceea5/75685/24390/conjunto-de-pijama-corto-daz-para-mujer.jpg?camera_label=on-person-front": {
+      "ok": false,
+      "tipo": "mockup_digital",
+      "motivo": "Es un mockup digital evidente donde el estampado de mariposas se ve artificialmente aplicado sobre la prenda sin seguir las arrugas naturale",
+      "puntos": 3.0,
+      "fecha": "2026-12-12"
+    },
+    "https://images-api.printify.com/mockup/6b0667479a7ef0f8180ceea2/75685/24428/conjunto-de-pijama-corto-daz-para-mujer.jpg?camera_label=front": {
+      "ok": false,
+      "tipo": "mockup_digital",
+      "motivo": "Es un mockup digital evidente con un diseño plano sobre una plantilla de ropa sin texturas ni sombras realistas.",
+      "puntos": 2.0,
+      "fecha": "2026-12-12"
+    },
+    "https://images-api.printify.com/mockup/6b0667479a7ef0f8180ceea2/75685/24433/conjunto-de-pijama-corto-daz-para-mujer.jpg?camera_label=back": {
+      "ok": false,
+      "tipo": "mockup_digital",
+      "motivo": "Es un mockup digital plano y artificial que carece de texturas reales, pliegues naturales o iluminación fotográfica.",
+      "puntos": 1.0,
+      "fecha": "2026-12-12"
+    },
+    "https://images-api.printify.com/mockup/6b0667479a7ef0f8180ceea2/75685/24404/conjunto-de-pijama-corto-daz-para-mujer.jpg?camera_label=close-up": {
+      "ok": false,
+      "tipo": "mockup_digital",
+      "motivo": "Es un mockup digital evidente con un patrón repetitivo aplicado artificialmente sobre la prenda.",
+      "puntos": 2.0,
+      "fecha": "2026-12-12"
+    },
+    "https://images-api.printify.com/mockup/6b0667479a7ef0f8180ceea2/75685/24390/conjunto-de-pijama-corto-daz-para-mujer.jpg?camera_label=on-person-front": {
+      "ok": false,
+      "tipo": "mockup_digital",
+      "motivo": "Es un mockup digital evidente donde el diseño de los diamantes está superpuesto artificialmente sobre la ropa sin seguir las arrugas natural",
+      "puntos": 2.6,
+      "fecha": "2026-12-12"
+    },
+    "https://dazmond.com/assets/products/shop/a656b47715bac8bfbc8d.jpg": {
+      "ok": false,
+      "tipo": "mockup_digital",
+      "motivo": "Es un mockup digital evidente donde el diseño del diamante está superpuesto artificialmente sobre la prenda sin textura ni integración real.",
+      "puntos": 2.6,
+      "fecha": "2026-12-12"
+    },
+    "https://dazmond.com/assets/products/shop/b7c2c8e8640080ee8849.jpg": {
+      "ok": false,
+      "tipo": "mockup_digital",
+      "motivo": "La prenda presenta un aspecto artificial y plano, con un borde recortado poco natural sobre el cuerpo.",
+      "puntos": 2.6,
+      "fecha": "2026-12-12"
+    },
+    "https://dazmond.com/assets/products/shop/a0cd93d4f8d1e488e7a7.jpg": {
+      "ok": false,
+      "tipo": "mockup_digital",
+      "motivo": "La prenda presenta un diseño gráfico superpuesto artificialmente que no sigue las texturas ni los pliegues naturales de la tela.",
+      "puntos": 2.6,
+      "fecha": "2026-12-12"
+    },
+    "https://dazmond.com/assets/products/shop/9fce789d35ddc05cc238.jpg": {
+      "ok": false,
+      "tipo": "mockup_digital",
+      "motivo": "Es un mockup digital plano y artificial que carece de texturas reales, pliegues naturales o iluminación fotográfica.",
+      "puntos": 2.0,
+      "fecha": "2026-12-12"
+    },
+    "https://dazmond.com/assets/products/shop/e2c5b4ee256b82735b0a.jpg": {
+      "ok": false,
+      "tipo": "mockup_digital",
+      "motivo": "La prenda presenta una textura artificial y una integración poco natural con el cuerpo, típica de un montaje digital.",
+      "puntos": 3.6,
+      "fecha": "2026-12-12"
+    },
+    "https://dazmond.com/assets/products/shop/644717473f7f69e58209.jpg": {
+      "ok": false,
+      "tipo": "mockup_digital",
+      "motivo": "Es un mockup digital evidente con una textura de tela artificial y falta de volumen o sombras reales.",
+      "puntos": 2.0,
+      "fecha": "2026-12-12"
+    },
+    "https://dazmond.com/assets/products/shop/4f941f956203f53d4fdb.jpg": {
+      "ok": false,
+      "tipo": "mockup_digital",
+      "motivo": "Es un mockup digital evidente con una textura de tela artificial y falta de volumen o sombras realistas.",
+      "puntos": 2.0,
+      "fecha": "2026-12-12"
+    },
+    "https://dazmond.com/assets/products/shop/46640562cceaa74fbbaa.jpg": {
+      "ok": false,
+      "tipo": "mockup_digital",
+      "motivo": "Es un mockup digital estándar con una textura de tela artificial y falta de profundidad real.",
+      "puntos": 2.6,
+      "fecha": "2026-12-12"
+    },
+    "https://dazmond.com/assets/products/shop/3fec53691949a52b7744.jpg": {
+      "ok": false,
+      "tipo": "mockup_digital",
+      "motivo": "Es un mockup digital estándar con una textura de tela artificial y falta de sombras naturales.",
+      "puntos": 3.0,
+      "fecha": "2026-12-12"
+    },
+    "https://dazmond.com/assets/products/shop/d08d2bd3f10af7a5b71a.jpg": {
+      "ok": false,
+      "tipo": "mockup_digital",
+      "motivo": "Es una plantilla digital estándar de camiseta sin textura real ni contexto fotográfico.",
+      "puntos": 2.0,
+      "fecha": "2026-12-12"
+    },
+    "https://dazmond.com/assets/products/shop/2dc60a101a7e76a9bb81.jpg": {
+      "ok": false,
+      "tipo": "mockup_digital",
+      "motivo": "Es una plantilla digital estándar de camiseta sin textura real ni presencia de una persona.",
+      "puntos": 2.0,
+      "fecha": "2026-12-12"
+    },
+    "https://dazmond.com/assets/products/shop/bc55dc85449d24839f69.jpg": {
+      "ok": false,
+      "tipo": "mockup_digital",
+      "motivo": "El estampado del vestido parece superpuesto digitalmente sobre la prenda, careciendo de la textura y el comportamiento natural de la tela.",
+      "puntos": 4.4,
+      "fecha": "2026-12-12"
+    },
+    "https://dazmond.com/assets/products/shop/a82a5bfe4607405f26c5.jpg": {
+      "ok": false,
+      "tipo": "mockup_digital",
+      "motivo": "El estampado del vestido presenta una distorsión antinatural y una falta de interacción realista con los pliegues del tejido, lo que indica ",
+      "puntos": 4.4,
+      "fecha": "2026-12-12"
+    },
+    "https://dazmond.com/assets/products/shop/251a2c630827be83b000.jpg": {
+      "ok": false,
+      "tipo": "mockup_digital",
+      "motivo": "La prenda presenta un estampado digital plano que no sigue las formas ni los pliegues naturales del cuerpo, evidenciando un montaje digital.",
+      "puntos": 3.0,
+      "fecha": "2026-12-12"
+    },
+    "https://dazmond.com/assets/products/shop/6d9be61e1058561da80d.jpg": {
+      "ok": false,
+      "tipo": "mockup_digital",
+      "motivo": "La prenda presenta un estampado digital plano que no sigue las formas ni pliegues naturales del cuerpo, y se observa un recorte artificial a",
+      "puntos": 3.6,
+      "fecha": "2026-12-12"
     }
   },
   "piezas": {
@@ -3438,6 +3662,97 @@
         "https://dazmond.com/assets/products/shop/6607e46dc71031173496.jpg"
       ],
       "fecha": "2026-12-11"
+    },
+    "printify-6b06674262f038c4f00afba4": {
+      "estado": "sin_foto",
+      "motivo": "Es un render digital plano que carece de texturas reales, sombras natu; Es un mockup digital evidente con una disposición plana y artificial d; Es un mockup digital evidente donde el diseño está superpuesto artific; Es un mockup digital evi",
+      "fotos": [
+        "https://images-api.printify.com/mockup/6b06674262f038c4f00afba4/75685/24428/conjunto-de-pijama-corto-daz-para-mujer.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b06674262f038c4f00afba4/75685/24433/conjunto-de-pijama-corto-daz-para-mujer.jpg?camera_label=back",
+        "https://images-api.printify.com/mockup/6b06674262f038c4f00afba4/75685/24404/conjunto-de-pijama-corto-daz-para-mujer.jpg?camera_label=close-up",
+        "https://images-api.printify.com/mockup/6b06674262f038c4f00afba4/75685/24390/conjunto-de-pijama-corto-daz-para-mujer.jpg?camera_label=on-person-front"
+      ],
+      "fecha": "2026-12-12"
+    },
+    "printify-6b0667499a7ef0f8180ceea5": {
+      "estado": "sin_foto",
+      "motivo": "Es un mockup digital evidente con una textura de tela artificial y fal; Es un render digital plano sin texturas reales, pliegues naturales ni ; Es un mockup digital evidente con un patrón de mariposas aplicado arti; Es un mockup digital evi",
+      "fotos": [
+        "https://images-api.printify.com/mockup/6b0667499a7ef0f8180ceea5/75685/24428/conjunto-de-pijama-corto-daz-para-mujer.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b0667499a7ef0f8180ceea5/75685/24433/conjunto-de-pijama-corto-daz-para-mujer.jpg?camera_label=back",
+        "https://images-api.printify.com/mockup/6b0667499a7ef0f8180ceea5/75685/24404/conjunto-de-pijama-corto-daz-para-mujer.jpg?camera_label=close-up",
+        "https://images-api.printify.com/mockup/6b0667499a7ef0f8180ceea5/75685/24390/conjunto-de-pijama-corto-daz-para-mujer.jpg?camera_label=on-person-front"
+      ],
+      "fecha": "2026-12-12"
+    },
+    "printify-6b0667479a7ef0f8180ceea2": {
+      "estado": "sin_foto",
+      "motivo": "Es un mockup digital evidente con un diseño plano sobre una plantilla ; Es un mockup digital plano y artificial que carece de texturas reales,; Es un mockup digital evidente con un patrón repetitivo aplicado artifi; Es un mockup digital evi",
+      "fotos": [
+        "https://images-api.printify.com/mockup/6b0667479a7ef0f8180ceea2/75685/24428/conjunto-de-pijama-corto-daz-para-mujer.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b0667479a7ef0f8180ceea2/75685/24433/conjunto-de-pijama-corto-daz-para-mujer.jpg?camera_label=back",
+        "https://images-api.printify.com/mockup/6b0667479a7ef0f8180ceea2/75685/24404/conjunto-de-pijama-corto-daz-para-mujer.jpg?camera_label=close-up",
+        "https://images-api.printify.com/mockup/6b0667479a7ef0f8180ceea2/75685/24390/conjunto-de-pijama-corto-daz-para-mujer.jpg?camera_label=on-person-front"
+      ],
+      "fecha": "2026-12-12"
+    },
+    "shopify-design-womens-seamless-underwearmade-in-usa-1": {
+      "estado": "sin_foto",
+      "motivo": "Es un mockup digital evidente donde el diseño del diamante está superp; La prenda presenta un aspecto artificial y plano, con un borde recorta; La prenda presenta un diseño gráfico superpuesto artificialmente que n; Es un mockup digital pla",
+      "fotos": [
+        "https://dazmond.com/assets/products/shop/a656b47715bac8bfbc8d.jpg",
+        "https://dazmond.com/assets/products/shop/b7c2c8e8640080ee8849.jpg",
+        "https://dazmond.com/assets/products/shop/a0cd93d4f8d1e488e7a7.jpg",
+        "https://dazmond.com/assets/products/shop/9fce789d35ddc05cc238.jpg"
+      ],
+      "fecha": "2026-12-12"
+    },
+    "shopify-tangas-de-mujer-daz": {
+      "estado": "ok",
+      "elegida": "https://dazmond.com/assets/products/shop/91f00ed006a5e3313796.jpg",
+      "puntos": 9.0,
+      "fotos": [
+        "https://dazmond.com/assets/products/shop/e2c5b4ee256b82735b0a.jpg",
+        "https://dazmond.com/assets/products/shop/91f00ed006a5e3313796.jpg",
+        "https://dazmond.com/assets/products/shop/644717473f7f69e58209.jpg",
+        "https://dazmond.com/assets/products/shop/4f941f956203f53d4fdb.jpg"
+      ],
+      "fecha": "2026-12-12"
+    },
+    "shopify-camiseta-daz-de-moda-ligera-para-hombre-negro": {
+      "estado": "sin_foto",
+      "motivo": "Es un mockup digital estándar con una textura de tela artificial y fal; Es un mockup digital estándar con una textura de tela artificial y fal; Es una plantilla digital estándar de camiseta sin textura real ni cont; Es una plantilla digital",
+      "fotos": [
+        "https://dazmond.com/assets/products/shop/46640562cceaa74fbbaa.jpg",
+        "https://dazmond.com/assets/products/shop/3fec53691949a52b7744.jpg",
+        "https://dazmond.com/assets/products/shop/d08d2bd3f10af7a5b71a.jpg",
+        "https://dazmond.com/assets/products/shop/2dc60a101a7e76a9bb81.jpg"
+      ],
+      "fecha": "2026-12-12"
+    },
+    "shopify-design-womens-long-sleeve-dress-2": {
+      "estado": "ok",
+      "elegida": "https://dazmond.com/assets/products/shop/9e76932bde9f1f6caff2.jpg",
+      "puntos": 9.0,
+      "fotos": [
+        "https://dazmond.com/assets/products/shop/bc55dc85449d24839f69.jpg",
+        "https://dazmond.com/assets/products/shop/9e76932bde9f1f6caff2.jpg",
+        "https://dazmond.com/assets/products/shop/a82a5bfe4607405f26c5.jpg",
+        "https://dazmond.com/assets/products/shop/071a92ba2732b8aecb68.jpg"
+      ],
+      "fecha": "2026-12-12"
+    },
+    "shopify-design-baggy-suspender-jumpsuit-3": {
+      "estado": "ok",
+      "elegida": "https://dazmond.com/assets/products/shop/a59f33d88e1997853f29.jpg",
+      "puntos": 9.0,
+      "fotos": [
+        "https://dazmond.com/assets/products/shop/251a2c630827be83b000.jpg",
+        "https://dazmond.com/assets/products/shop/6d9be61e1058561da80d.jpg",
+        "https://dazmond.com/assets/products/shop/a59f33d88e1997853f29.jpg",
+        "https://dazmond.com/assets/products/shop/0d7f12ab89759e461512.jpg"
+      ],
+      "fecha": "2026-12-12"
     }
   },
   "dias": {
@@ -3467,13 +3782,22 @@
       "piezas_sin_foto": 38,
       "pendientes": 0,
       "sin_ia": 0
+    },
+    "2026-12-12": {
+      "miradas": 32,
+      "aprobadas": 5,
+      "rechazadas": 27,
+      "piezas_ok": 3,
+      "piezas_sin_foto": 5,
+      "pendientes": 0,
+      "sin_ia": 0
     }
   },
-  "actualizado": "2026-12-11",
+  "actualizado": "2026-12-12",
   "resumen": {
-    "aprobadas": 91,
-    "rechazadas": 228,
-    "piezas_con_foto": 36,
-    "piezas_sin_foto": 85
+    "aprobadas": 96,
+    "rechazadas": 255,
+    "piezas_con_foto": 39,
+    "piezas_sin_foto": 90
   }
 }
