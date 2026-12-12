@@ -10,8 +10,8 @@
     "min_clics_reforzar": 2
   },
   "global_30d": {
-    "visitantes": 121,
-    "sesiones": 123,
+    "visitantes": 122,
+    "sesiones": 124,
     "fichas": 86,
     "carritos": 0,
     "clics_comprar": 0,
@@ -19,12 +19,12 @@
     "tasa_ficha_a_clic": 0.0,
     "tasa_clic_a_venta": null,
     "intentos_sin_talla": 0,
-    "dias_con_datos": 7,
-    "robots_30d": 4
+    "dias_con_datos": 8,
+    "robots_30d": 6
   },
   "global_hoy": {
-    "visitantes": 0,
-    "sesiones": 0,
+    "visitantes": 1,
+    "sesiones": 1,
     "fichas": 0,
     "carritos": 0,
     "pagar": 0,
@@ -116,7 +116,7 @@
       "carritos": 0,
       "clics_comprar": 0,
       "ventas_30d": 0,
-      "vistas_7d": 7,
+      "vistas_7d": 1,
       "clics_7d": 0,
       "tasa_clic": 0.0,
       "tasa_compra": null
@@ -435,7 +435,7 @@
     }
   },
   "claves_ambiguas": 201,
-  "actualizado": "2026-12-12 00:55 UTC",
+  "actualizado": "2026-12-12 01:49 UTC",
   "fecha": "2026-12-12",
   "alerta_pago": {
     "ultimo_aviso": "",
@@ -740,6 +740,18 @@
       "intentos": 0,
       "prod": {},
       "robots": 4
+    },
+    {
+      "fecha": "2026-12-12",
+      "visitantes": 1,
+      "sesiones": 1,
+      "paginas": 1,
+      "fichas": 0,
+      "carritos": 0,
+      "pagar": 0,
+      "intentos": 0,
+      "prod": {},
+      "robots": 2
     }
   ]
 }
