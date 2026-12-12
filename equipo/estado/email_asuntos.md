@@ -9,7 +9,7 @@
 - The Dark Stellar Bikini is back
 - Home Decor worth your time
 - A quiet favorite: Midnight Botanical Skater Skirt
-- Silk Velvet Blouse — just landed
+- Geometric Linear Silk Blouse — just landed
 - Our pick of the week: Celestial Asymmetry Blouse
 - How to wear the Sapphire Kisses & Diamonds Briefs
 - New: Stellar Nexus Asymmetrical Shirt

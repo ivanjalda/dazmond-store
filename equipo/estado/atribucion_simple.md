@@ -1,14 +1,14 @@
 # Atribuidor de visitas por canal
 
-**119 visitas en 7 días; canal principal: facebook (48 %); 1 % llega con UTM propia.**
+**118 visitas en 7 días; canal principal: directo (50 %); 1 % llega con UTM propia.**
 
 ## Acciones
-- Etiquetar con UTM los enlaces de «facebook»
+- Etiquetar con UTM los enlaces de «directo»
 
 | Canal | Visitas | % |
 |---|---|---|
-| facebook | 57 | 48 |
-| directo | 56 | 47 |
+| directo | 59 | 50 |
+| facebook | 53 | 45 |
 | google | 5 | 4 |
 | utm_threads | 1 | 1 |
 

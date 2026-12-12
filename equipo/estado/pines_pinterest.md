@@ -12,7 +12,7 @@
 | Home & Decor | Deep Sleep Canvas Comforter / Home Decor / DAZMOND |
 | Luxury Womenswear | Midnight Botanical Skater Skirt / Women's Dresses And Jumpsuits / DAZMOND |
 | Luxury Womenswear | Chromatic Splash Sweatshirt / Women's Jackets And Sweaters / DAZMOND |
-| Luxury Womenswear | Silk Velvet Blouse / Women's Tops And Blouses / DAZMOND |
+| Luxury Womenswear | Geometric Linear Silk Blouse / Women's Tops And Blouses / DAZMOND |
 | Luxury Womenswear | Celestial Asymmetry Blouse / Women's Tops And Blouses / DAZMOND |
 | Luxury Womenswear | Sapphire Kisses & Diamonds Briefs / Women's Underwear / DAZMOND |
 

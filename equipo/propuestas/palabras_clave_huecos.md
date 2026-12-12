@@ -1,4 +1,4 @@
-# DAZMOND & Co. · búsquedas sin página propia (2026-12-10)
+# DAZMOND & Co. · búsquedas sin página propia (2026-12-12)
 
 | Búsqueda sin página propia | Productos que la respaldan | Variantes con intención de compra |
 |---|---|---|
@@ -24,9 +24,9 @@
 | men's robes and pajamas | 6 | men's robes and pajamas luxury, men's robes and pajamas quiet luxury |
 | women's black tops and blouses | 6 | women's black tops and blouses luxury, women's black tops and blouses quiet luxury |
 | men's black jackets and sweaters | 5 | men's black jackets and sweaters luxury, men's black jackets and sweaters quiet luxury |
+| women's white matching sets | 5 | women's white matching sets luxury, women's white matching sets quiet luxury |
 | women's white sneakers | 5 | women's white sneakers luxury, women's white sneakers quiet luxury |
 | men's white underwear | 5 | men's white underwear luxury, men's white underwear quiet luxury |
-| women's white matching sets | 4 | women's white matching sets luxury, women's white matching sets quiet luxury |
 | men's grey hoodies and sweatshirts | 4 | men's grey hoodies and sweatshirts luxury, men's grey hoodies and sweatshirts quiet luxury |
 | men's white sneakers | 4 | men's white sneakers luxury, men's white sneakers quiet luxury |
 | men's blue blazers | 4 | men's blue blazers luxury, men's blue blazers quiet luxury |

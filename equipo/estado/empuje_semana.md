@@ -12,7 +12,7 @@
 | Deep Sleep Canvas Comforter | 107.99 | home decor | 18.87 |
 | Midnight Botanical Skater Skirt | 43.99 | dresses and jumpsuits | 4.92 |
 | Chromatic Splash Sweatshirt | 23.99 | jackets and sweaters | 2.39 |
-| Silk Velvet Blouse | 23.99 | tops and blouses | 1.94 |
+| Geometric Linear Silk Blouse | 23.99 | tops and blouses | 1.94 |
 | Celestial Asymmetry Blouse | 22.99 | tops and blouses | 2.27 |
 | Sapphire Kisses & Diamonds Briefs | 21.99 | underwear | 2.04 |
 | Stellar Nexus Asymmetrical Shirt | 22.99 | shirts | 2.27 |
