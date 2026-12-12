@@ -1,9 +1,9 @@
 {
-  "fecha": "2026-12-11",
+  "fecha": "2026-12-12",
   "ultimo": {
-    "textos_revisados": 1358,
-    "promesas_graves": 0,
-    "avisos": 462,
+    "textos_revisados": 1361,
+    "promesas_graves": 2,
+    "avisos": 458,
     "corregidos_archivos": 0,
     "corregidas_fichas": 0
   },
@@ -35,8 +35,8 @@
       "precio_desde": {
         "grave": false,
         "explicacion": "«desde $30» no coincide con la pieza más barata ($14.99)",
-        "frases_distintas": 453,
-        "paginas": 398,
+        "frases_distintas": 449,
+        "paginas": 386,
         "ejemplos": [
           {
             "archivo": "p/printful-337439868-black/index.html",
@@ -54,9 +54,30 @@
             "clave": "e257690195c2"
           }
         ]
+      },
+      "resenas": {
+        "grave": true,
+        "explicacion": "muestra reseñas o estrellas y la web no tiene sistema de reseñas",
+        "frases_distintas": 2,
+        "paginas": 2,
+        "ejemplos": [
+          {
+            "archivo": "p/shopify-design-women-long-sleeve-blouse-2/index.html",
+            "texto": "k Blouse — view 4 Star Pattern Silk Blouse — view 5 Star Pattern Silk Blouse — view 6 DAZ Women > T-Shirts",
+            "clave": "6cc4f4f63acf"
+          },
+          {
+            "archivo": "p/shopify-design-long-sleeve-high-neck-long-dress-2/index.html",
+            "texto": "s — view 4 Star Print High-neck Maxi Dress — view 5 Star Print High-neck Maxi Dress — view 6 DAZ Women > D",
+            "clave": "b7b1ac6d483b"
+          }
+        ]
       }
     },
-    "claves_graves": []
+    "claves_graves": [
+      "resenas:6cc4f4f63acf",
+      "resenas:b7b1ac6d483b"
+    ]
   },
   "historico": [
     {
@@ -74,6 +95,14 @@
       "corregidos_archivos": 0,
       "corregidas_fichas": 0,
       "fecha": "2026-12-11"
+    },
+    {
+      "textos_revisados": 1361,
+      "promesas_graves": 2,
+      "avisos": 458,
+      "corregidos_archivos": 0,
+      "corregidas_fichas": 0,
+      "fecha": "2026-12-12"
     }
   ]
 }

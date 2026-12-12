@@ -1,10 +1,10 @@
 {
   "resumen": {
-    "fecha": "2026-12-11",
-    "a_la_venta": 1076,
+    "fecha": "2026-12-12",
+    "a_la_venta": 1079,
     "sin_datos_de_coste": 26,
     "en_perdida": 0,
-    "margen_bajo": 367,
+    "margen_bajo": 370,
     "sanas": 683,
     "margen_mediano_pct": 12.1
   },
@@ -237,7 +237,7 @@
     },
     {
       "id": "interestprint-design-all-over-print-cropped-shirt",
-      "nombre": "Camiseta Cropped · Blanco",
+      "nombre": "Camiseta corta logo gema · Blanco",
       "precio": 21.99,
       "beneficio": 0.7,
       "margen_pct": 3.2,
@@ -246,7 +246,7 @@
     },
     {
       "id": "interestprint-design-all-over-print-cropped-shirt-1",
-      "nombre": "Camiseta Cropped · Blanco",
+      "nombre": "Camiseta Cropped para mujer · Blanco",
       "precio": 21.99,
       "beneficio": 0.7,
       "margen_pct": 3.2,
@@ -256,6 +256,15 @@
     {
       "id": "interestprint-design-all-over-print-cropped-shirt-2",
       "nombre": "Camiseta Cropped · Blanco",
+      "precio": 21.99,
+      "beneficio": 0.7,
+      "margen_pct": 3.2,
+      "suelo": 23.99,
+      "campana": false
+    },
+    {
+      "id": "interestprint-design-all-over-print-cropped-shirt-3",
+      "nombre": "Camiseta corta logo gema · Blanco",
       "precio": 21.99,
       "beneficio": 0.7,
       "margen_pct": 3.2,
@@ -327,7 +336,7 @@
     },
     {
       "id": "interestprint-design-all-over-print-tank-top-bkrev1",
-      "nombre": "Camiseta sin mangas All-over Print · Blanco",
+      "nombre": "Camiseta sin mangas Dazmond · Blanco",
       "precio": 21.99,
       "beneficio": 0.63,
       "margen_pct": 2.9,
@@ -336,7 +345,16 @@
     },
     {
       "id": "interestprint-design-all-over-print-tank-top-bkrev1-2",
-      "nombre": "Camiseta sin mangas All-over Print · Blanco",
+      "nombre": "Camiseta sin mangas con logo · Blanco",
+      "precio": 21.99,
+      "beneficio": 0.63,
+      "margen_pct": 2.9,
+      "suelo": 23.99,
+      "campana": false
+    },
+    {
+      "id": "interestprint-design-all-over-print-tank-top-bkrev1-3",
+      "nombre": "Camiseta sin mangas Dazmond · Blanco",
       "precio": 21.99,
       "beneficio": 0.63,
       "margen_pct": 2.9,
@@ -444,7 +462,7 @@
     },
     {
       "id": "interestprint-design-womens-square-neck-long-sleeve-bodysuit",
-      "nombre": "Body Never Define Me",
+      "nombre": "Body escote cuadrado gráfico",
       "precio": 22.99,
       "beneficio": 0.66,
       "margen_pct": 2.9,
@@ -642,7 +660,7 @@
     },
     {
       "id": "shopify-design-women-long-sleeve-blouse-1",
-      "nombre": "Blusa de Terciopelo de Seda",
+      "nombre": "Blusa de seda con notas musicales",
       "precio": 23.99,
       "beneficio": 0.74,
       "margen_pct": 3.1,
@@ -651,7 +669,7 @@
     },
     {
       "id": "shopify-design-women-long-sleeve-blouse-2",
-      "nombre": "Blusa de Terciopelo de Seda",
+      "nombre": "Blusa de seda con estampado de estrellas",
       "precio": 23.99,
       "beneficio": 0.74,
       "margen_pct": 3.1,
@@ -660,7 +678,7 @@
     },
     {
       "id": "shopify-design-women-long-sleeve-blouse-3",
-      "nombre": "Blusa de Terciopelo de Seda",
+      "nombre": "Blusa de seda con líneas geométricas",
       "precio": 23.99,
       "beneficio": 0.74,
       "margen_pct": 3.1,
@@ -1146,7 +1164,7 @@
     },
     {
       "id": "shopify-design-long-sleeve-high-neck-long-dress",
-      "nombre": "Vestido Maxi de Cuello Alto",
+      "nombre": "Vestido Maxi de Cuello Alto Mármol",
       "precio": 26.99,
       "beneficio": 1.04,
       "margen_pct": 3.8,
@@ -1164,7 +1182,7 @@
     },
     {
       "id": "shopify-design-long-sleeve-high-neck-long-dress-2",
-      "nombre": "Vestido Maxi Cuello Alto",
+      "nombre": "Vestido Maxi Estampado Estrellas",
       "precio": 26.99,
       "beneficio": 1.04,
       "margen_pct": 3.8,
@@ -1245,7 +1263,7 @@
     },
     {
       "id": "interestprint-design-bikini-set-2067",
-      "nombre": "Bikini Estampado Cuerdas de Seda · Blanco",
+      "nombre": "Bikini de lazo monograma · Blanco",
       "precio": 25.99,
       "beneficio": 0.7,
       "margen_pct": 2.7,
@@ -1254,7 +1272,16 @@
     },
     {
       "id": "interestprint-design-bikini-set-2070",
-      "nombre": "Bikini Estampado Cuerdas de Seda · Blanco",
+      "nombre": "Bikini de lazo emblema · Blanco",
+      "precio": 25.99,
+      "beneficio": 0.7,
+      "margen_pct": 2.7,
+      "suelo": 28.99,
+      "campana": false
+    },
+    {
+      "id": "interestprint-design-bikini-set-2071",
+      "nombre": "Bikini de lazo monograma · Blanco",
       "precio": 25.99,
       "beneficio": 0.7,
       "margen_pct": 2.7,
@@ -1542,16 +1569,7 @@
     },
     {
       "id": "shopify-design-womens-boxer-briefmade-in-usa",
-      "nombre": "Bragas Bóxer Esculturales Negras · Negro",
-      "precio": 28.99,
-      "beneficio": 1.02,
-      "margen_pct": 3.5,
-      "suelo": 31.99,
-      "campana": false
-    },
-    {
-      "id": "shopify-design-womens-boxer-briefmade-in-usa-2",
-      "nombre": "Bragas Bóxer Esculturales Negras · Negro",
+      "nombre": "Bragas Bóxer Logo Diamante · Negro",
       "precio": 28.99,
       "beneficio": 1.02,
       "margen_pct": 3.5,
@@ -1893,7 +1911,7 @@
     },
     {
       "id": "shopify-20151008003107934834-jpg-womens-all-over-print-hawaiian-shirt-model-t58-2made-in-queens",
-      "nombre": "Camisa Hawaiana Geométrica Rosa DAZ · Rosa",
+      "nombre": "Camisa Hawaiana Geométrica Rosa DAZ para hombre · Rosa",
       "precio": 37.99,
       "beneficio": 2.19,
       "margen_pct": 5.8,
@@ -1902,7 +1920,7 @@
     },
     {
       "id": "shopify-693662953-seamless-background-with-ghosts-4-eps10-vector-illustration-jpg-womens-all-over-print-hawaiian-shirt-model-t58-2made-in-queens",
-      "nombre": "Camisa Hawaiana Geométrica Rosa DAZ · Orange",
+      "nombre": "Camisa Hawaiana Geométrica Rosa DAZ para hombre · Orange",
       "precio": 37.99,
       "beneficio": 2.19,
       "margen_pct": 5.8,
@@ -1911,7 +1929,7 @@
     },
     {
       "id": "shopify-abstract-golden-music-notes-jpg-womens-all-over-print-hawaiian-shirt-model-t58-2made-in-queens",
-      "nombre": "Camisa Hawaiana Geométrica Rosa DAZ · Blanco y Dorado",
+      "nombre": "Camisa Hawaiana Geométrica Rosa DAZ para hombre · Blanco y Dorado",
       "precio": 37.99,
       "beneficio": 2.19,
       "margen_pct": 5.8,
@@ -1947,7 +1965,7 @@
     },
     {
       "id": "shopify-christmas-seamless-pattern-with-candy-sticks-for-holiday-design-167655107-jpg-womens-all-over-print-hawaiian-shirt-model-t58-2made-in-queens",
-      "nombre": "Camisa Hawaiana Geométrica Rosa DAZ · White / Green / Red",
+      "nombre": "Camisa Hawaiana Geométrica Rosa DAZ para hombre · White / Green / Red",
       "precio": 37.99,
       "beneficio": 2.19,
       "margen_pct": 5.8,
@@ -1956,7 +1974,7 @@
     },
     {
       "id": "shopify-color-pattern-with-butterfly-jpg-womens-all-over-print-hawaiian-shirt-model-t58-2made-in-queens",
-      "nombre": "Camisa Hawaiana Geométrica Rosa DAZ · Blanco",
+      "nombre": "Camisa Hawaiana Geométrica Rosa DAZ para hombre · Blanco",
       "precio": 37.99,
       "beneficio": 2.19,
       "margen_pct": 5.8,
@@ -1965,7 +1983,7 @@
     },
     {
       "id": "shopify-colorful-abstract-geometric-jpg-womens-all-over-print-hawaiian-shirt-model-t58-2made-in-queens",
-      "nombre": "Camisa Hawaiana Geométrica Rosa DAZ · Multi",
+      "nombre": "Camisa Hawaiana Geométrica Rosa DAZ para hombre · Multi",
       "precio": 37.99,
       "beneficio": 2.19,
       "margen_pct": 5.8,
@@ -1974,7 +1992,7 @@
     },
     {
       "id": "shopify-halloween-pampkin-skull-jpg-womens-all-over-print-hawaiian-shirt-model-t58-2made-in-queens",
-      "nombre": "Camisa Hawaiana Geométrica Rosa DAZ · Blanco",
+      "nombre": "Camisa hawaiana calabaza halloween · Blanco",
       "precio": 37.99,
       "beneficio": 2.19,
       "margen_pct": 5.8,
@@ -1983,7 +2001,7 @@
     },
     {
       "id": "shopify-illustration-of-pizza-123755812-jpg-womens-all-over-print-hawaiian-shirt-model-t58-2made-in-queens",
-      "nombre": "Camisa Hawaiana Geométrica Rosa DAZ · Beige Multi",
+      "nombre": "Camisa Hawaiana Geométrica Rosa DAZ para hombre · Beige Multi",
       "precio": 37.99,
       "beneficio": 2.19,
       "margen_pct": 5.8,
@@ -1992,7 +2010,7 @@
     },
     {
       "id": "shopify-lemon-on-white-field-jpg-womens-all-over-print-hawaiian-shirt-model-t58-2made-in-queens",
-      "nombre": "Camisa Hawaiana Geométrica Rosa DAZ · White / Yellow",
+      "nombre": "Camisa Hawaiana Geométrica Rosa DAZ para hombre · White / Yellow",
       "precio": 37.99,
       "beneficio": 2.19,
       "margen_pct": 5.8,
@@ -2001,7 +2019,7 @@
     },
     {
       "id": "shopify-pattern-animal-paw-dog-paw-pattern-425380048-jpg-womens-all-over-print-hawaiian-shirt-model-t58-2made-in-queens",
-      "nombre": "Camisa Hawaiana Geométrica Rosa DAZ · Blanco",
+      "nombre": "Camisa hawaiana estampado huellas · Blanco",
       "precio": 37.99,
       "beneficio": 2.19,
       "margen_pct": 5.8,
@@ -2010,7 +2028,7 @@
     },
     {
       "id": "shopify-seamless-pattern-based-on-traditional-asian-elements-paisley-107915477-jpg-womens-all-over-print-hawaiian-shirt-model-t58-2made-in-queens",
-      "nombre": "Camisa Hawaiana Geométrica Rosa DAZ · Rosa",
+      "nombre": "Camisa hawaiana calabaza halloween · Rosa",
       "precio": 37.99,
       "beneficio": 2.19,
       "margen_pct": 5.8,
@@ -2019,7 +2037,7 @@
     },
     {
       "id": "shopify-seamless-pattern-with-funny-starfishes-65203993-jpg-womens-all-over-print-hawaiian-shirt-model-t58-2made-in-queens",
-      "nombre": "Camisa Hawaiana Geométrica Rosa DAZ · Multi",
+      "nombre": "Camisa hawaiana calabaza halloween · Multi",
       "precio": 37.99,
       "beneficio": 2.19,
       "margen_pct": 5.8,
@@ -2028,7 +2046,7 @@
     },
     {
       "id": "shopify-seamless-pattern-with-jellyfish-vector-illustration-eps-673941397-jpg-womens-all-over-print-hawaiian-shirt-model-t58-2made-in-queens",
-      "nombre": "Camisa Hawaiana Geométrica Rosa DAZ · Multicolor",
+      "nombre": "Camisa Hawaiana Geométrica Rosa DAZ para hombre · Multicolor",
       "precio": 37.99,
       "beneficio": 2.19,
       "margen_pct": 5.8,
@@ -2037,7 +2055,16 @@
     },
     {
       "id": "shopify-un-logo-de-diamante-en-negro-y-dorado-lujo-arte-simple-removebg-preview-womens-all-over-print-hawaiian-shirt-model-t58-2made-in-queens",
-      "nombre": "Camisa Hawaiana Geométrica Rosa DAZ · White, Black, Gold",
+      "nombre": "Camisa Hawaiana Geométrica Rosa DAZ para hombre · White, Black, Gold",
+      "precio": 37.99,
+      "beneficio": 2.19,
+      "margen_pct": 5.8,
+      "suelo": 39.99,
+      "campana": false
+    },
+    {
+      "id": "shopify-watercolor-hand-drawn-flowers-of-sakura-on-white-background-seamless-393637981-jpg-womens-all-over-print-hawaiian-shirt-model-t58-2made-in-queens",
+      "nombre": "Camisa Hawaiana Geométrica Rosa DAZ · Blanco y Rosa",
       "precio": 37.99,
       "beneficio": 2.19,
       "margen_pct": 5.8,
@@ -2046,7 +2073,7 @@
     },
     {
       "id": "shopify-watercolor-pineapple-jpg-womens-all-over-print-hawaiian-shirt-model-t58-2made-in-queens",
-      "nombre": "Camisa Hawaiana Geométrica Rosa DAZ · Multi",
+      "nombre": "Camisa hawaiana estampado huellas · Multi",
       "precio": 37.99,
       "beneficio": 2.19,
       "margen_pct": 5.8,
@@ -2154,7 +2181,7 @@
     },
     {
       "id": "shopify-camisa-un-diamante-con-fondo-blanco-y-lineas-negras-1-removebg-preview-mens-crinkle-short-sleeve-shirt",
-      "nombre": "Camisa de manga corta arrugada · Blanco",
+      "nombre": "Camisa arrugada emblema diamante · Blanco",
       "precio": 29.99,
       "beneficio": 0.53,
       "margen_pct": 1.8,
@@ -2163,7 +2190,7 @@
     },
     {
       "id": "shopify-camisa-un-diamante-con-fondo-blanco-y-lineas-negras-1-removebg-preview-mens-crinkle-short-sleeve-shirt-1",
-      "nombre": "Camisa de manga corta arrugada · Blanco",
+      "nombre": "Camisa abotonada con textura · Blanco",
       "precio": 29.99,
       "beneficio": 0.53,
       "margen_pct": 1.8,
@@ -2172,7 +2199,7 @@
     },
     {
       "id": "shopify-camisa-un-diamante-con-fondo-blanco-y-lineas-negras-1-removebg-preview-mens-crinkle-short-sleeve-shirt-2",
-      "nombre": "Camisa de manga corta arrugada · Negro",
+      "nombre": "Camisa arrugada emblema diamante · Negro",
       "precio": 29.99,
       "beneficio": 0.53,
       "margen_pct": 1.8,
@@ -2181,7 +2208,7 @@
     },
     {
       "id": "shopify-camisa-un-logo-de-diamante-en-negro-y-dorado-lujo-arte-simple-removebg-preview-mens-crinkle-short-sleeve-shirt",
-      "nombre": "Camisa de manga corta arrugada · Verde",
+      "nombre": "Camisa arrugada emblema diamante · Verde",
       "precio": 29.99,
       "beneficio": 0.53,
       "margen_pct": 1.8,
@@ -2190,7 +2217,7 @@
     },
     {
       "id": "shopify-camisa-un-logo-de-diamante-en-negro-y-dorado-lujo-removebg-preview-mens-crinkle-short-sleeve-shirt",
-      "nombre": "Camisa de manga corta arrugada · Verde",
+      "nombre": "Camisa abotonada con textura · Verde",
       "precio": 29.99,
       "beneficio": 0.53,
       "margen_pct": 1.8,
@@ -2199,7 +2226,7 @@
     },
     {
       "id": "shopify-camisa-un-logo-de-diamante-en-negro-y-dorado-lujo-removebg-preview-mens-crinkle-short-sleeve-shirt-1",
-      "nombre": "Camisa de manga corta arrugada · Azul",
+      "nombre": "Camisa arrugada emblema diamante · Azul",
       "precio": 29.99,
       "beneficio": 0.53,
       "margen_pct": 1.8,
@@ -2244,7 +2271,7 @@
     },
     {
       "id": "shopify-colorful-pop-art-grenades-seamless-pattern-background-wallpaper-565021177-jpg-mens-blazer-model-h64",
-      "nombre": "Blazer Estampado de Lujo DAZ · Navy Blue",
+      "nombre": "Blazer con estampado de corona · Navy Blue",
       "precio": 46.99,
       "beneficio": 3.19,
       "margen_pct": 6.8,
@@ -2559,7 +2586,7 @@
     },
     {
       "id": "shopify-abstract-art-jpg-mens-blazer-model-h64-11",
-      "nombre": "Blazer Estampado de Lujo DAZ · White / Black / Yellow",
+      "nombre": "Blazer con estampado de corona · White / Black / Yellow",
       "precio": 46.99,
       "beneficio": 3.19,
       "margen_pct": 6.8,
@@ -2568,7 +2595,7 @@
     },
     {
       "id": "shopify-abstract-art-jpg-mens-blazer-model-h64-2",
-      "nombre": "Blazer Estampado de Lujo DAZ · Rosa",
+      "nombre": "Blazer con estampado de corona · Rosa",
       "precio": 46.99,
       "beneficio": 3.19,
       "margen_pct": 6.8,
@@ -2577,7 +2604,7 @@
     },
     {
       "id": "shopify-abstract-art-jpg-mens-blazer-model-h64-5",
-      "nombre": "Blazer Estampado de Lujo DAZ · Blanco",
+      "nombre": "Blazer con estampado de corona · Blanco",
       "precio": 46.99,
       "beneficio": 3.19,
       "margen_pct": 6.8,
@@ -2586,7 +2613,7 @@
     },
     {
       "id": "shopify-abstract-colorful-art-jpg-mens-blazer-model-h64",
-      "nombre": "Blazer Estampado de Lujo DAZ · Verde",
+      "nombre": "Blazer con estampado de corona · Verde",
       "precio": 46.99,
       "beneficio": 3.19,
       "margen_pct": 6.8,
@@ -2595,7 +2622,7 @@
     },
     {
       "id": "shopify-abstract-golden-music-notes-jpg-mens-blazer-model-h64",
-      "nombre": "Blazer Estampado de Lujo DAZ · Blanco y Dorado",
+      "nombre": "Blazer con estampado de corona · Blanco y Dorado",
       "precio": 46.99,
       "beneficio": 3.19,
       "margen_pct": 6.8,
@@ -2604,7 +2631,7 @@
     },
     {
       "id": "shopify-abstract-rainbow-art-jpg-mens-blazer-model-h64",
-      "nombre": "Blazer Estampado de Lujo DAZ · Black And Neon",
+      "nombre": "Blazer con estampado de corona · Black And Neon",
       "precio": 46.99,
       "beneficio": 3.19,
       "margen_pct": 6.8,
@@ -2613,7 +2640,7 @@
     },
     {
       "id": "shopify-abstract-seamless-pattern-seamless-pattern-with-triangles-jpg-mens-blazer-model-h64",
-      "nombre": "Blazer Estampado de Lujo DAZ · Multicolor",
+      "nombre": "Blazer con estampado de corona · Multicolor",
       "precio": 46.99,
       "beneficio": 3.19,
       "margen_pct": 6.8,
@@ -2622,7 +2649,7 @@
     },
     {
       "id": "shopify-angry-shark-head-pattern-406007299-jpg-mens-blazer-model-h64",
-      "nombre": "Blazer Estampado de Lujo DAZ · Blanco",
+      "nombre": "Blazer sastre con motivo de tiburón · Blanco",
       "precio": 46.99,
       "beneficio": 3.19,
       "margen_pct": 6.8,
@@ -2640,7 +2667,7 @@
     },
     {
       "id": "shopify-blazer-daz-luxury-para-hombre",
-      "nombre": "Blazer Estampado de Lujo DAZ · Negro",
+      "nombre": "Blazer con estampado de corona · Negro",
       "precio": 46.99,
       "beneficio": 3.19,
       "margen_pct": 6.8,
@@ -2649,7 +2676,7 @@
     },
     {
       "id": "shopify-blurred-background-of-abstract-pattern-ideal-use-for-background-429238963-jpg-mens-blazer-model-h64",
-      "nombre": "Blazer Estampado de Lujo DAZ · Multi",
+      "nombre": "Blazer con estampado de corona · Multi",
       "precio": 46.99,
       "beneficio": 3.19,
       "margen_pct": 6.8,
@@ -2658,7 +2685,7 @@
     },
     {
       "id": "shopify-bright-geometric-seamless-pattern-with-grunge-effect-298851920-jpg-mens-blazer-model-h64",
-      "nombre": "Blazer Estampado de Lujo DAZ · Multi",
+      "nombre": "Blazer sastre con motivo de tiburón · Multi",
       "precio": 46.99,
       "beneficio": 3.19,
       "margen_pct": 6.8,
@@ -2676,38 +2703,11 @@
     },
     {
       "id": "shopify-celebratory-background-with-bright-neon-stripes-of-light-for-christmas-design-713731378-jpg-mens-blazer-model-h64",
-      "nombre": "Blazer Estampado de Lujo DAZ · Azul",
+      "nombre": "Blazer con estampado de corona · Azul",
       "precio": 46.99,
       "beneficio": 3.19,
       "margen_pct": 6.8,
       "suelo": 48.99,
-      "campana": false
-    },
-    {
-      "id": "shopify-design-womens-swimsuit-set-made-in-usa-azul-profundo",
-      "nombre": "Conjunto de Baño Halter · Azul Profundo",
-      "precio": 43.99,
-      "beneficio": 2.68,
-      "margen_pct": 6.1,
-      "suelo": 46.99,
-      "campana": false
-    },
-    {
-      "id": "shopify-design-womens-swimsuit-set-made-in-usa-negro",
-      "nombre": "Conjunto de Baño Halter · Negro",
-      "precio": 43.99,
-      "beneficio": 2.68,
-      "margen_pct": 6.1,
-      "suelo": 46.99,
-      "campana": false
-    },
-    {
-      "id": "shopify-design-womens-swimsuit-set-made-in-usa-rojo-anaranjado",
-      "nombre": "Conjunto de Baño Halter · Rojo Anaranjado",
-      "precio": 43.99,
-      "beneficio": 2.68,
-      "margen_pct": 6.1,
-      "suelo": 46.99,
       "campana": false
     }
   ],
@@ -2745,6 +2745,15 @@
       "sin_datos_de_coste": 26,
       "en_perdida": 0,
       "margen_bajo": 367,
+      "sanas": 683,
+      "margen_mediano_pct": 12.1
+    },
+    {
+      "fecha": "2026-12-12",
+      "a_la_venta": 1079,
+      "sin_datos_de_coste": 26,
+      "en_perdida": 0,
+      "margen_bajo": 370,
       "sanas": 683,
       "margen_mediano_pct": 12.1
     }

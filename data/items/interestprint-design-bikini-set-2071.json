@@ -25,7 +25,6 @@
  "details_en": "· 86% polyester, 14% spandex\n· Made to order\n· Tracked international shipping",
  "details_es": "· 86% poliéster, 14% elastano\n· Confección bajo demanda\n· Envío internacional con seguimiento",
  "display_images": [
-  "http://ipimg.interestprint.com/data/product/5190/info/image/20260121/F0453A7D511E992677B16A9996202C28.jpg",
   "assets/products/shop/13a50048f1c64668a715.jpg",
   "assets/products/shop/08803aeaa8f92a36fc04.jpg",
   "assets/products/shop/68258738f449a289ae15.jpg",
@@ -56,7 +55,7 @@
  "needs_studio": true,
  "page": true,
  "price_usd": 25.99,
- "rank": 612,
+ "rank": 331,
  "shipping_usd": 8.0,
  "shipping_worst_usd": 12.8,
  "shop_category": "",
@@ -76,6 +75,222 @@
    "Cintura (cm/in)",
    "Copa (in)"
   ],
+  "norm": {
+   "alias": [
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "body": false,
+   "cols": [
+    {
+     "cm": [
+      [
+       88.9,
+       88.9
+      ],
+      [
+       94.0,
+       94.0
+      ],
+      [
+       101.6,
+       101.6
+      ],
+      [
+       109.0,
+       109.0
+      ],
+      [
+       122.0,
+       122.0
+      ]
+     ],
+     "en": "Chest",
+     "es": "Pecho",
+     "in": [
+      [
+       35.0,
+       35.0
+      ],
+      [
+       37.0,
+       37.0
+      ],
+      [
+       40.0,
+       40.0
+      ],
+      [
+       43.0,
+       43.0
+      ],
+      [
+       48.0,
+       48.0
+      ]
+     ],
+     "k": "chest"
+    },
+    {
+     "cm": [
+      [
+       72.0,
+       72.0
+      ],
+      [
+       77.0,
+       77.0
+      ],
+      [
+       82.0,
+       82.0
+      ],
+      [
+       87.0,
+       87.0
+      ],
+      [
+       92.0,
+       92.0
+      ]
+     ],
+     "en": "Hips",
+     "es": "Cadera",
+     "in": [
+      [
+       28.4,
+       28.4
+      ],
+      [
+       30.3,
+       30.3
+      ],
+      [
+       32.3,
+       32.3
+      ],
+      [
+       34.3,
+       34.3
+      ],
+      [
+       36.2,
+       36.2
+      ]
+     ],
+     "k": "hip"
+    },
+    {
+     "cm": [
+      [
+       62.0,
+       62.0
+      ],
+      [
+       67.0,
+       67.0
+      ],
+      [
+       72.0,
+       72.0
+      ],
+      [
+       77.0,
+       77.0
+      ],
+      [
+       82.0,
+       82.0
+      ]
+     ],
+     "en": "Waist",
+     "es": "Cintura",
+     "in": [
+      [
+       24.4,
+       24.4
+      ],
+      [
+       26.4,
+       26.4
+      ],
+      [
+       28.4,
+       28.4
+      ],
+      [
+       30.3,
+       30.3
+      ],
+      [
+       32.3,
+       32.3
+      ]
+     ],
+     "k": "waist"
+    },
+    {
+     "cm": [
+      [
+       86.4,
+       86.4
+      ],
+      [
+       96.5,
+       96.5
+      ],
+      [
+       101.6,
+       101.6
+      ],
+      [
+       101.6,
+       101.6
+      ],
+      [
+       106.7,
+       106.7
+      ]
+     ],
+     "en": "Cup",
+     "es": "Copa (in)",
+     "in": [
+      [
+       34.0,
+       34.0
+      ],
+      [
+       38.0,
+       38.0
+      ],
+      [
+       40.0,
+       40.0
+      ],
+      [
+       40.0,
+       40.0
+      ],
+      [
+       42.0,
+       42.0
+      ]
+     ],
+     "k": "other"
+    }
+   ],
+   "sizes": [
+    "4-6",
+    "8-10",
+    "12-14",
+    "16-18",
+    "18-20"
+   ],
+   "v": 1
+  },
   "notes_en": "Please choose the right one according to your actual situation. There may be 1 - 3cm differ due to manual measurement.",
   "notes_es": "Elija la talla correcta según su situación real. Puede haber una diferencia de 1 a 3 cm debido a la medición manual.",
   "rows": [
@@ -115,6 +330,7 @@
     "42C.42D.38E.40E"
    ]
   ],
+  "source": "proveedor",
   "unit": "cm/in"
  },
  "size_guide": [
