@@ -23,8 +23,8 @@
     "robots_30d": 4
   },
   "global_hoy": {
-    "visitantes": 5,
-    "sesiones": 5,
+    "visitantes": 0,
+    "sesiones": 0,
     "fichas": 0,
     "carritos": 0,
     "pagar": 0,
@@ -361,6 +361,18 @@
       "tasa_clic": 0.0,
       "tasa_compra": null
     },
+    "printify-6b066a6beca3203e09099358": {
+      "nombre": "Bolsa térmica de almuerzo",
+      "seccion": "mujer/bolsos-carteras",
+      "vistas": 1,
+      "carritos": 0,
+      "clics_comprar": 0,
+      "ventas_30d": 0,
+      "vistas_7d": 1,
+      "clics_7d": 0,
+      "tasa_clic": 0.0,
+      "tasa_compra": null
+    },
     "printify-6b0a23775345eefc050c934d": {
       "nombre": "Sudadera Quiet Power",
       "seccion": "hombre/chandal-sudaderas",
@@ -369,6 +381,18 @@
       "clics_comprar": 0,
       "ventas_30d": 0,
       "vistas_7d": 7,
+      "clics_7d": 0,
+      "tasa_clic": 0.0,
+      "tasa_compra": null
+    },
+    "printify-6b07806db4135d2dee0d5e27-oyster": {
+      "nombre": "Bolso Tote Placa Dorada · Oyster",
+      "seccion": "mujer/bolsos-carteras",
+      "vistas": 1,
+      "carritos": 0,
+      "clics_comprar": 0,
+      "ventas_30d": 0,
+      "vistas_7d": 1,
       "clics_7d": 0,
       "tasa_clic": 0.0,
       "tasa_compra": null
@@ -397,30 +421,6 @@
       "tasa_clic": 0.0,
       "tasa_compra": null
     },
-    "printify-6b066a6beca3203e09099358": {
-      "nombre": "Bolsa térmica de almuerzo",
-      "seccion": "mujer/bolsos-carteras",
-      "vistas": 1,
-      "carritos": 0,
-      "clics_comprar": 0,
-      "ventas_30d": 0,
-      "vistas_7d": 1,
-      "clics_7d": 0,
-      "tasa_clic": 0.0,
-      "tasa_compra": null
-    },
-    "printify-6b07806db4135d2dee0d5e27-oyster": {
-      "nombre": "Bolso Tote Placa Dorada · Oyster",
-      "seccion": "mujer/bolsos-carteras",
-      "vistas": 1,
-      "carritos": 0,
-      "clics_comprar": 0,
-      "ventas_30d": 0,
-      "vistas_7d": 1,
-      "clics_7d": 0,
-      "tasa_clic": 0.0,
-      "tasa_compra": null
-    },
     "printful-361906822": {
       "nombre": "Gorro Pom-Pom Chalk",
       "seccion": "hombre/gorro-bufanda",
@@ -435,8 +435,8 @@
     }
   },
   "claves_ambiguas": 201,
-  "actualizado": "2026-12-11 23:49 UTC",
-  "fecha": "2026-12-11",
+  "actualizado": "2026-12-12 00:55 UTC",
+  "fecha": "2026-12-12",
   "alerta_pago": {
     "ultimo_aviso": "",
     "activa_hoy": false,

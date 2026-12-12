@@ -1,147 +1,62 @@
 {
-  "fecha": "2026-12-11",
+  "fecha": "2026-12-12",
   "ultimo": {
     "piezas_revisadas": 1075,
-    "piezas_con_mezcla_antes": 15,
-    "piezas_con_mezcla_despues": 10,
-    "name_en_con_espanol_antes": 9,
-    "name_en_con_espanol_despues": 5,
-    "name_es_con_ingles_antes": 5,
-    "name_es_con_ingles_despues": 4,
+    "piezas_con_mezcla_antes": 10,
+    "piezas_con_mezcla_despues": 6,
+    "name_en_con_espanol_antes": 5,
+    "name_en_con_espanol_despues": 2,
+    "name_es_con_ingles_antes": 4,
+    "name_es_con_ingles_despues": 3,
     "desc_en_con_espanol_antes": 0,
     "desc_en_con_espanol_despues": 0,
     "desc_es_con_ingles_antes": 1,
     "desc_es_con_ingles_despues": 1,
-    "colores_sin_idioma_antes": 4,
+    "colores_sin_idioma_antes": 0,
     "colores_sin_idioma_despues": 0,
-    "campos_corregidos": 35,
-    "corregidos_con_ia": 5,
+    "campos_corregidos": 4,
+    "corregidos_con_ia": 0,
     "sin_respuesta_ia": 0,
     "rechazados": 10,
-    "no_cambiados_por_repetir_nombre": 6
+    "no_cambiados_por_repetir_nombre": 2
   },
   "detalle": {
     "ejemplos": {
       "name_en": [
         {
-          "id": "shopify-design-swimsuit-set-front-side-printingmade-in-usa-azul-medio-profundo",
-          "antes": "Dazmond halter swimsuit · Azul Medio Profundo",
-          "despues": "Dazmond halter swimsuit · Medium Deep Blue",
+          "id": "shopify-design-womens-boxer-briefmade-in-usa-2",
+          "antes": "Signature Graphic Activewear Set · Negro",
+          "despues": "Signature Graphic Activewear Set · Black",
           "via": "diccionario"
         },
         {
-          "id": "shopify-botas-daz-luxury-de-piel-sintetica",
-          "antes": "DAZ Faux Leather Boots · Amarillo",
-          "despues": "DAZ Faux Leather Boots · Yellow",
+          "id": "shopify-camisa-un-diamante-con-fondo-blanco-y-lineas-negras-1-removebg-preview-mens-crinkle-short-sleeve-shirt-1",
+          "antes": "Textured Button Down Shirt · Blanco",
+          "despues": "Textured Button Down Shirt · White",
           "via": "diccionario"
         },
         {
-          "id": "shopify-zapatillas-de-cana-alta-dazmond-art-negro",
-          "antes": "DAZMOND Art High-Top Sneakers · Negro",
-          "despues": "DAZMOND Art High-Top Sneakers · Black",
+          "id": "shopify-camisa-un-logo-de-diamante-en-negro-y-dorado-lujo-arte-simple-removebg-preview-mens-crinkle-short-sleeve-shirt",
+          "antes": "Diamond Emblem Wrinkled Shirt · Verde",
+          "despues": "Diamond Emblem Wrinkled Shirt · Green",
           "via": "diccionario"
-        },
-        {
-          "id": "shopify-zapatillas-de-cana-alta-dazmond-luxury-art-blanco",
-          "antes": "Diamond High-Top Sneakers · Blanco",
-          "despues": "Diamond High-Top Sneakers · White",
-          "via": "diccionario"
-        },
-        {
-          "id": "shopify-design-swimsuit-set-front-side-printingmade-in-usa-azul-medio-profundo",
-          "antes": "Dazmond halter swimsuit · Medium Deep Blue",
-          "despues": "DAZMOND Halter Swimsuit · Medium Deep Blue",
-          "via": "ia"
-        },
-        {
-          "id": "shopify-botas-daz-luxury-de-piel-sintetica",
-          "antes": "DAZ Faux Leather Boots · Yellow",
-          "despues": "DAZ Luxury Faux Leather Boots · Yellow",
-          "via": "ia"
-        },
-        {
-          "id": "shopify-zapatillas-de-cana-alta-dazmond-luxury-art-blanco",
-          "antes": "Diamond High-Top Sneakers · White",
-          "despues": "DAZMOND Luxury Art High-Top Sneakers · White",
-          "via": "ia"
         }
       ],
       "name_es": [
         {
-          "id": "shopify-zapatos-sin-cordones-daz-luxury-2",
-          "antes": "Zapatillas Slip-On DAZ Luxury · Red And White",
-          "despues": "Zapatillas Slip-On DAZ Luxury · Rojo y Blanco",
-          "via": "diccionario"
-        },
-        {
           "id": "shopify-white-marble-wall-texture-background-jpg-mens-blazer-model-h64",
-          "antes": "Blazer Estampado de Lujo DAZ · White And Black",
-          "despues": "Blazer de Lujo DAZ · White And Black",
-          "via": "ia"
-        },
-        {
-          "id": "shopify-zapatos-sin-cordones-daz-luxury-2",
-          "antes": "Zapatillas Slip-On DAZ Luxury · Rojo y Blanco",
-          "despues": "Slip-On DAZ Luxury · Rojo y Blanco",
-          "via": "ia"
+          "antes": "Blazer sastre con motivo de tiburón · White And Black",
+          "despues": "Blazer sastre con motivo de tiburón · Blanco y Negro",
+          "via": "diccionario"
         }
       ],
       "desc_en": [],
       "desc_es": [],
-      "color": [
-        {
-          "id": "printify-6b18a5434ec5fb41f309c26e",
-          "antes": "Black",
-          "despues": "EN Black / ES Negro",
-          "via": "diccionario"
-        },
-        {
-          "id": "printify-6b18a57c376416e7e3089f93",
-          "antes": "White and Gold",
-          "despues": "EN White and Gold / ES Blanco y Dorado",
-          "via": "diccionario"
-        },
-        {
-          "id": "printify-6b18a53923a19c64ed0dba7f",
-          "antes": "Black",
-          "despues": "EN Black / ES Negro",
-          "via": "diccionario"
-        },
-        {
-          "id": "printify-6b18a52b376416e7e3089f46",
-          "antes": "Black",
-          "despues": "EN Black / ES Negro",
-          "via": "diccionario"
-        },
-        {
-          "id": "printify-6b18a56f7f492c808604d271",
-          "antes": "White and Gold",
-          "despues": "EN White and Gold / ES Blanco y Dorado",
-          "via": "diccionario"
-        },
-        {
-          "id": "shopify-design-swimsuit-set-front-side-printingmade-in-usa-azul-medio-profundo",
-          "antes": "Azul medio profundo",
-          "despues": "EN Medium Deep Blue / ES Azul Medio Intenso",
-          "via": "diccionario"
-        },
-        {
-          "id": "shopify-un-logo-de-diamante-en-negro-y-dorado-lujo-arte-simple-removebg-preview-blanket-hoodie-for-men-model-h67",
-          "antes": "Black",
-          "despues": "EN Black / ES Negro",
-          "via": "diccionario"
-        },
-        {
-          "id": "shopify-botas-daz-luxury-de-piel-sintetica",
-          "antes": "Amarillo",
-          "despues": "EN Yellow / ES Amarillo",
-          "via": "diccionario"
-        }
-      ]
+      "color": []
     },
     "rechazados_por_campo": {
-      "name_en": 6,
-      "name_es": 3,
+      "name_en": 5,
+      "name_es": 4,
       "desc_es": 1
     }
   },
@@ -208,11 +123,32 @@
       "rechazados": 10,
       "no_cambiados_por_repetir_nombre": 6,
       "fecha": "2026-12-11"
+    },
+    {
+      "piezas_revisadas": 1075,
+      "piezas_con_mezcla_antes": 10,
+      "piezas_con_mezcla_despues": 6,
+      "name_en_con_espanol_antes": 5,
+      "name_en_con_espanol_despues": 2,
+      "name_es_con_ingles_antes": 4,
+      "name_es_con_ingles_despues": 3,
+      "desc_en_con_espanol_antes": 0,
+      "desc_en_con_espanol_despues": 0,
+      "desc_es_con_ingles_antes": 1,
+      "desc_es_con_ingles_despues": 1,
+      "colores_sin_idioma_antes": 0,
+      "colores_sin_idioma_despues": 0,
+      "campos_corregidos": 4,
+      "corregidos_con_ia": 0,
+      "sin_respuesta_ia": 0,
+      "rechazados": 10,
+      "no_cambiados_por_repetir_nombre": 2,
+      "fecha": "2026-12-12"
     }
   ],
   "contadores": {
-    "total_campos_corregidos": 1128,
-    "vueltas": 3
+    "total_campos_corregidos": 1132,
+    "vueltas": 4
   },
   "completo": true
 }

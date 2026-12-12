@@ -1,87 +1,156 @@
 {
-  "fecha": "2026-12-11",
+  "fecha": "2026-12-12",
   "competidores": [
     {
-      "url": "https://www.prada.com/us/en.html",
-      "dominio": "prada.com",
-      "titulo": "PRADA United States Official Website and Online Store | PRADA - United States",
-      "descripcion": "undefined",
-      "oferta_primer_bloque": "You are visiting Prada.com from . Would you like to update your localization? Free shipping and returns extended to January 31st, 2027. Free shipping and returns extended to January 31st, 2027.",
+      "url": "https://www.buckmason.com/",
+      "dominio": "buckmason.com",
+      "titulo": "Buck Mason® Official Site",
+      "descripcion": "Buck Mason makes updated, modern American classics with a commitment to timelessness, quality, and our California roots.",
+      "oferta_primer_bloque": "Shop New Arrivals Click to view our Accessibility Statement or contact us with accessibility-related questions Shipping On Us Over $150 & 365-Day Returns Order By 12/18 To Receive Before The Holidays",
       "barra_superior": [],
       "llamadas_accion": [
-        "discover",
-        "discover special items",
-        "men's new arrivals",
+        "explore our flagship",
+        "explore the collaboration",
+        "shop best sellers",
+        "shop men",
+        "shop new arrivals",
+        "shop shirts",
+        "shop sweaters",
+        "shop the holiday collection"
+      ],
+      "confianza": {
+        "devoluciones": false,
+        "envio_gratis": false,
+        "pagos": false,
+        "opiniones": false,
+        "garantia": false
+      },
+      "guia_tallas": false,
+      "enlaces_menu": 27,
+      "enlaces_totales": 114,
+      "datos_estructurados": [
+        "Organization",
+        "WebSite"
+      ],
+      "ficha_con_product_offer": false,
+      "precio_visible": true,
+      "formato_precio": "$N",
+      "idiomas": [
+        "en"
+      ],
+      "tipo": "portada"
+    },
+    {
+      "url": "https://www.indochino.com/",
+      "dominio": "indochino.com",
+      "titulo": "INDOCHINO | Custom Men's Made-to-Measure Suits",
+      "descripcion": "Explore Indochino: Custom clothing for the modern man. We're innovating the way men dress. Shop made-to-measure suits, shirts & accessories.",
+      "oferta_primer_bloque": "INDOCHINO Shop Custom Men's Made-to-Measure Suits Get expert guidance in person. Made-to-measure starts here. Start with your style. End with a perfect fit. Visit a showroom near you and find your perfect fit with expert guidance.",
+      "barra_superior": [],
+      "llamadas_accion": [
         "new arrivals",
-        "prada explore",
-        "view all",
-        "women's new arrivals"
+        "shop all accessories",
+        "shop all blazers",
+        "shop all business suits",
+        "shop all casual wear",
+        "shop all holiday gifts",
+        "shop all outerwear",
+        "shop all pants"
       ],
       "confianza": {
         "devoluciones": false,
         "envio_gratis": true,
         "pagos": false,
-        "opiniones": false,
+        "opiniones": true,
         "garantia": true
       },
       "guia_tallas": false,
-      "enlaces_menu": 318,
-      "enlaces_totales": 359,
+      "enlaces_menu": 773,
+      "enlaces_totales": 777,
       "datos_estructurados": [
-        "BreadcrumbList",
         "ContactPoint",
-        "ListItem",
+        "EntryPoint",
+        "Organization",
+        "PostalAddress",
+        "SearchAction",
+        "WebSite"
+      ],
+      "ficha_con_product_offer": false,
+      "precio_visible": true,
+      "formato_precio": "$N",
+      "idiomas": [
+        "en"
+      ],
+      "tipo": "portada"
+    },
+    {
+      "url": "https://bonobos.com/",
+      "dominio": "bonobos.com",
+      "titulo": "Bonobos Official: Men’s Clothing & Accessories",
+      "descripcion": "Shop men's clothing with Bonobos. Find the latest in men's fashion with casual and formal clothes options, including dress shirts, pants, and more.",
+      "oferta_primer_bloque": "25-40% Off Dashing Through the Holidays 30% Off Icon Status Styles of The Festive Fits Sale: 25-40% Off Everything SHOP NOW Free Shipping & Returns in the U.S.",
+      "barra_superior": [
+        "Enable Accessibility",
+        "GET 25% OFF",
+        "FIND YOUR FIT",
+        "FIND A LOCATION"
+      ],
+      "llamadas_accion": [
+        "cashmere shop",
+        "corduroy shop",
+        "flannel shop",
+        "fleece shop",
+        "layer shop",
+        "new arrivals fit for festivities",
+        "performance & tech shop",
+        "shop all blazers"
+      ],
+      "confianza": {
+        "devoluciones": false,
+        "envio_gratis": true,
+        "pagos": false,
+        "opiniones": true,
+        "garantia": false
+      },
+      "guia_tallas": true,
+      "enlaces_menu": 263,
+      "enlaces_totales": 376,
+      "datos_estructurados": [
         "Organization"
       ],
       "ficha_con_product_offer": false,
-      "precio_visible": false,
-      "formato_precio": "",
+      "precio_visible": true,
+      "formato_precio": "$N",
       "idiomas": [
-        "ar-ae",
-        "ar-kw",
-        "ar-sa",
-        "de-at",
-        "de-ch",
-        "de-de",
-        "en-ae",
-        "en-at"
+        "en"
       ],
       "tipo": "portada"
     }
   ],
-  "saltadas": [
-    {
-      "url": "https://us.louisvuitton.com/eng-us/homepage",
-      "motivo": "HTTP Error 403: Forbidden"
-    },
-    {
-      "url": "https://www.toddsnyder.com/",
-      "motivo": "HTTP Error 403: Forbidden"
-    }
-  ],
+  "saltadas": [],
   "comparacion": [
-    "Prada utiliza una estructura de navegación mucho más profunda y escalable que la nuestra.",
-    "Nuestra política de envío gratis es una ventaja competitiva, pero no la comunicamos con la misma claridad que ellos.",
-    "Ellos priorizan la experiencia de usuario con localizadores dinámicos, mientras que nosotros tenemos una oferta estática y redundante."
+    "Los competidores comunican sus políticas de envío y garantía de forma mucho más directa y visible en la portada.",
+    "Indochino y Bonobos utilizan llamadas a la acción más específicas y orientadas a la experiencia del usuario que las nuestras.",
+    "DAZMOND destaca por su enfoque exclusivo en la confección bajo pedido, aunque pierde claridad al no mostrar explícitamente la garantía de reposición."
   ],
   "propuestas": [
     {
-      "mejora": "Incluir un banner de confianza en la barra superior que indique explícitamente 'Envío gratuito incluido' y 'Garantía de reposición 30 días'.",
+      "mejora": "Incluir un banner de confianza en la barra superior que resuma: 'Envío Gratis | Confección a Medida (2-7 días) | Garantía de Reposición 30 días'.",
       "donde": "barra",
-      "medida": "Aumento del 5% en la tasa de clics (CTR) desde la barra superior hacia las páginas de producto.",
-      "motivo": "Nuestra señal actual no comunica la garantía de reposición, lo cual es vital al no aceptar cambios por opinión."
+      "medida": "Incremento del 10% en la tasa de clics (CTR) desde la barra superior hacia las páginas de producto.",
+      "motivo": "Los competidores como Bonobos y Buck Mason utilizan la barra superior para comunicar beneficios clave de forma inmediata."
     },
     {
-      "mejora": "Implementar el marcado de datos estructurados 'Product' y 'Offer' en las fichas para mostrar disponibilidad y tiempos de entrega en Google.",
-      "donde": "datos",
-      "medida": "Incremento del 10% en el tráfico orgánico cualificado mediante la visualización de fragmentos enriquecidos.",
-      "motivo": "Nuestros competidores usan datos estructurados complejos; optimizar los nuestros mejorará nuestra visibilidad técnica."
+      "mejora": "Añadir un bloque de 'Garantía de Calidad' en la portada que explique claramente la política de reposición ante errores o daños.",
+      "donde": "confianza",
+      "medida": "Reducción del 15% en consultas recibidas por correo electrónico sobre qué sucede si el producto llega defectuoso.",
+      "motivo": "Indochino genera confianza mediante la exposición clara de sus garantías, reduciendo la fricción en la compra."
     },
     {
-      "mejora": "Reducir la redundancia en el primer bloque de la portada y añadir un enlace directo a la guía de tallas.",
-      "donde": "portada",
-      "medida": "Reducción del 15% en la tasa de rebote en la página de inicio.",
-      "motivo": "La repetición del texto de la oferta genera ruido visual y dificulta la navegación hacia la información técnica necesaria para la compra."
+      "mejora": "Implementar un enlace directo y visible en el menú principal etiquetado como 'Guía de Tallas' que dirija a nuestra calculadora.",
+      "donde": "menu",
+      "medida": "Aumento del 20% en el tiempo de permanencia en la página de la guía de tallas antes de añadir al carrito.",
+      "motivo": "Bonobos facilita la conversión mediante un acceso directo a 'Find your fit', esencial para productos hechos bajo pedido."
     }
   ],
   "nuestras": {
@@ -196,6 +265,34 @@
       ],
       "dominios": [
         "prada.com"
+      ]
+    },
+    {
+      "fecha": "2026-12-12",
+      "propuestas": [
+        {
+          "mejora": "Incluir un banner de confianza en la barra superior que resuma: 'Envío Gratis | Confección a Medida (2-7 días) | Garantía de Reposición 30 días'.",
+          "donde": "barra",
+          "medida": "Incremento del 10% en la tasa de clics (CTR) desde la barra superior hacia las páginas de producto.",
+          "motivo": "Los competidores como Bonobos y Buck Mason utilizan la barra superior para comunicar beneficios clave de forma inmediata."
+        },
+        {
+          "mejora": "Añadir un bloque de 'Garantía de Calidad' en la portada que explique claramente la política de reposición ante errores o daños.",
+          "donde": "confianza",
+          "medida": "Reducción del 15% en consultas recibidas por correo electrónico sobre qué sucede si el producto llega defectuoso.",
+          "motivo": "Indochino genera confianza mediante la exposición clara de sus garantías, reduciendo la fricción en la compra."
+        },
+        {
+          "mejora": "Implementar un enlace directo y visible en el menú principal etiquetado como 'Guía de Tallas' que dirija a nuestra calculadora.",
+          "donde": "menu",
+          "medida": "Aumento del 20% en el tiempo de permanencia en la página de la guía de tallas antes de añadir al carrito.",
+          "motivo": "Bonobos facilita la conversión mediante un acceso directo a 'Find your fit', esencial para productos hechos bajo pedido."
+        }
+      ],
+      "dominios": [
+        "buckmason.com",
+        "indochino.com",
+        "bonobos.com"
       ]
     }
   ]
