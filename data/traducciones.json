@@ -1,12 +1,12 @@
 {
-  "fecha": "2026-12-12",
+  "fecha": "2026-12-13",
   "ultimo": {
-    "piezas_revisadas": 1075,
-    "piezas_con_mezcla_antes": 10,
+    "piezas_revisadas": 1078,
+    "piezas_con_mezcla_antes": 6,
     "piezas_con_mezcla_despues": 6,
-    "name_en_con_espanol_antes": 5,
+    "name_en_con_espanol_antes": 2,
     "name_en_con_espanol_despues": 2,
-    "name_es_con_ingles_antes": 4,
+    "name_es_con_ingles_antes": 3,
     "name_es_con_ingles_despues": 3,
     "desc_en_con_espanol_antes": 0,
     "desc_en_con_espanol_despues": 0,
@@ -14,49 +14,42 @@
     "desc_es_con_ingles_despues": 1,
     "colores_sin_idioma_antes": 0,
     "colores_sin_idioma_despues": 0,
-    "campos_corregidos": 4,
+    "campos_corregidos": 3,
     "corregidos_con_ia": 0,
     "sin_respuesta_ia": 0,
-    "rechazados": 10,
+    "rechazados": 6,
     "no_cambiados_por_repetir_nombre": 2
   },
   "detalle": {
     "ejemplos": {
-      "name_en": [
-        {
-          "id": "shopify-design-womens-boxer-briefmade-in-usa-2",
-          "antes": "Signature Graphic Activewear Set · Negro",
-          "despues": "Signature Graphic Activewear Set · Black",
-          "via": "diccionario"
-        },
-        {
-          "id": "shopify-camisa-un-diamante-con-fondo-blanco-y-lineas-negras-1-removebg-preview-mens-crinkle-short-sleeve-shirt-1",
-          "antes": "Textured Button Down Shirt · Blanco",
-          "despues": "Textured Button Down Shirt · White",
-          "via": "diccionario"
-        },
-        {
-          "id": "shopify-camisa-un-logo-de-diamante-en-negro-y-dorado-lujo-arte-simple-removebg-preview-mens-crinkle-short-sleeve-shirt",
-          "antes": "Diamond Emblem Wrinkled Shirt · Verde",
-          "despues": "Diamond Emblem Wrinkled Shirt · Green",
-          "via": "diccionario"
-        }
-      ],
-      "name_es": [
-        {
-          "id": "shopify-white-marble-wall-texture-background-jpg-mens-blazer-model-h64",
-          "antes": "Blazer sastre con motivo de tiburón · White And Black",
-          "despues": "Blazer sastre con motivo de tiburón · Blanco y Negro",
-          "via": "diccionario"
-        }
-      ],
+      "name_en": [],
+      "name_es": [],
       "desc_en": [],
       "desc_es": [],
-      "color": []
+      "color": [
+        {
+          "id": "interestprint-design-all-over-print-cropped-shirt-3",
+          "antes": "white",
+          "despues": "EN White / ES Blanco",
+          "via": "diccionario"
+        },
+        {
+          "id": "interestprint-design-all-over-print-tank-top-bkrev1-3",
+          "antes": "white",
+          "despues": "EN White / ES Blanco",
+          "via": "diccionario"
+        },
+        {
+          "id": "interestprint-design-bikini-set-2071",
+          "antes": "white",
+          "despues": "EN White / ES Blanco",
+          "via": "diccionario"
+        }
+      ]
     },
     "rechazados_por_campo": {
-      "name_en": 5,
-      "name_es": 4,
+      "name_en": 2,
+      "name_es": 3,
       "desc_es": 1
     }
   },
@@ -144,11 +137,32 @@
       "rechazados": 10,
       "no_cambiados_por_repetir_nombre": 2,
       "fecha": "2026-12-12"
+    },
+    {
+      "piezas_revisadas": 1078,
+      "piezas_con_mezcla_antes": 6,
+      "piezas_con_mezcla_despues": 6,
+      "name_en_con_espanol_antes": 2,
+      "name_en_con_espanol_despues": 2,
+      "name_es_con_ingles_antes": 3,
+      "name_es_con_ingles_despues": 3,
+      "desc_en_con_espanol_antes": 0,
+      "desc_en_con_espanol_despues": 0,
+      "desc_es_con_ingles_antes": 1,
+      "desc_es_con_ingles_despues": 1,
+      "colores_sin_idioma_antes": 0,
+      "colores_sin_idioma_despues": 0,
+      "campos_corregidos": 3,
+      "corregidos_con_ia": 0,
+      "sin_respuesta_ia": 0,
+      "rechazados": 6,
+      "no_cambiados_por_repetir_nombre": 2,
+      "fecha": "2026-12-13"
     }
   ],
   "contadores": {
-    "total_campos_corregidos": 1132,
-    "vueltas": 4
+    "total_campos_corregidos": 1135,
+    "vueltas": 5
   },
   "completo": true
 }
