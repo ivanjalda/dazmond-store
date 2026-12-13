@@ -1,9 +1,9 @@
 {
   "fecha": "2026-12-13",
   "totales": {
-    "productos_a_la_venta": 1078,
-    "articulos_catalogo_en": 7128,
-    "articulos_catalogo_es": 7128,
+    "productos_a_la_venta": 1080,
+    "articulos_catalogo_en": 7142,
+    "articulos_catalogo_es": 7142,
     "productos_con_error_grave": 8,
     "excluidos_del_catalogo": 8,
     "tipos_de_error_grave": 2,
@@ -137,15 +137,8 @@
     }
   },
   "redes": {
-    "revisadas_en_cola": 5,
-    "problemas": [
-      {
-        "cola": "2026-12-12-1",
-        "tipo": "revision_redes",
-        "detalle": "«Conjunto Deportivo Logo Firma · Negro» ya no está a la venta",
-        "gravedad": "grave"
-      }
-    ]
+    "revisadas_en_cola": 4,
+    "problemas": []
   },
   "excluir_feed": [
     "printify-6b08d1e9edc552ae3508a8f0",

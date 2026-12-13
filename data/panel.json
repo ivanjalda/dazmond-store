@@ -1,15 +1,15 @@
 {
   "key": "",
   "owner": "891c8a9d330d7ced174a2a53929b4b26e365eca63e3fd0649e6c10ab07123735",
-  "updated": "2026-12-13 01:46 UTC",
+  "updated": "2026-12-13 02:47 UTC",
   "totals": {
     "catalogo": 2821,
-    "a_la_vista": 1079,
+    "a_la_vista": 1081,
     "disenos_a_la_vista": 683,
-    "ocultos": 1742,
+    "ocultos": 1740,
     "ia_revisados": 2755,
     "ia_pendientes": 0,
-    "con_boton_de_pago": 1079,
+    "con_boton_de_pago": 1081,
     "sin_boton_de_pago": 0,
     "seccion_dudosa": 0,
     "ventas_30_dias": 0,
@@ -17,7 +17,7 @@
     "fotos_de_campana": 0
   },
   "reasons": {
-    "Oculto": 375,
+    "Oculto": 373,
     "Vigilante": 3,
     "Archivado": 464,
     "Ya no está en el proveedor": 100,
@@ -38,8 +38,8 @@
       "ocultos": 904
     },
     "InterestPrint": {
-      "visibles": 137,
-      "ocultos": 320
+      "visibles": 139,
+      "ocultos": 318
     }
   },
   "guard": [
@@ -418,15 +418,6 @@
       "why": "Oculto"
     },
     {
-      "id": "interestprint-design-all-over-print-tank-top-bkrev1-4",
-      "n": "Camiseta sin mangas Dazmond Script · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/8f00c5df4bf101f4317f.jpg",
-      "c": "hombre/camiseta",
-      "pr": 21.99,
-      "why": "Oculto"
-    },
-    {
       "id": "interestprint-design-women-s-ruffle-sleeve-dress-1",
       "n": "Vestido Midi Con Volantes · Blanco",
       "s": "InterestPrint",
@@ -548,15 +539,6 @@
       "n": "Vestido fluido con volantes · Blanco",
       "s": "InterestPrint",
       "img": "assets/products/shop/f669c9b0273dcb47fd59.jpg",
-      "c": "mujer/vestidos-monos-petos",
-      "pr": 23.99,
-      "why": "Oculto"
-    },
-    {
-      "id": "interestprint-design-short-sleeve-ruffle-hem-dress-3",
-      "n": "Vestido fluido con volantes · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/c576113a0e9a588e56e3.jpg",
       "c": "mujer/vestidos-monos-petos",
       "pr": 23.99,
       "why": "Oculto"
@@ -15869,8 +15851,8 @@
     "CSV leído: telegram.csv",
     "Printify: 232 piezas leídas",
     "Printful: 769 piezas (0 actualizadas ahora)",
-    "⏱ lectura de proveedores: 23 s",
-    "Productos en catálogo: 2821 · a la vista: 1082 · archivados: 1364",
+    "⏱ lectura de proveedores: 32 s",
+    "Productos en catálogo: 2821 · a la vista: 1084 · archivados: 1364",
     "⏱ catálogo, precios y limpieza: 0 s",
     "Stripe: ventas leídas de 0 productos",
     "Firebase: visitas leídas de 2674 piezas",
