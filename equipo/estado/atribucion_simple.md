@@ -1,15 +1,14 @@
 # Atribuidor de visitas por canal
 
-**118 visitas en 7 días; canal principal: directo (50 %); 1 % llega con UTM propia.**
+**93 visitas en 7 días; canal principal: directo (54 %); 0 % llega con UTM propia.**
 
 ## Acciones
 - Etiquetar con UTM los enlaces de «directo»
 
 | Canal | Visitas | % |
 |---|---|---|
-| directo | 59 | 50 |
-| facebook | 53 | 45 |
-| google | 5 | 4 |
-| utm_threads | 1 | 1 |
+| directo | 50 | 54 |
+| facebook | 38 | 41 |
+| google | 5 | 5 |
 
 — Maison · Salón de Ventas, equipo de BELLATRIX (DAZMOND)

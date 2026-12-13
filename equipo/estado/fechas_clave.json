@@ -2,11 +2,11 @@
  "motor": "fechas_clave",
  "grupo": "ventas",
  "nombre": "Calendario de ventas",
- "fecha": "2026-12-12",
+ "fecha": "2026-12-13",
  "ok": true,
- "seg": 0.1,
+ "seg": 0.0,
  "ventas": true,
- "resumen": "Próxima fecha fuerte: Navidad en 13 días; 2 fechas en los próximos 60 días.",
+ "resumen": "Próxima fecha fuerte: Navidad en 12 días; 2 fechas en los próximos 60 días.",
  "acciones": [
   "Navidad: ya no llega con entrega física; cambiar el mensaje",
   "Año Nuevo: ya no llega con entrega física; cambiar el mensaje"
@@ -16,53 +16,53 @@
   "fechas": [
    [
     "Navidad",
-    13,
+    12,
     "ya no llega: vender como «regalo digital» o «próxima temporada»"
    ],
    [
     "Año Nuevo",
-    20,
+    19,
     "ya no llega: vender como «regalo digital» o «próxima temporada»"
    ],
    [
     "San Valentín",
-    64,
-    "faltan 42 días"
+    63,
+    "faltan 41 días"
    ],
    [
     "Día de la Madre (EE. UU.)",
-    149,
-    "faltan 127 días"
+    148,
+    "faltan 126 días"
    ],
    [
     "Día del Padre (EE. UU.)",
-    191,
-    "faltan 169 días"
+    190,
+    "faltan 168 días"
    ],
    [
     "4 de julio",
-    204,
-    "faltan 182 días"
+    203,
+    "faltan 181 días"
    ],
    [
     "Vuelta al cole",
-    246,
-    "faltan 224 días"
+    245,
+    "faltan 223 días"
    ],
    [
     "Halloween",
-    323,
-    "faltan 301 días"
+    322,
+    "faltan 300 días"
    ],
    [
     "Acción de Gracias",
-    349,
-    "faltan 327 días"
+    348,
+    "faltan 326 días"
    ],
    [
     "Black Friday / Cyber Monday",
-    350,
-    "faltan 328 días"
+    349,
+    "faltan 327 días"
    ]
   ]
  },

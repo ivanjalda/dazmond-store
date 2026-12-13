@@ -2,27 +2,24 @@
  "motor": "salud_workflows",
  "grupo": "guardia",
  "nombre": "Médico de las ejecuciones",
- "fecha": "2026-12-12",
+ "fecha": "2026-12-13",
  "ok": true,
- "seg": 0.6,
+ "seg": 0.7,
  "ventas": false,
- "resumen": "23 ejecuciones recientes: 3 fallidas en 2 flujos.",
- "acciones": [
-  "Tienda cada hora (bot, diseños, productos y pedidos): 1 fallos (último 2026-12-11T18:41)",
-  "Médico (mantenimiento cada hora) y mejora diaria: 2 fallos (último 2026-12-11T18:48)"
- ],
+ "resumen": "24 ejecuciones recientes: 0 fallidas en 0 flujos.",
+ "acciones": [],
  "necesita_dueno": [],
  "datos": {
   "flujos": {
-   "Tienda cada hora (bot, diseños, productos y pedidos)": [
-    10,
-    1,
-    "2026-12-11T18:41"
-   ],
    "Médico (mantenimiento cada hora) y mejora diaria": [
     11,
-    2,
-    "2026-12-11T18:48"
+    0,
+    ""
+   ],
+   "Tienda cada hora (bot, diseños, productos y pedidos)": [
+    11,
+    0,
+    ""
    ],
    "Director DAZMOND (coordina motores e informa a YARVIS)": [
     1,

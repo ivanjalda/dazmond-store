@@ -1,6 +1,6 @@
 # Auditor de pares de idioma
 
-**1344 páginas con hreflang; 0 con problemas.**
+**1351 páginas con hreflang; 0 con problemas.**
 
 | Página | Problema |
 |---|---|

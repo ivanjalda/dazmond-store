@@ -13,7 +13,6 @@
 | Black Tie-Dye Dazmond Hoodie · Mulled Berry | 93.0 | 50.0 | hombre/chandal-sudaderas |
 | Black Tie-Dye Dazmond Hoodie · Navy | 93.0 | 50.0 | hombre/chandal-sudaderas |
 | D Monogram II Cushion | 82.99 | 44.99 | decor |
-| Crest Medallion Cushion | 82.99 | 44.99 | decor |
 | Shot of Spirit Glass | 22.99 | 44.99 | decor |
 | Crystal Whiskey Glass | 23.99 | 44.99 | decor |
 | Soul Manifest Can Cooler | 14.99 | 44.99 | decor |
@@ -26,6 +25,7 @@
 | Deep Sleep Canvas Comforter | 107.99 | 44.99 | decor |
 | Daz Luxury Hard Suitcase | 244.99 | 44.99 | decor |
 | DAZ Luxury Art Hard Suitcase | 244.99 | 44.99 | decor |
+| Crest Medallion Cushion | 82.99 | 44.99 | decor |
 | Cosmic Cocoon Hooded Blanket | 86.99 | 44.99 | decor |
 | Stemless Wine Glass | 23.99 | 44.99 | decor |
 | Daz Crystal Shot Glass | 22.99 | 44.99 | decor |
@@ -33,9 +33,9 @@
 | DAZ Luxury Knitted T-Shirt | 74.99 | 36.0 | hombre/camiseta |
 | Monogram Signature Cotton Briefs | 21.99 | 40.0 | hombre/ropa-interior |
 | Black Softshell Jacket | 21.0 | 66.0 | hombre/abrigo-chaqueta-sueter |
-| Classic Tailored Vest · White | 28.99 | 66.0 | hombre/abrigo-chaqueta-sueter |
-| Classic Tailored Vest · White | 28.99 | 66.0 | hombre/abrigo-chaqueta-sueter |
-| Classic Tailored Vest · White | 28.99 | 66.0 | hombre/abrigo-chaqueta-sueter |
+| Signature V-neck Vest · White | 28.99 | 66.0 | hombre/abrigo-chaqueta-sueter |
+| Tailored Formal Vest · White | 28.99 | 66.0 | hombre/abrigo-chaqueta-sueter |
+| Structured Button Vest · White | 28.99 | 66.0 | hombre/abrigo-chaqueta-sueter |
 | Monogram Heritage Windbreaker Jacket | 33.99 | 66.0 | hombre/abrigo-chaqueta-sueter |
 | Golden Heritage Jacket · White | 35.99 | 66.0 | hombre/abrigo-chaqueta-sueter |
 | Gold Crest Polo · Collegiate Navy | 21.0 | 45.0 | hombre/polos |

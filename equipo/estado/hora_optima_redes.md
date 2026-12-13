@@ -7,13 +7,13 @@
 
 | Hora UTC | % audiencia en horario útil |
 |---|---|
-| 20 | 83 |
-| 21 | 82 |
+| 20 | 86 |
+| 21 | 84 |
 | 0 | 78 |
 | 1 | 78 |
 | 22 | 78 |
 | 23 | 78 |
-| 2 | 75 |
-| 4 | 74 |
+| 2 | 74 |
+| 4 | 63 |
 
 — Maison · Salón de Ventas, equipo de BELLATRIX (DAZMOND)
