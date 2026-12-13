@@ -1,14 +1,14 @@
 {
  "motor": "aprendizaje",
- "fecha": "2026-12-12",
+ "fecha": "2026-12-13",
  "firma": "— Maison · equipo de BELLATRIX (DAZMOND)",
  "ventana_ejecuciones": 30,
  "minimo_para_puntuar": 5,
  "fuente_workflows": "API de GitHub Actions",
- "resumen": "112 unidades vigiladas (105 motores + 7 workflows) · 5 puntuadas · 107 nuevas sin datos suficientes · puntuación media 84 · 10 % peor: motor-diario.yml",
+ "resumen": "112 unidades vigiladas (105 motores + 7 workflows) · 6 puntuadas · 106 nuevas sin datos suficientes · puntuación media 88 · 10 % peor: motor-diario.yml",
  "estado": "ok",
  "unidades": 112,
- "evaluadas": 5,
+ "evaluadas": 6,
  "nuevas": [
   "afiliados_comision",
   "alt_imagenes",
@@ -115,46 +115,71 @@
   "traduccion_paridad",
   "upsell_misma_marca",
   "utm_canales",
-  "aprendizaje.yml",
-  "equipo-diario.yml"
+  "aprendizaje.yml"
  ],
- "media": 84,
+ "media": 88,
  "bottom10": [
   {
    "id": "motor-diario.yml",
    "tipo": "workflow",
-   "n": 28,
-   "score": 74,
-   "fiab": 0.82,
-   "prod": 0.68,
-   "efic": 0.78,
+   "n": 29,
+   "score": 75,
+   "fiab": 0.83,
+   "prod": 0.7,
+   "efic": 0.76,
    "valor": 0.5,
    "nivel": "medio",
    "nombre": "Motor diario DAZMOND",
-   "minutos_medios": 6.8
+   "minutos_medios": 7.0
   }
  ],
  "ranking": [
   {
+   "id": "medico-y-mejora.yml",
+   "tipo": "workflow",
+   "n": 30,
+   "score": 94,
+   "fiab": 1.0,
+   "prod": 1.0,
+   "efic": 0.97,
+   "valor": 0.5,
+   "nivel": "alto",
+   "nombre": "Médico (mantenimiento cada hora) y mejora diaria",
+   "minutos_medios": 3.6
+  },
+  {
    "id": "publicar-web.yml",
    "tipo": "workflow",
-   "n": 25,
-   "score": 93,
+   "n": 26,
+   "score": 94,
    "fiab": 0.96,
    "prod": null,
-   "efic": 0.83,
+   "efic": 0.84,
    "valor": 1.0,
    "nivel": "alto",
    "nombre": "Publicar la web",
-   "minutos_medios": 5.8
+   "minutos_medios": 5.7
+  },
+  {
+   "id": "equipo-diario.yml",
+   "tipo": "workflow",
+   "n": 5,
+   "score": 92,
+   "fiab": 1.0,
+   "prod": null,
+   "efic": 1.0,
+   "valor": 0.5,
+   "nivel": "alto",
+   "nombre": "Equipo Maison (motores diarios)",
+   "minutos_medios": 0.8
   },
   {
    "id": "director.yml",
    "tipo": "workflow",
-   "n": 9,
-   "score": 86,
+   "n": 10,
+   "score": 88,
    "fiab": 1.0,
-   "prod": 0.71,
+   "prod": 0.75,
    "efic": 1.0,
    "valor": 0.5,
    "nivel": "alto",
@@ -162,43 +187,30 @@
    "minutos_medios": 0.7
   },
   {
-   "id": "medico-y-mejora.yml",
-   "tipo": "workflow",
-   "n": 30,
-   "score": 85,
-   "fiab": 0.87,
-   "prod": 1.0,
-   "efic": 0.72,
-   "valor": 0.5,
-   "nivel": "alto",
-   "nombre": "Médico (mantenimiento cada hora) y mejora diaria",
-   "minutos_medios": 7.8
-  },
-  {
    "id": "tienda-cada-hora.yml",
    "tipo": "workflow",
    "n": 30,
-   "score": 82,
-   "fiab": 0.9,
+   "score": 88,
+   "fiab": 0.97,
    "prod": 1.0,
-   "efic": 0.44,
+   "efic": 0.61,
    "valor": 0.5,
    "nivel": "alto",
    "nombre": "Tienda cada hora (bot, diseños, productos y pedidos)",
-   "minutos_medios": 12.6
+   "minutos_medios": 9.5
   },
   {
    "id": "motor-diario.yml",
    "tipo": "workflow",
-   "n": 28,
-   "score": 74,
-   "fiab": 0.82,
-   "prod": 0.68,
-   "efic": 0.78,
+   "n": 29,
+   "score": 75,
+   "fiab": 0.83,
+   "prod": 0.7,
+   "efic": 0.76,
    "valor": 0.5,
    "nivel": "medio",
    "nombre": "Motor diario DAZMOND",
-   "minutos_medios": 6.8
+   "minutos_medios": 7.0
   }
  ]
 }
