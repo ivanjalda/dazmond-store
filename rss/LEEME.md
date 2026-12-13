@@ -29,15 +29,15 @@ Este paquete solo prepara los canales. Hasta que tú los conectes en Pinterest, 
 - Women's Jackets, Sweatshirts & Sweaters (50 piezas): https://dazmond.com/feeds/rss/shop-womens-jackets-sweatshirts-and-sweaters.xml
 - Women's Dresses, Jumpsuits & Dungarees (50 piezas): https://dazmond.com/feeds/rss/shop-womens-dresses-jumpsuits-and-dungarees.xml
 - Women's T-Shirts, Blouses & Tops (50 piezas): https://dazmond.com/feeds/rss/shop-womens-t-shirts-blouses-and-tops.xml
-- Women's Shirts (12 piezas): https://dazmond.com/feeds/rss/shop-womens-shirts.xml
+- Women's Shirts (13 piezas): https://dazmond.com/feeds/rss/shop-womens-shirts.xml
 - Women's Sets (10 piezas): https://dazmond.com/feeds/rss/shop-womens-sets.xml
 - Women's Robes & Pajamas (20 piezas): https://dazmond.com/feeds/rss/shop-womens-robes-and-pajamas.xml
-- Women's Lingerie & Underwear (23 piezas): https://dazmond.com/feeds/rss/shop-womens-lingerie-and-underwear.xml
+- Women's Lingerie & Underwear (24 piezas): https://dazmond.com/feeds/rss/shop-womens-lingerie-and-underwear.xml
 - Women's Swimwear (50 piezas): https://dazmond.com/feeds/rss/shop-womens-swimwear.xml
 - Women's Trousers (28 piezas): https://dazmond.com/feeds/rss/shop-womens-trousers.xml
 - Women's Skirts (10 piezas): https://dazmond.com/feeds/rss/shop-womens-skirts.xml
 - Women's Bags & Wallets (17 piezas): https://dazmond.com/feeds/rss/shop-womens-bags-and-wallets.xml
-- Women's Hats & Scarves (17 piezas): https://dazmond.com/feeds/rss/shop-womens-hats-and-scarves.xml
+- Women's Hats & Scarves (18 piezas): https://dazmond.com/feeds/rss/shop-womens-hats-and-scarves.xml
 - Women's Sneakers (10 piezas): https://dazmond.com/feeds/rss/shop-womens-sneakers.xml
 - Women's Sandals & Flip-Flops (16 piezas): https://dazmond.com/feeds/rss/shop-womens-sandals-and-flip-flops.xml
 - Men's Sneakers (10 piezas): https://dazmond.com/feeds/rss/shop-mens-sneakers.xml
