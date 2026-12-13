@@ -1,0 +1,10 @@
+COPIAS DE SEGURIDAD DE DAZMOND (rama «copias»; main no se toca)
+
+Cada domingo se guarda aquí un archivo copias/copia-AAAA-MM-DD.tar.gz con data/products.json, data/config.json
+y los demás data/*.json de estado. Se conservan las 8 últimas.
+
+Para volver atrás (hazlo con calma o pídeselo a Claude):
+  git fetch origin copias
+  git checkout origin/copias -- copias/copia-AAAA-MM-DD.tar.gz
+  tar xzf copias/copia-AAAA-MM-DD.tar.gz -C /tmp/restaurar
+  (copia a data/ solo el archivo que haga falta, por ejemplo products.json, y súbelo a main)
