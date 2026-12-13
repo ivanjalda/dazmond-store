@@ -1,11 +1,11 @@
 {
-  "actualizado": "2026-12-13 05:00 UTC",
+  "actualizado": "2026-12-13 05:48 UTC",
   "desde": "20261205",
   "hoy": {
-    "visitantes": 0,
-    "visitantes_nuevos": 0,
-    "sesiones": 0,
-    "paginas": 0,
+    "visitantes": 2,
+    "visitantes_nuevos": 2,
+    "sesiones": 2,
+    "paginas": 2,
     "fichas": 0,
     "carritos": 0,
     "pagar_web": 0,
@@ -13,19 +13,27 @@
     "sesiones_con_ficha": 0,
     "sesiones_con_carrito": 0,
     "sesiones_con_pagar": 0,
-    "procedencia": {},
-    "dispositivo": {},
-    "idioma": {},
-    "zona_horaria": {},
+    "procedencia": {
+      "directo": 2
+    },
+    "dispositivo": {
+      "ordenador": 2
+    },
+    "idioma": {
+      "en": 2
+    },
+    "zona_horaria": {
+      "America/New_York": 2
+    },
     "productos_mas_vistos": [],
     "productos_en_carrito": [],
     "productos_a_pagar": []
   },
   "ultimos_7_dias": {
-    "visitantes": 91,
-    "visitantes_nuevos": 91,
-    "sesiones": 93,
-    "paginas": 94,
+    "visitantes": 93,
+    "visitantes_nuevos": 93,
+    "sesiones": 95,
+    "paginas": 96,
     "fichas": 58,
     "carritos": 0,
     "pagar_web": 0,
@@ -34,21 +42,21 @@
     "sesiones_con_carrito": 0,
     "sesiones_con_pagar": 0,
     "procedencia": {
-      "directo": 50,
+      "directo": 52,
       "facebook": 38,
       "google": 5
     },
     "dispositivo": {
-      "ordenador": 58,
+      "ordenador": 60,
       "movil": 35
     },
     "idioma": {
-      "en": 90,
+      "en": 92,
       "es": 3
     },
     "zona_horaria": {
       "America/Los_Angeles": 43,
-      "America/New_York": 23,
+      "America/New_York": 25,
       "Asia/Shanghai": 13,
       "UTC": 6,
       "America/Caracas": 3,
@@ -67,15 +75,15 @@
         5
       ],
       [
+        "Camiseta Sin Mangas Gráfica",
+        4
+      ],
+      [
         "Vestido Mini Crimson Nebula",
         4
       ],
       [
         "Blusa de Terciopelo de Seda Golden Heraldry",
-        4
-      ],
-      [
-        "Camiseta Sin Mangas Gráfica",
         4
       ],
       [
@@ -87,15 +95,15 @@
         4
       ],
       [
-        "Blusa Asimétrica Estrellas",
-        3
-      ],
-      [
         "Camiseta Maison Logo",
         3
       ],
       [
-        "Pantalón Sastre Colección Privada",
+        "Blusa Asimétrica Estrellas",
+        3
+      ],
+      [
+        "Sudadera DAZ Negro · Heather Grey",
         1
       ]
     ],
