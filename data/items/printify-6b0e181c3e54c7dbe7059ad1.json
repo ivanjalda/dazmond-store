@@ -48,9 +48,17 @@
  "name_es": "Taza Maison Crest",
  "needs_review": false,
  "needs_studio": false,
+ "offer": {
+  "campaign": "gala-invierno",
+  "ends": "2026-12-31",
+  "payment_link": "https://buy.stripe.com/00wdRa0EI7qAfD0ayG1hf2I",
+  "pct": 6,
+  "price_usd": 49.0,
+  "ref_price_usd": 51.99
+ },
  "page": true,
  "price_usd": 51.99,
- "rank": 189,
+ "rank": 1337,
  "shipping_usd": 28.59,
  "shipping_worst_usd": 28.59,
  "shop_category": "",
@@ -66,6 +74,7 @@
   "26702447339176919336"
  ],
  "source_title": "Maison Crest Mug",
+ "stripe_offer_link": "https://buy.stripe.com/00wdRa0EI7qAfD0ayG1hf2I",
  "stripe_payment_link": "https://buy.stripe.com/28E4gA87abGQ4YmgX41h23b",
  "supplier": "Printify",
  "supplier_id": "6b0e181c3e54c7dbe7059ad1",
