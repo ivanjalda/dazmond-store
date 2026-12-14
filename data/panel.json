@@ -1,15 +1,15 @@
 {
   "key": "",
   "owner": "891c8a9d330d7ced174a2a53929b4b26e365eca63e3fd0649e6c10ab07123735",
-  "updated": "2026-12-14 01:47 UTC",
+  "updated": "2026-12-14 02:47 UTC",
   "totals": {
     "catalogo": 2821,
-    "a_la_vista": 1081,
+    "a_la_vista": 1085,
     "disenos_a_la_vista": 683,
-    "ocultos": 1740,
+    "ocultos": 1736,
     "ia_revisados": 2755,
     "ia_pendientes": 0,
-    "con_boton_de_pago": 1081,
+    "con_boton_de_pago": 1085,
     "sin_boton_de_pago": 0,
     "seccion_dudosa": 0,
     "ventas_30_dias": 0,
@@ -17,7 +17,7 @@
     "fotos_de_campana": 0
   },
   "reasons": {
-    "Oculto": 373,
+    "Oculto": 369,
     "Vigilante": 3,
     "Archivado": 464,
     "Ya no está en el proveedor": 100,
@@ -38,8 +38,8 @@
       "ocultos": 904
     },
     "InterestPrint": {
-      "visibles": 139,
-      "ocultos": 318
+      "visibles": 143,
+      "ocultos": 314
     }
   },
   "guard": [
@@ -1098,15 +1098,6 @@
       "why": "Oculto"
     },
     {
-      "id": "interestprint-design-sleeveless-mini-dress-2",
-      "n": "Vestido mini rejilla geométrica · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/310f39a9f132afcc7422.jpg",
-      "c": "mujer/vestidos-monos-petos",
-      "pr": 24.99,
-      "why": "Oculto"
-    },
-    {
       "id": "interestprint-design-sleeveless-mini-dress-3",
       "n": "Vestido mini rejilla geométrica · Blanco",
       "s": "InterestPrint",
@@ -1620,28 +1611,10 @@
       "why": "Oculto"
     },
     {
-      "id": "interestprint-design-womens-long-sleeve-blouse-ay008-1",
-      "n": "Blusa estampado fluido · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/00686b90cf018f3c5d74.jpg",
-      "c": "mujer/camisetas-blusas-tops",
-      "pr": 25.99,
-      "why": "Oculto"
-    },
-    {
       "id": "interestprint-design-womens-long-sleeve-blouse-ay008-2",
       "n": "Blusa estampado fluido · Blanco",
       "s": "InterestPrint",
       "img": "assets/products/shop/92283edd15ed5bbd85e5.jpg",
-      "c": "mujer/camisetas-blusas-tops",
-      "pr": 25.99,
-      "why": "Oculto"
-    },
-    {
-      "id": "interestprint-design-womens-long-sleeve-blouse-ay008-3",
-      "n": "Blusa estampado fluido · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/05f9fedc412302129612.jpg",
       "c": "mujer/camisetas-blusas-tops",
       "pr": 25.99,
       "why": "Oculto"
@@ -2292,15 +2265,6 @@
       "img": "assets/products/shop/341f02eaf92fe89bfe9b.jpg",
       "c": "calzado-hombre/botas-botines-hombre",
       "pr": 48.99,
-      "why": "Oculto"
-    },
-    {
-      "id": "interestprint-design-womens-hooded-puffer-coat-2",
-      "n": "Abrigo Acolchado Esencial · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/791c2be7e0b6c98e89a8.jpg",
-      "c": "mujer/chaqueta-sudadera-sueter",
-      "pr": 58.99,
       "why": "Oculto"
     },
     {
@@ -15847,12 +15811,12 @@
     "CSV leído: telegram.csv",
     "Printify: 232 piezas leídas",
     "Printful: 769 piezas (0 actualizadas ahora)",
-    "⏱ lectura de proveedores: 21 s",
-    "Productos en catálogo: 2821 · a la vista: 1084 · archivados: 1364",
+    "⏱ lectura de proveedores: 20 s",
+    "Productos en catálogo: 2821 · a la vista: 1088 · archivados: 1364",
     "⏱ catálogo, precios y limpieza: 0 s",
     "Stripe: ventas leídas de 0 productos",
     "Firebase: visitas leídas de 2674 piezas",
-    "⏱ ventas, visitas y cupones: 3 s",
+    "⏱ ventas, visitas y cupones: 2 s",
     "Campaña activa: gala-invierno · 559 ofertas · 24 regalos",
     "⏱ revisión con IA: 0 s",
     "⏱ vigilante: 0 s",
