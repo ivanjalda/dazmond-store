@@ -5,7 +5,7 @@
 ## Acciones
 - Crear la automatización en Brevo como borrador
 
-# DAZMOND & Co. · reenganche a 30 días (2026-12-10)
+# DAZMOND & Co. · reenganche a 30 días (2026-12-14)
 
 Novedades a mostrar:
 - Dazmond Bold Logo II Hoodie ($46.99) — https://dazmond.com/p/printify-6b18a534b845db90f10a58f2/?utm_source=email&utm_medium=reenganche&utm_campaign=dia30

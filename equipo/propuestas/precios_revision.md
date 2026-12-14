@@ -25,7 +25,6 @@
 | Deep Sleep Canvas Comforter | 107.99 | 44.99 | decor |
 | Daz Luxury Hard Suitcase | 244.99 | 44.99 | decor |
 | DAZ Luxury Art Hard Suitcase | 244.99 | 44.99 | decor |
-| Crest Medallion Cushion | 82.99 | 44.99 | decor |
 | Cosmic Cocoon Hooded Blanket | 86.99 | 44.99 | decor |
 | Stemless Wine Glass | 23.99 | 44.99 | decor |
 | Daz Crystal Shot Glass | 22.99 | 44.99 | decor |
@@ -43,6 +42,7 @@
 | Gold Crest Polo · Black | 21.0 | 45.0 | hombre/polos |
 | Gold Crest Polo · Grey Three | 21.0 | 45.0 | hombre/polos |
 | Gold Crest Polo · White | 21.0 | 45.0 | hombre/polos |
+| Contrast Collar Polo · White | 22.99 | 45.0 | hombre/polos |
 
 ## Venta con pérdida tras Stripe
 | Producto | Precio | Coste + envío |

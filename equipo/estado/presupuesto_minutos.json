@@ -2,59 +2,59 @@
  "motor": "presupuesto_minutos",
  "grupo": "guardia",
  "nombre": "Contador de minutos de Actions",
- "fecha": "2026-12-13",
+ "fecha": "2026-12-14",
  "ok": true,
- "seg": 8.7,
+ "seg": 9.9,
  "ventas": false,
- "resumen": "≈2830 minutos de Actions en 7 días (≈404 min/día) en 8 flujos activos; el mayor: Tienda cada hora (bot, diseños, productos y pedi (≈1874 min).",
+ "resumen": "≈3726 minutos de Actions en 7 días (≈532 min/día) en 8 flujos activos; el mayor: Tienda cada hora (bot, diseños, productos y pedi (≈1933 min).",
  "acciones": [
-  "Revisar Tienda cada hora (bot, diseños, productos y pedi: ≈1874 min en 7 días (195 ejecuciones de 9.6 min)"
+  "Revisar Tienda cada hora (bot, diseños, productos y pedi: ≈1933 min en 7 días (190 ejecuciones de 10.2 min)"
  ],
  "necesita_dueno": [],
  "datos": {
-  "total_min_7d": 2830,
+  "total_min_7d": 3726,
   "flujos": [
    [
     "Tienda cada hora (bot, diseños, productos y pedi",
-    195,
-    9.6,
-    1874
+    190,
+    10.2,
+    1933
    ],
    [
     "Médico (mantenimiento cada hora) y mejora diaria",
-    210,
-    3.4,
-    714
-   ],
-   [
-    "Publicar la web",
-    74,
-    1.9,
-    139
+    206,
+    7.4,
+    1524
    ],
    [
     "Motor diario DAZMOND",
-    12,
-    7.3,
-    87
+    13,
+    10.8,
+    140
+   ],
+   [
+    "Publicar la web",
+    58,
+    1.9,
+    109
    ],
    [
     "Capa de aprendizaje (puntúa motores y propone ca",
-    3,
+    4,
     2.3,
-    7
+    9
    ],
    [
     "Director DAZMOND (coordina motores e informa a Y",
     8,
-    0.6,
-    5
+    0.7,
+    6
    ],
    [
     "Equipo Maison (motores diarios)",
-    5,
+    6,
     0.8,
-    4
+    5
    ],
    [
     "pages-build-deployment",

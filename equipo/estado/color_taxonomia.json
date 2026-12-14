@@ -2,22 +2,21 @@
  "motor": "color_taxonomia",
  "grupo": "escaparate",
  "nombre": "Ordenador de colores",
- "fecha": "2026-12-10",
+ "fecha": "2026-12-14",
  "ok": true,
- "seg": 0.0,
+ "seg": 1.7,
  "ventas": false,
  "resumen": "241 nombres de color distintos se reducen a 16 colores base; 155 nombres sin reconocer.",
  "acciones": [
-  "Mapear colores nuevos: Collegiate Navy, Collegiate Royal, Oyster, Dark Purple and Deep Black, Púrpura"
+  "Mapear colores nuevos: Collegiate Navy, Collegiate Royal, Dark Purple and Deep Black, Púrpura, Vainilla"
  ],
  "necesita_dueno": [],
  "datos": {
   "base": {
    "black": 203,
-   "white": 490,
+   "white": 496,
    "otro": 228,
    "grey": 22,
-   "navy": 26,
    "pink": 12,
    "red": 18,
    "blue": 18,
@@ -27,13 +26,13 @@
    "green": 13,
    "beige": 8,
    "orange": 3,
+   "navy": 26,
    "gold": 5,
    "maroon": 3
   },
   "sin_reconocer": {
    "Collegiate Navy": 4,
    "Collegiate Royal": 1,
-   "Oyster": 3,
    "Dark Purple and Deep Black": 1,
    "Púrpura": 2,
    "Vainilla": 1,
@@ -182,6 +181,7 @@
    "black/white": 1,
    "light gray": 1,
    "Dark Heather": 1,
+   "Oyster": 3,
    "Silver": 2,
    "Lime": 1,
    "Turquoise": 1,

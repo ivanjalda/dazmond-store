@@ -1,6 +1,6 @@
 # Preparador de reseñas
 
-**1075 fichas con datos de producto; 0 llevan valoraciones en los datos estructurados (deben ser reales).**
+**1080 fichas con datos de producto; 0 llevan valoraciones en los datos estructurados (deben ser reales).**
 
 ## Acciones
 - Activar la petición de reseña del día 30 cuando haya pedidos entregados

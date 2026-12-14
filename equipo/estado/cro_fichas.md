@@ -1,6 +1,6 @@
 # Auditor de conversión
 
-**Nota media de conversión 9.8/10 en 1078 fichas; lo que más falta: envío (124).**
+**Nota media de conversión 9.8/10 en 1080 fichas; lo que más falta: envío (124).**
 
 ## Acciones
 - Arreglar «envío» en 124 fichas
