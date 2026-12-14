@@ -4,8 +4,8 @@
     "productos_a_la_venta": 1083,
     "articulos_catalogo_en": 7163,
     "articulos_catalogo_es": 7163,
-    "productos_con_error_grave": 8,
-    "excluidos_del_catalogo": 8,
+    "productos_con_error_grave": 17,
+    "excluidos_del_catalogo": 17,
     "tipos_de_error_grave": 2,
     "tipos_de_aviso": 1
   },
@@ -47,9 +47,18 @@
     },
     "precio_distinto": {
       "gravedad": "grave",
-      "articulos": 90,
-      "productos": 7,
+      "articulos": 182,
+      "productos": 16,
       "ids": [
+        "printify-6b0e1826509affb3c900219b",
+        "printify-6b0e1810ec79e9c1cb0db86e",
+        "printify-6b0e1800214056452001b447",
+        "printify-6b0e181c3e54c7dbe7059ad1",
+        "printify-6b0e182cf8e856821b07e8dd",
+        "printify-6b0e17e79376fbc4db09d8f1-black",
+        "printify-6b0e17e79376fbc4db09d8f1-oyster",
+        "printify-6b0e17fa693dc3d55a046253",
+        "printify-6b0e17ec214056452001b42a",
         "printify-6b0a23775345eefc050c934d",
         "printify-6b0a235d57da105ac506da06",
         "printify-6b0a236caec9e5ff69044e4b",
@@ -60,29 +69,29 @@
       ],
       "ejemplos": [
         {
-          "id": "printify-6b0a23775345eefc050c934d-M",
+          "id": "printify-6b0e1826509affb3c900219b-S",
           "catalogo": "en",
-          "detalle": "catálogo 44.00 USD, tienda 46.99 USD"
+          "detalle": "catálogo 36.00 USD, tienda 37.99 USD"
         },
         {
-          "id": "printify-6b0a23775345eefc050c934d-L",
+          "id": "printify-6b0e1826509affb3c900219b-XL",
           "catalogo": "en",
-          "detalle": "catálogo 44.00 USD, tienda 46.99 USD"
+          "detalle": "catálogo 36.00 USD, tienda 37.99 USD"
         },
         {
-          "id": "printify-6b0a23775345eefc050c934d-XL",
+          "id": "printify-6b0e1826509affb3c900219b-M",
           "catalogo": "en",
-          "detalle": "catálogo 44.00 USD, tienda 46.99 USD"
+          "detalle": "catálogo 36.00 USD, tienda 37.99 USD"
         },
         {
-          "id": "printify-6b0a23775345eefc050c934d-S",
+          "id": "printify-6b0e1826509affb3c900219b-L",
           "catalogo": "en",
-          "detalle": "catálogo 44.00 USD, tienda 46.99 USD"
+          "detalle": "catálogo 36.00 USD, tienda 37.99 USD"
         },
         {
-          "id": "printify-6b0a23775345eefc050c934d-2XL",
+          "id": "printify-6b0e1826509affb3c900219b-XS",
           "catalogo": "en",
-          "detalle": "catálogo 44.00 USD, tienda 46.99 USD"
+          "detalle": "catálogo 36.00 USD, tienda 37.99 USD"
         }
       ]
     },
@@ -148,6 +157,15 @@
     "printify-6b0a2366527d73062d024da8",
     "printify-6b0a236caec9e5ff69044e4b",
     "printify-6b0a23775345eefc050c934d",
+    "printify-6b0e17e79376fbc4db09d8f1-black",
+    "printify-6b0e17e79376fbc4db09d8f1-oyster",
+    "printify-6b0e17ec214056452001b42a",
+    "printify-6b0e17fa693dc3d55a046253",
+    "printify-6b0e1800214056452001b447",
+    "printify-6b0e1810ec79e9c1cb0db86e",
+    "printify-6b0e181c3e54c7dbe7059ad1",
+    "printify-6b0e1826509affb3c900219b",
+    "printify-6b0e182cf8e856821b07e8dd",
     "shopify-un-logo-de-diamante-en-negro-y-dorado-lujo-arte-simple-complejo-removebg-preview-mens-blazer-model-h64-1"
   ],
   "nota": ""
