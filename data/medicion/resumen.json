@@ -1,11 +1,11 @@
 {
-  "actualizado": "2026-12-14 09:48 UTC",
+  "actualizado": "2026-12-14 10:51 UTC",
   "desde": "20261205",
   "hoy": {
-    "visitantes": 0,
-    "visitantes_nuevos": 0,
-    "sesiones": 0,
-    "paginas": 0,
+    "visitantes": 3,
+    "visitantes_nuevos": 3,
+    "sesiones": 3,
+    "paginas": 3,
     "fichas": 0,
     "carritos": 0,
     "pagar_web": 0,
@@ -13,19 +13,28 @@
     "sesiones_con_ficha": 0,
     "sesiones_con_carrito": 0,
     "sesiones_con_pagar": 0,
-    "procedencia": {},
-    "dispositivo": {},
-    "idioma": {},
-    "zona_horaria": {},
+    "procedencia": {
+      "directo": 3
+    },
+    "dispositivo": {
+      "ordenador": 3
+    },
+    "idioma": {
+      "en": 3
+    },
+    "zona_horaria": {
+      "America/New_York": 2,
+      "America/Los_Angeles": 1
+    },
     "productos_mas_vistos": [],
     "productos_en_carrito": [],
     "productos_a_pagar": []
   },
   "ultimos_7_dias": {
-    "visitantes": 66,
-    "visitantes_nuevos": 66,
-    "sesiones": 68,
-    "paginas": 72,
+    "visitantes": 69,
+    "visitantes_nuevos": 69,
+    "sesiones": 71,
+    "paginas": 75,
     "fichas": 36,
     "carritos": 0,
     "pagar_web": 0,
@@ -34,26 +43,26 @@
     "sesiones_con_carrito": 0,
     "sesiones_con_pagar": 0,
     "procedencia": {
-      "directo": 41,
+      "directo": 44,
       "facebook": 24,
       "google": 3
     },
     "dispositivo": {
-      "ordenador": 40,
+      "ordenador": 43,
       "movil": 28
     },
     "idioma": {
-      "en": 65,
+      "en": 68,
       "es": 3
     },
     "zona_horaria": {
-      "America/Los_Angeles": 29,
-      "America/New_York": 23,
+      "America/Los_Angeles": 30,
+      "America/New_York": 25,
       "Asia/Shanghai": 6,
       "UTC": 5,
       "America/Caracas": 3,
-      "Europe/Berlin": 1,
-      "America/Phoenix": 1
+      "America/Phoenix": 1,
+      "Europe/Berlin": 1
     },
     "productos_mas_vistos": [
       [
@@ -61,7 +70,7 @@
         5
       ],
       [
-        "Vestido Mini Crimson Nebula",
+        "Camiseta Sin Mangas Gráfica",
         4
       ],
       [
@@ -73,15 +82,11 @@
         4
       ],
       [
-        "Camiseta Sin Mangas Gráfica",
+        "Vestido Mini Crimson Nebula",
         4
       ],
       [
-        "Camisa Riviera Deco · Blanco",
-        1
-      ],
-      [
-        "Pantalón Sastre Colección Privada",
+        "Vestido Midi Estampado DAZ",
         1
       ],
       [
@@ -89,7 +94,11 @@
         1
       ],
       [
-        "Sudadera DAZ Negro · Heather Grey",
+        "Pantalón Sastre Colección Privada",
+        1
+      ],
+      [
+        "Taza Maison Crest",
         1
       ],
       [
