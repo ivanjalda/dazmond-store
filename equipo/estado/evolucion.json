@@ -1,14 +1,44 @@
 {
  "motor": "evolucion",
- "fecha": "2026-12-13",
+ "fecha": "2026-12-14",
  "firma": "— Maison · equipo de BELLATRIX (DAZMOND)",
  "estado": "ok",
- "resumen": "1 reformas/sustituciones propuestas · 0 motores nuevos propuestos para huecos (nada se aplica solo)",
+ "resumen": "4 reformas/sustituciones propuestas · 0 motores nuevos propuestos para huecos (nada se aplica solo)",
  "sustituciones": [
+  {
+   "unidad": "alt_imagenes",
+   "tipo": "motor",
+   "score": 95,
+   "area": "Datos y producto",
+   "punto_flojo": "valor",
+   "reforma": "Orientarlo a ventas o a captación: que su salida sea una pieza que pueda usarse para conseguir clientes.",
+   "sustitutos": [],
+   "accion": "PROPUESTA: conservar el actual hasta aprobar; no se apaga ni se borra solo."
+  },
+  {
+   "unidad": "cobro_publico",
+   "tipo": "motor",
+   "score": 95,
+   "area": "Datos y producto",
+   "punto_flojo": "valor",
+   "reforma": "Orientarlo a ventas o a captación: que su salida sea una pieza que pueda usarse para conseguir clientes.",
+   "sustitutos": [],
+   "accion": "PROPUESTA: conservar el actual hasta aprobar; no se apaga ni se borra solo."
+  },
+  {
+   "unidad": "contacto_marca",
+   "tipo": "motor",
+   "score": 95,
+   "area": "Datos y producto",
+   "punto_flojo": "valor",
+   "reforma": "Orientarlo a ventas o a captación: que su salida sea una pieza que pueda usarse para conseguir clientes.",
+   "sustitutos": [],
+   "accion": "PROPUESTA: conservar el actual hasta aprobar; no se apaga ni se borra solo."
+  },
   {
    "unidad": "motor-diario.yml",
    "tipo": "workflow",
-   "score": 75,
+   "score": 73,
    "area": "Datos y producto",
    "punto_flojo": "prod",
    "reforma": "Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.",

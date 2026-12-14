@@ -1,11 +1,14 @@
-# Evolución del equipo de motores · 2026-12-13
+# Evolución del equipo de motores · 2026-12-14
 
 > PROPUESTA (no se aplica sola, no se borra ningún motor). — Maison · equipo de BELLATRIX (DAZMOND)
 
 Basado en `estado/aprendizaje.json` (puntuación de utilidad en las últimas 30 ejecuciones).
 
 ## Sustituciones y reformas (10 % peor de cada grupo)
-- **motor-diario.yml** (workflow, 75/100, área: Datos y producto). Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.
+- **alt_imagenes** (motor, 95/100, área: Datos y producto). Orientarlo a ventas o a captación: que su salida sea una pieza que pueda usarse para conseguir clientes.
+- **cobro_publico** (motor, 95/100, área: Datos y producto). Orientarlo a ventas o a captación: que su salida sea una pieza que pueda usarse para conseguir clientes.
+- **contacto_marca** (motor, 95/100, área: Datos y producto). Orientarlo a ventas o a captación: que su salida sea una pieza que pueda usarse para conseguir clientes.
+- **motor-diario.yml** (workflow, 73/100, área: Datos y producto). Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.
 
 ## Motores nuevos propuestos hoy para los huecos
 - Todas las áreas tienen al menos 3 motores.
