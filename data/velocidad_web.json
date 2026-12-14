@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-13",
+  "fecha": "2026-12-14",
   "ultimo": {
     "peso_index.html": 21534,
     "peso_assets/app.js": 101338,
@@ -17,7 +17,8 @@
     "psi": {},
     "psi_fecha": null,
     "avisos": [
-      "index.html ha crecido 56 % en 30 días (13 → 21 KB)"
+      "index.html ha crecido 56 % en 30 días (13 → 21 KB)",
+      "no pude medir PageSpeed (portada: HTTP 404: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=vie; shop: HTTP 404: <!DOCTYPE htm); se repite el próximo lunes"
     ]
   },
   "historico": [
@@ -68,6 +69,14 @@
       "peso_assets/chat.js": 44335,
       "psi_fecha": null,
       "fecha": "2026-12-13"
+    },
+    {
+      "peso_index.html": 21534,
+      "peso_assets/app.js": 101338,
+      "peso_assets/style.css": 31294,
+      "peso_assets/chat.js": 44335,
+      "psi_fecha": null,
+      "fecha": "2026-12-14"
     }
   ]
 }

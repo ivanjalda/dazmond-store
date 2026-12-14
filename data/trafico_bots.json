@@ -1,26 +1,26 @@
 {
-  "actualizado": "2026-12-13 22:56 UTC",
+  "actualizado": "2026-12-14 22:36 UTC",
   "ultimos_7_dias": {
-    "sesiones_medidas": 99,
-    "sesiones_personas": 99,
+    "sesiones_medidas": 77,
+    "sesiones_personas": 77,
     "sesiones_robot_probable": 0,
     "pct_robot_probable": 0.0,
-    "robots_declarados_cargas": 12,
+    "robots_declarados_cargas": 113,
     "motivos_declarados": {
-      "agente_conocido": 10,
-      "navegador_automatizado": 2
+      "agente_conocido": 110,
+      "navegador_automatizado": 3
     },
     "zonas_en_rafaga": {}
   },
   "ultimos_30_dias": {
-    "sesiones_medidas": 132,
-    "sesiones_personas": 132,
+    "sesiones_medidas": 141,
+    "sesiones_personas": 141,
     "sesiones_robot_probable": 0,
     "pct_robot_probable": 0.0,
-    "robots_declarados_cargas": 12,
+    "robots_declarados_cargas": 113,
     "motivos_declarados": {
-      "agente_conocido": 10,
-      "navegador_automatizado": 2
+      "agente_conocido": 110,
+      "navegador_automatizado": 3
     },
     "zonas_en_rafaga": {}
   },
@@ -156,6 +156,21 @@
       },
       "robots_total": 3,
       "fecha": "2026-12-13"
+    },
+    {
+      "sesiones_bruto": 9,
+      "visitantes_bruto": 9,
+      "paginas_bruto": 10,
+      "visitas_0s": 0,
+      "sospechosos": 0,
+      "zonas_en_rafaga": [],
+      "robots_declarados": 101,
+      "motivos": {
+        "navegador_automatizado": 1,
+        "agente_conocido": 100
+      },
+      "robots_total": 101,
+      "fecha": "2026-12-14"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-13 22:56 UTC",
+  "actualizado": "2026-12-14 22:36 UTC",
   "muestreo": "20 % de las sesiones",
   "umbrales_google": {
     "lcp_s": 2.5,
@@ -7,11 +7,78 @@
     "inp_ms": 200
   },
   "min_informes_por_grupo": 30,
-  "informes_7d": 0,
-  "ultimos_7_dias": {},
-  "ultimos_30_dias": {},
+  "informes_7d": 1,
+  "ultimos_7_dias": {
+    "ordenador/portada": {
+      "informes": 1,
+      "metricas": {
+        "lcp": {
+          "p75_hasta": "1,5 s",
+          "p75_borde": 1500,
+          "muestras": 1,
+          "umbral": 2500,
+          "supera": false
+        },
+        "cls": {
+          "p75_hasta": "0,25",
+          "p75_borde": 250,
+          "muestras": 1,
+          "umbral": 100,
+          "supera": false
+        }
+      },
+      "supera": [],
+      "estado": "pocos_datos"
+    }
+  },
+  "ultimos_30_dias": {
+    "ordenador/portada": {
+      "informes": 1,
+      "metricas": {
+        "lcp": {
+          "p75_hasta": "1,5 s",
+          "p75_borde": 1500,
+          "muestras": 1,
+          "umbral": 2500,
+          "supera": false
+        },
+        "cls": {
+          "p75_hasta": "0,25",
+          "p75_borde": 250,
+          "muestras": 1,
+          "umbral": 100,
+          "supera": false
+        }
+      },
+      "supera": [],
+      "estado": "pocos_datos"
+    }
+  },
   "avisos": {},
-  "historial": [],
-  "nota": "Mide clientes reales (LCP, CLS, INP), complementa a velocidad_web.py (laboratorio). Percentil 75 estimado por tramos; la página se toma al entrar (los cambios dentro de la tienda cuentan para la página de entrada). Anónimo.",
-  "mensaje": "Todavía no hay informes de velocidad (empiezan al publicarse la nueva web)."
+  "historial": [
+    {
+      "lcp": {
+        "ordenador": {
+          "portada": {
+            "1500": 1
+          }
+        }
+      },
+      "cls": {
+        "ordenador": {
+          "portada": {
+            "250": 1
+          }
+        }
+      },
+      "inp": {},
+      "n": {
+        "ordenador": {
+          "portada": 1
+        }
+      },
+      "fecha": "2026-12-14"
+    }
+  ],
+  "nota": "Mide clientes reales (LCP, CLS, INP), complementa a velocidad_web.py (laboratorio). Percentil 75 estimado por tramos; la página se toma al entrar (los cambios dentro de la tienda cuentan para la página de entrada). Anónimo."
 }

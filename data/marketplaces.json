@@ -1,51 +1,51 @@
 {
-  "fecha": "2026-12-08",
-  "piezas_a_la_venta": 1047,
-  "fuera_de_todas": 1,
-  "google_articulos": 6921,
-  "pinterest_articulos": 6921,
+  "fecha": "2026-12-14",
+  "piezas_a_la_venta": 1084,
+  "fuera_de_todas": 8,
+  "google_articulos": 7115,
+  "pinterest_articulos": 7115,
   "plataformas": {
     "ebay": {
-      "piezas": 509,
-      "filas": 4096,
-      "excluidas": 537,
-      "con_perdida": 143
+      "piezas": 495,
+      "filas": 3982,
+      "excluidas": 581,
+      "con_perdida": 163
     },
     "etsy": {
-      "piezas": 833,
-      "filas": 833,
-      "excluidas": 213,
-      "con_perdida": 28
+      "piezas": 841,
+      "filas": 841,
+      "excluidas": 235,
+      "con_perdida": 36
     },
     "tiktok": {
-      "piezas": 1018,
-      "filas": 6668,
-      "excluidas": 28,
+      "piezas": 1044,
+      "filas": 6823,
+      "excluidas": 32,
       "con_perdida": 0
     },
     "meta": {
-      "piezas": 1046,
-      "filas": 6921,
+      "piezas": 1076,
+      "filas": 7115,
       "excluidas": 0,
       "con_perdida": 0
     },
     "amazon": {
-      "piezas": 38,
-      "filas": 318,
-      "excluidas": 1008,
-      "con_perdida": 204
+      "piezas": 42,
+      "filas": 342,
+      "excluidas": 1034,
+      "con_perdida": 229
     },
     "walmart": {
-      "piezas": 38,
-      "filas": 280,
-      "excluidas": 1008,
-      "con_perdida": 204
+      "piezas": 42,
+      "filas": 300,
+      "excluidas": 1034,
+      "con_perdida": 229
     },
     "target": {
-      "piezas": 38,
-      "filas": 280,
-      "excluidas": 1008,
-      "con_perdida": 204
+      "piezas": 42,
+      "filas": 300,
+      "excluidas": 1034,
+      "con_perdida": 229
     }
   },
   "problemas_de_validacion": 0

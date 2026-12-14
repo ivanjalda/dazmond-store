@@ -8,13 +8,15 @@
       "moneda": "USD",
       "fecha": "2026-12-08",
       "fuente": "investigacion",
-      "estado": "inicial",
+      "estado": "error",
       "historial": [
         {
           "fecha": "2026-12-08",
           "precio": 69.5
         }
-      ]
+      ],
+      "ultima_lectura": "2026-12-14",
+      "fallos": 1
     },
     "https://www.ralphlauren.com/men-clothing-t-shirts/classic-fit-polo-bear-jersey-t-shirt/100103492.html": {
       "categoria": "camisetas",
@@ -54,15 +56,21 @@
       "nombre": "Varsity 90s Short Sleeve Tee",
       "precio": 75.0,
       "moneda": "USD",
-      "fecha": "2026-12-08",
-      "fuente": "investigacion",
-      "estado": "inicial",
+      "fecha": "2026-12-14",
+      "fuente": "web",
+      "estado": "ok",
       "historial": [
         {
           "fecha": "2026-12-08",
           "precio": 75.0
+        },
+        {
+          "fecha": "2026-12-14",
+          "precio": 75.0
         }
-      ]
+      ],
+      "ultima_lectura": "2026-12-14",
+      "fallos": 0
     },
     "https://fearofgod.com/products/essentials-famu-90s-fit-t-shirt-125fa252001f-homestead-heather": {
       "categoria": "camisetas",
@@ -168,13 +176,15 @@
       "moneda": "USD",
       "fecha": "2026-12-08",
       "fuente": "investigacion",
-      "estado": "inicial",
+      "estado": "error",
       "historial": [
         {
           "fecha": "2026-12-08",
           "precio": 118.0
         }
-      ]
+      ],
+      "ultima_lectura": "2026-12-14",
+      "fallos": 1
     },
     "https://www.toddsnyder.com/collections/mens-hats/products/todd-snyder-cord-dad-capblack": {
       "categoria": "gorros",
@@ -198,15 +208,21 @@
       "nombre": "Kith for Coca-Cola Mia Beanie",
       "precio": 70.0,
       "moneda": "USD",
-      "fecha": "2026-12-08",
-      "fuente": "investigacion",
-      "estado": "inicial",
+      "fecha": "2026-12-14",
+      "fuente": "web",
+      "estado": "ok",
       "historial": [
         {
           "fecha": "2026-12-08",
           "precio": 70.0
+        },
+        {
+          "fecha": "2026-12-14",
+          "precio": 70.0
         }
-      ]
+      ],
+      "ultima_lectura": "2026-12-14",
+      "fallos": 0
     },
     "https://kith.com/collections/mens-accessories-hats/products/khma050231-001": {
       "categoria": "gorros",
@@ -244,17 +260,23 @@
       "categoria": "vestidos",
       "marca": "Reformation",
       "nombre": "Maven Dress",
-      "precio": 278.0,
+      "precio": 194.6,
       "moneda": "USD",
-      "fecha": "2026-12-08",
-      "fuente": "investigacion",
-      "estado": "inicial",
+      "fecha": "2026-12-14",
+      "fuente": "web",
+      "estado": "ok",
       "historial": [
         {
           "fecha": "2026-12-08",
           "precio": 278.0
+        },
+        {
+          "fecha": "2026-12-14",
+          "precio": 194.6
         }
-      ]
+      ],
+      "ultima_lectura": "2026-12-14",
+      "fallos": 0
     },
     "https://www.thereformation.com/products/rune-dress/1321025AUB.html": {
       "categoria": "vestidos",
@@ -276,17 +298,23 @@
       "categoria": "vestidos",
       "marca": "Faithfull the Brand",
       "nombre": "Pau Mini Dress Peony Stamp",
-      "precio": 170.0,
+      "precio": 34.0,
       "moneda": "USD",
-      "fecha": "2026-12-08",
-      "fuente": "investigacion",
-      "estado": "inicial",
+      "fecha": "2026-12-14",
+      "fuente": "web",
+      "estado": "ok",
       "historial": [
         {
           "fecha": "2026-12-08",
           "precio": 170.0
+        },
+        {
+          "fecha": "2026-12-14",
+          "precio": 34.0
         }
-      ]
+      ],
+      "ultima_lectura": "2026-12-14",
+      "fallos": 0
     },
     "https://faithfullthebrand.com/products/sanne-mini-dress-colette-floral-multi": {
       "categoria": "vestidos",
@@ -326,15 +354,21 @@
       "nombre": "Men Swim Trunks Solid",
       "precio": 210.0,
       "moneda": "USD",
-      "fecha": "2026-12-08",
-      "fuente": "investigacion",
-      "estado": "inicial",
+      "fecha": "2026-12-14",
+      "fuente": "web",
+      "estado": "ok",
       "historial": [
         {
           "fecha": "2026-12-08",
           "precio": 210.0
+        },
+        {
+          "fecha": "2026-12-14",
+          "precio": 210.0
         }
-      ]
+      ],
+      "ultima_lectura": "2026-12-14",
+      "fallos": 0
     },
     "https://faithfullthebrand.com/products/valdir-one-piece-black-milk": {
       "categoria": "banadores",
@@ -473,11 +507,17 @@
           "fecha": "2026-12-08",
           "mediana": 75.0,
           "fichas": 5
+        },
+        {
+          "semana": "2026-W51",
+          "fecha": "2026-12-14",
+          "mediana": 75.0,
+          "fichas": 5
         }
       ],
       "mediana": 75.0,
       "fichas": 5,
-      "fecha": "2026-12-08"
+      "fecha": "2026-12-14"
     },
     "sudaderas": {
       "historial": [
@@ -486,11 +526,17 @@
           "fecha": "2026-12-08",
           "mediana": 165.0,
           "fichas": 5
+        },
+        {
+          "semana": "2026-W51",
+          "fecha": "2026-12-14",
+          "mediana": 165.0,
+          "fichas": 5
         }
       ],
       "mediana": 165.0,
       "fichas": 5,
-      "fecha": "2026-12-08"
+      "fecha": "2026-12-14"
     },
     "gorros": {
       "historial": [
@@ -499,11 +545,17 @@
           "fecha": "2026-12-08",
           "mediana": 70.0,
           "fichas": 5
+        },
+        {
+          "semana": "2026-W51",
+          "fecha": "2026-12-14",
+          "mediana": 70.0,
+          "fichas": 5
         }
       ],
       "mediana": 70.0,
       "fichas": 5,
-      "fecha": "2026-12-08"
+      "fecha": "2026-12-14"
     },
     "vestidos": {
       "historial": [
@@ -512,11 +564,17 @@
           "fecha": "2026-12-08",
           "mediana": 248.0,
           "fichas": 5
+        },
+        {
+          "semana": "2026-W51",
+          "fecha": "2026-12-14",
+          "mediana": 218.0,
+          "fichas": 5
         }
       ],
-      "mediana": 248.0,
+      "mediana": 218.0,
       "fichas": 5,
-      "fecha": "2026-12-08"
+      "fecha": "2026-12-14"
     },
     "banadores": {
       "historial": [
@@ -525,11 +583,17 @@
           "fecha": "2026-12-08",
           "mediana": 195.0,
           "fichas": 4
+        },
+        {
+          "semana": "2026-W51",
+          "fecha": "2026-12-14",
+          "mediana": 195.0,
+          "fichas": 4
         }
       ],
       "mediana": 195.0,
       "fichas": 4,
-      "fecha": "2026-12-08"
+      "fecha": "2026-12-14"
     },
     "camisas": {
       "historial": [
@@ -538,12 +602,18 @@
           "fecha": "2026-12-08",
           "mediana": 178.0,
           "fichas": 5
+        },
+        {
+          "semana": "2026-W51",
+          "fecha": "2026-12-14",
+          "mediana": 178.0,
+          "fichas": 5
         }
       ],
       "mediana": 178.0,
       "fichas": 5,
-      "fecha": "2026-12-08"
+      "fecha": "2026-12-14"
     }
   },
-  "actualizado": "2026-12-08"
+  "actualizado": "2026-12-14"
 }

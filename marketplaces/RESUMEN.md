@@ -1,59 +1,59 @@
-# Plataformas de venta de DAZMOND & Co. — 2026-12-08
+# Plataformas de venta de DAZMOND & Co. — 2026-12-14
 
 Fichas listas para subir. Cada día se rehacen solas con lo que hay hoy a la venta en dazmond.com. Los precios son siempre los de la web.
 
-- Piezas a la venta hoy: **1047**
-- Fuera de todas las plataformas: **1** (marca de otra empresa, foto no válida o auditoría)
+- Piezas a la venta hoy: **1084**
+- Fuera de todas las plataformas: **8** (marca de otra empresa, foto no válida o auditoría)
 
 ## Cuántas piezas lleva cada plataforma
 
 | Plataforma | Piezas | Filas en el archivo | Archivo |
 |---|---|---|---|
-| eBay | 509 | 4096 | marketplaces/ebay.csv |
-| Etsy | 833 | 833 | marketplaces/etsy.csv |
-| TikTok Shop | 1018 | 6668 | marketplaces/tiktok_shop.csv |
-| Meta Shops (Facebook e Instagram) | 1046 | 6921 | marketplaces/meta_catalog.csv |
-| Amazon | 38 | 318 | marketplaces/amazon.csv |
-| Walmart | 38 | 280 | marketplaces/walmart.csv |
-| Target Plus | 38 | 280 | marketplaces/target.csv |
-| Google Shopping | 6921 artículos | (ya sale en feeds/) | feeds/catalogo-en.xml |
-| Pinterest | 6921 artículos | (lee el mismo catálogo) | feeds/catalogo-en.xml |
+| eBay | 495 | 3982 | marketplaces/ebay.csv |
+| Etsy | 841 | 841 | marketplaces/etsy.csv |
+| TikTok Shop | 1044 | 6823 | marketplaces/tiktok_shop.csv |
+| Meta Shops (Facebook e Instagram) | 1076 | 7115 | marketplaces/meta_catalog.csv |
+| Amazon | 42 | 342 | marketplaces/amazon.csv |
+| Walmart | 42 | 300 | marketplaces/walmart.csv |
+| Target Plus | 42 | 300 | marketplaces/target.csv |
+| Google Shopping | 7115 artículos | (ya sale en feeds/) | feeds/catalogo-en.xml |
+| Pinterest | 7115 artículos | (lee el mismo catálogo) | feeds/catalogo-en.xml |
 
 Meta también acepta el catálogo de Google que ya existe; el archivo de Meta es por si se sube a mano.
 
 ## Cuántas se quedan fuera y por qué
 
-**eBay**: 537 fuera
-- 283 · sin categoría de eBay verificada para este tipo de prenda
-- 143 · pérdida con la comisión de eBay
-- 110 · calzado y decoración: categoría de eBay sin verificar (revisar a mano)
+**eBay**: 581 fuera
+- 295 · sin categoría de eBay verificada para este tipo de prenda
+- 163 · pérdida con la comisión de eBay
+- 122 · calzado y decoración: categoría de eBay sin verificar (revisar a mano)
 - 1 · faltan coste o envío para calcular el beneficio
 
-**Etsy**: 213 fuera
-- 158 · no es diseño propio de la casa (pieza lisa de catálogo)
-- 28 · pérdida con la comisión de Etsy
-- 27 · faltan coste o envío para calcular el beneficio
+**Etsy**: 235 fuera
+- 168 · no es diseño propio de la casa (pieza lisa de catálogo)
+- 36 · pérdida con la comisión de Etsy
+- 31 · faltan coste o envío para calcular el beneficio
 
-**TikTok Shop**: 28 fuera
-- 28 · faltan coste o envío para calcular el beneficio
+**TikTok Shop**: 32 fuera
+- 32 · faltan coste o envío para calcular el beneficio
 
-**Amazon**: 1008 fuera
-- 673 · menos de 3 fotos
-- 204 · pérdida con la comisión más alta de las tres tiendas
-- 110 · no es ropa (calzado y decoración tienen otras reglas en estas tiendas)
-- 21 · tipo de prenda sin clasificar
+**Amazon**: 1034 fuera
+- 659 · menos de 3 fotos
+- 229 · pérdida con la comisión más alta de las tres tiendas
+- 122 · no es ropa (calzado y decoración tienen otras reglas en estas tiendas)
+- 24 · tipo de prenda sin clasificar
 
-**Walmart**: 1008 fuera
-- 673 · menos de 3 fotos
-- 204 · pérdida con la comisión más alta de las tres tiendas
-- 110 · no es ropa (calzado y decoración tienen otras reglas en estas tiendas)
-- 21 · tipo de prenda sin clasificar
+**Walmart**: 1034 fuera
+- 659 · menos de 3 fotos
+- 229 · pérdida con la comisión más alta de las tres tiendas
+- 122 · no es ropa (calzado y decoración tienen otras reglas en estas tiendas)
+- 24 · tipo de prenda sin clasificar
 
-**Target Plus**: 1008 fuera
-- 673 · menos de 3 fotos
-- 204 · pérdida con la comisión más alta de las tres tiendas
-- 110 · no es ropa (calzado y decoración tienen otras reglas en estas tiendas)
-- 21 · tipo de prenda sin clasificar
+**Target Plus**: 1034 fuera
+- 659 · menos de 3 fotos
+- 229 · pérdida con la comisión más alta de las tres tiendas
+- 122 · no es ropa (calzado y decoración tienen otras reglas en estas tiendas)
+- 24 · tipo de prenda sin clasificar
 
 La lista completa, pieza por pieza, está en `marketplaces/excluidas.csv`. Las piezas que dan pérdida con la comisión de una plataforma NO se suben a esa plataforma.
 
