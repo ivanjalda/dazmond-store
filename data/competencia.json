@@ -1,119 +1,82 @@
 {
-  "fecha": "2026-12-13",
+  "fecha": "2026-12-14",
   "competidores": [
     {
-      "url": "https://kith.com/",
-      "dominio": "kith.com",
-      "titulo": "Kith – HomepageMenu BarsKith LogoAvatarMagnifying GlassBagKith LogoCloseMagnifying GlassCaretCaretCaretCaretCaretCaretCa",
-      "descripcion": "Apparel, Footwear, Sneakers, Boots, Shoes, Bags, Accessories, Lifestyle, Men's, Women's, Kid's, Ronnie Fieg, Men's Shoes & Footwear, Men's Accessories, Women's Shoes & Footwear, Women's Clothing, Wome",
-      "oferta_primer_bloque": "Kith Women Palette | Active The Tonic Bar by Erewhon at Kith Women Kith Women Palette | Active",
-      "barra_superior": [],
+      "url": "https://fearofgod.com/",
+      "dominio": "fearofgod.com",
+      "titulo": "Fear of God | Official Store",
+      "descripcion": "Fear of God presents The Eternal Order",
+      "oferta_primer_bloque": "Fear of God PLEASE ALLOW 7-10 BUSINESS DAYS FOR U.S. ORDERS TO BE PROCESSED MLB ESSENTIALS Holiday 2026 NBA ESSENTIALS Winter 2026",
+      "barra_superior": [
+        "PLEASE ALLOW 7-10 BUSINESS DAYS FOR U.S. ORDERS TO BE PROCESSED"
+      ],
       "llamadas_accion": [
-        "explore kids & baby",
-        "explore mens",
-        "explore womens",
+        "discover",
         "new arrivals",
-        "shop all",
-        "shop all kith home",
-        "shop footwear",
-        "shop kids"
+        "shop"
       ],
       "confianza": {
         "devoluciones": false,
         "envio_gratis": false,
         "pagos": false,
-        "opiniones": true,
+        "opiniones": false,
         "garantia": false
       },
       "guia_tallas": false,
-      "enlaces_menu": 782,
-      "enlaces_totales": 785,
+      "enlaces_menu": 115,
+      "enlaces_totales": 118,
       "datos_estructurados": [
-        "EntryPoint",
-        "ImageObject",
-        "Organization",
-        "Person",
-        "SearchAction",
-        "WebSite"
+        "Organization"
       ],
       "ficha_con_product_offer": false,
       "precio_visible": false,
       "formato_precio": "",
       "idiomas": [
         "en",
-        "en-at",
-        "en-be",
-        "en-bg",
-        "en-ca",
-        "en-ch",
-        "en-cz",
-        "en-de"
-      ],
-      "tipo": "portada"
-    },
-    {
-      "url": "https://www.reiss.com/us/en/",
-      "dominio": "reiss.com",
-      "titulo": "Reiss US - Womenswear, Menswear, & Accessories",
-      "descripcion": "Discover timeless style with Reiss. Shop premium womenswear, menswear and accessories. Download the Reiss app today and enjoy 15% off your first app order. T&Cs apply.",
-      "oferta_primer_bloque": "THE GIFT GUIDE DRESSES TOPS Get 15% off your first app order* Offer automatically applied at checkout. Excludes markdown items. T&Cs apply. Scan the QR code to download the app.",
-      "barra_superior": [],
-      "llamadas_accion": [
-        "shop men's",
-        "shop women's",
-        "view all"
-      ],
-      "confianza": {
-        "devoluciones": false,
-        "envio_gratis": false,
-        "pagos": false,
-        "opiniones": true,
-        "garantia": false
-      },
-      "guia_tallas": true,
-      "enlaces_menu": 112,
-      "enlaces_totales": 118,
-      "datos_estructurados": [
-        "Organization"
-      ],
-      "ficha_con_product_offer": false,
-      "precio_visible": true,
-      "formato_precio": "$N",
-      "idiomas": [
-        "en-us"
+        "en-ad",
+        "en-ae",
+        "en-ag",
+        "en-ai",
+        "en-al",
+        "en-am",
+        "en-ao"
       ],
       "tipo": "portada"
     }
   ],
   "saltadas": [
     {
-      "url": "https://www.theory.com/",
-      "motivo": "HTTP Error 403: Forbidden"
+      "url": "https://www.ralphlauren.com/",
+      "motivo": "HTTP Error 307: Forbidden"
+    },
+    {
+      "url": "https://www.gucci.com/us/en/",
+      "motivo": "robots.txt no lo permite o no se pudo comprobar"
     }
   ],
   "comparacion": [
-    "Nuestra barra superior es más informativa que la de los competidores al incluir selección de idioma y moneda.",
-    "Los competidores tienen una estructura de navegación mucho más amplia y categorizada que nuestra web actual.",
-    "Carecemos de la claridad en políticas de confianza que los competidores integran directamente en su experiencia de usuario."
+    "Fear of God comunica tiempos de procesamiento claros en su barra superior, mientras nosotros no lo hacemos.",
+    "Nuestra web ofrece mejor señal de confianza al incluir pagos y opiniones que ellos omiten.",
+    "Ellos superan nuestra navegación al contar con una estructura de menú mucho más extensa y detallada."
   ],
   "propuestas": [
     {
-      "mejora": "Añadir una barra de anuncios estática en la parte superior que resuma nuestra propuesta de valor: 'Envío gratuito | Confección a medida 2-7 días | Entrega 5-15 días'.",
+      "mejora": "Añadir un mensaje en la barra superior que especifique los tiempos de confección y entrega internacional.",
       "donde": "barra",
-      "medida": "Aumento del 5% en la tasa de clics (CTR) desde la portada hacia las categorías de producto.",
-      "motivo": "Los competidores usan bloques de texto destacados para retener la atención; nosotros debemos comunicar nuestra ventaja competitiva (bajo pedido) inmediatamente."
+      "medida": "Reducción del 15% en consultas recibidas por email sobre tiempos de espera.",
+      "motivo": "Los competidores usan la barra superior para gestionar expectativas de entrega desde el primer contacto."
     },
     {
-      "mejora": "Implementar un bloque de 'Garantía de Satisfacción' en el pie de página o ficha que detalle explícitamente la reposición o reembolso en 30 días si el producto llega dañado.",
+      "mejora": "Incluir un bloque informativo de 'Garantía de Calidad' que explique claramente la política de reposición por daños.",
       "donde": "confianza",
-      "medida": "Reducción del 10% en el número de consultas al servicio de atención al cliente sobre políticas de envío y garantías.",
-      "motivo": "Al no aceptar devoluciones por cambio de opinión, es vital generar confianza aclarando que protegemos al cliente ante errores o daños."
+      "medida": "Aumento del 10% en la tasa de conversión al mitigar el miedo a la falta de devoluciones por cambio de opinión.",
+      "motivo": "Nuestra política de reposición es un activo de confianza que actualmente no estamos destacando en la interfaz."
     },
     {
-      "mejora": "Incluir un enlace directo y visible en el menú principal a la 'Guía de Tallas' y a la sección de 'Tiempos de Entrega'.",
-      "donde": "menu",
-      "medida": "Incremento del 15% en el tiempo de permanencia en la página de guía de tallas.",
-      "motivo": "Los competidores tienen menús extensos que facilitan la navegación; nosotros debemos facilitar el acceso a información crítica para reducir la incertidumbre en "
+      "mejora": "Implementar un enlace directo a una guía de tallas estandarizada en el menú principal y fichas de producto.",
+      "donde": "tallas",
+      "medida": "Reducción del 20% en la tasa de rebote dentro de las fichas de producto.",
+      "motivo": "La ausencia de una guía visible genera fricción en el proceso de compra bajo pedido donde no hay devoluciones por talla."
     }
   ],
   "nuestras": {
@@ -283,6 +246,32 @@
       "dominios": [
         "kith.com",
         "reiss.com"
+      ]
+    },
+    {
+      "fecha": "2026-12-14",
+      "propuestas": [
+        {
+          "mejora": "Añadir un mensaje en la barra superior que especifique los tiempos de confección y entrega internacional.",
+          "donde": "barra",
+          "medida": "Reducción del 15% en consultas recibidas por email sobre tiempos de espera.",
+          "motivo": "Los competidores usan la barra superior para gestionar expectativas de entrega desde el primer contacto."
+        },
+        {
+          "mejora": "Incluir un bloque informativo de 'Garantía de Calidad' que explique claramente la política de reposición por daños.",
+          "donde": "confianza",
+          "medida": "Aumento del 10% en la tasa de conversión al mitigar el miedo a la falta de devoluciones por cambio de opinión.",
+          "motivo": "Nuestra política de reposición es un activo de confianza que actualmente no estamos destacando en la interfaz."
+        },
+        {
+          "mejora": "Implementar un enlace directo a una guía de tallas estandarizada en el menú principal y fichas de producto.",
+          "donde": "tallas",
+          "medida": "Reducción del 20% en la tasa de rebote dentro de las fichas de producto.",
+          "motivo": "La ausencia de una guía visible genera fricción en el proceso de compra bajo pedido donde no hay devoluciones por talla."
+        }
+      ],
+      "dominios": [
+        "fearofgod.com"
       ]
     }
   ]

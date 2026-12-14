@@ -1,7 +1,7 @@
 {
-  "fecha": "2026-12-13",
+  "fecha": "2026-12-14",
   "ultimo": {
-    "piezas_revisadas": 1078,
+    "piezas_revisadas": 1080,
     "piezas_con_mezcla_antes": 6,
     "piezas_con_mezcla_despues": 6,
     "name_en_con_espanol_antes": 2,
@@ -14,7 +14,7 @@
     "desc_es_con_ingles_despues": 1,
     "colores_sin_idioma_antes": 0,
     "colores_sin_idioma_despues": 0,
-    "campos_corregidos": 3,
+    "campos_corregidos": 2,
     "corregidos_con_ia": 0,
     "sin_respuesta_ia": 0,
     "rechazados": 6,
@@ -28,19 +28,13 @@
       "desc_es": [],
       "color": [
         {
-          "id": "interestprint-design-all-over-print-cropped-shirt-3",
+          "id": "interestprint-design-all-over-print-tank-top-bkrev1-4",
           "antes": "white",
           "despues": "EN White / ES Blanco",
           "via": "diccionario"
         },
         {
-          "id": "interestprint-design-all-over-print-tank-top-bkrev1-3",
-          "antes": "white",
-          "despues": "EN White / ES Blanco",
-          "via": "diccionario"
-        },
-        {
-          "id": "interestprint-design-bikini-set-2071",
+          "id": "interestprint-design-short-sleeve-ruffle-hem-dress-3",
           "antes": "white",
           "despues": "EN White / ES Blanco",
           "via": "diccionario"
@@ -158,11 +152,32 @@
       "rechazados": 6,
       "no_cambiados_por_repetir_nombre": 2,
       "fecha": "2026-12-13"
+    },
+    {
+      "piezas_revisadas": 1080,
+      "piezas_con_mezcla_antes": 6,
+      "piezas_con_mezcla_despues": 6,
+      "name_en_con_espanol_antes": 2,
+      "name_en_con_espanol_despues": 2,
+      "name_es_con_ingles_antes": 3,
+      "name_es_con_ingles_despues": 3,
+      "desc_en_con_espanol_antes": 0,
+      "desc_en_con_espanol_despues": 0,
+      "desc_es_con_ingles_antes": 1,
+      "desc_es_con_ingles_despues": 1,
+      "colores_sin_idioma_antes": 0,
+      "colores_sin_idioma_despues": 0,
+      "campos_corregidos": 2,
+      "corregidos_con_ia": 0,
+      "sin_respuesta_ia": 0,
+      "rechazados": 6,
+      "no_cambiados_por_repetir_nombre": 2,
+      "fecha": "2026-12-14"
     }
   ],
   "contadores": {
-    "total_campos_corregidos": 1135,
-    "vueltas": 5
+    "total_campos_corregidos": 1137,
+    "vueltas": 6
   },
   "completo": true
 }

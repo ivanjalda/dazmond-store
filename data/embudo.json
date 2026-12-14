@@ -20,11 +20,11 @@
     "tasa_clic_a_venta": null,
     "intentos_sin_talla": 0,
     "dias_con_datos": 9,
-    "robots_30d": 12
+    "robots_30d": 15
   },
   "global_hoy": {
-    "visitantes": 6,
-    "sesiones": 6,
+    "visitantes": 0,
+    "sesiones": 0,
     "fichas": 0,
     "carritos": 0,
     "pagar": 0,
@@ -35,12 +35,6 @@
   "revisar_pago": [],
   "secciones_sin_ventas": [],
   "secciones": {
-    "hombre/camisas": {
-      "vistas": 7,
-      "clics_comprar": 0,
-      "ventas_30d": 0,
-      "tasa_clic": 0.0
-    },
     "mujer/camisetas-blusas-tops": {
       "vistas": 9,
       "clics_comprar": 0,
@@ -59,14 +53,14 @@
       "ventas_30d": 0,
       "tasa_clic": 0.0
     },
-    "mujer/pantalones": {
-      "vistas": 1,
+    "hombre/camisas": {
+      "vistas": 7,
       "clics_comprar": 0,
       "ventas_30d": 0,
       "tasa_clic": 0.0
     },
-    "hombre/camiseta": {
-      "vistas": 3,
+    "mujer/pantalones": {
+      "vistas": 1,
       "clics_comprar": 0,
       "ventas_30d": 0,
       "tasa_clic": 0.0
@@ -83,6 +77,18 @@
       "ventas_30d": 0,
       "tasa_clic": 0.0
     },
+    "calzado-hombre/sandalias-chanclas-hombre": {
+      "vistas": 2,
+      "clics_comprar": 0,
+      "ventas_30d": 0,
+      "tasa_clic": 0.0
+    },
+    "hombre/camiseta": {
+      "vistas": 3,
+      "clics_comprar": 0,
+      "ventas_30d": 0,
+      "tasa_clic": 0.0
+    },
     "decor": {
       "vistas": 4,
       "clics_comprar": 0,
@@ -95,12 +101,6 @@
       "ventas_30d": 0,
       "tasa_clic": 0.0
     },
-    "calzado-hombre/sandalias-chanclas-hombre": {
-      "vistas": 2,
-      "clics_comprar": 0,
-      "ventas_30d": 0,
-      "tasa_clic": 0.0
-    },
     "hombre/gorro-bufanda": {
       "vistas": 1,
       "clics_comprar": 0,
@@ -109,18 +109,6 @@
     }
   },
   "productos": {
-    "printify-6b0f646dab3469c58701e652-white": {
-      "nombre": "Camisa Riviera Deco · Blanco",
-      "seccion": "hombre/camisas",
-      "vistas": 7,
-      "carritos": 0,
-      "clics_comprar": 0,
-      "ventas_30d": 0,
-      "vistas_7d": 1,
-      "clics_7d": 0,
-      "tasa_clic": 0.0,
-      "tasa_compra": null
-    },
     "shopify-design-womens-v-neck-zip-top": {
       "nombre": "Túnica Dandelion Breeze Asimétrica",
       "seccion": "mujer/camisetas-blusas-tops",
@@ -152,7 +140,7 @@
       "carritos": 0,
       "clics_comprar": 0,
       "ventas_30d": 0,
-      "vistas_7d": 5,
+      "vistas_7d": 0,
       "clics_7d": 0,
       "tasa_clic": 0.0,
       "tasa_compra": null
@@ -169,6 +157,18 @@
       "tasa_clic": 0.0,
       "tasa_compra": null
     },
+    "printify-6b0f646dab3469c58701e652-white": {
+      "nombre": "Camisa Riviera Deco · Blanco",
+      "seccion": "hombre/camisas",
+      "vistas": 7,
+      "carritos": 0,
+      "clics_comprar": 0,
+      "ventas_30d": 0,
+      "vistas_7d": 1,
+      "clics_7d": 0,
+      "tasa_clic": 0.0,
+      "tasa_compra": null
+    },
     "shopify-short-daz-luxury-para-mujer-1": {
       "nombre": "Shorts Ceñidos Solar Flare",
       "seccion": "mujer/pantalones",
@@ -176,7 +176,7 @@
       "carritos": 0,
       "clics_comprar": 0,
       "ventas_30d": 0,
-      "vistas_7d": 1,
+      "vistas_7d": 0,
       "clics_7d": 0,
       "tasa_clic": 0.0,
       "tasa_compra": null
@@ -188,7 +188,7 @@
       "carritos": 0,
       "clics_comprar": 0,
       "ventas_30d": 0,
-      "vistas_7d": 1,
+      "vistas_7d": 0,
       "clics_7d": 0,
       "tasa_clic": 0.0,
       "tasa_compra": null
@@ -212,19 +212,7 @@
       "carritos": 0,
       "clics_comprar": 0,
       "ventas_30d": 0,
-      "vistas_7d": 1,
-      "clics_7d": 0,
-      "tasa_clic": 0.0,
-      "tasa_compra": null
-    },
-    "printify-6b0e1826509affb3c900219b": {
-      "nombre": "Camiseta Maison Logo",
-      "seccion": "hombre/camiseta",
-      "vistas": 3,
-      "carritos": 0,
-      "clics_comprar": 0,
-      "ventas_30d": 0,
-      "vistas_7d": 3,
+      "vistas_7d": 0,
       "clics_7d": 0,
       "tasa_clic": 0.0,
       "tasa_compra": null
@@ -248,7 +236,7 @@
       "carritos": 0,
       "clics_comprar": 0,
       "ventas_30d": 0,
-      "vistas_7d": 1,
+      "vistas_7d": 0,
       "clics_7d": 0,
       "tasa_clic": 0.0,
       "tasa_compra": null
@@ -268,30 +256,6 @@
     "printful-382664306-heather-grey": {
       "nombre": "Sudadera DAZ Negro · Heather Grey",
       "seccion": "hombre/chandal-sudaderas",
-      "vistas": 1,
-      "carritos": 0,
-      "clics_comprar": 0,
-      "ventas_30d": 0,
-      "vistas_7d": 1,
-      "clics_7d": 0,
-      "tasa_clic": 0.0,
-      "tasa_compra": null
-    },
-    "printify-6b0e1800214056452001b447": {
-      "nombre": "Taza Monograma Diamond",
-      "seccion": "decor",
-      "vistas": 1,
-      "carritos": 0,
-      "clics_comprar": 0,
-      "ventas_30d": 0,
-      "vistas_7d": 1,
-      "clics_7d": 0,
-      "tasa_clic": 0.0,
-      "tasa_compra": null
-    },
-    "printify-6b0e181c3e54c7dbe7059ad1": {
-      "nombre": "Taza Maison Crest",
-      "seccion": "decor",
       "vistas": 1,
       "carritos": 0,
       "clics_comprar": 0,
@@ -325,6 +289,54 @@
       "tasa_clic": 0.0,
       "tasa_compra": null
     },
+    "printify-6b06675de33616fd220895f7": {
+      "nombre": "Chanclas metálicas industriales",
+      "seccion": "calzado-hombre/sandalias-chanclas-hombre",
+      "vistas": 2,
+      "carritos": 0,
+      "clics_comprar": 0,
+      "ventas_30d": 0,
+      "vistas_7d": 0,
+      "clics_7d": 0,
+      "tasa_clic": 0.0,
+      "tasa_compra": null
+    },
+    "printify-6b0e1826509affb3c900219b": {
+      "nombre": "Camiseta Maison Logo",
+      "seccion": "hombre/camiseta",
+      "vistas": 3,
+      "carritos": 0,
+      "clics_comprar": 0,
+      "ventas_30d": 0,
+      "vistas_7d": 0,
+      "clics_7d": 0,
+      "tasa_clic": 0.0,
+      "tasa_compra": null
+    },
+    "printify-6b0e1800214056452001b447": {
+      "nombre": "Taza Monograma Diamond",
+      "seccion": "decor",
+      "vistas": 1,
+      "carritos": 0,
+      "clics_comprar": 0,
+      "ventas_30d": 0,
+      "vistas_7d": 1,
+      "clics_7d": 0,
+      "tasa_clic": 0.0,
+      "tasa_compra": null
+    },
+    "printify-6b0e181c3e54c7dbe7059ad1": {
+      "nombre": "Taza Maison Crest",
+      "seccion": "decor",
+      "vistas": 1,
+      "carritos": 0,
+      "clics_comprar": 0,
+      "ventas_30d": 0,
+      "vistas_7d": 1,
+      "clics_7d": 0,
+      "tasa_clic": 0.0,
+      "tasa_compra": null
+    },
     "printify-6b0e17ec214056452001b42a": {
       "nombre": "Cojín Crest Medallion",
       "seccion": "decor",
@@ -345,18 +357,6 @@
       "clics_comprar": 0,
       "ventas_30d": 0,
       "vistas_7d": 1,
-      "clics_7d": 0,
-      "tasa_clic": 0.0,
-      "tasa_compra": null
-    },
-    "printify-6b06675de33616fd220895f7": {
-      "nombre": "Chanclas metálicas industriales",
-      "seccion": "calzado-hombre/sandalias-chanclas-hombre",
-      "vistas": 2,
-      "carritos": 0,
-      "clics_comprar": 0,
-      "ventas_30d": 0,
-      "vistas_7d": 0,
       "clics_7d": 0,
       "tasa_clic": 0.0,
       "tasa_compra": null
@@ -435,8 +435,8 @@
     }
   },
   "claves_ambiguas": 201,
-  "actualizado": "2026-12-13 23:49 UTC",
-  "fecha": "2026-12-13",
+  "actualizado": "2026-12-14 00:56 UTC",
+  "fecha": "2026-12-14",
   "alerta_pago": {
     "ultimo_aviso": "",
     "activa_hoy": false,
@@ -758,6 +758,18 @@
       "visitantes": 6,
       "sesiones": 6,
       "paginas": 8,
+      "fichas": 0,
+      "carritos": 0,
+      "pagar": 0,
+      "intentos": 0,
+      "prod": {},
+      "robots": 3
+    },
+    {
+      "fecha": "2026-12-14",
+      "visitantes": 0,
+      "sesiones": 0,
+      "paginas": 0,
       "fichas": 0,
       "carritos": 0,
       "pagar": 0,
