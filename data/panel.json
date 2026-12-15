@@ -1,7 +1,7 @@
 {
   "key": "",
   "owner": "891c8a9d330d7ced174a2a53929b4b26e365eca63e3fd0649e6c10ab07123735",
-  "updated": "2026-12-15 21:47 UTC",
+  "updated": "2026-12-15 22:47 UTC",
   "totals": {
     "catalogo": 2821,
     "a_la_vista": 1046,
@@ -13,7 +13,7 @@
     "sin_boton_de_pago": 0,
     "seccion_dudosa": 0,
     "ventas_30_dias": 0,
-    "visitas_30_dias": 3378,
+    "visitas_30_dias": 3379,
     "fotos_de_campana": 0
   },
   "reasons": {
@@ -14805,15 +14805,6 @@
       "why": "Ya no está en el proveedor"
     },
     {
-      "id": "printify-6b06674fd3c2aadbe1007e0e",
-      "n": "Bata Estilo Kimono Art",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b06674fd3c2aadbe1007e0e/77572/29522/bata-tipo-kimono-daz-luxury-art-de-manga-larga.jpg?camera_label=front",
-      "c": "mujer/batas-pijamas",
-      "pr": 63.99,
-      "why": "Archivado: imagen"
-    },
-    {
       "id": "printify-66a38c1595711701b7019b15-ivory",
       "n": "Camiseta Daz Teñida Prenda · Marfil",
       "s": "Printify",
@@ -14857,6 +14848,15 @@
       "c": "mujer/batas-pijamas",
       "pr": 56.99,
       "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-6b06674fd3c2aadbe1007e0e",
+      "n": "Bata Estilo Kimono Art",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b06674fd3c2aadbe1007e0e/77572/29522/bata-tipo-kimono-daz-luxury-art-de-manga-larga.jpg?camera_label=front",
+      "c": "mujer/batas-pijamas",
+      "pr": 56.99,
+      "why": "Archivado: imagen"
     },
     {
       "id": "printify-6b0cc697b322007ecc01fbbc",
@@ -16162,12 +16162,12 @@
     "CSV leído: telegram.csv",
     "Printify: 232 piezas leídas",
     "Printful: 769 piezas (0 actualizadas ahora)",
-    "⏱ lectura de proveedores: 25 s",
+    "⏱ lectura de proveedores: 22 s",
     "Productos en catálogo: 2821 · a la vista: 1049 · archivados: 1428",
     "⏱ catálogo, precios y limpieza: 0 s",
     "Stripe: ventas leídas de 0 productos",
     "Firebase: visitas leídas de 2675 piezas",
-    "⏱ ventas, visitas y cupones: 5 s",
+    "⏱ ventas, visitas y cupones: 4 s",
     "Campaña activa: gala-invierno · 547 ofertas · 24 regalos",
     "⏱ revisión con IA: 0 s",
     "⏱ vigilante: 0 s",
@@ -16179,7 +16179,7 @@
     "Stripe: enlace normal listo para printify-6b066a5d62f038c4f00b0038-white",
     "Stripe: enlace normal listo para printify-6b06674fd3c2aadbe1007e0e",
     "Stripe: 6 productos con enlace de pago nuevo en esta hora",
-    "⏱ enlaces de pago: 4 s",
+    "⏱ enlaces de pago: 5 s",
     "Cambio actualizado: 1 USD = 0.9317 EUR",
     "Listo."
   ]

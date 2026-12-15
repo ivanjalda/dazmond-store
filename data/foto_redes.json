@@ -1273,6 +1273,41 @@
       "motivo": "Es una fotografía de bodegón de detalles de la prenda que muestra claramente la textura de la tela y los acabados.",
       "puntos": 8.0,
       "fecha": "2026-12-15"
+    },
+    "https://dazmond.com/assets/products/shop/fe99366b39edf2e619db.jpg": {
+      "ok": true,
+      "tipo": "bodegon_fotografico",
+      "motivo": "Es un bodegón fotográfico con detalles de la prenda que muestra texturas y costuras reales con buena iluminación.",
+      "puntos": 8.0,
+      "fecha": "2026-12-15"
+    },
+    "https://files.cdn.printful.com/files/55e/55e0d30cb07a67db6ecba6d76e8b3472_preview.png": {
+      "ok": true,
+      "tipo": "foto_prenda_puesta",
+      "motivo": "Se muestra una modelo real vistiendo el gorro y la prenda, aunque el fondo blanco recortado le da un aspecto de estudio básico.",
+      "puntos": 7.6,
+      "fecha": "2026-12-15"
+    },
+    "https://dazmond.com/assets/products/shop/3b9692950b22fc9f97f1.jpg": {
+      "ok": true,
+      "tipo": "foto_prenda_puesta",
+      "motivo": "Se aprecia una fotografía realista de hombres luciendo botas y calcetines en un entorno urbano con buena iluminación.",
+      "puntos": 8.0,
+      "fecha": "2026-12-15"
+    },
+    "https://dazmond.com/assets/products/shop/3ba314ff544949839b09.jpg": {
+      "ok": true,
+      "tipo": "foto_prenda_puesta",
+      "motivo": "Muestra un modelo vistiendo las zapatillas de forma realista en un entorno urbano al atardecer.",
+      "puntos": 8.0,
+      "fecha": "2026-12-15"
+    },
+    "https://dazmond.com/assets/products/shop/8246592f389e0e869bdd.jpg": {
+      "ok": true,
+      "tipo": "foto_prenda_puesta",
+      "motivo": "Muestra a modelos reales vistiendo el calzado en una escena urbana con iluminación natural y gran realismo.",
+      "puntos": 9.0,
+      "fecha": "2026-12-15"
     }
   },
   "rechazadas": {
@@ -6518,6 +6553,146 @@
       "motivo": "Se observa un render digital plano y sintético sin texturas ni sombras reales.",
       "puntos": 2.0,
       "fecha": "2026-12-15"
+    },
+    "https://dazmond.com/assets/products/shop/7eaa40e45231231ed6c6.jpg": {
+      "ok": false,
+      "tipo": "render_plano",
+      "motivo": "Es un render digital plano que carece de volumen, texturas reales y sombras naturales.",
+      "puntos": 2.0,
+      "fecha": "2026-12-15"
+    },
+    "https://dazmond.com/assets/products/shop/b179d8886c38f296ddf5.jpg": {
+      "ok": false,
+      "tipo": "mockup_digital",
+      "motivo": "Es un mockup digital plano de un abrigo sobre fondo blanco que carece de volumen real y texturas fotográficas.",
+      "puntos": 2.0,
+      "fecha": "2026-12-15"
+    },
+    "https://dazmond.com/assets/products/shop/eea4bf63dda250381808.jpg": {
+      "ok": false,
+      "tipo": "mockup_digital",
+      "motivo": "Se observa un mockup digital plano de un abrigo sobre un fondo gris sin volumen ni texturas reales de fotografía.",
+      "puntos": 2.0,
+      "fecha": "2026-12-15"
+    },
+    "https://files.cdn.printful.com/files/efd/efd30c0159a41d7141b85a1caac8e0b7_preview.png": {
+      "ok": false,
+      "tipo": "mockup_digital",
+      "motivo": "Es un mockup digital flotante sobre fondo blanco sin modelo ni bodegón real.",
+      "puntos": 2.6,
+      "fecha": "2026-12-15"
+    },
+    "https://files.cdn.printful.com/files/98c/98c4f9088e390ab57a8991298e85cb23_preview.png": {
+      "ok": false,
+      "tipo": "mockup_digital",
+      "motivo": "Es un mockup digital 3D de una camiseta sobre fondo blanco sin modelo ni fotografía real.",
+      "puntos": 3.0,
+      "fecha": "2026-12-15"
+    },
+    "https://files.cdn.printful.com/files/d83/d832c0f2bde8a76df6b01cfb341ac329_preview.png": {
+      "ok": false,
+      "tipo": "mockup_digital",
+      "motivo": "Es una plantilla digital plana que muestra un diseño impreso sobre unos pantalones sin ser una fotografía real.",
+      "puntos": 3.0,
+      "fecha": "2026-12-15"
+    },
+    "https://files.cdn.printful.com/files/b0a/b0a016ff82663ffe91eadc955049e50e_preview.png": {
+      "ok": false,
+      "tipo": "mockup_digital",
+      "motivo": "Es claramente una plantilla digital plana con un diseño estampado superpuesto sin realismo de fotografía comercial.",
+      "puntos": 2.0,
+      "fecha": "2026-12-15"
+    },
+    "https://files.cdn.printful.com/files/430/4304f0cd346897ba8270fa139353191f_preview.png": {
+      "ok": false,
+      "tipo": "mockup_digital",
+      "motivo": "Es claramente una plantilla o mockup digital utilizado para mostrar el diseño impreso en el gorro.",
+      "puntos": 5.6,
+      "fecha": "2026-12-15"
+    },
+    "https://files.cdn.printful.com/files/1de/1dea7426ed1c0cf5aa057cbf5b188f7f_preview.png": {
+      "ok": false,
+      "tipo": "mockup_digital",
+      "motivo": "Es claramente una plantilla digital de Printful con un diseño superpuesto en el gorro.",
+      "puntos": 4.0,
+      "fecha": "2026-12-15"
+    },
+    "https://files.cdn.printful.com/files/05d/05d41e7ea2ccc986a61938289969150f_preview.png": {
+      "ok": false,
+      "tipo": "mockup_digital",
+      "motivo": "Se nota que es una plantilla digital donde el bordado ha sido superpuesto artificialmente sobre el gorro.",
+      "puntos": 5.6,
+      "fecha": "2026-12-15"
+    },
+    "https://files.cdn.printful.com/files/803/803f7293cbb3eb211dbec6f203b7f894_preview.png": {
+      "ok": false,
+      "tipo": "mockup_digital",
+      "motivo": "Se aprecia claramente que es una plantilla de mockup digital con el logotipo superpuesto en el gorro.",
+      "puntos": 5.6,
+      "fecha": "2026-12-15"
+    },
+    "https://files.cdn.printful.com/files/14d/14d2f880d33159ef3280417451c1556b_preview.png": {
+      "ok": false,
+      "tipo": "mockup_digital",
+      "motivo": "Es claramente una plantilla digital o mockup de polo sobre fondo blanco sin modelo.",
+      "puntos": 3.4,
+      "fecha": "2026-12-15"
+    },
+    "https://files.cdn.printful.com/files/e19/e1951f68613b6389de22a7acd05e96fd_preview.png": {
+      "ok": false,
+      "tipo": "mockup_digital",
+      "motivo": "Es un mockup digital estándar de un polo sobre fondo blanco sin modelo ni fotografía real de estudio.",
+      "puntos": 3.4,
+      "fecha": "2026-12-15"
+    },
+    "https://files.cdn.printful.com/files/ed5/ed57def2521f04e383ba26fa4a5bcfed_preview.png": {
+      "ok": false,
+      "tipo": "mockup_digital",
+      "motivo": "Se observa una modelo con una visera negra que muestra un logotipo dorado impreso digitalmente, típico de una plantilla de mockup.",
+      "puntos": 5.6,
+      "fecha": "2026-12-15"
+    },
+    "https://files.cdn.printful.com/files/171/1717793c51133d47eede9877d40b543f_preview.png": {
+      "ok": false,
+      "tipo": "mockup_digital",
+      "motivo": "Se aprecia claramente que es una plantilla digital con un logotipo superpuesto en la visera.",
+      "puntos": 5.6,
+      "fecha": "2026-12-15"
+    },
+    "https://files.cdn.printful.com/files/7f8/7f8a1ebbc99c0e37c37cc88891445fc1_preview.png": {
+      "ok": false,
+      "tipo": "mockup_digital",
+      "motivo": "Es claramente una plantilla de mockup digital con el logotipo sobrepuesto en la prenda.",
+      "puntos": 3.6,
+      "fecha": "2026-12-15"
+    },
+    "https://files.cdn.printful.com/files/b51/b51275a901d795904b7b4852ed38bdee_preview.png": {
+      "ok": false,
+      "tipo": "mockup_digital",
+      "motivo": "Es una fotografía de estudio estándar utilizada como plantilla de mockup digital para mostrar un polo gris con bordado.",
+      "puntos": 5.6,
+      "fecha": "2026-12-15"
+    },
+    "https://files.cdn.printful.com/files/979/97916b471cde614c18c44fbb857e8883_preview.png": {
+      "ok": false,
+      "tipo": "mockup_digital",
+      "motivo": "Es claramente una plantilla de mockup digital con un diseño de polo blanco y logotipo superpuesto.",
+      "puntos": 5.6,
+      "fecha": "2026-12-15"
+    },
+    "https://files.cdn.printful.com/files/1d1/1d1378aaff768dcea9fd4464a68e6230_preview.png": {
+      "ok": false,
+      "tipo": "mockup_digital",
+      "motivo": "Es un mockup digital de una camisa sobre fondo blanco, con la prenda generada por plantilla y el logo superpuesto.",
+      "puntos": 3.4,
+      "fecha": "2026-12-15"
+    },
+    "https://dazmond.com/assets/products/shop/052a718c5075560c800a.jpg": {
+      "ok": false,
+      "tipo": "mockup_digital",
+      "motivo": "Es un mockup digital evidente de unas zapatillas altas sobre fondo blanco.",
+      "puntos": 3.0,
+      "fecha": "2026-12-15"
     }
   },
   "piezas": {
@@ -11157,6 +11332,167 @@
         "https://dazmond.com/assets/products/shop/ee0650c97163b1639ec2.jpg"
       ],
       "fecha": "2026-12-15"
+    },
+    "interestprint-design-mens-double-breasted-coat-4": {
+      "estado": "ok",
+      "elegida": "https://dazmond.com/assets/products/shop/fe99366b39edf2e619db.jpg",
+      "puntos": 8.0,
+      "fotos": [
+        "https://dazmond.com/assets/products/shop/7eaa40e45231231ed6c6.jpg",
+        "https://dazmond.com/assets/products/shop/b179d8886c38f296ddf5.jpg",
+        "https://dazmond.com/assets/products/shop/eea4bf63dda250381808.jpg",
+        "https://dazmond.com/assets/products/shop/fe99366b39edf2e619db.jpg"
+      ],
+      "fecha": "2026-12-15"
+    },
+    "printful-337156579": {
+      "estado": "sin_foto",
+      "motivo": "Es un mockup digital flotante sobre fondo blanco sin modelo ni bodegón",
+      "fotos": [
+        "https://files.cdn.printful.com/files/efd/efd30c0159a41d7141b85a1caac8e0b7_preview.png"
+      ],
+      "fecha": "2026-12-15"
+    },
+    "printful-337173980": {
+      "estado": "sin_foto",
+      "motivo": "Es un mockup digital 3D de una camiseta sobre fondo blanco sin modelo ",
+      "fotos": [
+        "https://files.cdn.printful.com/files/98c/98c4f9088e390ab57a8991298e85cb23_preview.png"
+      ],
+      "fecha": "2026-12-15"
+    },
+    "printful-337652183": {
+      "estado": "sin_foto",
+      "motivo": "Es una plantilla digital plana que muestra un diseño impreso sobre uno",
+      "fotos": [
+        "https://files.cdn.printful.com/files/d83/d832c0f2bde8a76df6b01cfb341ac329_preview.png"
+      ],
+      "fecha": "2026-12-15"
+    },
+    "printful-337652313": {
+      "estado": "sin_foto",
+      "motivo": "Es claramente una plantilla digital plana con un diseño estampado supe",
+      "fotos": [
+        "https://files.cdn.printful.com/files/b0a/b0a016ff82663ffe91eadc955049e50e_preview.png"
+      ],
+      "fecha": "2026-12-15"
+    },
+    "printful-348134135-birch": {
+      "estado": "ok",
+      "elegida": "https://files.cdn.printful.com/files/55e/55e0d30cb07a67db6ecba6d76e8b3472_preview.png",
+      "puntos": 7.6,
+      "fotos": [
+        "https://files.cdn.printful.com/files/55e/55e0d30cb07a67db6ecba6d76e8b3472_preview.png"
+      ],
+      "fecha": "2026-12-15"
+    },
+    "printful-348135955-baby-pink": {
+      "estado": "sin_foto",
+      "motivo": "Es claramente una plantilla o mockup digital utilizado para mostrar el",
+      "fotos": [
+        "https://files.cdn.printful.com/files/430/4304f0cd346897ba8270fa139353191f_preview.png"
+      ],
+      "fecha": "2026-12-15"
+    },
+    "printful-348135955-gold": {
+      "estado": "sin_foto",
+      "motivo": "Es claramente una plantilla digital de Printful con un diseño superpue",
+      "fotos": [
+        "https://files.cdn.printful.com/files/1de/1dea7426ed1c0cf5aa057cbf5b188f7f_preview.png"
+      ],
+      "fecha": "2026-12-15"
+    },
+    "printful-348135955-heather-grey": {
+      "estado": "sin_foto",
+      "motivo": "Se nota que es una plantilla digital donde el bordado ha sido superpue",
+      "fotos": [
+        "https://files.cdn.printful.com/files/05d/05d41e7ea2ccc986a61938289969150f_preview.png"
+      ],
+      "fecha": "2026-12-15"
+    },
+    "printful-348135955-white": {
+      "estado": "sin_foto",
+      "motivo": "Se aprecia claramente que es una plantilla de mockup digital con el lo",
+      "fotos": [
+        "https://files.cdn.printful.com/files/803/803f7293cbb3eb211dbec6f203b7f894_preview.png"
+      ],
+      "fecha": "2026-12-15"
+    },
+    "printful-350449566-collegiate-navy-melange": {
+      "estado": "sin_foto",
+      "motivo": "Es claramente una plantilla digital o mockup de polo sobre fondo blanc",
+      "fotos": [
+        "https://files.cdn.printful.com/files/14d/14d2f880d33159ef3280417451c1556b_preview.png"
+      ],
+      "fecha": "2026-12-15"
+    },
+    "printful-350449566-grey-one-heather": {
+      "estado": "sin_foto",
+      "motivo": "Es un mockup digital estándar de un polo sobre fondo blanco sin modelo",
+      "fotos": [
+        "https://files.cdn.printful.com/files/e19/e1951f68613b6389de22a7acd05e96fd_preview.png"
+      ],
+      "fecha": "2026-12-15"
+    },
+    "printful-337631453-black": {
+      "estado": "sin_foto",
+      "motivo": "Se observa una modelo con una visera negra que muestra un logotipo dor",
+      "fotos": [
+        "https://files.cdn.printful.com/files/ed5/ed57def2521f04e383ba26fa4a5bcfed_preview.png"
+      ],
+      "fecha": "2026-12-15"
+    },
+    "printful-337631453-white": {
+      "estado": "sin_foto",
+      "motivo": "Se aprecia claramente que es una plantilla digital con un logotipo sup",
+      "fotos": [
+        "https://files.cdn.printful.com/files/171/1717793c51133d47eede9877d40b543f_preview.png"
+      ],
+      "fecha": "2026-12-15"
+    },
+    "printful-345450415-navy": {
+      "estado": "sin_foto",
+      "motivo": "Es claramente una plantilla de mockup digital con el logotipo sobrepue",
+      "fotos": [
+        "https://files.cdn.printful.com/files/7f8/7f8a1ebbc99c0e37c37cc88891445fc1_preview.png"
+      ],
+      "fecha": "2026-12-15"
+    },
+    "printful-345450415-sport-grey": {
+      "estado": "sin_foto",
+      "motivo": "Es una fotografía de estudio estándar utilizada como plantilla de mock",
+      "fotos": [
+        "https://files.cdn.printful.com/files/b51/b51275a901d795904b7b4852ed38bdee_preview.png"
+      ],
+      "fecha": "2026-12-15"
+    },
+    "printful-345450415-white": {
+      "estado": "sin_foto",
+      "motivo": "Es claramente una plantilla de mockup digital con un diseño de polo bl",
+      "fotos": [
+        "https://files.cdn.printful.com/files/979/97916b471cde614c18c44fbb857e8883_preview.png"
+      ],
+      "fecha": "2026-12-15"
+    },
+    "printful-350349792-collegiate-navy": {
+      "estado": "sin_foto",
+      "motivo": "Es un mockup digital de una camisa sobre fondo blanco, con la prenda g",
+      "fotos": [
+        "https://files.cdn.printful.com/files/1d1/1d1378aaff768dcea9fd4464a68e6230_preview.png"
+      ],
+      "fecha": "2026-12-15"
+    },
+    "shopify-zapatillas-de-cana-alta-dazmond-art-negro": {
+      "estado": "ok",
+      "elegida": "https://dazmond.com/assets/products/shop/8246592f389e0e869bdd.jpg",
+      "puntos": 9.0,
+      "fotos": [
+        "https://dazmond.com/assets/products/shop/052a718c5075560c800a.jpg",
+        "https://dazmond.com/assets/products/shop/3b9692950b22fc9f97f1.jpg",
+        "https://dazmond.com/assets/products/shop/3ba314ff544949839b09.jpg",
+        "https://dazmond.com/assets/products/shop/8246592f389e0e869bdd.jpg"
+      ],
+      "fecha": "2026-12-15"
     }
   },
   "dias": {
@@ -11215,20 +11551,20 @@
       "sin_ia": 0
     },
     "2026-12-15": {
-      "miradas": 134,
-      "aprobadas": 16,
-      "rechazadas": 118,
-      "piezas_ok": 10,
-      "piezas_sin_foto": 77,
+      "miradas": 159,
+      "aprobadas": 21,
+      "rechazadas": 138,
+      "piezas_ok": 13,
+      "piezas_sin_foto": 93,
       "pendientes": 990,
       "sin_ia": 0
     }
   },
   "actualizado": "2026-12-15",
   "resumen": {
-    "aprobadas": 182,
-    "rechazadas": 749,
-    "piezas_con_foto": 81,
-    "piezas_sin_foto": 434
+    "aprobadas": 187,
+    "rechazadas": 769,
+    "piezas_con_foto": 84,
+    "piezas_sin_foto": 450
   }
 }

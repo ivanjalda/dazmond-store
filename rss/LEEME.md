@@ -17,7 +17,7 @@ Este paquete solo prepara los canales. Hasta que tú los conectes en Pinterest, 
 ## Lista de canales
 - Men's Coats, Jackets & Sweaters (26 piezas): https://dazmond.com/feeds/rss/shop-mens-coats-jackets-and-sweaters.xml
 - Men's Suit Jackets & Blazers (8 piezas): https://dazmond.com/feeds/rss/shop-mens-suit-jackets-and-blazers.xml
-- Men's Polo Shirts (15 piezas): https://dazmond.com/feeds/rss/shop-mens-polo-shirts.xml
+- Men's Polo Shirts (14 piezas): https://dazmond.com/feeds/rss/shop-mens-polo-shirts.xml
 - Men's Shirts (34 piezas): https://dazmond.com/feeds/rss/shop-mens-shirts.xml
 - Men's T-Shirts (48 piezas): https://dazmond.com/feeds/rss/shop-mens-t-shirts.xml
 - Men's Shorts (13 piezas): https://dazmond.com/feeds/rss/shop-mens-shorts.xml
@@ -74,7 +74,7 @@ Este paquete solo prepara los canales. Hasta que tú los conectes en Pinterest, 
 - Women's White T-Shirts & Tops (21 piezas): https://dazmond.com/feeds/rss/collection-white-t-shirts-women.xml
 - Men's White Shirts (32 piezas): https://dazmond.com/feeds/rss/collection-white-shirts-men.xml
 - Men's Black Polo Shirts (10 piezas): https://dazmond.com/feeds/rss/collection-black-polos-men.xml
-- Men's White Polo Shirts (8 piezas): https://dazmond.com/feeds/rss/collection-white-polos-men.xml
+- Men's White Polo Shirts (7 piezas): https://dazmond.com/feeds/rss/collection-white-polos-men.xml
 - Men's White Shorts (12 piezas): https://dazmond.com/feeds/rss/collection-white-shorts-men.xml
 - Men's Black Joggers & Sweatpants (11 piezas): https://dazmond.com/feeds/rss/collection-black-joggers-men.xml
 - Men's White Joggers & Sweatpants (12 piezas): https://dazmond.com/feeds/rss/collection-white-joggers-men.xml
