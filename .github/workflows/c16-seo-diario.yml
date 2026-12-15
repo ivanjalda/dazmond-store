@@ -1,0 +1,67 @@
+name: C16 SEO diario (IndexNow + mapa del sitio)
+# Avisa cada dia a Bing, Yandex, Seznam y Naver (IndexNow, sin cuenta ni claves) de las
+# paginas de esta web, mantiene el mapa del sitio y el sitemap extra. Solo esta web.
+
+on:
+  schedule:
+    - cron: "28 10 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: c16-seo-diario
+  cancel-in-progress: false
+
+jobs:
+  seo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !*.png
+            !*.jpg
+            !*.jpeg
+            !*.webp
+            !*.gif
+            !*.avif
+            !*.mp4
+            !*.mp3
+            !*.wav
+            !*.pdf
+            !*.zip
+
+      - name: Mapa del sitio, sitemap extra y aviso IndexNow
+        run: python3 scripts/c16_seo.py --site https://dazmond.com/ --map --extra --indexnow all
+
+      - name: Guardar cambios
+        id: guardar
+        run: |
+          git config user.name "c16-seo-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for f in mapa-web.html sitemap-c16.xml robots.txt data/c16_seo_state.json index.html en/index.html; do
+            if [ -e "$f" ]; then git add "$f"; fi
+          done
+          if git diff --cached --quiet; then echo "cambios=no" >> "$GITHUB_OUTPUT"; exit 0; fi
+          git commit -q -m "SEO diario: mapa del sitio y sitemap extra"
+          for i in 1 2 3 4 5; do
+            git pull --rebase -q origin main && git push -q origin HEAD:main && echo "cambios=si" >> "$GITHUB_OUTPUT" && exit 0
+            git rebase --abort 2>/dev/null || true
+            sleep $((i * 8))
+          done
+          echo "No se pudo guardar hoy (otro robot estaba guardando); se reintenta manana."
+
+      - name: Publicar la web si hubo cambios
+        if: steps.guardar.outputs.cambios == 'si'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run publicar-web.yml --ref main || echo "No se pudo lanzar la publicacion (se publicara con el siguiente cambio)"
+
