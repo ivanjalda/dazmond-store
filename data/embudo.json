@@ -35,13 +35,13 @@
   "revisar_pago": [],
   "secciones_sin_ventas": [],
   "secciones": {
-    "mujer/camisetas-blusas-tops": {
+    "mujer/vestidos-monos-petos": {
       "vistas": 9,
       "clics_comprar": 0,
       "ventas_30d": 0,
       "tasa_clic": 0.0
     },
-    "mujer/vestidos-monos-petos": {
+    "mujer/camisetas-blusas-tops": {
       "vistas": 9,
       "clics_comprar": 0,
       "ventas_30d": 0,
@@ -109,18 +109,6 @@
     }
   },
   "productos": {
-    "shopify-design-womens-v-neck-zip-top": {
-      "nombre": "Túnica Dandelion Breeze Asimétrica",
-      "seccion": "mujer/camisetas-blusas-tops",
-      "vistas": 4,
-      "carritos": 0,
-      "clics_comprar": 0,
-      "ventas_30d": 0,
-      "vistas_7d": 0,
-      "clics_7d": 0,
-      "tasa_clic": 0.0,
-      "tasa_compra": null
-    },
     "shopify-design-womens-long-sleeve-dress": {
       "nombre": "Vestido de Manga Larga Mármol",
       "seccion": "mujer/vestidos-monos-petos",
@@ -265,18 +253,6 @@
       "tasa_clic": 0.0,
       "tasa_compra": null
     },
-    "printful-387730756": {
-      "nombre": "Vestido Midi Estampado DAZ",
-      "seccion": "mujer/vestidos-monos-petos",
-      "vistas": 1,
-      "carritos": 0,
-      "clics_comprar": 0,
-      "ventas_30d": 0,
-      "vistas_7d": 1,
-      "clics_7d": 0,
-      "tasa_clic": 0.0,
-      "tasa_compra": null
-    },
     "printify-6b06675de33616fd220895f7": {
       "nombre": "Chanclas metálicas industriales",
       "seccion": "calzado-hombre/sandalias-chanclas-hombre",
@@ -297,18 +273,6 @@
       "clics_comprar": 0,
       "ventas_30d": 0,
       "vistas_7d": 1,
-      "clics_7d": 0,
-      "tasa_clic": 0.0,
-      "tasa_compra": null
-    },
-    "printify-6b066a6beca3203e09099358": {
-      "nombre": "Bolsa térmica de almuerzo",
-      "seccion": "mujer/bolsos-carteras",
-      "vistas": 1,
-      "carritos": 0,
-      "clics_comprar": 0,
-      "ventas_30d": 0,
-      "vistas_7d": 0,
       "clics_7d": 0,
       "tasa_clic": 0.0,
       "tasa_compra": null
@@ -432,10 +396,46 @@
       "clics_7d": 0,
       "tasa_clic": 0.0,
       "tasa_compra": null
+    },
+    "shopify-design-womens-v-neck-zip-top": {
+      "nombre": "Túnica Dandelion Breeze Asimétrica",
+      "seccion": "mujer/camisetas-blusas-tops",
+      "vistas": 4,
+      "carritos": 0,
+      "clics_comprar": 0,
+      "ventas_30d": 0,
+      "vistas_7d": 0,
+      "clics_7d": 0,
+      "tasa_clic": 0.0,
+      "tasa_compra": null
+    },
+    "printful-387730756": {
+      "nombre": "Vestido Midi Estampado DAZ",
+      "seccion": "mujer/vestidos-monos-petos",
+      "vistas": 1,
+      "carritos": 0,
+      "clics_comprar": 0,
+      "ventas_30d": 0,
+      "vistas_7d": 1,
+      "clics_7d": 0,
+      "tasa_clic": 0.0,
+      "tasa_compra": null
+    },
+    "printify-6b066a6beca3203e09099358": {
+      "nombre": "Bolsa térmica de almuerzo",
+      "seccion": "mujer/bolsos-carteras",
+      "vistas": 1,
+      "carritos": 0,
+      "clics_comprar": 0,
+      "ventas_30d": 0,
+      "vistas_7d": 0,
+      "clics_7d": 0,
+      "tasa_clic": 0.0,
+      "tasa_compra": null
     }
   },
   "claves_ambiguas": 201,
-  "actualizado": "2026-12-15 16:21 UTC",
+  "actualizado": "2026-12-15 17:00 UTC",
   "fecha": "2026-12-15",
   "alerta_pago": {
     "ultimo_aviso": "",
