@@ -30,8 +30,8 @@ Este paquete solo prepara los canales. Hasta que tú los conectes en Pinterest, 
 - Women's T-Shirts, Blouses & Tops (50 piezas): https://dazmond.com/feeds/rss/shop-womens-t-shirts-blouses-and-tops.xml
 - Women's Shirts (13 piezas): https://dazmond.com/feeds/rss/shop-womens-shirts.xml
 - Women's Sets (10 piezas): https://dazmond.com/feeds/rss/shop-womens-sets.xml
-- Women's Robes & Pajamas (20 piezas): https://dazmond.com/feeds/rss/shop-womens-robes-and-pajamas.xml
-- Women's Lingerie & Underwear (21 piezas): https://dazmond.com/feeds/rss/shop-womens-lingerie-and-underwear.xml
+- Women's Robes & Pajamas (19 piezas): https://dazmond.com/feeds/rss/shop-womens-robes-and-pajamas.xml
+- Women's Lingerie & Underwear (20 piezas): https://dazmond.com/feeds/rss/shop-womens-lingerie-and-underwear.xml
 - Women's Swimwear (50 piezas): https://dazmond.com/feeds/rss/shop-womens-swimwear.xml
 - Women's Trousers (28 piezas): https://dazmond.com/feeds/rss/shop-womens-trousers.xml
 - Women's Skirts (10 piezas): https://dazmond.com/feeds/rss/shop-womens-skirts.xml
@@ -50,7 +50,7 @@ Este paquete solo prepara los canales. Hasta que tú los conectes en Pinterest, 
 - Women's Resort Wear (50 piezas): https://dazmond.com/feeds/rss/collection-resort-wear-women.xml
 - Loungewear (50 piezas): https://dazmond.com/feeds/rss/collection-loungewear.xml
 - Men's Loungewear (29 piezas): https://dazmond.com/feeds/rss/collection-loungewear-men.xml
-- Women's Loungewear (39 piezas): https://dazmond.com/feeds/rss/collection-loungewear-women.xml
+- Women's Loungewear (38 piezas): https://dazmond.com/feeds/rss/collection-loungewear-women.xml
 - Matching Sets (23 piezas): https://dazmond.com/feeds/rss/collection-matching-sets.xml
 - Women's Matching Sets (22 piezas): https://dazmond.com/feeds/rss/collection-matching-sets-women.xml
 - Men's Hoodies & Sweatshirts (42 piezas): https://dazmond.com/feeds/rss/collection-hoodies-men.xml
@@ -94,7 +94,7 @@ Este paquete solo prepara los canales. Hasta que tú los conectes en Pinterest, 
 - Women's Black Bags & Wallets (11 piezas): https://dazmond.com/feeds/rss/collection-black-bags-women.xml
 - Men's Black Sandals & Slides (15 piezas): https://dazmond.com/feeds/rss/collection-black-sandals-men.xml
 - Men's White Sandals & Slides (10 piezas): https://dazmond.com/feeds/rss/collection-white-sandals-men.xml
-- Women's White Robes & Pajamas (17 piezas): https://dazmond.com/feeds/rss/collection-white-pajamas-women.xml
+- Women's White Robes & Pajamas (16 piezas): https://dazmond.com/feeds/rss/collection-white-pajamas-women.xml
 - Black Vacation Outfits (25 piezas): https://dazmond.com/feeds/rss/collection-black-vacation-outfits.xml
 - White Vacation Outfits (50 piezas): https://dazmond.com/feeds/rss/collection-white-vacation-outfits.xml
 - Men's Black Vacation Outfits (16 piezas): https://dazmond.com/feeds/rss/collection-black-vacation-outfits-men.xml
@@ -106,11 +106,11 @@ Este paquete solo prepara los canales. Hasta que tú los conectes en Pinterest, 
 - Women's Black Resort Wear (8 piezas): https://dazmond.com/feeds/rss/collection-black-resort-wear-women.xml
 - Women's White Resort Wear (50 piezas): https://dazmond.com/feeds/rss/collection-white-resort-wear-women.xml
 - Black Loungewear (23 piezas): https://dazmond.com/feeds/rss/collection-black-loungewear.xml
-- White Loungewear (44 piezas): https://dazmond.com/feeds/rss/collection-white-loungewear.xml
+- White Loungewear (43 piezas): https://dazmond.com/feeds/rss/collection-white-loungewear.xml
 - Men's Black Loungewear (12 piezas): https://dazmond.com/feeds/rss/collection-black-loungewear-men.xml
 - Men's White Loungewear (15 piezas): https://dazmond.com/feeds/rss/collection-white-loungewear-men.xml
 - Women's Black Loungewear (11 piezas): https://dazmond.com/feeds/rss/collection-black-loungewear-women.xml
-- Women's White Loungewear (29 piezas): https://dazmond.com/feeds/rss/collection-white-loungewear-women.xml
+- Women's White Loungewear (28 piezas): https://dazmond.com/feeds/rss/collection-white-loungewear-women.xml
 - White Matching Sets (14 piezas): https://dazmond.com/feeds/rss/collection-white-matching-sets.xml
 - Black Clothing for Men (50 piezas): https://dazmond.com/feeds/rss/collection-black-clothing-men.xml
 - White Clothing for Men (50 piezas): https://dazmond.com/feeds/rss/collection-white-clothing-men.xml
