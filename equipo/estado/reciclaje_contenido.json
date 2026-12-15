@@ -2,15 +2,17 @@
  "motor": "reciclaje_contenido",
  "grupo": "ventas",
  "nombre": "Reciclador de publicaciones",
- "fecha": "2026-12-10",
+ "fecha": "2026-12-15",
  "ok": true,
- "seg": 0.0,
+ "seg": 0.1,
  "ventas": true,
- "resumen": "Aún no hay publicaciones con más de 14 días para reciclar.",
- "acciones": [],
+ "resumen": "12 piezas ya publicadas propuestas para reutilizar en otro formato.",
+ "acciones": [
+  "Reutilizar «Stellar Pajama Set» como pin vertical 2:3"
+ ],
  "necesita_dueno": [],
  "datos": {
-  "propuestas": 0
+  "propuestas": 12
  },
  "firma": "— Maison · Salón de Ventas, equipo de BELLATRIX (DAZMOND)"
 }

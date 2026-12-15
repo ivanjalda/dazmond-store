@@ -3,15 +3,15 @@
 **261 fichas con título/descripción/alt reescritos y verificados en vivo; 239 rechazadas por calidad.**
 
 ## Acciones
-- Rechazadas (118): el título ya no empieza por el nombre actual del producto
-- Rechazadas (88): la descripción no termina en frase completa
+- Rechazadas (120): el título ya no empieza por el nombre actual del producto
+- Rechazadas (86): la descripción no termina en frase completa
 - Rechazadas (25): mezcla español en una página en inglés
 - Rechazadas (5): el título no lleva la marca
 
 | Motivo de rechazo | Fichas |
 |---|---|
-| el título ya no empieza por el nombre actual del producto | 118 |
-| la descripción no termina en frase completa | 88 |
+| el título ya no empieza por el nombre actual del producto | 120 |
+| la descripción no termina en frase completa | 86 |
 | mezcla español en una página en inglés | 25 |
 | el título no lleva la marca | 5 |
 | el producto ya no está a la venta | 2 |

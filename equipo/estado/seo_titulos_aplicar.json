@@ -2,14 +2,14 @@
  "motor": "seo_titulos_aplicar",
  "grupo": "escaparate",
  "nombre": "Aplicador de títulos SEO",
- "fecha": "2026-12-14",
+ "fecha": "2026-12-15",
  "ok": true,
- "seg": 2.8,
+ "seg": 3.6,
  "ventas": true,
  "resumen": "261 fichas con título/descripción/alt reescritos y verificados en vivo; 239 rechazadas por calidad.",
  "acciones": [
-  "Rechazadas (118): el título ya no empieza por el nombre actual del producto",
-  "Rechazadas (88): la descripción no termina en frase completa",
+  "Rechazadas (120): el título ya no empieza por el nombre actual del producto",
+  "Rechazadas (86): la descripción no termina en frase completa",
   "Rechazadas (25): mezcla español en una página en inglés",
   "Rechazadas (5): el título no lleva la marca"
  ],
@@ -17,8 +17,8 @@
  "datos": {
   "aplicados": 261,
   "rechazados": {
-   "la descripción no termina en frase completa": 88,
-   "el título ya no empieza por el nombre actual del producto": 118,
+   "la descripción no termina en frase completa": 86,
+   "el título ya no empieza por el nombre actual del producto": 120,
    "mezcla español en una página en inglés": 25,
    "el título no lleva la marca": 5,
    "título repetido en otra ficha": 1,

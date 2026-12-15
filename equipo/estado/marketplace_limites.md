@@ -4,11 +4,11 @@
 
 | Plataforma | Filas | Títulos largos | Sin imagen |
 |---|---|---|---|
-| amazon | 318 | 0 | 0 |
-| ebay | 4096 | 0 | 0 |
-| etsy | 833 | 0 | 0 |
-| target | 280 | 0 | 0 |
-| tiktok_shop | 6668 | 0 | 0 |
-| walmart | 280 | 0 | 0 |
+| amazon | 342 | 0 | 0 |
+| ebay | 3982 | 0 | 0 |
+| etsy | 841 | 0 | 0 |
+| target | 300 | 0 | 0 |
+| tiktok_shop | 6823 | 0 | 0 |
+| walmart | 300 | 0 | 0 |
 
 — Maison · Salón de Ventas, equipo de BELLATRIX (DAZMOND)

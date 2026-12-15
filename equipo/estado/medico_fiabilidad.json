@@ -2,21 +2,18 @@
  "motor": "medico_fiabilidad",
  "grupo": "guardia",
  "nombre": "Autopsia del flujo del médico",
- "fecha": "2026-12-14",
+ "fecha": "2026-12-15",
  "ok": true,
- "seg": 0.8,
+ "seg": 0.5,
  "ventas": false,
- "resumen": "15 ejecuciones: {'success': 13, 'cancelled': 2}; mediana 3.9 min, máx. 19.3 min; paso que más falla: ninguno.",
- "acciones": [
-  "Poner timeout-minutes más ajustado: hay ejecuciones 3 veces más largas que la mediana"
- ],
+ "resumen": "15 ejecuciones: {'success': 15}; mediana 5.3 min, máx. 8.9 min; paso que más falla: ninguno.",
+ "acciones": [],
  "necesita_dueno": [],
  "datos": {
   "conclusiones": {
-   "success": 13,
-   "cancelled": 2
+   "success": 15
   },
-  "mediana_min": 3.9,
+  "mediana_min": 5.3,
   "pasos_fallidos": {}
  },
  "firma": "— Maison · Guardia, equipo de BELLATRIX (DAZMOND)"

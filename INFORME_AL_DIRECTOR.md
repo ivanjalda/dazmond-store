@@ -1,4 +1,4 @@
-# INFORME AL DIRECTOR — DAZMOND & Co. (2026-12-14)
+# INFORME AL DIRECTOR — DAZMOND & Co. (2026-12-15)
 
 Para: **BELLATRIX** (dirección de la web) → **RIGEL** (Dirección de Ecommerce, Marca y Monetización). De: equipo «Maison».
 
@@ -8,28 +8,28 @@ Para: **BELLATRIX** (dirección de la web) → **RIGEL** (Dirección de Ecommerc
 
 - **Calculador del programa de afiliados**: 17 de 21 categorías permiten una comisión ≥5 % sin perder dinero.
 - **Planificador de artículos de compra**: 3 artículos de intención de compra planificados con piezas reales.
-- **Atribuidor de visitas por canal**: 68 visitas en 7 días; canal principal: directo (60 %); 0 % llega con UTM propia.
+- **Atribuidor de visitas por canal**: 54 visitas en 7 días; canal principal: directo (72 %); 0 % llega con UTM propia.
 - **Redactor de textos de publicación**: 20 textos de publicación listos con foto aprobada y logo.
 - **Comparador semanal con la competencia**: 6 categorías comparadas con referencias públicas; diferencia mediana -71 %.
 - **Editor del calendario de 30 días**: Calendario de 30 días listo (26 publicaciones con pieza real); fechas fuertes cercanas: Navidad, Año Nuevo.
 - **Vigilante de la captación de correos**: Formularios configurados: 2; responden: 2; en portada: sí; en fichas: sí.
 - **Auditor de las páginas de categoría**: 60 páginas de categoría: 0 con algún fallo; más repetido: ninguno.
-- **Contrastador de fuentes de precio**: Precios coherentes entre catálogo, fichas y XML (7088 artículos contrastados).
+- **Contrastador de fuentes de precio**: Precios coherentes entre catálogo, fichas y XML (7038 artículos contrastados).
 - **Buscador de micro-creadores**: 12 búsquedas y hoja de seguimiento de 20 creadores con enlace UTM propio listos.
 - **Auditor de la confianza de la web**: Confianza: 8/8 señales; falta: nada.
 - **Comprobador de entrega del correo**: Entrega de correo de dazmond.com: 5/6; falta: SPF incluye Brevo.
 - **Buscador de alianzas**: 4 mensajes de colaboración por segmento + 5 enlaces de directorios de la Dirección.
-- **Auditor de conversión**: Nota media de conversión 9.8/10 en 1080 fichas; lo que más falta: envío (124).
-- **Simulador del cupón de bienvenida**: Cupón CIRCULO10 (10 %): 1048 de 1054 productos quedan bajo las reglas de margen de la propia web y 233 perderían dinero.
+- **Auditor de conversión**: Nota media de conversión 9.8/10 en 1079 fichas; lo que más falta: envío (123).
+- **Simulador del cupón de bienvenida**: Cupón CIRCULO10 (10 %): 1047 de 1053 productos quedan bajo las reglas de margen de la propia web y 231 perderían dinero.
 - **Redactor de asuntos de correo**: 18 asuntos válidos (2 descartados por largo o spam).
-- **Analista de fugas del embudo**: Embudo 7 días: 68 sesiones → 36 fichas → 0 carritos → 0 pagos; la mayor fuga: ficha→carrito.
+- **Analista de fugas del embudo**: Embudo 7 días: 54 sesiones → 19 fichas → 0 carritos → 0 pagos; la mayor fuga: ficha→carrito.
 - **Selector de la semana**: 12 productos para empujar esta semana en 8 categorías.
 - **Redactor de la encuesta de salida**: Encuesta de salida lista: 6 motivos con respuesta automática basada en las políticas reales.
 - **Tejedor de enlaces hacia lo mejor**: 15 fichas muy vistas con 3 enlaces propuestos hacia lo mejor de su categoría.
 - **Tejedor de enlaces internos**: 0 fichas de 1074 sin ningún enlace interno desde otras páginas (solo el mapa del sitio las apunta).
 - **Vigilante de la temporada**: 139 de 1071 piezas fuera de temporada en el mes 12; 1 de las 15 que se empujan hoy están fuera de temporada.
-- **Calendario de ventas**: Próxima fecha fuerte: Navidad en 11 días; 2 fechas en los próximos 60 días.
-- **Inspector de catálogos para buscadores**: 14176 artículos en 2 catálogos; 0 problemas; catálogo propio: 1080 productos.
+- **Calendario de ventas**: Próxima fecha fuerte: Navidad en 10 días; 2 fechas en los próximos 60 días.
+- **Inspector de catálogos para buscadores**: 14076 artículos en 2 catálogos; 0 problemas; catálogo propio: 1079 productos.
 - **Diseñador del mensaje de salida**: Mensaje de salida listo para pegar con el formulario real de Brevo.
 - **Revisor de fotos con modelo**: 0 de 85 fichas con fotos etiquetadas tienen modelo o estilo de vida (0 %); 986 fichas no traen etiquetas para saberlo.
 - **Guionista de TikTok y Reels**: 12 guiones nuevos de 15 s (los productos con guion de la Dirección no se repiten).
@@ -49,14 +49,14 @@ Para: **BELLATRIX** (dirección de la web) → **RIGEL** (Dirección de Ecommerc
 - **Redactor de respuestas a objeciones**: Respuestas a 3 objeciones listas para 12 categorías con las políticas reales.
 - **Diseñador de recursos de entrada**: 2 recursos gratuitos de captación diseñados con piezas reales.
 - **Rescatador de visitas perdidas**: 404.html al día con 8 productos destacados.
-- **Cazador de búsquedas por precio y ocasión**: 27 búsquedas por precio y ocasión con productos suficientes y sin página propia.
+- **Cazador de búsquedas por precio y ocasión**: 26 búsquedas por precio y ocasión con productos suficientes y sin página propia.
 - **Armador de packs**: 12 packs propuestos (4 con margen para descuento); la Dirección había propuesto 5.
 - **Planificador de Pinterest**: 15 pines listos para la semana en 3 tableros; 18 candidatos descartados por calidad o repetición.
 - **Arquitecto de tableros de Pinterest**: 6 tableros redactados con palabras clave; 3 con menos de 6 piezas reales; dominio reclamado en Pinterest.
-- **Revisor de precios**: 113 precios atípicos frente a su categoría; 0 productos que pierden dinero tras la comisión de Stripe.
+- **Revisor de precios**: 114 precios atípicos frente a su categoría; 0 productos que pierden dinero tras la comisión de Stripe.
 - **Controlador de presencia en plataformas**: 12 de 15 puntos de presencia verificables listos; faltan: facebook, pinterest, youtube.
 - **Organizador de pruebas de titulares**: 10 pruebas A/B de titular preparadas con enlaces medibles.
-- **Reciclador de publicaciones**: Aún no hay publicaciones con más de 14 días para reciclar.
+- **Reciclador de publicaciones**: 12 piezas ya publicadas propuestas para reutilizar en otro formato.
 - **Refrescador de fichas antiguas**: No hay fichas antiguas que refrescar hoy.
 - **Preparador de reseñas**: 1080 fichas con datos de producto; 0 llevan valoraciones en los datos estructurados (deben ser reales).
 - **Redactor de respuestas útiles**: 3 respuestas útiles redactadas, todas con divulgación.
@@ -81,18 +81,18 @@ Para: **BELLATRIX** (dirección de la web) → **RIGEL** (Dirección de Ecommerc
 
 ## 3. Lo que necesita al dueño
 
-- En Cloudflare, añadir en el DNS de dazmond.com: SPF incluye Brevo _(motor correo_autenticacion)_
-- Revisar con asesoría legal los apartados que faltan en las políticas _(motor politicas_checklist)_
+- Verificar el dominio en Meta (dominio) _(motor listados_comparadores)_
+- Verificar el dominio en TikTok _(motor listados_comparadores)_
 - Crear o enlazar el perfil de facebook _(motor presencia_plataformas)_
 - Crear o enlazar el perfil de pinterest _(motor presencia_plataformas)_
 - Crear o enlazar el perfil de youtube _(motor presencia_plataformas)_
-- Verificar el dominio en Meta (dominio) _(motor listados_comparadores)_
-- Verificar el dominio en TikTok _(motor listados_comparadores)_
+- En Cloudflare, añadir en el DNS de dazmond.com: SPF incluye Brevo _(motor correo_autenticacion)_
+- Revisar con asesoría legal los apartados que faltan en las políticas _(motor politicas_checklist)_
 - En Cloudflare corregir el DNS: archivo CNAME correcto _(motor dominio_salud)_
 
 ## 4. Salud del equipo
 
-- 105 motores OK, 0 con error, 105 ejecutados hoy en 13 s (el resto descansa por rotación semanal).
+- 105 motores OK, 0 con error, 105 ejecutados hoy en 12 s (el resto descansa por rotación semanal).
 
 ## 5. Aplicado en la web hoy / propuestas
 
