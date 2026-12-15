@@ -522,8 +522,21 @@
       if (v.sort === 'new') list.sort((a, b) => (b.created || '').localeCompare(a.created || ''));
       list = collapse(list);
       let shown = 48;  // se muestran de 48 en 48 para que el móvil vaya rápido
+      /* Calzado («Todo»): dos apartados claros, Hombre y Mujer (cada zapatilla solo en el suyo; unisex en los dos) */
+      const split = group === 'calzado' && !sub && info.menu && (info.menu.groups || []).length > 1;
       const paint = () => {
-        $('#listGrid').innerHTML = grid(list.slice(0, shown));
+        const lg = $('#listGrid');
+        if (split) {
+          lg.className = 'shoe-split';
+          lg.innerHTML = info.menu.groups.map(g => {
+            const l = list.filter(p => inGroup(p, g.id));
+            return l.length ? `<h2 class="shoe-split-h" id="sec-${esc(g.id)}" style="margin:28px 0 14px;text-align:center;letter-spacing:.08em;text-transform:uppercase">${esc(L(g))}</h2><div class="runway">${grid(l)}</div>` : '';
+          }).join('') || grid([]);
+          const more = $('#moreBtn');
+          if (more) more.hidden = true;
+          return;
+        }
+        lg.innerHTML = grid(list.slice(0, shown));
         const more = $('#moreBtn');
         if (more) more.hidden = list.length <= shown;
       };

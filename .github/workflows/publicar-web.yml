@@ -37,6 +37,11 @@ jobs:
 
       - uses: actions/configure-pages@v5
 
+      - name: Guardia del catálogo (sin repetidos y calzado en Hombre / Mujer). Si algo queda mal, NO se publica
+        run: |
+          python3 tests/test_catalogo_guardia.py
+          python3 scripts/catalogo_guardia.py --reparar _site/data/index.json
+
       - uses: actions/upload-pages-artifact@v4
         with:
           path: _site

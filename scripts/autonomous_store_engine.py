@@ -1070,7 +1070,7 @@ def cleanup(plist, cfg):
 
 # ------------------------------------------------ archivos rápidos para la web
 LITE = ("id", "name_es", "name_en", "price_usd", "offer", "badge", "categories", "available", "rank", "created",
-        "page", "supplier_id", "fam", "cg", "color", "color_en", "color_es", "art_score")
+        "page", "supplier_id", "fam", "cg", "color", "blueprint_id", "color_en", "color_es", "art_score")
 ITEM_SKIP = ("cost_usd", "margin_pct", "markup_adjust", "price_history", "score", "source_text", "raw_images",
              "variant_map", "sku_map", "size_values", "stripe_product_id", "stripe_link_id", "stripe_offer_link_id",
              "stripe_price_cents", "stripe_offer_cents", "stripe_site", "images_model", "images_original",
@@ -1081,6 +1081,14 @@ def write_web_files(plist):
     """index.json (ligero, para listas y búsqueda) + items/<código>.json (la ficha completa al abrirla)."""
     lite = []
     plist = [p for p in plist if not p.get("hidden")]
+    try:  # guardia final: lista del dueño, calzado por género (tigre = hombre, conejo = mujer) y sin repetidos
+        import catalogo_guardia
+        _inf = {}
+        plist = catalogo_guardia.aplicar(plist, _inf)
+        if _inf:
+            print("[guardia] " + " · ".join(f"{k}: {len(v)}" for k, v in _inf.items()), flush=True)
+    except Exception as _e:
+        print(f"[guardia] no se pudo aplicar: {str(_e)[:150]}", flush=True)
     for p in plist:
         x = {k: p[k] for k in LITE if k in p and p[k] not in (None, "", [])}
         imgs = p.get("display_images") or []
