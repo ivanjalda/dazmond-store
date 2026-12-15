@@ -1,82 +1,87 @@
 {
-  "fecha": "2026-12-14",
+  "fecha": "2026-12-15",
   "competidores": [
     {
-      "url": "https://fearofgod.com/",
-      "dominio": "fearofgod.com",
-      "titulo": "Fear of God | Official Store",
-      "descripcion": "Fear of God presents The Eternal Order",
-      "oferta_primer_bloque": "Fear of God PLEASE ALLOW 7-10 BUSINESS DAYS FOR U.S. ORDERS TO BE PROCESSED MLB ESSENTIALS Holiday 2026 NBA ESSENTIALS Winter 2026",
-      "barra_superior": [
-        "PLEASE ALLOW 7-10 BUSINESS DAYS FOR U.S. ORDERS TO BE PROCESSED"
-      ],
+      "url": "https://www.prada.com/us/en.html",
+      "dominio": "prada.com",
+      "titulo": "PRADA United States Official Website and Online Store | PRADA - United States",
+      "descripcion": "undefined",
+      "oferta_primer_bloque": "You are visiting Prada.com from . Would you like to update your localization? Free shipping and returns extended to January 31st, 2027. Free shipping and returns extended to January 31st, 2027.",
+      "barra_superior": [],
       "llamadas_accion": [
         "discover",
+        "discover special items",
+        "men's new arrivals",
         "new arrivals",
-        "shop"
+        "prada explore",
+        "view all",
+        "women's new arrivals"
       ],
       "confianza": {
         "devoluciones": false,
-        "envio_gratis": false,
+        "envio_gratis": true,
         "pagos": false,
         "opiniones": false,
-        "garantia": false
+        "garantia": true
       },
       "guia_tallas": false,
-      "enlaces_menu": 115,
-      "enlaces_totales": 118,
+      "enlaces_menu": 318,
+      "enlaces_totales": 359,
       "datos_estructurados": [
+        "BreadcrumbList",
+        "ContactPoint",
+        "ListItem",
         "Organization"
       ],
       "ficha_con_product_offer": false,
       "precio_visible": false,
       "formato_precio": "",
       "idiomas": [
-        "en",
-        "en-ad",
+        "ar-ae",
+        "ar-kw",
+        "ar-sa",
+        "de-at",
+        "de-ch",
+        "de-de",
         "en-ae",
-        "en-ag",
-        "en-ai",
-        "en-al",
-        "en-am",
-        "en-ao"
+        "en-at"
       ],
       "tipo": "portada"
     }
   ],
   "saltadas": [
     {
-      "url": "https://www.ralphlauren.com/",
-      "motivo": "HTTP Error 307: Forbidden"
+      "url": "https://us.louisvuitton.com/eng-us/homepage",
+      "motivo": "HTTP Error 403: Forbidden"
     },
     {
-      "url": "https://www.gucci.com/us/en/",
-      "motivo": "robots.txt no lo permite o no se pudo comprobar"
+      "url": "https://www.toddsnyder.com/",
+      "motivo": "HTTP Error 403: Forbidden"
     }
   ],
   "comparacion": [
-    "Fear of God comunica tiempos de procesamiento claros en su barra superior, mientras nosotros no lo hacemos.",
-    "Nuestra web ofrece mejor señal de confianza al incluir pagos y opiniones que ellos omiten.",
-    "Ellos superan nuestra navegación al contar con una estructura de menú mucho más extensa y detallada."
+    "Prada utiliza una estructura de navegación mucho más profunda y detallada para facilitar la búsqueda.",
+    "Nuestra política de envío gratuito es un factor competitivo fuerte que Prada destaca activamente.",
+    "Carecemos de la claridad en la gestión de garantías y devoluciones que los grandes competidores exhiben."
   ],
   "propuestas": [
     {
-      "mejora": "Añadir un mensaje en la barra superior que especifique los tiempos de confección y entrega internacional.",
+      "mejora": "Añadir un banner de confianza en la barra superior que resalte explícitamente el envío gratuito y la garantía de reposición de 30 días.",
       "donde": "barra",
-      "medida": "Reducción del 15% en consultas recibidas por email sobre tiempos de espera.",
-      "motivo": "Los competidores usan la barra superior para gestionar expectativas de entrega desde el primer contacto."
+      "medida": "Aumento del 5% en la tasa de clics (CTR) desde la portada hacia las colecciones al reducir la incertidumbre inicial.",
+      "motivo": "Los competidores posicionan sus beneficios de envío y garantía en lugares visibles para captar la atención inmediata."
     },
     {
-      "mejora": "Incluir un bloque informativo de 'Garantía de Calidad' que explique claramente la política de reposición por daños.",
-      "donde": "confianza",
-      "medida": "Aumento del 10% en la tasa de conversión al mitigar el miedo a la falta de devoluciones por cambio de opinión.",
-      "motivo": "Nuestra política de reposición es un activo de confianza que actualmente no estamos destacando en la interfaz."
+      "mejora": "Implementar un bloque de 'Garantía de Calidad' en la portada que explique el proceso de confección bajo pedido de 2-7 días.",
+      "donde": "portada",
+      "medida": "Reducción del 10% en consultas al servicio de atención al cliente sobre tiempos de entrega.",
+      "motivo": "La transparencia en los tiempos de fabricación es crucial para gestionar las expectativas del cliente en modelos bajo pedido."
     },
     {
-      "mejora": "Implementar un enlace directo a una guía de tallas estandarizada en el menú principal y fichas de producto.",
-      "donde": "tallas",
-      "medida": "Reducción del 20% en la tasa de rebote dentro de las fichas de producto.",
-      "motivo": "La ausencia de una guía visible genera fricción en el proceso de compra bajo pedido donde no hay devoluciones por talla."
+      "mejora": "Incluir el marcado de datos estructurados 'Product' y 'Offer' en las fichas para mostrar disponibilidad y tiempos de envío en buscadores.",
+      "donde": "datos",
+      "medida": "Incremento del 15% en el tráfico orgánico cualificado proveniente de resultados de búsqueda con fragmentos enriquecidos.",
+      "motivo": "La optimización técnica de los datos estructurados es una ventaja competitiva gratuita para mejorar el posicionamiento frente a marcas globales."
     }
   ],
   "nuestras": {
@@ -272,6 +277,32 @@
       ],
       "dominios": [
         "fearofgod.com"
+      ]
+    },
+    {
+      "fecha": "2026-12-15",
+      "propuestas": [
+        {
+          "mejora": "Añadir un banner de confianza en la barra superior que resalte explícitamente el envío gratuito y la garantía de reposición de 30 días.",
+          "donde": "barra",
+          "medida": "Aumento del 5% en la tasa de clics (CTR) desde la portada hacia las colecciones al reducir la incertidumbre inicial.",
+          "motivo": "Los competidores posicionan sus beneficios de envío y garantía en lugares visibles para captar la atención inmediata."
+        },
+        {
+          "mejora": "Implementar un bloque de 'Garantía de Calidad' en la portada que explique el proceso de confección bajo pedido de 2-7 días.",
+          "donde": "portada",
+          "medida": "Reducción del 10% en consultas al servicio de atención al cliente sobre tiempos de entrega.",
+          "motivo": "La transparencia en los tiempos de fabricación es crucial para gestionar las expectativas del cliente en modelos bajo pedido."
+        },
+        {
+          "mejora": "Incluir el marcado de datos estructurados 'Product' y 'Offer' en las fichas para mostrar disponibilidad y tiempos de envío en buscadores.",
+          "donde": "datos",
+          "medida": "Incremento del 15% en el tráfico orgánico cualificado proveniente de resultados de búsqueda con fragmentos enriquecidos.",
+          "motivo": "La optimización técnica de los datos estructurados es una ventaja competitiva gratuita para mejorar el posicionamiento frente a marcas globales."
+        }
+      ],
+      "dominios": [
+        "prada.com"
       ]
     }
   ]

@@ -20,11 +20,11 @@
     "tasa_clic_a_venta": null,
     "intentos_sin_talla": 0,
     "dias_con_datos": 10,
-    "robots_30d": 153
+    "robots_30d": 191
   },
   "global_hoy": {
-    "visitantes": 9,
-    "sesiones": 9,
+    "visitantes": 0,
+    "sesiones": 0,
     "fichas": 0,
     "carritos": 0,
     "pagar": 0,
@@ -53,12 +53,6 @@
       "ventas_30d": 0,
       "tasa_clic": 0.0
     },
-    "hombre/camisas": {
-      "vistas": 7,
-      "clics_comprar": 0,
-      "ventas_30d": 0,
-      "tasa_clic": 0.0
-    },
     "mujer/pantalones": {
       "vistas": 1,
       "clics_comprar": 0,
@@ -79,6 +73,12 @@
     },
     "calzado-hombre/sandalias-chanclas-hombre": {
       "vistas": 2,
+      "clics_comprar": 0,
+      "ventas_30d": 0,
+      "tasa_clic": 0.0
+    },
+    "hombre/camisas": {
+      "vistas": 7,
       "clics_comprar": 0,
       "ventas_30d": 0,
       "tasa_clic": 0.0
@@ -116,7 +116,7 @@
       "carritos": 0,
       "clics_comprar": 0,
       "ventas_30d": 0,
-      "vistas_7d": 4,
+      "vistas_7d": 0,
       "clics_7d": 0,
       "tasa_clic": 0.0,
       "tasa_compra": null
@@ -153,18 +153,6 @@
       "clics_comprar": 0,
       "ventas_30d": 0,
       "vistas_7d": 0,
-      "clics_7d": 0,
-      "tasa_clic": 0.0,
-      "tasa_compra": null
-    },
-    "printify-6b0f646dab3469c58701e652-white": {
-      "nombre": "Camisa Riviera Deco · Blanco",
-      "seccion": "hombre/camisas",
-      "vistas": 7,
-      "carritos": 0,
-      "clics_comprar": 0,
-      "ventas_30d": 0,
-      "vistas_7d": 1,
       "clics_7d": 0,
       "tasa_clic": 0.0,
       "tasa_compra": null
@@ -301,58 +289,10 @@
       "tasa_clic": 0.0,
       "tasa_compra": null
     },
-    "printify-6b0e1826509affb3c900219b": {
-      "nombre": "Camiseta Maison Logo",
-      "seccion": "hombre/camiseta",
-      "vistas": 3,
-      "carritos": 0,
-      "clics_comprar": 0,
-      "ventas_30d": 0,
-      "vistas_7d": 0,
-      "clics_7d": 0,
-      "tasa_clic": 0.0,
-      "tasa_compra": null
-    },
-    "printify-6b0e1800214056452001b447": {
-      "nombre": "Taza Monograma Diamond",
-      "seccion": "decor",
-      "vistas": 1,
-      "carritos": 0,
-      "clics_comprar": 0,
-      "ventas_30d": 0,
-      "vistas_7d": 1,
-      "clics_7d": 0,
-      "tasa_clic": 0.0,
-      "tasa_compra": null
-    },
-    "printify-6b0e181c3e54c7dbe7059ad1": {
-      "nombre": "Taza Maison Crest",
-      "seccion": "decor",
-      "vistas": 1,
-      "carritos": 0,
-      "clics_comprar": 0,
-      "ventas_30d": 0,
-      "vistas_7d": 1,
-      "clics_7d": 0,
-      "tasa_clic": 0.0,
-      "tasa_compra": null
-    },
-    "printify-6b0e17ec214056452001b42a": {
-      "nombre": "Cojín Crest Medallion",
-      "seccion": "decor",
-      "vistas": 1,
-      "carritos": 0,
-      "clics_comprar": 0,
-      "ventas_30d": 0,
-      "vistas_7d": 1,
-      "clics_7d": 0,
-      "tasa_clic": 0.0,
-      "tasa_compra": null
-    },
-    "printify-6b0e261452de3f08940dfef7": {
-      "nombre": "Bóxer de rayas regimental",
-      "seccion": "hombre/ropa-interior",
-      "vistas": 1,
+    "printify-6b0f646dab3469c58701e652-white": {
+      "nombre": "Camisa Riviera Deco · Blanco",
+      "seccion": "hombre/camisas",
+      "vistas": 7,
       "carritos": 0,
       "clics_comprar": 0,
       "ventas_30d": 0,
@@ -409,9 +349,69 @@
       "tasa_clic": 0.0,
       "tasa_compra": null
     },
+    "printify-6b0e1826509affb3c900219b": {
+      "nombre": "Camiseta Maison Logo",
+      "seccion": "hombre/camiseta",
+      "vistas": 3,
+      "carritos": 0,
+      "clics_comprar": 0,
+      "ventas_30d": 0,
+      "vistas_7d": 0,
+      "clics_7d": 0,
+      "tasa_clic": 0.0,
+      "tasa_compra": null
+    },
     "printify-6b0a23625345eefc050c9328": {
       "nombre": "Taza Diamond Plaque",
       "seccion": "decor",
+      "vistas": 1,
+      "carritos": 0,
+      "clics_comprar": 0,
+      "ventas_30d": 0,
+      "vistas_7d": 1,
+      "clics_7d": 0,
+      "tasa_clic": 0.0,
+      "tasa_compra": null
+    },
+    "printify-6b0e1800214056452001b447": {
+      "nombre": "Taza Monograma Diamond",
+      "seccion": "decor",
+      "vistas": 1,
+      "carritos": 0,
+      "clics_comprar": 0,
+      "ventas_30d": 0,
+      "vistas_7d": 1,
+      "clics_7d": 0,
+      "tasa_clic": 0.0,
+      "tasa_compra": null
+    },
+    "printify-6b0e181c3e54c7dbe7059ad1": {
+      "nombre": "Taza Maison Crest",
+      "seccion": "decor",
+      "vistas": 1,
+      "carritos": 0,
+      "clics_comprar": 0,
+      "ventas_30d": 0,
+      "vistas_7d": 1,
+      "clics_7d": 0,
+      "tasa_clic": 0.0,
+      "tasa_compra": null
+    },
+    "printify-6b0e17ec214056452001b42a": {
+      "nombre": "Cojín Crest Medallion",
+      "seccion": "decor",
+      "vistas": 1,
+      "carritos": 0,
+      "clics_comprar": 0,
+      "ventas_30d": 0,
+      "vistas_7d": 1,
+      "clics_7d": 0,
+      "tasa_clic": 0.0,
+      "tasa_compra": null
+    },
+    "printify-6b0e261452de3f08940dfef7": {
+      "nombre": "Bóxer de rayas regimental",
+      "seccion": "hombre/ropa-interior",
       "vistas": 1,
       "carritos": 0,
       "clics_comprar": 0,
@@ -435,8 +435,8 @@
     }
   },
   "claves_ambiguas": 201,
-  "actualizado": "2026-12-14 23:49 UTC",
-  "fecha": "2026-12-14",
+  "actualizado": "2026-12-15 00:50 UTC",
+  "fecha": "2026-12-15",
   "alerta_pago": {
     "ultimo_aviso": "",
     "activa_hoy": false,
@@ -775,7 +775,19 @@
       "pagar": 0,
       "intentos": 0,
       "prod": {},
-      "robots": 141
+      "robots": 147
+    },
+    {
+      "fecha": "2026-12-15",
+      "visitantes": 0,
+      "sesiones": 0,
+      "paginas": 0,
+      "fichas": 0,
+      "carritos": 0,
+      "pagar": 0,
+      "intentos": 0,
+      "prod": {},
+      "robots": 32
     }
   ]
 }

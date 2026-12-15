@@ -1,40 +1,66 @@
 {
-  "fecha": "2026-12-14",
+  "fecha": "2026-12-15",
   "ultimo": {
-    "piezas_revisadas": 1080,
-    "piezas_con_mezcla_antes": 6,
+    "piezas_revisadas": 1083,
+    "piezas_con_mezcla_antes": 7,
     "piezas_con_mezcla_despues": 6,
     "name_en_con_espanol_antes": 2,
-    "name_en_con_espanol_despues": 2,
+    "name_en_con_espanol_despues": 1,
     "name_es_con_ingles_antes": 3,
     "name_es_con_ingles_despues": 3,
     "desc_en_con_espanol_antes": 0,
     "desc_en_con_espanol_despues": 0,
-    "desc_es_con_ingles_antes": 1,
-    "desc_es_con_ingles_despues": 1,
+    "desc_es_con_ingles_antes": 2,
+    "desc_es_con_ingles_despues": 2,
     "colores_sin_idioma_antes": 0,
     "colores_sin_idioma_despues": 0,
-    "campos_corregidos": 2,
-    "corregidos_con_ia": 0,
+    "campos_corregidos": 6,
+    "corregidos_con_ia": 1,
     "sin_respuesta_ia": 0,
     "rechazados": 6,
-    "no_cambiados_por_repetir_nombre": 2
+    "no_cambiados_por_repetir_nombre": 1
   },
   "detalle": {
     "ejemplos": {
-      "name_en": [],
-      "name_es": [],
+      "name_en": [
+        {
+          "id": "shopify-design-womens-seamless-underwearmade-in-usa-1",
+          "antes": "Ruby Icon Seamless Bikini · Negro",
+          "despues": "Ruby Icon Seamless Bikini · Black",
+          "via": "diccionario"
+        }
+      ],
+      "name_es": [
+        {
+          "id": "shopify-leopard-pattern-jpg-lace-low-cut-backless-cami-pajama-dress-model-d72",
+          "antes": "Vestido de pijama con encaje · Leopard Print And Black",
+          "despues": "Vestido lencero de pijama con encaje · Leopard Print And Black",
+          "via": "ia"
+        }
+      ],
       "desc_en": [],
       "desc_es": [],
       "color": [
         {
-          "id": "interestprint-design-all-over-print-tank-top-bkrev1-4",
+          "id": "interestprint-design-sleeveless-mini-dress-2",
           "antes": "white",
           "despues": "EN White / ES Blanco",
           "via": "diccionario"
         },
         {
-          "id": "interestprint-design-short-sleeve-ruffle-hem-dress-3",
+          "id": "interestprint-design-womens-long-sleeve-blouse-ay008-1",
+          "antes": "white",
+          "despues": "EN White / ES Blanco",
+          "via": "diccionario"
+        },
+        {
+          "id": "interestprint-design-womens-long-sleeve-blouse-ay008-3",
+          "antes": "white",
+          "despues": "EN White / ES Blanco",
+          "via": "diccionario"
+        },
+        {
+          "id": "interestprint-design-womens-hooded-puffer-coat-2",
           "antes": "white",
           "despues": "EN White / ES Blanco",
           "via": "diccionario"
@@ -43,8 +69,8 @@
     },
     "rechazados_por_campo": {
       "name_en": 2,
-      "name_es": 3,
-      "desc_es": 1
+      "desc_es": 2,
+      "name_es": 2
     }
   },
   "historico": [
@@ -173,11 +199,32 @@
       "rechazados": 6,
       "no_cambiados_por_repetir_nombre": 2,
       "fecha": "2026-12-14"
+    },
+    {
+      "piezas_revisadas": 1083,
+      "piezas_con_mezcla_antes": 7,
+      "piezas_con_mezcla_despues": 6,
+      "name_en_con_espanol_antes": 2,
+      "name_en_con_espanol_despues": 1,
+      "name_es_con_ingles_antes": 3,
+      "name_es_con_ingles_despues": 3,
+      "desc_en_con_espanol_antes": 0,
+      "desc_en_con_espanol_despues": 0,
+      "desc_es_con_ingles_antes": 2,
+      "desc_es_con_ingles_despues": 2,
+      "colores_sin_idioma_antes": 0,
+      "colores_sin_idioma_despues": 0,
+      "campos_corregidos": 6,
+      "corregidos_con_ia": 1,
+      "sin_respuesta_ia": 0,
+      "rechazados": 6,
+      "no_cambiados_por_repetir_nombre": 1,
+      "fecha": "2026-12-15"
     }
   ],
   "contadores": {
-    "total_campos_corregidos": 1137,
-    "vueltas": 6
+    "total_campos_corregidos": 1143,
+    "vueltas": 7
   },
   "completo": true
 }

@@ -1,112 +1,112 @@
 {
-  "fecha": "2026-12-14",
+  "fecha": "2026-12-15",
   "ultimo": {
-    "piezas_repetidas_antes": 54,
-    "piezas_repetidas_despues": 29,
+    "piezas_repetidas_antes": 36,
+    "piezas_repetidas_despues": 11,
     "disenos_renombrados": 30,
-    "piezas_renombradas": 24,
-    "nombres_por_ia": 22,
-    "nombres_de_apoyo": 2,
+    "piezas_renombradas": 25,
+    "nombres_por_ia": 25,
+    "nombres_de_apoyo": 0,
     "nombres_con_numero": 0,
-    "pendientes": 22,
-    "nombres_repetidos_antes": 42
+    "pendientes": 4,
+    "nombres_repetidos_antes": 30
   },
   "detalle": {
     "ejemplos": [
       {
-        "id": "interestprint-design-all-over-print-tank-top-bkrev1",
-        "antes_en": "Dazmond Script Tank Top · White",
-        "despues_en": "Dazmond Signature Tank Top · White",
-        "antes_es": "Camiseta sin mangas Dazmond Script · Blanco",
-        "despues_es": "Camiseta sin mangas firma Dazmond · Blanco",
-        "via": "ia"
-      },
-      {
-        "id": "interestprint-design-all-over-print-tank-top-bkrev1-2",
-        "antes_en": "Dazmond Script Tank Top · White",
-        "despues_en": "Dazmond Script Tank Top · White",
-        "antes_es": "Camiseta sin mangas con logo · Blanco",
-        "despues_es": "Camiseta sin mangas Dazmond · Blanco",
-        "via": "ia"
-      },
-      {
-        "id": "interestprint-design-all-over-print-tank-top-bkrev1-4",
-        "antes_en": "Dazmond Script Tank Top · White",
-        "despues_en": "Dazmond Cursive Tank Top · White",
-        "antes_es": "Camiseta sin mangas Dazmond Script · Blanco",
-        "despues_es": "Camiseta sin mangas cursiva Dazmond · Blanco",
-        "via": "ia"
-      },
-      {
-        "id": "interestprint-design-short-sleeve-ruffle-hem-dress-1",
-        "antes_en": "Fluid Paint Ruffle Dress · White",
-        "despues_en": "Vibrant Paint Ruffle Dress · White",
-        "antes_es": "Vestido fluido con volantes · Blanco",
-        "despues_es": "Vestido con volantes y pintura · Blanco",
-        "via": "ia"
-      },
-      {
-        "id": "interestprint-design-short-sleeve-ruffle-hem-dress-3",
-        "antes_en": "Fluid Paint Ruffle Dress · White",
-        "despues_en": "Geometric Triangle Ruffle Dress · White",
-        "antes_es": "Vestido fluido con volantes · Blanco",
-        "despues_es": "Vestido con volantes y triángulos · Blanco",
-        "via": "ia"
-      },
-      {
         "id": "interestprint-design-sleeveless-mini-dress",
-        "antes_en": "Sleeveless Mini Dress · White",
+        "antes_en": "Geometric Grid Mini Dress · White",
         "despues_en": "Geometric Grid Mini Dress · White",
-        "antes_es": "Vestido Mini Sin Mangas · Blanco",
-        "despues_es": "Vestido mini rejilla geométrica · Blanco",
+        "antes_es": "Vestido mini rejilla geométrica · Blanco",
+        "despues_es": "Vestido mini de rejilla geométrica · Blanco",
         "via": "ia"
       },
       {
-        "id": "interestprint-design-sleeveless-mini-dress-1",
-        "antes_en": "Sleeveless Mini Dress · White",
-        "despues_en": "Star Motif Mini Dress · White",
-        "antes_es": "Vestido Mini Sin Mangas · Blanco",
-        "despues_es": "Vestido mini motivo estelar · Blanco",
+        "id": "interestprint-design-sleeveless-mini-dress-2",
+        "antes_en": "Geometric Grid Mini Dress · White",
+        "despues_en": "Minimalist Grid Mini Dress · White",
+        "antes_es": "Vestido mini rejilla geométrica · Blanco",
+        "despues_es": "Vestido mini de entramado minimalista · Blanco",
         "via": "ia"
       },
       {
-        "id": "interestprint-design-spaghetti-strap-tank-top-4",
-        "antes_en": "Printed Spaghetti Strap Tank Top · White",
-        "despues_en": "Fluid Gathered Tank Top · White",
-        "antes_es": "Top de Tirantes con Estampado · Blanco",
-        "despues_es": "Top fluido con fruncidos · Blanco",
+        "id": "interestprint-design-womens-hooded-puffer-coat",
+        "antes_en": "Essential Hooded Puffer Coat · White",
+        "despues_en": "Urban Hooded Puffer Coat · White",
+        "antes_es": "Abrigo Acolchado Esencial · Blanco",
+        "despues_es": "Abrigo acolchado urbano · Blanco",
         "via": "ia"
       },
       {
-        "id": "interestprint-design-spaghetti-strap-tank-top-5",
-        "antes_en": "Printed Spaghetti Strap Tank Top · White",
-        "despues_en": "Structured Spaghetti Strap Top · White",
-        "antes_es": "Top de Tirantes con Estampado · Blanco",
-        "despues_es": "Top estructurado de tirantes · Blanco",
+        "id": "interestprint-design-womens-hooded-puffer-coat-2",
+        "antes_en": "Essential Hooded Puffer Coat · White",
+        "despues_en": "Leopard Print Puffer Coat · White",
+        "antes_es": "Abrigo Acolchado Esencial · Blanco",
+        "despues_es": "Abrigo acolchado estampado leopardo · Blanco",
         "via": "ia"
       },
       {
-        "id": "interestprint-design-womens-crop-tank-top",
-        "antes_en": "White Monogram Crop Tank Top · White",
-        "despues_en": "D Monogram Crop Tank Top · White",
-        "antes_es": "Top corto monograma en blanco · Blanco",
-        "despues_es": "Top corto con monograma D · Blanco",
+        "id": "interestprint-design-womens-long-sleeve-blouse-ay008-1",
+        "antes_en": "Fluid Swirl Print Blouse · White",
+        "despues_en": "Monogram Fluid Blouse · White",
+        "antes_es": "Blusa estampado fluido · Blanco",
+        "despues_es": "Blusa fluida monograma · Blanco",
         "via": "ia"
       },
       {
-        "id": "interestprint-design-womens-crop-tank-top-3",
-        "antes_en": "White Monogram Crop Tank Top · White",
-        "despues_en": "Splatter Print Crop Tank Top · White",
-        "antes_es": "Top corto monograma en blanco · Blanco",
-        "despues_es": "Top corto estampado salpicado · Blanco",
+        "id": "interestprint-design-womens-long-sleeve-blouse-ay008-12",
+        "antes_en": "Fluid Swirl Print Blouse · White",
+        "despues_en": "Marble Swirl Print Blouse · White",
+        "antes_es": "Blusa estampado fluido · Blanco",
+        "despues_es": "Blusa estampado mármol · Blanco",
         "via": "ia"
       },
       {
-        "id": "interestprint-design-womens-crop-tank-top-5",
-        "antes_en": "White Monogram Crop Tank Top · White",
-        "despues_en": "Currency Motif Crop Tank Top · White",
-        "antes_es": "Top corto monograma en blanco · Blanco",
-        "despues_es": "Top corto estampado billetes · Blanco",
+        "id": "interestprint-design-womens-long-sleeve-blouse-ay008-3",
+        "antes_en": "Fluid Swirl Print Blouse · White",
+        "despues_en": "Urban Collage Print Blouse · White",
+        "antes_es": "Blusa estampado fluido · Blanco",
+        "despues_es": "Blusa estampado collage · Blanco",
+        "via": "ia"
+      },
+      {
+        "id": "interestprint-design-womens-long-sleeve-top-skirt-set",
+        "antes_en": "Long Sleeve Top and Skirt Set · White",
+        "despues_en": "D Logo Terry Set · White",
+        "antes_es": "Conjunto de Top y Falda · Blanco",
+        "despues_es": "Conjunto terry logo D · Blanco",
+        "via": "ia"
+      },
+      {
+        "id": "interestprint-design-womens-long-sleeve-top-skirt-set-4",
+        "antes_en": "Long Sleeve Top and Skirt Set · White",
+        "despues_en": "Abstract Nebula Terry Set · White",
+        "antes_es": "Conjunto de Top y Falda · Blanco",
+        "despues_es": "Conjunto terry nebulosa abstracta · Blanco",
+        "via": "ia"
+      },
+      {
+        "id": "interestprint-design-women-s-long-sleeve-v-neck-ruffle-mini-dress",
+        "antes_en": "Star Ruffle Mini Dress · White",
+        "despues_en": "Stellar Print Ruffle Dress · White",
+        "antes_es": "Vestido Mini Estrellas Volantes · Blanco",
+        "despues_es": "Vestido mini estampado estrellas · Blanco",
+        "via": "ia"
+      },
+      {
+        "id": "interestprint-design-women-s-long-sleeve-v-neck-ruffle-mini-dress-1",
+        "antes_en": "Star Ruffle Mini Dress · White",
+        "despues_en": "Nautical Anchor Ruffle Dress · White",
+        "antes_es": "Vestido Mini Estrellas Volantes · Blanco",
+        "despues_es": "Vestido mini estampado anclas · Blanco",
+        "via": "ia"
+      },
+      {
+        "id": "interestprint-design-womens-long-sleeve-1-4-zip-quick-dry-shirt-2",
+        "antes_en": "Quarter Zip Shirt · White",
+        "despues_en": "Technical Performance Zip Shirt · White",
+        "antes_es": "Camisa con Cremallera Cuarto · Blanco",
+        "despues_es": "Camisa técnica con cremallera · Blanco",
         "via": "ia"
       }
     ]
@@ -183,11 +183,23 @@
       "pendientes": 22,
       "nombres_repetidos_antes": 42,
       "fecha": "2026-12-14"
+    },
+    {
+      "piezas_repetidas_antes": 36,
+      "piezas_repetidas_despues": 11,
+      "disenos_renombrados": 30,
+      "piezas_renombradas": 25,
+      "nombres_por_ia": 25,
+      "nombres_de_apoyo": 0,
+      "nombres_con_numero": 0,
+      "pendientes": 4,
+      "nombres_repetidos_antes": 30,
+      "fecha": "2026-12-15"
     }
   ],
   "contadores": {
-    "total_piezas_renombradas": 240,
-    "vueltas": 6
+    "total_piezas_renombradas": 265,
+    "vueltas": 7
   },
   "completo": true
 }

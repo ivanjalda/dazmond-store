@@ -1,47 +1,38 @@
 {
-  "fecha": "2026-12-14",
+  "fecha": "2026-12-15",
   "ultimo": {
-    "piezas_puntuadas": 1080,
-    "nota_media_antes": 78.5,
-    "nota_media_despues": 78.5,
-    "bajo_umbral_antes": 12,
-    "bajo_umbral_despues": 10,
-    "reescritas": 2,
-    "intentos": 12,
+    "piezas_puntuadas": 1083,
+    "nota_media_antes": 78.6,
+    "nota_media_despues": 78.6,
+    "bajo_umbral_antes": 10,
+    "bajo_umbral_despues": 9,
+    "reescritas": 1,
+    "intentos": 10,
     "sin_respuesta_ia": 0,
-    "rechazadas": 10
+    "rechazadas": 9
   },
   "detalle": {
     "ejemplos": [
       {
-        "id": "printful-357117283-red",
-        "nota_antes": 55,
-        "antes_en": "A bold silhouette defined by a vibrant red tone. This trucker cap balances streetwear edge with contemporary rigor. Engineered with precision, it brings a distinctive accent to any edit. Each piece is meticulously crafted to order to ensure absolute exclusivity. Available with tracked international shipping.",
-        "despues_en": "The DAZMOND Legacy Blessed trucker cap features a six-panel construction in red. This unisex piece is available in one size and includes a curved visor with gold-thread embroidery. Each item is made to order. Tracked international shipping is provided for all purchases.",
-        "antes_es": "Una silueta audaz definida por un vibrante tono rojo. Esta gorra trucker equilibra la estética urbana con el rigor contemporáneo. Diseñada con precisión, aporta un acento distintivo a cualquier selección. Cada pieza se elabora meticulosamente bajo pedido para garantizar una exclusividad absoluta. Disponible con envío internacional.",
-        "despues_es": "La gorra trucker DAZMOND Legacy Blessed presenta una estructura de seis paneles en color rojo. Este modelo unisex está disponible en talla única e incluye una visera curva con bordado en hilo dorado. Cada pieza se fabrica bajo pedido. Se ofrece envío internacional con seguimiento para todas las compras.",
+        "id": "printify-6b0a23625345eefc050c9328",
+        "nota_antes": 57,
+        "antes_en": "A refined expression of contemporary design. This piece transcends the everyday to integrate into your space with understated elegance. Every detail reflects the refined aesthetic of the house. Crafted to order to ensure exclusivity with every delivery.",
+        "despues_en": "This unisex mug features a white and gold finish. Available in 11oz and 15oz sizes, each piece is crafted to order. We provide international shipping with tracking for every delivery.",
+        "antes_es": "Una expresión refinada de diseño contemporáneo. Esta pieza trasciende lo cotidiano para integrarse en su espacio con elegancia discreta. Cada detalle refleja la estética depurada de la casa. Creada bajo pedido para asegurar exclusividad en cada entrega.",
+        "despues_es": "Esta taza unisex presenta un acabado en blanco y oro. Disponible en tamaños de 11oz y 15oz, cada pieza se fabrica bajo pedido. Realizamos envíos internacionales con seguimiento para todas las entregas.",
         "nota_despues": 70
-      },
-      {
-        "id": "printful-383479826",
-        "nota_antes": 55,
-        "antes_en": "An essential silhouette redefined for the contemporary wardrobe. This piece features a continuous design balancing understated elegance with visual presence. Crafted on demand to ensure absolute exclusivity. The cut refines body lines with impeccable precision. Available exclusively through our online flagship with tracked international shipping. A refined expression of modern styling.",
-        "despues_en": "This men's white T-shirt features a regular fit and is crafted from a soft, medium-weight stretch knit fabric. Available in sizes XS through 2XL, each piece is made to order to ensure precise production. We provide tracked international shipping for every purchase.",
-        "antes_es": "Una silueta esencial redefinida para el guardarropa contemporáneo. Esta pieza presenta un diseño continuo que equilibra la sobriedad con la presencia visual. Confeccionada bajo demanda para garantizar una exclusividad absoluta. El corte limpia las líneas del cuerpo con precisión impecable. Disponible exclusivamente a través de nuestra tienda online con envíos internacionales con seguimiento. Una expresión depurada de estilo moderno.",
-        "despues_es": "Esta camiseta blanca para hombre presenta un corte regular y está confeccionada en un tejido de punto elástico de peso medio. Disponible en tallas de la XS a la 2XL, cada prenda se fabrica bajo pedido. Realizamos envíos internacionales con seguimiento para todos los pedidos.",
-        "nota_despues": 85
       }
     ],
     "motivos_de_rechazo": {
       "datos inventados": 7,
-      "no mejora lo bastante": 3
+      "no mejora lo bastante": 2
     },
     "fallos_mas_comunes": {
       "pocas ventajas claras": 694,
-      "1 frases de relleno": 472,
-      "2 frases de relleno": 387,
-      "no usa la composición/cuidados que sí existen": 366,
-      "3 frases de relleno": 174,
+      "1 frases de relleno": 474,
+      "2 frases de relleno": 385,
+      "no usa la composición/cuidados que sí existen": 368,
+      "3 frases de relleno": 172,
       "sin ajuste/talla": 108,
       "muy larga": 71,
       "4 frases de relleno": 64
@@ -119,11 +110,23 @@
       "sin_respuesta_ia": 0,
       "rechazadas": 10,
       "fecha": "2026-12-14"
+    },
+    {
+      "piezas_puntuadas": 1083,
+      "nota_media_antes": 78.6,
+      "nota_media_despues": 78.6,
+      "bajo_umbral_antes": 10,
+      "bajo_umbral_despues": 9,
+      "reescritas": 1,
+      "intentos": 10,
+      "sin_respuesta_ia": 0,
+      "rechazadas": 9,
+      "fecha": "2026-12-15"
     }
   ],
   "contadores": {
-    "total_reescritas": 96,
-    "vueltas": 6
+    "total_reescritas": 97,
+    "vueltas": 7
   },
   "completo": true
 }
