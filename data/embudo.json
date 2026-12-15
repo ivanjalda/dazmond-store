@@ -20,7 +20,7 @@
     "tasa_clic_a_venta": null,
     "intentos_sin_talla": 0,
     "dias_con_datos": 10,
-    "robots_30d": 251
+    "robots_30d": 275
   },
   "global_hoy": {
     "visitantes": 0,
@@ -157,18 +157,6 @@
       "tasa_clic": 0.0,
       "tasa_compra": null
     },
-    "shopify-short-daz-luxury-para-mujer-1": {
-      "nombre": "Shorts Ceñidos Solar Flare",
-      "seccion": "mujer/pantalones",
-      "vistas": 1,
-      "carritos": 0,
-      "clics_comprar": 0,
-      "ventas_30d": 0,
-      "vistas_7d": 0,
-      "clics_7d": 0,
-      "tasa_clic": 0.0,
-      "tasa_compra": null
-    },
     "printful-351511771": {
       "nombre": "Vestido Silhouette Cobalt Sketch",
       "seccion": "mujer/vestidos-monos-petos",
@@ -196,6 +184,18 @@
     "printful-351513069": {
       "nombre": "Vestido Silueta Midnight Stripe",
       "seccion": "mujer/vestidos-monos-petos",
+      "vistas": 1,
+      "carritos": 0,
+      "clics_comprar": 0,
+      "ventas_30d": 0,
+      "vistas_7d": 0,
+      "clics_7d": 0,
+      "tasa_clic": 0.0,
+      "tasa_compra": null
+    },
+    "shopify-short-daz-luxury-para-mujer-1": {
+      "nombre": "Shorts Ceñidos Solar Flare",
+      "seccion": "mujer/pantalones",
       "vistas": 1,
       "carritos": 0,
       "clics_comprar": 0,
@@ -435,7 +435,7 @@
     }
   },
   "claves_ambiguas": 201,
-  "actualizado": "2026-12-15 02:51 UTC",
+  "actualizado": "2026-12-15 03:51 UTC",
   "fecha": "2026-12-15",
   "alerta_pago": {
     "ultimo_aviso": "",
@@ -787,7 +787,7 @@
       "pagar": 0,
       "intentos": 0,
       "prod": {},
-      "robots": 92
+      "robots": 116
     }
   ]
 }
