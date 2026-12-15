@@ -78,3 +78,16 @@ def test_diseno_con_caja_se_limpia_y_transparente_vale():
         d.rectangle((300, 500 + i * 220, 300 + 300 + 250 * (i % 3), 570 + i * 220), fill=(197, 160, 89, 255))
     assert dr.validar_png(dr.limpiar_png(texto)[0])[0]
     assert dr.sin_marcas_ajenas("diamante.png") and not dr.sin_marcas_ajenas("canva-logo.png")
+
+
+def test_interruptor_juez(monkeypatch):
+    import gate_producto as g
+    llamadas = []
+    monkeypatch.setattr(g, "_foto_b64", lambda u: llamadas.append(u) or "x")
+    monkeypatch.setattr(g, "_gemini", lambda b: None)
+    monkeypatch.setattr(g, "_openai_vision", lambda *a, **k: None)
+    g._FALLOS_SEGUIDOS[0] = 0
+    for i in range(6):
+        assert g.juzgar_foto(f"http://x/{i}.jpg", {}, [100]) is None
+    assert len(llamadas) == 3
+    g._FALLOS_SEGUIDOS[0] = 0

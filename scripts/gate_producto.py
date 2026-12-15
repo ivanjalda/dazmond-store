@@ -249,12 +249,16 @@ def _openai_vision(nombre, url, clave, modelos, b64, extra_headers=None):
     return None
 
 
+_FALLOS_SEGUIDOS = [0]
+MAX_FALLOS_SEGUIDOS = 3     # interruptor: tras 3 fotos seguidas sin juez, no se insiste en esta vuelta
+
+
 def juzgar_foto(url, cache, presupuesto):
     """Veredicto de una foto (dict con 'ok', 'motivo', 'juez') o None si nadie pudo mirarla (→ sin verificar)."""
     c = cache.setdefault("fotos", {})
     if isinstance(c.get(url), dict) and c[url].get("v") == GATE_V:
         return c[url]
-    if presupuesto[0] <= 0:
+    if presupuesto[0] <= 0 or _FALLOS_SEGUIDOS[0] >= MAX_FALLOS_SEGUIDOS:
         return None
     try:
         b64 = _foto_b64(url)
@@ -271,7 +275,11 @@ def juzgar_foto(url, cache, presupuesto):
                                    env("OPENROUTER_API_KEY"), _MODELOS_OR, b64,
                                    {"HTTP-Referer": "https://dazmond.com", "X-Title": "DAZMOND gate"}), "openrouter"
     if not out:
+        _FALLOS_SEGUIDOS[0] += 1
+        if _FALLOS_SEGUIDOS[0] == MAX_FALLOS_SEGUIDOS:
+            log("interruptor del juez: 3 fallos seguidos, el resto de esta vuelta queda sin verificar")
         return None
+    _FALLOS_SEGUIDOS[0] = 0
     real, plano, caja = out.get("realista"), out.get("plano"), out.get("caja")
     logo, marca = str(out.get("logo") or "").lower(), out.get("marca_ajena")
     if not all(isinstance(x, bool) for x in (real, plano, caja, marca)) or logo not in ("pequeno", "correcto", "enorme"):
