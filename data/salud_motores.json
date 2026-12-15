@@ -1,12 +1,12 @@
 {
   "fecha": "2026-12-15",
   "ultimo": {
-    "total": 68,
-    "en_marcha": 67,
+    "total": 71,
+    "en_marcha": 70,
     "parados": 0,
     "con_errores": 0,
     "pausados": 1,
-    "sin_medir": 15
+    "sin_medir": 17
   },
   "detalle": {
     "motores": {
@@ -16,7 +16,7 @@
         "frecuencia": "dia",
         "archivo": "accesibilidad.json",
         "ultima_marca": "2026-12-14",
-        "edad_h": 14.9
+        "edad_h": 16.4
       },
       "acciones_versiones": {
         "estado": "en_marcha",
@@ -48,7 +48,7 @@
         "frecuencia": "dia",
         "archivo": "auditor_promesas.json",
         "ultima_marca": "2026-12-14",
-        "edad_h": 14.9
+        "edad_h": 16.4
       },
       "auditoria_externa": {
         "estado": "en_marcha",
@@ -72,7 +72,15 @@
         "frecuencia": "dia",
         "archivo": "busqueda_interna.json",
         "ultima_marca": "2026-12-14 22:36",
-        "edad_h": 16.3
+        "edad_h": 17.8
+      },
+      "c16_seo": {
+        "estado": "en_marcha",
+        "motivo": "sin archivo de estado propio",
+        "frecuencia": "dia",
+        "archivo": null,
+        "ultima_marca": null,
+        "edad_h": null
       },
       "calendario_redes": {
         "estado": "en_marcha",
@@ -87,8 +95,16 @@
         "motivo": "",
         "frecuencia": "hora",
         "archivo": "calidad.json",
-        "ultima_marca": "2026-12-15 14:52 (cambio del archivo)",
+        "ultima_marca": "2026-12-15 16:21 (cambio del archivo)",
         "edad_h": 0.0
+      },
+      "captacion": {
+        "estado": "en_marcha",
+        "motivo": "sin archivo de estado propio",
+        "frecuencia": "dia",
+        "archivo": null,
+        "ultima_marca": null,
+        "edad_h": null
       },
       "coleccion_diaria": {
         "estado": "pausado",
@@ -119,7 +135,7 @@
         "motivo": "",
         "frecuencia": "hora",
         "archivo": "curador.json",
-        "ultima_marca": "2026-12-15 14:52 (cambio del archivo)",
+        "ultima_marca": "2026-12-15 16:21 (cambio del archivo)",
         "edad_h": 0.0
       },
       "daily_fashion_mailer": {
@@ -128,7 +144,7 @@
         "frecuencia": "dia",
         "archivo": "mailer_state.json",
         "ultima_marca": "2026-12-14 22:52 (cambio del archivo)",
-        "edad_h": 16.0
+        "edad_h": 17.5
       },
       "daily_report": {
         "estado": "en_marcha",
@@ -136,7 +152,7 @@
         "frecuencia": "dia",
         "archivo": "informe.json",
         "ultima_marca": "2026-12-14",
-        "edad_h": 14.9
+        "edad_h": 16.4
       },
       "descripciones": {
         "estado": "en_marcha",
@@ -152,7 +168,7 @@
         "frecuencia": "hora",
         "archivo": "disenos.json",
         "ultima_marca": "2026-12-15 00:54 (cambio del archivo)",
-        "edad_h": 14.0
+        "edad_h": 15.5
       },
       "design_studio": {
         "estado": "en_marcha",
@@ -160,7 +176,7 @@
         "frecuencia": "dia",
         "archivo": "design_studio.json",
         "ultima_marca": "2026-12-15 00:54 (cambio del archivo)",
-        "edad_h": 14.0
+        "edad_h": 15.5
       },
       "destacados_feed": {
         "estado": "en_marcha",
@@ -176,14 +192,14 @@
         "frecuencia": "dia",
         "archivo": "../yarvis/estado.json",
         "ultima_marca": "2026-12-15 02:05",
-        "edad_h": 12.8
+        "edad_h": 14.3
       },
       "doctor": {
         "estado": "en_marcha",
         "motivo": "",
         "frecuencia": "hora",
         "archivo": "medico.json",
-        "ultima_marca": "2026-12-15 14:51",
+        "ultima_marca": "2026-12-15 16:19",
         "edad_h": 0.0
       },
       "embudo": {
@@ -200,7 +216,7 @@
         "frecuencia": "dia",
         "archivo": "enlaces_pago.json",
         "ultima_marca": "2026-12-14 22:36",
-        "edad_h": 16.3
+        "edad_h": 17.8
       },
       "enlaces_rotos": {
         "estado": "en_marcha",
@@ -242,20 +258,28 @@
         "ultima_marca": null,
         "edad_h": null
       },
+      "gate_producto": {
+        "estado": "en_marcha",
+        "motivo": "",
+        "frecuencia": "dia",
+        "archivo": "gate_producto.json",
+        "ultima_marca": "2026-12-15 16:21 (cambio del archivo)",
+        "edad_h": 0.0
+      },
       "guias_tallas": {
         "estado": "en_marcha",
         "motivo": "",
         "frecuencia": "dia",
         "archivo": "guias_tallas_cache.json",
         "ultima_marca": "2026-12-14",
-        "edad_h": 14.9
+        "edad_h": 16.4
       },
       "imagen_lujo": {
         "estado": "en_marcha",
         "motivo": "",
         "frecuencia": "hora",
         "archivo": "imagen_lujo.json",
-        "ultima_marca": "2026-12-15 14:52 (cambio del archivo)",
+        "ultima_marca": "2026-12-15 16:21 (cambio del archivo)",
         "edad_h": 0.0
       },
       "imagenes_compartir": {
@@ -272,7 +296,7 @@
         "frecuencia": "dia",
         "archivo": "indexnow.json",
         "ultima_marca": "2026-12-14 22:52 (cambio del archivo)",
-        "edad_h": 16.0
+        "edad_h": 17.5
       },
       "informe_diario": {
         "estado": "en_marcha",
@@ -280,7 +304,7 @@
         "frecuencia": "dia",
         "archivo": "informe.json",
         "ultima_marca": "2026-12-14",
-        "edad_h": 14.9
+        "edad_h": 16.4
       },
       "journal": {
         "estado": "en_marcha",
@@ -288,7 +312,7 @@
         "frecuencia": "semana",
         "archivo": "journal.json",
         "ultima_marca": "2026-12-14",
-        "edad_h": 14.9
+        "edad_h": 16.4
       },
       "margen": {
         "estado": "en_marcha",
@@ -296,7 +320,7 @@
         "frecuencia": "dia",
         "archivo": "margen.json",
         "ultima_marca": "2026-12-14",
-        "edad_h": 14.9
+        "edad_h": 16.4
       },
       "marketplaces": {
         "estado": "en_marcha",
@@ -304,15 +328,15 @@
         "frecuencia": "dia",
         "archivo": "marketplaces.json",
         "ultima_marca": "2026-12-14",
-        "edad_h": 14.9
+        "edad_h": 16.4
       },
       "medicion": {
         "estado": "en_marcha",
         "motivo": "",
         "frecuencia": "dia",
         "archivo": "panel.json",
-        "ultima_marca": "2026-12-15 14:47",
-        "edad_h": 0.1
+        "ultima_marca": "2026-12-15 16:09",
+        "edad_h": 0.2
       },
       "mejora_diaria": {
         "estado": "en_marcha",
@@ -320,7 +344,7 @@
         "frecuencia": "dia",
         "archivo": "mejora.json",
         "ultima_marca": "2026-12-15 00:54 (cambio del archivo)",
-        "edad_h": 14.0
+        "edad_h": 15.5
       },
       "mejora_web": {
         "estado": "en_marcha",
@@ -336,7 +360,7 @@
         "frecuencia": "dia",
         "archivo": "migas.json",
         "ultima_marca": "2026-12-14",
-        "edad_h": 14.9
+        "edad_h": 16.4
       },
       "mirror_shopify_images": {
         "estado": "en_marcha",
@@ -360,7 +384,7 @@
         "frecuencia": "dia",
         "archivo": "peso_datos.json",
         "ultima_marca": "2026-12-14",
-        "edad_h": 14.9
+        "edad_h": 16.4
       },
       "pines_ricos": {
         "estado": "en_marcha",
@@ -376,7 +400,7 @@
         "frecuencia": "dia",
         "archivo": "precio_referencia.json",
         "ultima_marca": "2026-12-14",
-        "edad_h": 14.9
+        "edad_h": 16.4
       },
       "precios_competencia": {
         "estado": "en_marcha",
@@ -384,7 +408,7 @@
         "frecuencia": "semana",
         "archivo": "precios_competencia.json",
         "ultima_marca": "2026-12-14",
-        "edad_h": 14.9
+        "edad_h": 16.4
       },
       "printify_migrate": {
         "estado": "en_marcha",
@@ -392,14 +416,14 @@
         "frecuencia": "hora",
         "archivo": "printify_migration.json",
         "ultima_marca": "2026-12-10 05:06 (cambio del archivo)",
-        "edad_h": 129.8
+        "edad_h": 131.3
       },
       "publicar_redes": {
         "estado": "en_marcha",
         "motivo": "",
         "frecuencia": "hora",
         "archivo": "cola_redes.json",
-        "ultima_marca": "2026-12-15 14:52 (cambio del archivo)",
+        "ultima_marca": "2026-12-15 16:21 (cambio del archivo)",
         "edad_h": 0.0
       },
       "rescate_fotos": {
@@ -407,7 +431,7 @@
         "motivo": "",
         "frecuencia": "hora",
         "archivo": "rescate_fotos.json",
-        "ultima_marca": "2026-12-15 14:52 (cambio del archivo)",
+        "ultima_marca": "2026-12-15 16:21 (cambio del archivo)",
         "edad_h": 0.0
       },
       "reunion": {
@@ -416,7 +440,7 @@
         "frecuencia": "semana",
         "archivo": "reunion.json",
         "ultima_marca": "2026-12-14",
-        "edad_h": 14.9
+        "edad_h": 16.4
       },
       "salud_motores": {
         "estado": "en_marcha",
@@ -440,7 +464,7 @@
         "frecuencia": "dia",
         "archivo": "seo_fichas.json",
         "ultima_marca": "2026-12-14",
-        "edad_h": 14.9
+        "edad_h": 16.4
       },
       "shopify_import": {
         "estado": "en_marcha",
@@ -448,7 +472,7 @@
         "frecuencia": "hora",
         "archivo": "shopify_import_state.json",
         "ultima_marca": "2026-12-15 00:54 (cambio del archivo)",
-        "edad_h": 14.0
+        "edad_h": 15.5
       },
       "sitemap_imagenes": {
         "estado": "en_marcha",
@@ -472,7 +496,7 @@
         "frecuencia": "hora",
         "archivo": "telegram_state.json",
         "ultima_marca": "2026-12-10 05:06 (cambio del archivo)",
-        "edad_h": 129.8
+        "edad_h": 131.3
       },
       "tendencias": {
         "estado": "en_marcha",
@@ -504,7 +528,7 @@
         "frecuencia": "dia",
         "archivo": "trafico_bots.json",
         "ultima_marca": "2026-12-14",
-        "edad_h": 14.9
+        "edad_h": 16.4
       },
       "velocidad_real": {
         "estado": "en_marcha",
@@ -512,7 +536,7 @@
         "frecuencia": "dia",
         "archivo": "velocidad_real.json",
         "ultima_marca": "2026-12-14",
-        "edad_h": 14.9
+        "edad_h": 16.4
       },
       "velocidad_web": {
         "estado": "en_marcha",
@@ -520,30 +544,30 @@
         "frecuencia": "dia",
         "archivo": "velocidad_web.json",
         "ultima_marca": "2026-12-14",
-        "edad_h": 14.9
+        "edad_h": 16.4
       },
       "vigia_canales": {
         "estado": "en_marcha",
         "motivo": "",
         "frecuencia": "hora",
         "archivo": "vigia_canales.json",
-        "ultima_marca": "2026-12-15 14:50",
-        "edad_h": 0.0
+        "ultima_marca": "2026-12-15 16:18",
+        "edad_h": 0.1
       },
       "vigia_web": {
         "estado": "en_marcha",
         "motivo": "",
         "frecuencia": "hora",
         "archivo": "vigia_web.json",
-        "ultima_marca": "2026-12-15 14:50",
-        "edad_h": 0.0
+        "ultima_marca": "2026-12-15 16:18",
+        "edad_h": 0.1
       },
       "vigilante": {
         "estado": "en_marcha",
         "motivo": "",
         "frecuencia": "hora",
         "archivo": "vigilante.json",
-        "ultima_marca": "2026-12-15 14:51",
+        "ultima_marca": "2026-12-15 16:19",
         "edad_h": 0.0
       },
       "viralidad": {
@@ -552,19 +576,19 @@
         "frecuencia": "semana",
         "archivo": "viralidad.json",
         "ultima_marca": "2026-12-14",
-        "edad_h": 14.9
+        "edad_h": 16.4
       }
     },
     "parados": [],
     "con_errores": [],
     "huellas": {
       "calidad": {
-        "h": "416ed1f9ae0a9521",
-        "cambio": "2026-12-15T14:52:11"
+        "h": "140e2bb76252c27a",
+        "cambio": "2026-12-15T16:21:59"
       },
       "curador": {
-        "h": "fd567e4469781303",
-        "cambio": "2026-12-15T14:52:11"
+        "h": "523371eb4608e165",
+        "cambio": "2026-12-15T16:21:59"
       },
       "daily_fashion_mailer": {
         "h": "646d507b4c18c194",
@@ -579,8 +603,8 @@
         "cambio": "2026-12-15T00:54:21"
       },
       "imagen_lujo": {
-        "h": "a4f649f0e73ed56a",
-        "cambio": "2026-12-15T14:52:11"
+        "h": "9fa1680aa356d652",
+        "cambio": "2026-12-15T16:21:59"
       },
       "indexnow": {
         "h": "0b2643671a58786c",
@@ -595,12 +619,12 @@
         "cambio": "2026-12-10T05:06:49"
       },
       "publicar_redes": {
-        "h": "33ded393d19fe0f7",
-        "cambio": "2026-12-15T14:52:11"
+        "h": "a415144078a37fee",
+        "cambio": "2026-12-15T16:21:59"
       },
       "rescate_fotos": {
-        "h": "ee5c1bc842967e65",
-        "cambio": "2026-12-15T14:52:11"
+        "h": "f4fcaee164a1ff3c",
+        "cambio": "2026-12-15T16:21:59"
       },
       "shopify_import": {
         "h": "3c09b5d48597ea81",
@@ -609,6 +633,10 @@
       "telegram_inbox": {
         "h": "ecff8005dff349fc",
         "cambio": "2026-12-10T05:06:49"
+      },
+      "gate_producto": {
+        "h": "4e16d186d93ed748",
+        "cambio": "2026-12-15T16:21:59"
       }
     },
     "nota": "Cifra oficial de motores de DAZMOND = metricas.total"
@@ -660,12 +688,12 @@
       "fecha": "2026-12-14"
     },
     {
-      "total": 68,
-      "en_marcha": 67,
+      "total": 71,
+      "en_marcha": 70,
       "parados": 0,
       "con_errores": 0,
       "pausados": 1,
-      "sin_medir": 15,
+      "sin_medir": 17,
       "fecha": "2026-12-15"
     }
   ]
