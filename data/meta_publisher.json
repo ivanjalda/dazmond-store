@@ -73,7 +73,8 @@
     "2026-12-14-19",
     "2026-12-14-22",
     "2026-12-15-1",
-    "2026-12-15-13"
+    "2026-12-15-13",
+    "2026-12-15-16"
   ],
   "used": [
     "printful-345759651",
@@ -291,7 +292,10 @@
     "shopify-design-womens-swimsuit-set-made-in-usa-verde-zhonghu",
     "printful-353939181-natural",
     "shopify-vestido-daz-art-para-mujer",
-    "printful-353939181-white"
+    "printful-353939181-white",
+    "shopify-falda-daz-art-para-mujer",
+    "shopify-falda-daz-premium-art-para-mujer",
+    "printful-350347768-grill"
   ],
   "log": [
     {
@@ -1044,8 +1048,18 @@
       ],
       "instagram_error": "{\"error\":{\"message\":\"You cannot access the app till you log in to www.facebook.com and follow the instructions given.\",\"code\":190,\"type\":\"OAuthException\",\"error_data\":\"{\\\"checkpoint_url\\\":\\\"https:\\\\/\\\\/www.facebook.com\\\"}\",\"error_subcode\":459,\"fbtrace_id\":\"AqOHaKknMUb9HVygYI3KZuF\"}}",
       "facebook_error": "{\"error\":{\"message\":\"Unsupported post request. Object with ID '1379434155262838' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https:\\/\\/developers.facebook.com\\/docs\\/graph-api\",\"type\":\"GraphMethodExceptio"
+    },
+    {
+      "slot": "2026-12-15-16",
+      "ids": [
+        "shopify-falda-daz-art-para-mujer",
+        "shopify-falda-daz-premium-art-para-mujer",
+        "printful-350347768-grill"
+      ],
+      "instagram_error": "{\"error\":{\"message\":\"You cannot access the app till you log in to www.facebook.com and follow the instructions given.\",\"code\":190,\"type\":\"OAuthException\",\"error_data\":\"{\\\"checkpoint_url\\\":\\\"https:\\\\/\\\\/www.facebook.com\\\"}\",\"error_subcode\":459,\"fbtrace_id\":\"AlAa30Vjes5wnlSDV8pv7dr\"}}",
+      "facebook_error": "{\"error\":{\"message\":\"Unsupported post request. Object with ID '1379434155262838' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https:\\/\\/developers.facebook.com\\/docs\\/graph-api\",\"type\":\"GraphMethodExceptio"
     }
   ],
-  "last_ts": 1797342731.7554421,
+  "last_ts": 1797353875.8588433,
   "last_err": "instagram_error: {\"error\":{\"message\":\"You cannot access the app till you log in to www.facebook.com and follow the instructions given.\",\"code\":190,\"type\":\"OAuthExcepti; facebook_error: {\"error\":{\"message\":\"Unsupported post request. Object with ID '1379434155262838' does not exist, cannot be loaded due to missing permissions, or does "
 }
