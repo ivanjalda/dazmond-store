@@ -1,0 +1,59 @@
+name: Filtro de producto DAZMOND (pruebas en seco y limpieza del catálogo)
+
+# Se lanza a mano. NO lleva las claves de Telegram: este flujo no puede mandar ningún mensaje.
+# No toca Stripe, cupones ni precios (los precios fuera de banda solo se anotan en data/gate_producto.json).
+on:
+  workflow_dispatch:
+    inputs:
+      modo:
+        description: "seco | catalogo"
+        required: false
+        default: "seco"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tienda
+  cancel-in-progress: false
+
+jobs:
+  gate:
+    runs-on: ubuntu-latest
+    env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
+      GEMINI_API_KEY_3: ${{ secrets.GEMINI_API_KEY_3 }}
+      GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+      OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+      GATE_AI_BUDGET: "300"
+      MODO: ${{ inputs.modo || 'seco' }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Pillow
+        run: pip install -q pillow
+
+      - name: Informe en seco (no oculta nada, no manda nada)
+        if: env.MODO == 'seco'
+        run: |
+          python scripts/gate_producto.py --catalogo --seco
+
+      - name: Limpiar el catálogo (oculta sin borrar lo que no pasa)
+        if: env.MODO == 'catalogo'
+        run: python scripts/gate_producto.py --catalogo
+
+      - name: Guardar resultados
+        run: |
+          git config user.name "dpf-bot"
+          git config user.email "dpf-bot@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet && exit 0
+          git commit -m "Filtro de producto ($MODO): resultados"
+          for i in 1 2 3 4 5; do
+            git pull --rebase -X theirs -q && git push && break
+            git rebase --abort 2>/dev/null || true
+            sleep $((i*7))
+          done

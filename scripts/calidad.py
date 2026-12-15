@@ -133,6 +133,25 @@ def main():
         if not p.get("archived"):
             p["hidden"], p["hidden_reason"], p["archived"], p["available"] = True, EN_REVISION, "revision", False
 
+    # FILTRO DE PRODUCTO (gate_producto.py) sobre lo que YA está a la vista: foto real (no dibujo plano), diseño sin caja,
+    # sin marca de agua ni marcas ajenas, repetidos y aislamiento de marca. Se oculta SIN borrar (archived = "calidad");
+    # el precio solo se avisa (data/gate_producto.json → fuera_de_banda): nunca se cambia.
+    gate, gst, presup = None, None, None
+    try:
+        import gate_producto as gate
+        gst = gate.cargar()
+        presup = gate.presupuesto_ia()
+
+        def ocultar_gate(p, why):
+            p["hidden"], p["hidden_reason"], p["archived"], p["available"] = True, why, "calidad", False
+        en_tienda = [p for p in ps if not p.get("hidden") and p.get("available") is not False]
+        rc = gate.revisar_catalogo(en_tienda, ocultar_gate, presupuesto=presup)
+        log(f"filtro de producto: {rc['revisados']} revisados · {rc['rechazados']} no pasan · {rc['sin_verificar']} sin verificar"
+            f" · {rc['ocultados']} ocultados · {rc['fuera_de_banda']} con precio fuera de banda (solo aviso)")
+    except Exception as e:
+        log(f"filtro de producto: {str(e)[:160]}")
+        gate = None
+
     visibles = [p for p in ps if not p.get("hidden")]
     nombres = {re.sub(r"\W+", " ", (p.get("name_es") or "").lower()).strip() for p in visibles}
     fotos = {foto(p) for p in visibles}
@@ -171,9 +190,9 @@ def main():
                 intentos = st.setdefault("intentos", {})
                 intentos[p["id"]] = intentos.get(p["id"], 0) + 1
                 log(f"La IA no pudo revisar «{nombre[:40]}» (intento {intentos[p['id']]}): {ULTIMO_ERROR['txt']}")
-                if intentos[p["id"]] < 4:
-                    continue  # sigue oculto y se reintenta en la próxima vuelta
-                res = {"ok": True, "sin_ia": True}  # tras 4 intentos decide el dueño mirando la foto
+                if gate is None:
+                    continue  # sin filtro de producto: sigue oculto y se reintenta (antes se proponía igualmente tras 4 intentos)
+                res = {"ok": True, "sin_ia": True}  # aquí decide el filtro: sin foto verificada por algún juez NO se propone
             if not res.get("ok"):
                 motivo = str(res.get("motivo") or "no pasa la revisión de la foto")[:120]
             elif not res.get("sin_ia"):  # mínimo para publicar: nota de atractivo de nivel lujo
@@ -185,6 +204,22 @@ def main():
                                   + (": " + "; ".join(nota["defectos"][:2]) if nota.get("defectos") else "") + ")")[:120]
                 except Exception as e:
                     log(f"Nota de imagen en la próxima vuelta: {e}")
+        gate_ok = False
+        if not motivo and gate is not None:
+            try:
+                v = gate.veredicto(gst, p, visibles, presup)      # foto, caja, logo, marca de agua, precio, repetido, marca
+            except Exception as e:
+                log(f"filtro de producto: {str(e)[:120]}")
+                v = {"estado": "sin_verificar", "motivos": ["error del filtro"]}
+            if v["estado"] == "sin_verificar":
+                log(f"Sin verificar, NO se propone «{nombre[:40]}»: {'; '.join(v['motivos'])[:100]}")
+                continue  # sigue oculto en revisión y se reintenta en la próxima vuelta
+            if v["estado"] == "rechazado":
+                motivo = "; ".join(v["motivos"])[:120]
+            else:
+                gate_ok = True
+        elif not motivo and gate is None:
+            continue
         if motivo:
             p["hidden"], p["hidden_reason"], p["archived"], p["available"] = True, "calidad: " + motivo, "calidad", False
             p["owner_lock"] = "2099-12-31"
@@ -198,8 +233,8 @@ def main():
             texto = (f"🆕 Nuevo producto listo para la tienda\n\n{nombre}\n"
                      f"Sección: {(p.get('categories') or ['—'])[0]}\n"
                      + (f"Precio: ${precio}\n" if precio else "") +
-                     ("\n⚠️ La revisión automática de la foto no respondió: mírala tú.\n" if res and res.get("sin_ia") else
-                        "\nHa pasado el control de calidad.") + " ¿Lo publico? (si no contestas en 24 h, se publica)")
+                     "\n✔ Foto real · diseño sin caja · logo bien dimensionado · precio en banda · no repetido"
+                     + " ¿Lo publico? (si no contestas en 24 h, se publica, solo si sigue pasando la revisión)")
             try:
                 from aprobaciones import pedir
                 if pedir("prod", p["id"], url, texto):
@@ -217,7 +252,7 @@ def main():
             nombres.add(re.sub(r"\W+", " ", nombre.lower()).strip())
             fotos.add(foto(p))
             visibles.append(p)
-        rev[p["id"]] = {"fecha": TODAY, "ok": not motivo, "motivo": motivo}
+        rev[p["id"]] = {"fecha": TODAY, "ok": not motivo, "motivo": motivo, **({"gate": "ok"} if gate_ok else {})}
 
     try:  # cada producto en su sección (hombre / mujer) y nombres sin palabras repetidas
         from secciones import aplicar
@@ -232,6 +267,11 @@ def main():
         except Exception as e:
             log(f"La web se rehace en la próxima vuelta: {e}")
     st["log"] = (st.get("log") or [])[-200:] + [{"t": NOW.strftime("%Y-%m-%d %H:%M"), "ok": len(aprobados), "no": len(rechazados)}]
+    if gate is not None:
+        try:
+            gate.guardar(gst)
+        except Exception as e:
+            log(f"filtro de producto: no pude guardar: {str(e)[:100]}")
     save_json("calidad.json", st)
     log(f"{len(nuevos)} nuevos en revisión · {len(aprobados)} aprobados · {len(rechazados)} rechazados")
     if aprobados or rechazados:

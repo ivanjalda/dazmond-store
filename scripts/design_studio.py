@@ -26,6 +26,9 @@ from datetime import datetime, timezone
 
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import diseno_reglas as dr  # noqa: E402  (PNG transparente sin caja, tamaño y marcas)
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "disenos")
 # Bocetos: diseños nuevos que NO se convierten en productos (la fábrica solo lee disenos/).
@@ -391,6 +394,7 @@ def main():
     styles = conf.get("styles") or ["emblema", "wordmark", "monogram", "minimal", "plaque", "frase"]
     used = {x["name"] for x in state["made"]}
     made = 0
+    fallos = 0
     tend = tendencias_del_dia()  # [] si no hay archivo o está viejo (>3 días): todo igual que siempre
     while done_today + made < per_day:
         n = len(state["made"])
@@ -407,11 +411,23 @@ def main():
                         style, tnd = est, cand
                         tono = tono_de_tendencia(tnd, random.Random(f"tono-{n}-{today}")) or tono
                         break
-        rng = random.Random(f"dazmond-{n}-{today}")
+        rng = random.Random(f"dazmond-{n}-{today}" + (f"-r{fallos}" if fallos else ""))
         name, mask = make(style, rng, used)
         edition = sum(1 for x in state["made"] if x["name"].startswith(name)) + 1
         title = f"{name}" if edition == 1 else f"{name} {['', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X'][min(edition, 10)]}"
         art = gold_fill(mask, rng, tono)
+        patron = style in ("monogram", "celosia")          # estampados que cubren toda la pieza a propósito
+        if not patron:
+            art, _cambios = dr.limpiar_png(art)            # solo el dibujo (sin caja), recortado y con margen
+        ok, motivos = dr.validar_png(art, patron=patron)
+        if not ok:
+            fallos += 1
+            used.add(title)
+            print(f"[estudio] Diseño descartado ({title}, {style}): {'; '.join(motivos)}")
+            if fallos >= 6:
+                print("[estudio] Ningún diseño pasó las reglas ahora; se reintenta en la próxima vuelta.")
+                break
+            continue
         fname = f"{slug(title)}__{TEMPLATES[style]}.png"
         v = 2  # nunca sobrescribir: si el nombre ya existe, se guarda como versión nueva
         while os.path.exists(os.path.join(out, fname)) or os.path.exists(os.path.join(OUT, fname)):

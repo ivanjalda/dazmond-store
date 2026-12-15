@@ -27,6 +27,7 @@ import time
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from dz_common import NOW, ROOT, TODAY, env, load_json, notify, printify, printify_shop_id, save_json, slug  # noqa: E402,F401
+import diseno_reglas as dr  # noqa: E402  (PNG transparente sin caja, tamaño y marcas ajenas)
 
 DESIGNS = os.path.join(ROOT, "disenos")
 EXTS = (".png", ".jpg", ".jpeg")
@@ -126,7 +127,14 @@ def is_pattern(fname, styles):
 def fit_design(path, key, r, pattern):
     """Devuelve PNG (bytes) con el diseño colocado EXACTAMENTE en la zona de impresión de ese producto."""
     from PIL import Image
+    if not dr.sin_marcas_ajenas(path):
+        raise dr.DisenoInvalido(f"el nombre del archivo delata una herramienta de IA o un banco de imágenes: {os.path.basename(path)}")
     src = Image.open(path).convert("RGBA")
+    if not pattern:                       # los patrones cubren toda la pieza a propósito; el resto: solo el dibujo, sin caja
+        src, _c = dr.limpiar_png(src)
+    ok, motivos = dr.validar_png(src, patron=bool(pattern))
+    if not ok:
+        raise dr.DisenoInvalido("diseño no válido para imprimir: " + "; ".join(motivos))
     pw, ph = r.get("ph_w") or 4000, r.get("ph_h") or 4000
     k = min(1.0, 4500 / max(pw, ph))  # tamaño de trabajo (calidad de impresión sin pasarse de peso)
     W, H = max(1, int(pw * k)), max(1, int(ph * k))
@@ -170,6 +178,8 @@ def _png(img):
 def upload_fitted(f, key, r, pattern):
     try:
         data = fit_design(os.path.join(DESIGNS, f), key, r, pattern)
+    except dr.DisenoInvalido:
+        raise                              # con caja, fondo opaco o marca ajena: NO se convierte en producto
     except Exception as e:  # sin Pillow o imagen rara: se sube el original como antes
         log(f"No pude ajustar {f} para {key}: {e}")
         with open(os.path.join(DESIGNS, f), "rb") as fh:

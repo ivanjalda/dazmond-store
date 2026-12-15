@@ -143,6 +143,39 @@ def _edad_horas(v):
     return (datetime.now(timezone.utc) - t).total_seconds() / 3600
 
 
+def _pasa_filtro(pid):
+    """True si el producto tiene el sello «gate: ok» de la calidad (o lo pasa ahora). Si el filtro lo rechaza, se oculta
+    sin borrar y se quita de la lista de espera. Si no se puede verificar, espera (nunca sale sin verificar)."""
+    try:
+        import gate_producto as gate
+        q = load_json("calidad.json", {"revisados": {}, "log": []})
+        if (q.get("revisados", {}).get(pid) or {}).get("gate") == "ok":
+            return True
+        prods = load_json("products.json", {"products": []})
+        p = next((x for x in prods.get("products", []) if x.get("id") == pid), None)
+        if not p:
+            return False
+        gst = gate.cargar()
+        vivos = [x for x in prods.get("products", []) if not x.get("hidden")]
+        v = gate.veredicto(gst, p, vivos, gate.presupuesto_ia())
+        gate.guardar(gst)
+        if v["estado"] == "ok":
+            q.setdefault("revisados", {}).setdefault(pid, {})["gate"] = "ok"
+            save_json("calidad.json", q)
+            return True
+        if v["estado"] == "rechazado":
+            p["hidden"], p["hidden_reason"], p["archived"], p["available"] = True, "gate: " + "; ".join(v["motivos"])[:150], "calidad", False
+            save_json("products.json", prods)
+            st = load_json("aprobaciones.json", {"pendientes": {}, "hechas": {}})
+            st["pendientes"].pop(f"prod:{pid}", None)
+            st.setdefault("hechas", {})[f"prod:{pid}"] = {"fecha": TODAY, "decision": "filtro-rechazado"}
+            save_json("aprobaciones.json", st)
+        return False
+    except Exception as e:
+        log(f"Filtro de producto en la auto-aprobación: {str(e)[:120]}")
+        return False
+
+
 def auto_aprobar(horas=24):
     """Productos: si no contestas en un día, se publican igual (regla del dueño).
     Las publicaciones de redes no pasan por aquí: salen solas tras la revisión automática y 2 horas
@@ -155,6 +188,8 @@ def auto_aprobar(horas=24):
         if edad < horas or key.startswith("post:"):  # redes: tienen su propia regla (publicar_redes.py)
             continue
         kind, pid = key.split(":", 1)
+        if kind == "prod" and not _pasa_filtro(pid):
+            continue  # solo sale sola si SIGUE pasando el filtro de producto (foto real, sin caja, precio en banda…)
         decision = "no" if (kind == "post" and edad > 72) else "ok"
         txt = _decidir(kind, pid, decision)
         st["pendientes"].pop(key, None)
