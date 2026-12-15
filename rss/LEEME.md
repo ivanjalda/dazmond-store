@@ -1,6 +1,6 @@
 # Canales RSS para Pinterest (DAZMOND)
 
-Aquí tienes 114 canales listos. Cada uno reúne las piezas de una sección o colección con su foto, título, precio y enlace a la ficha.
+Aquí tienes 113 canales listos. Cada uno reúne las piezas de una sección o colección con su foto, título, precio y enlace a la ficha.
 Se actualizan solos cada vez que la tienda se actualiza.
 
 ## Qué falta (solo tú puedes hacerlo, con tu cuenta de empresa de Pinterest)
@@ -54,7 +54,6 @@ Este paquete solo prepara los canales. Hasta que tú los conectes en Pinterest, 
 - Matching Sets (23 piezas): https://dazmond.com/feeds/rss/collection-matching-sets.xml
 - Women's Matching Sets (22 piezas): https://dazmond.com/feeds/rss/collection-matching-sets-women.xml
 - Men's Hoodies & Sweatshirts (42 piezas): https://dazmond.com/feeds/rss/collection-hoodies-men.xml
-- Women's Hoodies & Sweatshirts (8 piezas): https://dazmond.com/feeds/rss/collection-hoodies-women.xml
 - Women's T-Shirts & Tops (26 piezas): https://dazmond.com/feeds/rss/collection-t-shirts-women.xml
 - Women's Shirts (7 piezas): https://dazmond.com/feeds/rss/collection-shirts-women.xml
 - Men's Joggers & Sweatpants (23 piezas): https://dazmond.com/feeds/rss/collection-joggers-men.xml
