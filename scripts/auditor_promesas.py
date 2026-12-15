@@ -34,7 +34,7 @@ from dz_common import ROOT, load_json, notify, save_json, envio_veraz  # noqa: E
 from motores_util import guardar  # noqa: E402
 
 NOMBRE = "auditor_promesas"
-CARPETAS = ("policies", "contact", "about", "p", "shop", "tienda", "collections", "colecciones", "gifts", "regalos", "journal")
+CARPETAS = ("policies", "contact", "about", "p", "shop", "tienda", "collections", "colecciones", "gifts", "regalos", "journal", "style-guide", "guia-de-estilo")
 FICHAS = ("desc_en", "desc_es", "details_en", "details_es")  # textos de producto donde se corrige el envío mundial
 MAX_EJEMPLOS = 3
 
