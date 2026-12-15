@@ -1,25 +1,25 @@
 {
   "key": "",
   "owner": "891c8a9d330d7ced174a2a53929b4b26e365eca63e3fd0649e6c10ab07123735",
-  "updated": "2026-12-15 06:47 UTC",
+  "updated": "2026-12-15 07:08 UTC",
   "totals": {
     "catalogo": 2821,
-    "a_la_vista": 1080,
+    "a_la_vista": 1084,
     "disenos_a_la_vista": 683,
-    "ocultos": 1741,
+    "ocultos": 1737,
     "ia_revisados": 2755,
     "ia_pendientes": 0,
-    "con_boton_de_pago": 1080,
+    "con_boton_de_pago": 1084,
     "sin_boton_de_pago": 0,
     "seccion_dudosa": 0,
     "ventas_30_dias": 0,
-    "visitas_30_dias": 3181,
+    "visitas_30_dias": 3194,
     "fotos_de_campana": 0
   },
   "reasons": {
-    "Oculto": 363,
+    "Oculto": 358,
     "Vigilante": 3,
-    "Archivado": 475,
+    "Archivado": 476,
     "Ya no está en el proveedor": 100,
     "No es un producto (venía de Shopify)": 1,
     "Lo quitaste tú (AGOTADO)": 799
@@ -38,8 +38,8 @@
       "ocultos": 904
     },
     "InterestPrint": {
-      "visibles": 138,
-      "ocultos": 319
+      "visibles": 142,
+      "ocultos": 315
     }
   },
   "guard": [
@@ -1107,15 +1107,6 @@
       "why": "Oculto"
     },
     {
-      "id": "interestprint-design-sleeveless-mini-dress-6",
-      "n": "Vestido mini de rejilla geométrica · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/9d7ad54074aab3dde473.jpg",
-      "c": "mujer/vestidos-monos-petos",
-      "pr": 24.99,
-      "why": "Oculto"
-    },
-    {
       "id": "interestprint-design-sleeveless-mini-dress-7",
       "n": "Vestido mini de rejilla geométrica · Blanco",
       "s": "InterestPrint",
@@ -1539,15 +1530,6 @@
       "why": "Oculto"
     },
     {
-      "id": "interestprint-design-women-s-long-sleeve-v-neck-ruffle-mini-dress-4",
-      "n": "Vestido mini estampado estrellas · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/05028ddec4db27804165.jpg",
-      "c": "mujer/vestidos-monos-petos",
-      "pr": 23.99,
-      "why": "Oculto"
-    },
-    {
       "id": "interestprint-design-all-over-print-midi-skirt-1",
       "n": "Falda Midi Estampada Caution · Blanco",
       "s": "InterestPrint",
@@ -1593,28 +1575,10 @@
       "why": "Oculto"
     },
     {
-      "id": "interestprint-design-womens-long-sleeve-blouse-ay008-2",
-      "n": "Blusa estampado mármol · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/92283edd15ed5bbd85e5.jpg",
-      "c": "mujer/camisetas-blusas-tops",
-      "pr": 25.99,
-      "why": "Oculto"
-    },
-    {
       "id": "interestprint-design-womens-long-sleeve-blouse-ay008-5",
       "n": "Blusa estampado mármol · Blanco",
       "s": "InterestPrint",
       "img": "assets/products/shop/52f10e9ee9dcea996985.jpg",
-      "c": "mujer/camisetas-blusas-tops",
-      "pr": 25.99,
-      "why": "Oculto"
-    },
-    {
-      "id": "interestprint-design-womens-long-sleeve-blouse-ay008-9",
-      "n": "Blusa estampado mármol · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/29cbbf3791463ff10f83.jpg",
       "c": "mujer/camisetas-blusas-tops",
       "pr": 25.99,
       "why": "Oculto"
@@ -1723,15 +1687,6 @@
       "n": "Mono fluido con tirantes · Blanco",
       "s": "InterestPrint",
       "img": "assets/products/shop/f42d839db864551a4602.jpg",
-      "c": "mujer/vestidos-monos-petos",
-      "pr": 24.99,
-      "why": "Oculto"
-    },
-    {
-      "id": "interestprint-design-womens-suspender-jumpsuit-12",
-      "n": "Mono fluido con tirantes · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/ff4c31334c8216df7e8c.jpg",
       "c": "mujer/vestidos-monos-petos",
       "pr": 24.99,
       "why": "Oculto"
@@ -8910,6 +8865,15 @@
       "why": "Archivado: imagen"
     },
     {
+      "id": "interestprint-design-womens-suspender-jumpsuit-12",
+      "n": "Mono fluido con tirantes · Blanco",
+      "s": "InterestPrint",
+      "img": "assets/products/shop/ff4c31334c8216df7e8c.jpg",
+      "c": "mujer/vestidos-monos-petos",
+      "pr": 24.99,
+      "why": "Archivado: imagen"
+    },
+    {
       "id": "interestprint-design-womens-suspender-jumpsuit-13",
       "n": "Mono fluido con tirantes · Blanco",
       "s": "InterestPrint",
@@ -15856,12 +15820,12 @@
     "CSV leído: telegram.csv",
     "Printify: 232 piezas leídas",
     "Printful: 769 piezas (0 actualizadas ahora)",
-    "⏱ lectura de proveedores: 22 s",
-    "Productos en catálogo: 2821 · a la vista: 1083 · archivados: 1375",
+    "⏱ lectura de proveedores: 24 s",
+    "Productos en catálogo: 2821 · a la vista: 1087 · archivados: 1376",
     "⏱ catálogo, precios y limpieza: 0 s",
     "Stripe: ventas leídas de 0 productos",
     "Firebase: visitas leídas de 2675 piezas",
-    "⏱ ventas, visitas y cupones: 3 s",
+    "⏱ ventas, visitas y cupones: 4 s",
     "Campaña activa: gala-invierno · 560 ofertas · 24 regalos",
     "⏱ revisión con IA: 0 s",
     "⏱ vigilante: 0 s",
