@@ -1,11 +1,11 @@
 {
-  "actualizado": "2026-12-14 23:48 UTC",
+  "actualizado": "2026-12-15 00:48 UTC",
   "desde": "20261205",
   "hoy": {
-    "visitantes": 9,
-    "visitantes_nuevos": 9,
-    "sesiones": 9,
-    "paginas": 10,
+    "visitantes": 0,
+    "visitantes_nuevos": 0,
+    "sesiones": 0,
+    "paginas": 0,
     "fichas": 0,
     "carritos": 0,
     "pagar_web": 0,
@@ -13,55 +13,44 @@
     "sesiones_con_ficha": 0,
     "sesiones_con_carrito": 0,
     "sesiones_con_pagar": 0,
-    "procedencia": {
-      "facebook": 5,
-      "directo": 4
-    },
-    "dispositivo": {
-      "ordenador": 6,
-      "movil": 3
-    },
-    "idioma": {
-      "en": 9
-    },
-    "zona_horaria": {
-      "America/Los_Angeles": 6,
-      "America/New_York": 3
-    },
+    "procedencia": {},
+    "dispositivo": {},
+    "idioma": {},
+    "zona_horaria": {},
     "productos_mas_vistos": [],
     "productos_en_carrito": [],
     "productos_a_pagar": []
   },
   "ultimos_7_dias": {
-    "visitantes": 75,
-    "visitantes_nuevos": 75,
-    "sesiones": 77,
-    "paginas": 82,
-    "fichas": 36,
+    "visitantes": 51,
+    "visitantes_nuevos": 51,
+    "sesiones": 53,
+    "paginas": 58,
+    "fichas": 19,
     "carritos": 0,
     "pagar_web": 0,
     "intentos_sin_talla": 0,
-    "sesiones_con_ficha": 36,
+    "sesiones_con_ficha": 19,
     "sesiones_con_carrito": 0,
     "sesiones_con_pagar": 0,
     "procedencia": {
-      "directo": 45,
-      "facebook": 29,
+      "directo": 38,
+      "facebook": 12,
       "google": 3
     },
     "dispositivo": {
-      "ordenador": 46,
-      "movil": 31
+      "movil": 19,
+      "ordenador": 34
     },
     "idioma": {
-      "en": 74,
+      "en": 50,
       "es": 3
     },
     "zona_horaria": {
-      "America/Los_Angeles": 35,
-      "America/New_York": 26,
-      "Asia/Shanghai": 6,
-      "UTC": 5,
+      "America/New_York": 23,
+      "America/Los_Angeles": 18,
+      "UTC": 4,
+      "Asia/Shanghai": 3,
       "America/Caracas": 3,
       "Europe/Berlin": 1,
       "America/Phoenix": 1
@@ -72,27 +61,15 @@
         5
       ],
       [
-        "Túnica Dandelion Breeze Asimétrica",
-        4
-      ],
-      [
-        "Camiseta Sin Mangas Gráfica",
-        4
-      ],
-      [
-        "Blusa de Terciopelo de Seda Golden Heraldry",
-        4
-      ],
-      [
-        "Vestido Mini Crimson Nebula",
-        4
-      ],
-      [
         "Pantalón Sastre Colección Privada",
         1
       ],
       [
-        "Taza Maison Crest",
+        "Cárdigan de punto con botones · Blanco y Rosa",
+        1
+      ],
+      [
+        "Cojín Crest Medallion",
         1
       ],
       [
@@ -104,7 +81,19 @@
         1
       ],
       [
+        "Sudadera DAZ Negro · Heather Grey",
+        1
+      ],
+      [
         "Taza Monograma Diamond",
+        1
+      ],
+      [
+        "Taza Maison Crest",
+        1
+      ],
+      [
+        "Camisa Riviera Deco · Blanco",
         1
       ]
     ],
@@ -113,7 +102,7 @@
   },
   "excluido": {
     "paginas_de_pruebas": 0,
-    "paginas_internas": 3
+    "paginas_internas": 2
   },
   "nota": "Solo clientes reales. Robots, pruebas (?prueba=1) e internas (?interno=1) van aparte. Las cifras de pagos de Stripe no se publican aquí: llegan solo por Telegram."
 }

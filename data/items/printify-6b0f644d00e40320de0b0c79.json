@@ -55,9 +55,17 @@
  "name_es": "Camiseta Clásica con Logotipo",
  "needs_review": false,
  "needs_studio": true,
+ "offer": {
+  "campaign": "gala-invierno",
+  "ends": "2026-12-31",
+  "payment_link": "https://buy.stripe.com/28E4gAbjm7qAeyWcGO1hh1O",
+  "pct": 5,
+  "price_usd": 36.0,
+  "ref_price_usd": 37.99
+ },
  "page": true,
  "price_usd": 37.99,
- "rank": 255,
+ "rank": 1331,
  "shipping_usd": 7.99,
  "shipping_worst_usd": 7.99,
  "shop_category": "",
@@ -87,6 +95,7 @@
   "44060073120682398403"
  ],
  "source_title": "Classic Logo Jersey Tee",
+ "stripe_offer_link": "https://buy.stripe.com/28E4gAbjm7qAeyWcGO1hh1O",
  "stripe_payment_link": "https://buy.stripe.com/7sYdRa4UY4eofD05em1h80U",
  "supplier": "Printify",
  "supplier_id": "6b0f644d00e40320de0b0c79",
