@@ -1,4 +1,4 @@
-# Evolución del equipo de motores · 2026-12-14
+# Evolución del equipo de motores · 2026-12-15
 
 > PROPUESTA (no se aplica sola, no se borra ningún motor). — Maison · equipo de BELLATRIX (DAZMOND)
 
@@ -6,6 +6,8 @@ Basado en `estado/aprendizaje.json` (puntuación de utilidad en las últimas 30 
 
 ## Sustituciones y reformas (10 % peor de cada grupo)
 - **alt_imagenes** (motor, 95/100, área: Datos y producto). Orientarlo a ventas o a captación: que su salida sea una pieza que pueda usarse para conseguir clientes.
+- **canonicales** (motor, 95/100, área: Datos y producto). Orientarlo a ventas o a captación: que su salida sea una pieza que pueda usarse para conseguir clientes.
+- **certificado_tls** (motor, 95/100, área: Datos y producto). Orientarlo a ventas o a captación: que su salida sea una pieza que pueda usarse para conseguir clientes.
 - **cobro_publico** (motor, 95/100, área: Datos y producto). Orientarlo a ventas o a captación: que su salida sea una pieza que pueda usarse para conseguir clientes.
 - **contacto_marca** (motor, 95/100, área: Datos y producto). Orientarlo a ventas o a captación: que su salida sea una pieza que pueda usarse para conseguir clientes.
 - **motor-diario.yml** (workflow, 73/100, área: Datos y producto). Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.
