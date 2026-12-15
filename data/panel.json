@@ -1,25 +1,25 @@
 {
   "key": "",
   "owner": "891c8a9d330d7ced174a2a53929b4b26e365eca63e3fd0649e6c10ab07123735",
-  "updated": "2026-12-15 13:47 UTC",
+  "updated": "2026-12-15 14:47 UTC",
   "totals": {
     "catalogo": 2821,
-    "a_la_vista": 1081,
+    "a_la_vista": 1083,
     "disenos_a_la_vista": 683,
-    "ocultos": 1740,
+    "ocultos": 1738,
     "ia_revisados": 2755,
     "ia_pendientes": 0,
-    "con_boton_de_pago": 1081,
+    "con_boton_de_pago": 1083,
     "sin_boton_de_pago": 0,
     "seccion_dudosa": 0,
     "ventas_30_dias": 0,
-    "visitas_30_dias": 3346,
+    "visitas_30_dias": 3352,
     "fotos_de_campana": 0
   },
   "reasons": {
-    "Oculto": 354,
+    "Oculto": 351,
     "Vigilante": 3,
-    "Archivado": 483,
+    "Archivado": 484,
     "Ya no está en el proveedor": 100,
     "No es un producto (venía de Shopify)": 1,
     "Lo quitaste tú (AGOTADO)": 799
@@ -34,8 +34,8 @@
       "ocultos": 135
     },
     "Shopify": {
-      "visibles": 221,
-      "ocultos": 904
+      "visibles": 223,
+      "ocultos": 902
     },
     "InterestPrint": {
       "visibles": 139,
@@ -2727,15 +2727,6 @@
       "why": "Oculto"
     },
     {
-      "id": "shopify-abstract-art-jpg-mens-blazer-model-h64",
-      "n": "Blazer sastre con motivo de tiburón · Beige",
-      "s": "Shopify",
-      "img": "assets/products/shop/6590d89137b97b2c48e7.jpg",
-      "c": "hombre/americana-blazer",
-      "pr": 46.99,
-      "why": "Oculto"
-    },
-    {
       "id": "shopify-abstract-art-jpg-mens-blazer-model-h64-1",
       "n": "Blazer sastre con motivo de tiburón · Rojo",
       "s": "Shopify",
@@ -2922,24 +2913,6 @@
       "img": "assets/products/shop/7ac4dd2f781110b6b5ea.jpg",
       "c": "mujer/ropa-interior",
       "pr": 31.99,
-      "why": "Oculto"
-    },
-    {
-      "id": "shopify-un-diamante-de-lujo-con-fondo-blanco-y-lineas-negras-removebg-preview-mens-blazer-model-h64-2",
-      "n": "Blazer sastre con motivo de tiburón · Negro",
-      "s": "Shopify",
-      "img": "assets/products/shop/a1b0a02d58e8598732fc.jpg",
-      "c": "hombre/americana-blazer",
-      "pr": 46.99,
-      "why": "Oculto"
-    },
-    {
-      "id": "shopify-un-logo-de-diamante-en-negro-y-dorado-lujo-arte-simple-complejo-removebg-preview-mens-blazer-model-h64-4",
-      "n": "Blazer sastre con motivo de tiburón · Marrón",
-      "s": "Shopify",
-      "img": "assets/products/shop/c5b147039c6bfb6f2bdb.jpg",
-      "c": "hombre/americana-blazer",
-      "pr": 46.99,
       "why": "Oculto"
     },
     {
@@ -12366,6 +12339,15 @@
       "why": "Archivado: calidad"
     },
     {
+      "id": "shopify-abstract-art-jpg-mens-blazer-model-h64",
+      "n": "Blazer sastre con motivo de tiburón · Beige",
+      "s": "Shopify",
+      "img": "assets/products/shop/6590d89137b97b2c48e7.jpg",
+      "c": "hombre/americana-blazer",
+      "pr": 46.99,
+      "why": "Archivado: imagen"
+    },
+    {
       "id": "shopify-abstract-art-jpg-mens-blazer-model-h64-10",
       "n": "Blazer sastre con motivo de tiburón · Beige",
       "s": "Shopify",
@@ -15847,8 +15829,8 @@
     "CSV leído: telegram.csv",
     "Printify: 232 piezas leídas",
     "Printful: 769 piezas (0 actualizadas ahora)",
-    "⏱ lectura de proveedores: 32 s",
-    "Productos en catálogo: 2821 · a la vista: 1084 · archivados: 1383",
+    "⏱ lectura de proveedores: 23 s",
+    "Productos en catálogo: 2821 · a la vista: 1086 · archivados: 1384",
     "⏱ catálogo, precios y limpieza: 0 s",
     "Stripe: ventas leídas de 0 productos",
     "Firebase: visitas leídas de 2675 piezas",
