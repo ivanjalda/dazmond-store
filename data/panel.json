@@ -1,15 +1,15 @@
 {
   "key": "",
   "owner": "891c8a9d330d7ced174a2a53929b4b26e365eca63e3fd0649e6c10ab07123735",
-  "updated": "2026-12-15 22:47 UTC",
+  "updated": "2026-12-15 23:47 UTC",
   "totals": {
     "catalogo": 2821,
-    "a_la_vista": 1046,
-    "disenos_a_la_vista": 659,
-    "ocultos": 1775,
+    "a_la_vista": 1044,
+    "disenos_a_la_vista": 658,
+    "ocultos": 1777,
     "ia_revisados": 2755,
     "ia_pendientes": 0,
-    "con_boton_de_pago": 1046,
+    "con_boton_de_pago": 1044,
     "sin_boton_de_pago": 0,
     "seccion_dudosa": 0,
     "ventas_30_dias": 0,
@@ -17,9 +17,9 @@
     "fotos_de_campana": 0
   },
   "reasons": {
-    "Oculto": 344,
+    "Oculto": 343,
     "Vigilante": 3,
-    "Archivado": 528,
+    "Archivado": 531,
     "Ya no está en el proveedor": 100,
     "No es un producto (venía de Shopify)": 1,
     "Lo quitaste tú (AGOTADO)": 799
@@ -30,8 +30,8 @@
       "ocultos": 386
     },
     "InterestPrint": {
-      "visibles": 129,
-      "ocultos": 328
+      "visibles": 127,
+      "ocultos": 330
     },
     "Shopify": {
       "visibles": 214,
@@ -483,15 +483,6 @@
       "img": "assets/products/shop/6fe9b455f9e76f55b47e.jpg",
       "c": "mujer/camisetas-blusas-tops",
       "pr": 21.99,
-      "why": "Oculto"
-    },
-    {
-      "id": "interestprint-design-short-sleeve-ruffle-hem-dress",
-      "n": "Vestido con volantes y pintura · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/f669c9b0273dcb47fd59.jpg",
-      "c": "mujer/vestidos-monos-petos",
-      "pr": 23.99,
       "why": "Oculto"
     },
     {
@@ -5679,6 +5670,15 @@
       "why": "Lo quitaste tú (AGOTADO)"
     },
     {
+      "id": "interestprint-design-men-s-polo-shirt",
+      "n": "Polo con cuello en contraste · Blanco",
+      "s": "InterestPrint",
+      "img": "assets/products/shop/a2329bdfb82ce1106121.jpg",
+      "c": "hombre/polos",
+      "pr": 22.99,
+      "why": "Archivado: calidad"
+    },
+    {
       "id": "interestprint-design-men-s-polo-shirt-2",
       "n": "Polo con logotipo distintivo · Blanco",
       "s": "InterestPrint",
@@ -6676,6 +6676,15 @@
       "c": "mujer/vestidos-monos-petos",
       "pr": 22.99,
       "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "interestprint-design-short-sleeve-ruffle-hem-dress-1",
+      "n": "Vestido con volantes y pintura · Blanco",
+      "s": "InterestPrint",
+      "img": "assets/products/shop/5fd50b7cd8ff99c97a43.jpg",
+      "c": "mujer/vestidos-monos-petos",
+      "pr": 23.99,
+      "why": "Archivado: calidad"
     },
     {
       "id": "interestprint-design-short-sleeve-ruffle-hem-dress-3",
@@ -9040,6 +9049,15 @@
       "n": "Mono fluido con tirantes · Blanco",
       "s": "InterestPrint",
       "img": "assets/products/shop/f2977605088ff790ed15.jpg",
+      "c": "mujer/vestidos-monos-petos",
+      "pr": 24.99,
+      "why": "Archivado: imagen"
+    },
+    {
+      "id": "interestprint-design-womens-suspender-jumpsuit-10",
+      "n": "Mono fluido con tirantes · Blanco",
+      "s": "InterestPrint",
+      "img": "assets/products/shop/478f22c4bc1e39b128e1.jpg",
       "c": "mujer/vestidos-monos-petos",
       "pr": 24.99,
       "why": "Archivado: imagen"
@@ -16162,24 +16180,17 @@
     "CSV leído: telegram.csv",
     "Printify: 232 piezas leídas",
     "Printful: 769 piezas (0 actualizadas ahora)",
-    "⏱ lectura de proveedores: 22 s",
-    "Productos en catálogo: 2821 · a la vista: 1049 · archivados: 1428",
+    "⏱ lectura de proveedores: 21 s",
+    "Productos en catálogo: 2821 · a la vista: 1047 · archivados: 1431",
     "⏱ catálogo, precios y limpieza: 0 s",
     "Stripe: ventas leídas de 0 productos",
     "Firebase: visitas leídas de 2675 piezas",
-    "⏱ ventas, visitas y cupones: 4 s",
+    "⏱ ventas, visitas y cupones: 3 s",
     "Campaña activa: gala-invierno · 547 ofertas · 24 regalos",
     "⏱ revisión con IA: 0 s",
     "⏱ vigilante: 0 s",
     "⏱ estudio de fotos: 0 s",
-    "Stripe: enlace normal listo para printify-6b0667526db425f6b50b967a-black",
-    "Stripe: enlace normal listo para printify-6b0667526db425f6b50b967a-white",
-    "Stripe: enlace normal listo para printify-6b066a5b94a3ebd30609c32d",
-    "Stripe: enlace normal listo para printify-6b066a5d62f038c4f00b0038-black",
-    "Stripe: enlace normal listo para printify-6b066a5d62f038c4f00b0038-white",
-    "Stripe: enlace normal listo para printify-6b06674fd3c2aadbe1007e0e",
-    "Stripe: 6 productos con enlace de pago nuevo en esta hora",
-    "⏱ enlaces de pago: 5 s",
+    "⏱ enlaces de pago: 0 s",
     "Cambio actualizado: 1 USD = 0.9317 EUR",
     "Listo."
   ]
