@@ -1,11 +1,11 @@
 {
-  "actualizado": "2026-12-15 03:48 UTC",
+  "actualizado": "2026-12-15 04:48 UTC",
   "desde": "20261205",
   "hoy": {
-    "visitantes": 0,
-    "visitantes_nuevos": 0,
-    "sesiones": 0,
-    "paginas": 0,
+    "visitantes": 1,
+    "visitantes_nuevos": 1,
+    "sesiones": 1,
+    "paginas": 1,
     "fichas": 0,
     "carritos": 0,
     "pagar_web": 0,
@@ -13,19 +13,27 @@
     "sesiones_con_ficha": 0,
     "sesiones_con_carrito": 0,
     "sesiones_con_pagar": 0,
-    "procedencia": {},
-    "dispositivo": {},
-    "idioma": {},
-    "zona_horaria": {},
+    "procedencia": {
+      "directo": 1
+    },
+    "dispositivo": {
+      "ordenador": 1
+    },
+    "idioma": {
+      "en": 1
+    },
+    "zona_horaria": {
+      "America/New_York": 1
+    },
     "productos_mas_vistos": [],
     "productos_en_carrito": [],
     "productos_a_pagar": []
   },
   "ultimos_7_dias": {
-    "visitantes": 51,
-    "visitantes_nuevos": 51,
-    "sesiones": 53,
-    "paginas": 58,
+    "visitantes": 52,
+    "visitantes_nuevos": 52,
+    "sesiones": 54,
+    "paginas": 59,
     "fichas": 19,
     "carritos": 0,
     "pagar_web": 0,
@@ -34,20 +42,20 @@
     "sesiones_con_carrito": 0,
     "sesiones_con_pagar": 0,
     "procedencia": {
-      "directo": 38,
+      "directo": 39,
       "facebook": 12,
       "google": 3
     },
     "dispositivo": {
-      "ordenador": 34,
+      "ordenador": 35,
       "movil": 19
     },
     "idioma": {
-      "en": 50,
+      "en": 51,
       "es": 3
     },
     "zona_horaria": {
-      "America/New_York": 23,
+      "America/New_York": 24,
       "America/Los_Angeles": 18,
       "UTC": 4,
       "Asia/Shanghai": 3,
@@ -61,23 +69,15 @@
         5
       ],
       [
-        "Pantalón Sastre Colección Privada",
+        "Taza Diamond Plaque",
+        1
+      ],
+      [
+        "Taza Monograma Diamond",
         1
       ],
       [
         "Sudadera DAZ Negro · Heather Grey",
-        1
-      ],
-      [
-        "Camisa Riviera Deco · Blanco",
-        1
-      ],
-      [
-        "Cojín Crest Medallion",
-        1
-      ],
-      [
-        "Taza Diamond Plaque",
         1
       ],
       [
@@ -89,11 +89,19 @@
         1
       ],
       [
-        "Taza Monograma Diamond",
+        "Pantalón Sastre Colección Privada",
         1
       ],
       [
         "Cárdigan de punto con botones · Blanco y Rosa",
+        1
+      ],
+      [
+        "Cojín Crest Medallion",
+        1
+      ],
+      [
+        "Camisa Riviera Deco · Blanco",
         1
       ]
     ],
