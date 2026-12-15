@@ -231,7 +231,7 @@
       S.cur = /^Europe\//.test(tz) ? 'EUR' : (cfg.default_currency || 'USD');
     }
     S.plazo = await getJSON(BASE + 'data/plazos.json', null);
-    bindUI(); applyStatic(); renderPlazo(); renderNav(); route(); updateCounts(); initFirebase(); initAnalytics(); MED.start(); MED.page();
+    bindUI(); applyStatic(); renderPlazo(); renderNav(); route(); updateCounts(); initFirebase(); initAnalytics(); MED.start(); MED.page(); initAviso();
     /* Las fichas generadas no traen chat.js: se carga aquí el Concierge si todavía no está */
     if (!window.__dzConcierge) loadScript(BASE + 'assets/chat.js').catch(() => {});
   }
@@ -1090,6 +1090,87 @@
     $('#subMsg').textContent = t('sub_ok');
   }
 
+  /* ---------- Aviso de alta discreto (guía gratis + acceso anticipado) ----------
+     Una vez cada 14 días, tras 45 s, al 60 % de scroll o con intención de salida (solo escritorio). Nunca con la bolsa, la búsqueda
+     o el visor abiertos, ni tras comprar. Sin promesas de descuento. Usa el mismo alta de Brevo (brevoSubscribe). Mide: aviso_visto / aviso_alta / aviso_cerrado. */
+  const AVISO = {
+    es: { eb: 'Círculo DAZMOND', h: 'Tu guía de tallas y estilo, gratis', p: 'Apúntate y te damos acceso anticipado a novedades y ventas privadas. Puedes darte de baja cuando quieras.', ph: 'Tu correo', b: 'Quiero acceso', x: 'Cerrar',
+      ok: 'Gracias, ya estás en la lista.', g: 'Abrir la guía de tallas y estilo', gl: 'Ver la guía gratis', url: '/guia-de-estilo/' },
+    en: { eb: 'The DAZMOND Circle', h: 'Your free size & style guide', p: 'Join and get early access to new pieces and private sales. Unsubscribe anytime.', ph: 'Your email', b: 'Get access', x: 'Close',
+      ok: 'Thank you, you are on the list.', g: 'Open the size & style guide', gl: 'See the free guide', url: '/style-guide/' }
+  };
+  function initAviso() {
+    try {
+      if (MED.bot || window.__dzAviso) return;
+      window.__dzAviso = 1;
+      const DIAS = 14 * 864e5, last = store.get('dz_aviso', 0);
+      if (store.get('dz_aviso_alta', 0) || (last && Date.now() - last < DIAS)) return;
+      let hecho = false;
+      const bloqueado = () => !$('#cartDrawer').hidden || !$('#searchOverlay').hidden || document.visibilityState === 'hidden' || !!$('.consent')
+        || /^#\/?(gracias|panel)/.test(location.hash) || !(S.cfg.newsletter || {})['brevo_form_url_' + S.lang];
+      function mostrar(origen) {
+        if (hecho || bloqueado()) return false;
+        hecho = true; store.set('dz_aviso', Date.now());
+        const A = () => AVISO[S.lang] || AVISO.en, prev = document.activeElement;
+        if (!$('#dzAvisoCss')) {
+          const st = document.createElement('style'); st.id = 'dzAvisoCss';
+          st.textContent = '.dz-aviso{position:fixed;left:16px;bottom:16px;z-index:80;width:min(390px,calc(100vw - 32px));box-sizing:border-box;background:#0A0A0A;color:var(--ivory);border:1px solid var(--gold);padding:20px 20px 18px;box-shadow:0 14px 44px rgba(0,0,0,.65);animation:fade .35s}'
+            + '.dz-aviso:focus{outline:none}.dz-aviso h3{font-size:22px;margin:0 28px 6px 0;font-weight:300}.dz-aviso p{margin:0 0 12px;font-size:13.5px;color:var(--pearl);line-height:1.5}.dz-aviso form{display:flex;gap:8px}'
+            + '.dz-aviso input{flex:1;min-width:0;padding:12px;background:#000;border:1px solid var(--line2);color:var(--ivory);font:inherit;font-size:16px}.dz-aviso .btn{padding:12px 16px;flex:0 0 auto}'
+            + '.dz-aviso-x{position:absolute;top:4px;right:4px;width:40px;height:40px;font-size:24px;line-height:1;color:var(--gold)}.dz-aviso a.link-u{display:inline-block;margin-top:2px}'
+            + '@media(max-width:759px){.dz-aviso{left:12px;right:12px;width:auto;bottom:calc(76px + env(safe-area-inset-bottom));padding:16px}body.has-sbar .dz-aviso{bottom:calc(142px + env(safe-area-inset-bottom))}.dz-aviso h3{font-size:19px}.dz-aviso p{font-size:13px;margin-bottom:10px}}'
+            + '@media(prefers-reduced-motion:reduce){.dz-aviso{animation:none}}';
+          document.head.appendChild(st);
+        }
+        const d = document.createElement('div');
+        d.className = 'dz-aviso'; d.setAttribute('role', 'dialog'); d.setAttribute('aria-modal', 'false'); d.setAttribute('aria-labelledby', 'dzAvisoH'); d.tabIndex = -1;
+        const pinta = ok => {
+          const a = A();
+          d.innerHTML = `<button type="button" class="dz-aviso-x" aria-label="${a.x}">&times;</button><p class="eyebrow" style="margin-bottom:6px">${a.eb}</p><h3 id="dzAvisoH">${a.h}</h3>`
+            + (ok ? `<p role="status">${a.ok}</p><a class="btn btn-solid" href="${a.url}">${a.g}</a>`
+              : `<p>${a.p}</p><form novalidate><input type="email" name="EMAIL" required autocomplete="email" inputmode="email" placeholder="${a.ph}" aria-label="${a.ph}"><button type="submit" class="btn btn-solid">${a.b}</button></form><a class="link-u" href="${a.url}">${a.gl}</a>`);
+          d.querySelector('.dz-aviso-x').onclick = () => cerrar(true);
+          const f = d.querySelector('form');
+          if (f) f.onsubmit = e => {
+            e.preventDefault();
+            const em = f.EMAIL.value.trim();
+            if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em)) { f.EMAIL.setCustomValidity(' '); f.EMAIL.reportValidity(); f.EMAIL.setCustomValidity(''); f.EMAIL.focus(); return; }
+            if (!brevoSubscribe(em)) return;
+            store.set('dz_aviso_alta', 1); ok1 = true;
+            MED.evt(['aviso_alta', 'aviso_alta__' + origen]);
+            pinta(true); d.focus();
+          };
+        };
+        let ok1 = false;
+        function cerrar(medir) {
+          if (medir && !ok1) MED.evt(['aviso_cerrado', 'aviso_cerrado__' + origen]);
+          document.removeEventListener('keydown', esc1); d.remove();
+          try { if (prev && prev.focus) prev.focus({ preventScroll: true }); } catch (e) { /* sin foco previo */ }
+        }
+        const esc1 = e => { if (e.key === 'Escape') cerrar(true); };
+        document.addEventListener('keydown', esc1);
+        pinta(false); document.body.appendChild(d);
+        try { d.focus({ preventScroll: true }); } catch (e) { /* sin foco */ }
+        MED.evt(['aviso_visto', 'aviso_visto__' + origen]);
+        return true;
+      }
+      const prueba = o => { if (!hecho && !mostrar(o)) return false; quitar(); return true; };
+      const onScroll = () => {
+        const h = document.documentElement.scrollHeight - innerHeight;
+        if (h > 400 && scrollY / h >= 0.6) prueba('scroll');
+      };
+      const onOut = e => { if (e.clientY <= 0 && !e.relatedTarget) prueba('salida'); };
+      let timer = null, reintento = null;
+      function quitar() { removeEventListener('scroll', onScroll); document.removeEventListener('mouseout', onOut); clearTimeout(timer); clearInterval(reintento); }
+      addEventListener('scroll', onScroll, { passive: true });
+      if (matchMedia('(hover:hover) and (pointer:fine)').matches) document.addEventListener('mouseout', onOut);
+      timer = setTimeout(() => {  /* a los 45 s; si algo lo tapa (bolsa abierta, aviso de cookies), reintenta cada 10 s hasta 3 min */
+        if (prueba('tiempo')) return;
+        let n = 0; reintento = setInterval(() => { if (prueba('tiempo') || ++n > 17) quitar(); }, 10000);
+      }, 45000);
+    } catch (e) { /* el aviso nunca debe romper la tienda */ }
+  }
+
   /* ---------- Firebase (opcional, plan gratuito) ---------- */
   function loadScript(src) { return new Promise((ok, ko) => { const s = document.createElement('script'); s.src = src; s.onload = ok; s.onerror = ko; document.head.appendChild(s); }); }
   async function initFirebase() {
@@ -1271,6 +1352,7 @@
       if (M.bot && M.bucket === 'real') send(['cargas', 'motivo__' + M.motivo], 'robot');
     };
     M.page = () => { if (!M.bot) emit(['paginas']); };
+    M.evt = keys => { if (!M.bot) emit(keys); };  /* eventos sueltos (p. ej. el aviso de alta); mismo cubo y mismas reglas anónimas */
     /* Búsquedas internas (anónimas): texto normalizado (solo a-z, 0-9 y espacios, máx. 40 letras y 5 palabras) y nº de resultados.
        Se descartan las que parecen datos personales (arroba, 6 o más cifras). Una vez por sesión y texto; máx. 8 por sesión. */
     M.search = (txt, n) => {

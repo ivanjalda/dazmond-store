@@ -219,7 +219,7 @@ def product_page(p, site, cat_names):
 <p class="sub-msg" id="subMsg" role="status"></p><iframe name="subFrame" id="subFrame" hidden title="subscribe"></iframe></section>
 <footer class="footer"><div class="footer-logo">Dazmond <span>&amp;</span> Co.</div><nav class="social" id="social"></nav>
 <div class="footer-cols"><div><h4 data-i18n="f_house"></h4><a href="../../#/identidad" data-i18n="f_identity"></a><a href="../../#/c/decor" data-i18n="f_decor"></a></div>
-<div><h4 data-i18n="f_help"></h4><a href="../../policies/shipping/" data-i18n="l_envios"></a><a href="../../policies/returns/" data-i18n="l_devoluciones"></a><a href="../../contact/">Contact · Contacto</a><a href="../../shop/">Shop by collection</a><a href="../../tienda/">Comprar por colección</a></div>
+<div><h4 data-i18n="f_help"></h4><a href="../../policies/shipping/" data-i18n="l_envios"></a><a href="../../policies/returns/" data-i18n="l_devoluciones"></a><a href="../../contact/">Contact · Contacto</a><a href="../../style-guide/">Size &amp; Style Guide</a><a href="../../guia-de-estilo/">Guía de tallas y estilo</a><a href="../../shop/">Shop by collection</a><a href="../../tienda/">Comprar por colección</a></div>
 <div><h4 data-i18n="f_legal"></h4><a href="../../#/legal/aviso" data-i18n="l_aviso"></a><a href="../../policies/privacy/" data-i18n="l_privacidad"></a><a href="../../policies/terms/" data-i18n="l_terminos"></a><a href="../../policies/cookies/" data-i18n="l_cookies"></a></div></div>
 <p class="secure" data-i18n="secure"></p><div class="payments"><span title="Visa" aria-label="Visa"><svg viewBox="0 0 50 32" role="img"><rect width="50" height="32" rx="4" fill="#fff"/><text x="25" y="21" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700" font-style="italic" fill="#1A1F71">VISA</text></svg></span><span title="Mastercard" aria-label="Mastercard"><svg viewBox="0 0 50 32" role="img"><rect width="50" height="32" rx="4" fill="#fff"/><circle cx="20" cy="16" r="9" fill="#EB001B"/><circle cx="30" cy="16" r="9" fill="#F79E1B"/><path d="M25 8.5a9 9 0 010 15 9 9 0 010-15z" fill="#FF5F00"/></svg></span><span title="American Express" aria-label="American Express"><svg viewBox="0 0 50 32" role="img"><rect width="50" height="32" rx="4" fill="#2E77BC"/><text x="25" y="20" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="10" font-weight="700" fill="#fff">AMEX</text></svg></span><span title="Apple Pay" aria-label="Apple Pay"><svg viewBox="0 0 50 32" role="img"><rect width="50" height="32" rx="4" fill="#fff"/><text x="25" y="20" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="9" font-weight="700" fill="#000">Apple Pay</text></svg></span><span title="Google Pay" aria-label="Google Pay"><svg viewBox="0 0 50 32" role="img"><rect width="50" height="32" rx="4" fill="#fff"/><text x="25" y="20" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="700"><tspan fill="#4285F4">G</tspan><tspan fill="#5F6368"> Pay</tspan></text></svg></span><span title="Amazon Pay" aria-label="Amazon Pay"><svg viewBox="0 0 50 32" role="img"><rect width="50" height="32" rx="4" fill="#fff"/><text x="25" y="17" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="9" font-weight="700" fill="#232F3E">amazon</text><path d="M14 21q11 5 22 0" stroke="#FF9900" stroke-width="1.8" fill="none"/><text x="25" y="29" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="6" fill="#232F3E">pay</text></svg></span><span title="Stripe" aria-label="Stripe"><svg viewBox="0 0 50 32" role="img"><rect width="50" height="32" rx="4" fill="#635BFF"/><text x="25" y="20" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="700" fill="#fff">stripe</text></svg></span></div><p class="copyright" id="copyright"></p></footer>
 <div class="overlay" id="searchOverlay" hidden><div class="overlay-inner"><div class="search-row"><input type="search" id="searchInput" aria-label="Search · Buscar" data-i18n-ph="search_ph" autocomplete="off"><button class="icon-btn" data-close="searchOverlay" aria-label="Close · Cerrar">✕</button></div><div class="grid" id="searchResults"></div></div></div>
@@ -596,7 +596,7 @@ def landing_shell(lang, title, desc, canon, alt, body, ld):
 <header class="header" style="justify-content:center;position:relative"><a href="/" class="logo">Dazmond <span>&amp;</span> Co.</a><a class="lp-lang" href="{alt}" hreflang="{other}">{LANDING_TXT[lang]['lang']}</a></header>
 <main>{body}</main>
 <footer class="footer"><div class="footer-logo">Dazmond <span>&amp;</span> Co.</div>
-<div class="lp-links"><a href="/policies/shipping/">{LANDING_TXT[lang]['ship_l']}</a><a href="/policies/returns/">{LANDING_TXT[lang]['ret_l']}</a><a href="/contact/">{LANDING_TXT[lang]['contact']}</a></div>
+<div class="lp-links"><a href="/policies/shipping/">{LANDING_TXT[lang]['ship_l']}</a><a href="/policies/returns/">{LANDING_TXT[lang]['ret_l']}</a><a href="/contact/">{LANDING_TXT[lang]['contact']}</a><a href="{'/style-guide/' if lang == 'en' else '/guia-de-estilo/'}">{'Size &amp; Style Guide' if lang == 'en' else 'Guía de tallas y estilo'}</a></div>
 <p class="copyright">© Community16 LLC · DAZMOND &amp; Co.</p></footer>
 </body>
 </html>
@@ -737,6 +737,8 @@ def portada_estatica(site, landings):
                 f'<a href="{esc(u.replace(site, ""))}">{esc(t)}</a>' for u, t in enlaces) + "</p>")
     if os.path.isfile(os.path.join(ROOT, "faq", "index.html")) and os.path.isfile(os.path.join(ROOT, "preguntas", "index.html")):
         partes.append('<p><a href="/faq/">Frequently asked questions</a> · <a href="/preguntas/" hreflang="es">Preguntas frecuentes</a></p>')
+    if os.path.isfile(os.path.join(ROOT, "style-guide", "index.html")) and os.path.isfile(os.path.join(ROOT, "guia-de-estilo", "index.html")):
+        partes.append('<p><a href="/style-guide/">The DAZMOND Size &amp; Style Guide (free)</a> · <a href="/guia-de-estilo/" hreflang="es">Guía de Tallas y Estilo (gratis)</a></p>')
     partes.append("</section>")
     bloque = "".join(partes)
     nuevo = re.sub(r'(<main id="app" tabindex="-1">).*?(</main>)', lambda m: m.group(1) + bloque + m.group(2), html, count=1, flags=re.S)
@@ -817,6 +819,11 @@ def main():
         landings = landings + write_preguntas(show, site)
     except Exception as e:
         print(f"[escaparates] preguntas frecuentes no generadas: {type(e).__name__}")
+    try:  # guía gratuita de tallas y estilo (style-guide/ y guia-de-estilo/); si falla, no se paran las demás páginas
+        from guia_estilo import write_guia_estilo
+        landings = landings + write_guia_estilo(show, site)
+    except Exception as e:
+        print(f"[escaparates] guía de estilo no generada: {type(e).__name__}: {e}")
     try:
         portada_estatica(site, landings)
     except Exception as e:
