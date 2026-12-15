@@ -1,12 +1,12 @@
 {
   "fecha": "2026-12-15",
   "ultimo": {
-    "paginas_revisadas": 1348,
-    "enlaces_locales": 44870,
-    "enlaces_rotos": 4,
-    "destinos_rotos": 4,
+    "paginas_revisadas": 1320,
+    "enlaces_locales": 46362,
+    "enlaces_rotos": 5,
+    "destinos_rotos": 5,
     "sitemap_quitadas": 0,
-    "sitemap_total": 1365
+    "sitemap_total": 1339
   },
   "detalle": {
     "destinos_rotos": {
@@ -26,6 +26,11 @@
         "ejemplo": "index.html"
       },
       "collections/pajamas-women": {
+        "tipo": "a",
+        "paginas": 1,
+        "ejemplo": "index.html"
+      },
+      "collections/gray-polos-men": {
         "tipo": "a",
         "paginas": 1,
         "ejemplo": "index.html"
@@ -97,12 +102,12 @@
       "fecha": "2026-12-14"
     },
     {
-      "paginas_revisadas": 1348,
-      "enlaces_locales": 44870,
-      "enlaces_rotos": 4,
-      "destinos_rotos": 4,
+      "paginas_revisadas": 1320,
+      "enlaces_locales": 46362,
+      "enlaces_rotos": 5,
+      "destinos_rotos": 5,
       "sitemap_quitadas": 0,
-      "sitemap_total": 1365,
+      "sitemap_total": 1339,
       "fecha": "2026-12-15"
     }
   ]

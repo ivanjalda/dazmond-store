@@ -1,25 +1,25 @@
 {
   "key": "",
   "owner": "891c8a9d330d7ced174a2a53929b4b26e365eca63e3fd0649e6c10ab07123735",
-  "updated": "2026-12-15 14:47 UTC",
+  "updated": "2026-12-15 16:09 UTC",
   "totals": {
     "catalogo": 2821,
-    "a_la_vista": 1083,
+    "a_la_vista": 1084,
     "disenos_a_la_vista": 683,
-    "ocultos": 1738,
+    "ocultos": 1737,
     "ia_revisados": 2755,
     "ia_pendientes": 0,
-    "con_boton_de_pago": 1083,
+    "con_boton_de_pago": 1084,
     "sin_boton_de_pago": 0,
     "seccion_dudosa": 0,
     "ventas_30_dias": 0,
-    "visitas_30_dias": 3352,
+    "visitas_30_dias": 3353,
     "fotos_de_campana": 0
   },
   "reasons": {
-    "Oculto": 351,
+    "Oculto": 349,
     "Vigilante": 3,
-    "Archivado": 484,
+    "Archivado": 485,
     "Ya no está en el proveedor": 100,
     "No es un producto (venía de Shopify)": 1,
     "Lo quitaste tú (AGOTADO)": 799
@@ -34,8 +34,8 @@
       "ocultos": 135
     },
     "Shopify": {
-      "visibles": 223,
-      "ocultos": 902
+      "visibles": 224,
+      "ocultos": 901
     },
     "InterestPrint": {
       "visibles": 139,
@@ -2736,15 +2736,6 @@
       "why": "Oculto"
     },
     {
-      "id": "shopify-abstract-art-jpg-mens-blazer-model-h64-4",
-      "n": "Blazer sastre con motivo de tiburón · Blanco",
-      "s": "Shopify",
-      "img": "assets/products/shop/78306ef018d1d7dc62cf.jpg",
-      "c": "hombre/americana-blazer",
-      "pr": 46.99,
-      "why": "Oculto"
-    },
-    {
       "id": "shopify-abstract-art-jpg-mens-blazer-model-h64-6",
       "n": "Blazer sastre con motivo de tiburón · Multicolor",
       "s": "Shopify",
@@ -2839,15 +2830,6 @@
       "n": "Blazer sastre con motivo de tiburón · Beige / Multi",
       "s": "Shopify",
       "img": "assets/products/shop/e52993e38940920ce272.jpg",
-      "c": "hombre/americana-blazer",
-      "pr": 46.99,
-      "why": "Oculto"
-    },
-    {
-      "id": "shopify-human-face-artwork-jpg-mens-blazer-model-h64",
-      "n": "Blazer sastre con motivo de tiburón · Multi",
-      "s": "Shopify",
-      "img": "assets/products/shop/e45d3a4ea3a85e290546.jpg",
       "c": "hombre/americana-blazer",
       "pr": 46.99,
       "why": "Oculto"
@@ -12519,6 +12501,15 @@
       "why": "Lo quitaste tú (AGOTADO)"
     },
     {
+      "id": "shopify-human-face-artwork-jpg-mens-blazer-model-h64",
+      "n": "Blazer sastre con motivo de tiburón · Multi",
+      "s": "Shopify",
+      "img": "assets/products/shop/e45d3a4ea3a85e290546.jpg",
+      "c": "hombre/americana-blazer",
+      "pr": 46.99,
+      "why": "Archivado: imagen"
+    },
+    {
       "id": "shopify-polo-de-algodon-daz-bordado-azul",
       "n": "Polo de Algodón Bordado DAZ · Azul",
       "s": "Shopify",
@@ -15829,18 +15820,18 @@
     "CSV leído: telegram.csv",
     "Printify: 232 piezas leídas",
     "Printful: 769 piezas (0 actualizadas ahora)",
-    "⏱ lectura de proveedores: 23 s",
-    "Productos en catálogo: 2821 · a la vista: 1086 · archivados: 1384",
+    "⏱ lectura de proveedores: 25 s",
+    "Productos en catálogo: 2821 · a la vista: 1087 · archivados: 1385",
     "⏱ catálogo, precios y limpieza: 0 s",
     "Stripe: ventas leídas de 0 productos",
     "Firebase: visitas leídas de 2675 piezas",
-    "⏱ ventas, visitas y cupones: 5 s",
+    "⏱ ventas, visitas y cupones: 6 s",
     "Campaña activa: gala-invierno · 560 ofertas · 24 regalos",
     "⏱ revisión con IA: 0 s",
     "⏱ vigilante: 0 s",
     "⏱ estudio de fotos: 0 s",
     "⏱ enlaces de pago: 0 s",
-    "Cambio actualizado: 1 USD = 0.9299 EUR",
+    "Cambio actualizado: 1 USD = 0.9317 EUR",
     "Listo."
   ]
 }
