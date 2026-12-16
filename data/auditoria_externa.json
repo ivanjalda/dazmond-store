@@ -1,10 +1,10 @@
 {
   "fecha": "2026-12-16",
   "totales": {
-    "productos_a_la_venta": 930,
-    "articulos_catalogo_en": 6096,
-    "articulos_catalogo_es": 6096,
-    "productos_con_error_grave": 474,
+    "productos_a_la_venta": 919,
+    "articulos_catalogo_en": 6001,
+    "articulos_catalogo_es": 6001,
+    "productos_con_error_grave": 476,
     "excluidos_del_catalogo": 0,
     "tipos_de_error_grave": 2,
     "tipos_de_aviso": 1
@@ -47,8 +47,8 @@
     },
     "precio_distinto": {
       "gravedad": "grave",
-      "articulos": 6268,
-      "productos": 473,
+      "articulos": 6288,
+      "productos": 475,
       "ids": [
         "printful-357300009-black",
         "printful-357300009-white",
@@ -64,8 +64,10 @@
         "printful-351513427",
         "printful-351514660",
         "printful-351516227",
+        "printful-351528219",
         "printful-351972560",
         "printful-383200891-stone",
+        "printful-397235572-white-baby-blue",
         "printful-397235572-white-black",
         "printful-397235572-white-pink",
         "printful-397235572-white-red",
@@ -97,9 +99,7 @@
         "printful-353943023-faded-eucalyptus",
         "printful-353943023-faded-khaki",
         "printful-368164279-grey-triblend",
-        "printful-382447883",
-        "printful-383320103",
-        "printful-389620058-black"
+        "printful-382447883"
       ],
       "ejemplos": [
         {
@@ -185,9 +185,21 @@
         "tipo": "revision_redes",
         "detalle": "«Camiseta de Manga Larga Athletic Heather · Military Green» ya no está a la venta",
         "gravedad": "grave"
+      },
+      {
+        "cola": "2026-12-16-16",
+        "tipo": "revision_redes",
+        "detalle": "«Camisa Monogram Line Blanca» ya no está a la venta",
+        "gravedad": "grave"
+      },
+      {
+        "cola": "2026-12-16-16",
+        "tipo": "revision_redes",
+        "detalle": "«Tanga Golden Elegance» ya no está a la venta",
+        "gravedad": "grave"
       }
     ]
   },
   "excluir_feed": [],
-  "nota": "Demasiados productos con error grave a la vez (474): parece un fallo del generador, no se retira nada del catálogo hasta revisarlo."
+  "nota": "Demasiados productos con error grave a la vez (476): parece un fallo del generador, no se retira nada del catálogo hasta revisarlo."
 }
