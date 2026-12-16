@@ -1,24 +1,23 @@
 {
-  "fecha": "2026-12-14",
+  "fecha": "2026-12-16",
   "ultimo": {
-    "peso_index.html": 21534,
-    "peso_assets/app.js": 101338,
+    "peso_index.html": 22046,
+    "peso_assets/app.js": 108865,
     "peso_assets/style.css": 31294,
     "peso_assets/chat.js": 44335,
     "psi_fecha": null
   },
   "detalle": {
     "pesos_bytes": {
-      "index.html": 21534,
-      "assets/app.js": 101338,
+      "index.html": 22046,
+      "assets/app.js": 108865,
       "assets/style.css": 31294,
       "assets/chat.js": 44335
     },
     "psi": {},
     "psi_fecha": null,
     "avisos": [
-      "index.html ha crecido 56 % en 30 días (13 → 21 KB)",
-      "no pude medir PageSpeed (portada: HTTP 404: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=vie; shop: HTTP 404: <!DOCTYPE htm); se repite el próximo lunes"
+      "index.html ha crecido 60 % en 30 días (13 → 21 KB)"
     ]
   },
   "historico": [
@@ -77,6 +76,14 @@
       "peso_assets/chat.js": 44335,
       "psi_fecha": null,
       "fecha": "2026-12-14"
+    },
+    {
+      "peso_index.html": 22046,
+      "peso_assets/app.js": 108865,
+      "peso_assets/style.css": 31294,
+      "peso_assets/chat.js": 44335,
+      "psi_fecha": null,
+      "fecha": "2026-12-16"
     }
   ]
 }

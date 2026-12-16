@@ -1,12 +1,12 @@
 {
-  "fecha": "2026-12-14",
+  "fecha": "2026-12-16",
   "ultimo": {
-    "products_kb": 30662.7,
-    "data_kb": 41089.0,
-    "historiales_kb": 223.1,
-    "publicado_mb": 1133.04,
-    "repo_mb": 1153.19,
-    "archivos_data": 92,
+    "products_kb": 30895.7,
+    "data_kb": 41845.1,
+    "historiales_kb": 275.6,
+    "publicado_mb": 1151.53,
+    "repo_mb": 1171.72,
+    "archivos_data": 97,
     "crecimiento_alerta": 0,
     "lineas_recortadas": 0
   },
@@ -14,7 +14,7 @@
     "mayores": [
       {
         "archivo": "products.json",
-        "kb": 30662.7
+        "kb": 30895.7
       },
       {
         "archivo": "image_map.json",
@@ -22,31 +22,31 @@
       },
       {
         "archivo": "curador_cache.json",
-        "kb": 1006.1
+        "kb": 1006.5
       },
       {
         "archivo": "supplier_cache.json",
         "kb": 945.2
       },
       {
+        "archivo": "historial_precios.json",
+        "kb": 858.6
+      },
+      {
         "archivo": "index.json",
-        "kb": 852.4
+        "kb": 833.7
       },
       {
         "archivo": "store_analytics.json",
-        "kb": 805.2
+        "kb": 805.6
       },
       {
         "archivo": "imagen_lujo.json",
-        "kb": 750.0
-      },
-      {
-        "archivo": "historial_precios.json",
-        "kb": 610.8
+        "kb": 766.7
       },
       {
         "archivo": "panel.json",
-        "kb": 572.9
+        "kb": 585.8
       },
       {
         "archivo": "guias_tallas_cache.json",
@@ -114,6 +114,17 @@
       "crecimiento_alerta": 0,
       "lineas_recortadas": 0,
       "fecha": "2026-12-14"
+    },
+    {
+      "products_kb": 30895.7,
+      "data_kb": 41845.1,
+      "historiales_kb": 275.6,
+      "publicado_mb": 1151.53,
+      "repo_mb": 1171.72,
+      "archivos_data": 97,
+      "crecimiento_alerta": 0,
+      "lineas_recortadas": 0,
+      "fecha": "2026-12-16"
     }
   ]
 }
