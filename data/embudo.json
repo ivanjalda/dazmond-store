@@ -20,7 +20,7 @@
     "tasa_clic_a_venta": null,
     "intentos_sin_talla": 0,
     "dias_con_datos": 12,
-    "robots_30d": 805
+    "robots_30d": 806
   },
   "global_hoy": {
     "visitantes": 8,
@@ -59,14 +59,14 @@
       "ventas_30d": 0,
       "tasa_clic": 0.0
     },
-    "mujer/bolsos-carteras": {
-      "vistas": 10,
+    "decor": {
+      "vistas": 5,
       "clics_comprar": 0,
       "ventas_30d": 0,
       "tasa_clic": 0.0
     },
-    "decor": {
-      "vistas": 5,
+    "mujer/bolsos-carteras": {
+      "vistas": 10,
       "clics_comprar": 0,
       "ventas_30d": 0,
       "tasa_clic": 0.0
@@ -157,6 +157,18 @@
       "tasa_clic": 0.0,
       "tasa_compra": null
     },
+    "printful-350210408": {
+      "nombre": "Zapatilla Slip-On Grace Glide",
+      "seccion": "decor",
+      "vistas": 1,
+      "carritos": 0,
+      "clics_comprar": 0,
+      "ventas_30d": 0,
+      "vistas_7d": 1,
+      "clics_7d": 0,
+      "tasa_clic": 0.0,
+      "tasa_compra": null
+    },
     "printful-353285840": {
       "nombre": "Bolso cruzado emblema diamante",
       "seccion": "mujer/bolsos-carteras",
@@ -189,18 +201,6 @@
       "clics_comprar": 0,
       "ventas_30d": 0,
       "vistas_7d": 0,
-      "clics_7d": 0,
-      "tasa_clic": 0.0,
-      "tasa_compra": null
-    },
-    "printful-350210408": {
-      "nombre": "Zapatilla Slip-On Grace Glide",
-      "seccion": "decor",
-      "vistas": 1,
-      "carritos": 0,
-      "clics_comprar": 0,
-      "ventas_30d": 0,
-      "vistas_7d": 1,
       "clics_7d": 0,
       "tasa_clic": 0.0,
       "tasa_compra": null
@@ -447,7 +447,7 @@
     }
   },
   "claves_ambiguas": 201,
-  "actualizado": "2026-12-16 18:27 UTC",
+  "actualizado": "2026-12-16 19:55 UTC",
   "fecha": "2026-12-16",
   "alerta_pago": {
     "ultimo_aviso": "",
@@ -817,7 +817,7 @@
           0
         ]
       },
-      "robots": 231
+      "robots": 232
     }
   ]
 }
