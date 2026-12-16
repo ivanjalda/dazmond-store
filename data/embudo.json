@@ -10,8 +10,8 @@
     "min_clics_reforzar": 2
   },
   "global_30d": {
-    "visitantes": 146,
-    "sesiones": 148,
+    "visitantes": 147,
+    "sesiones": 149,
     "fichas": 86,
     "carritos": 0,
     "clics_comprar": 0,
@@ -20,11 +20,11 @@
     "tasa_clic_a_venta": null,
     "intentos_sin_talla": 0,
     "dias_con_datos": 12,
-    "robots_30d": 754
+    "robots_30d": 765
   },
   "global_hoy": {
-    "visitantes": 3,
-    "sesiones": 3,
+    "visitantes": 4,
+    "sesiones": 4,
     "fichas": 0,
     "carritos": 0,
     "pagar": 0,
@@ -145,6 +145,18 @@
       "tasa_clic": 0.0,
       "tasa_compra": null
     },
+    "shopify-short-daz-luxury-para-mujer-1": {
+      "nombre": "Shorts Ceñidos Solar Flare",
+      "seccion": "mujer/pantalones",
+      "vistas": 1,
+      "carritos": 0,
+      "clics_comprar": 0,
+      "ventas_30d": 0,
+      "vistas_7d": 0,
+      "clics_7d": 0,
+      "tasa_clic": 0.0,
+      "tasa_compra": null
+    },
     "printful-351511771": {
       "nombre": "Vestido Silhouette Cobalt Sketch",
       "seccion": "mujer/vestidos-monos-petos",
@@ -172,18 +184,6 @@
     "printful-351513069": {
       "nombre": "Vestido Silueta Midnight Stripe",
       "seccion": "mujer/vestidos-monos-petos",
-      "vistas": 1,
-      "carritos": 0,
-      "clics_comprar": 0,
-      "ventas_30d": 0,
-      "vistas_7d": 0,
-      "clics_7d": 0,
-      "tasa_clic": 0.0,
-      "tasa_compra": null
-    },
-    "shopify-short-daz-luxury-para-mujer-1": {
-      "nombre": "Shorts Ceñidos Solar Flare",
-      "seccion": "mujer/pantalones",
       "vistas": 1,
       "carritos": 0,
       "clics_comprar": 0,
@@ -435,7 +435,7 @@
     }
   },
   "claves_ambiguas": 201,
-  "actualizado": "2026-12-16 10:57 UTC",
+  "actualizado": "2026-12-16 12:17 UTC",
   "fecha": "2026-12-16",
   "alerta_pago": {
     "ultimo_aviso": "",
@@ -791,15 +791,15 @@
     },
     {
       "fecha": "2026-12-16",
-      "visitantes": 3,
-      "sesiones": 3,
-      "paginas": 3,
+      "visitantes": 4,
+      "sesiones": 4,
+      "paginas": 4,
       "fichas": 0,
       "carritos": 0,
       "pagar": 0,
       "intentos": 0,
       "prod": {},
-      "robots": 180
+      "robots": 191
     }
   ]
 }
