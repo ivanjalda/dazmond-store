@@ -1,25 +1,25 @@
 {
   "key": "",
   "owner": "891c8a9d330d7ced174a2a53929b4b26e365eca63e3fd0649e6c10ab07123735",
-  "updated": "2026-12-16 20:20 UTC",
+  "updated": "2026-12-16 21:39 UTC",
   "totals": {
     "catalogo": 2823,
-    "a_la_vista": 922,
-    "disenos_a_la_vista": 590,
-    "ocultos": 1901,
+    "a_la_vista": 935,
+    "disenos_a_la_vista": 593,
+    "ocultos": 1888,
     "ia_revisados": 2757,
     "ia_pendientes": 0,
-    "con_boton_de_pago": 922,
+    "con_boton_de_pago": 935,
     "sin_boton_de_pago": 0,
     "seccion_dudosa": 0,
     "ventas_30_dias": 0,
-    "visitas_30_dias": 3599,
+    "visitas_30_dias": 3607,
     "fotos_de_campana": 0
   },
   "reasons": {
     "Oculto": 290,
     "Vigilante": 2,
-    "Archivado": 709,
+    "Archivado": 696,
     "Ya no está en el proveedor": 100,
     "No es un producto (venía de Shopify)": 1,
     "Lo quitaste tú (AGOTADO)": 799
@@ -30,16 +30,16 @@
       "ocultos": 388
     },
     "Shopify": {
-      "visibles": 177,
-      "ocultos": 948
+      "visibles": 178,
+      "ocultos": 947
     },
     "InterestPrint": {
-      "visibles": 80,
-      "ocultos": 377
+      "visibles": 79,
+      "ocultos": 378
     },
     "Printful": {
-      "visibles": 581,
-      "ocultos": 188
+      "visibles": 594,
+      "ocultos": 175
     }
   },
   "guard": [
@@ -1513,7 +1513,7 @@
     },
     {
       "id": "shopify-pattern-pineapple-jpg-womens-all-over-print-hawaiian-shirt-model-t58-2made-in-queens",
-      "n": "Camisa Hawaiana Geométrica Rosa DAZ · Amarillo",
+      "n": "Camisa hawaiana calabaza halloween · Amarillo",
       "s": "Shopify",
       "img": "assets/products/shop/458d83f5ba389cc5c42e.jpg",
       "c": "mujer/camisas",
@@ -1522,7 +1522,7 @@
     },
     {
       "id": "shopify-seamless-pattern-based-on-traditional-asian-elements-paisley-119114329-jpg-womens-all-over-print-hawaiian-shirt-model-t58-2made-in-queens",
-      "n": "Camisa Hawaiana Geométrica Rosa DAZ · Multicolor",
+      "n": "Camisa hawaiana calabaza halloween · Multicolor",
       "s": "Shopify",
       "img": "assets/products/shop/ae106a1ffb8f71ca7de0.jpg",
       "c": "mujer/camisas",
@@ -1531,7 +1531,7 @@
     },
     {
       "id": "shopify-un-logo-de-diamante-en-negro-y-dorado-lujo-arte-simple-complejo-removebg-preview-womens-all-over-print-hawaiian-shirt-model-t58-2made-in-queens",
-      "n": "Camisa Hawaiana Geométrica Rosa DAZ · Multicolor",
+      "n": "Camisa hawaiana calabaza halloween · Multicolor",
       "s": "Shopify",
       "img": "assets/products/shop/d9cf55dc9b478cbd15f5.jpg",
       "c": "mujer/camisas",
@@ -1540,7 +1540,7 @@
     },
     {
       "id": "shopify-vector-doodle-space-seamless-pattern-planets-stars-moon-sun-729832183-jpg-womens-all-over-print-hawaiian-shirt-model-t58-2made-in-queens",
-      "n": "Camisa Hawaiana Geométrica Rosa DAZ · Blanco",
+      "n": "Camisa hawaiana calabaza halloween · Blanco",
       "s": "Shopify",
       "img": "assets/products/shop/ad06728e54e1cf3b770f.jpg",
       "c": "hombre/camisas",
@@ -1549,7 +1549,7 @@
     },
     {
       "id": "shopify-vintage-seamless-pattern-of-music-stave-notes-141460258-jpg-womens-all-over-print-hawaiian-shirt-model-t58-2made-in-queens",
-      "n": "Camisa Hawaiana Geométrica Rosa DAZ · Beige",
+      "n": "Camisa hawaiana calabaza halloween · Beige",
       "s": "Shopify",
       "img": "assets/products/shop/7f3de926248c7367b3ff.jpg",
       "c": "mujer/camisas",
@@ -6151,6 +6151,15 @@
       "n": "Body Never Define Me",
       "s": "InterestPrint",
       "img": "assets/products/interestprint-design-womens-square-neck-long-sleeve-bodysuit-1-4.webp",
+      "c": "mujer/vestidos-monos-petos",
+      "pr": 22.99,
+      "why": "Archivado: calidad"
+    },
+    {
+      "id": "interestprint-design-womens-square-neck-long-sleeve-bodysuit-2",
+      "n": "Body Never Define Me",
+      "s": "InterestPrint",
+      "img": "assets/products/interestprint-design-womens-square-neck-long-sleeve-bodysuit-2-4.webp",
       "c": "mujer/vestidos-monos-petos",
       "pr": 22.99,
       "why": "Archivado: calidad"
@@ -11205,6 +11214,15 @@
       "why": "Archivado: calidad"
     },
     {
+      "id": "shopify-watercolor-hand-drawn-flowers-of-sakura-on-white-background-seamless-393637981-jpg-womens-all-over-print-hawaiian-shirt-model-t58-2made-in-queens",
+      "n": "Camisa Hawaiana Geométrica Rosa DAZ · Blanco y Rosa",
+      "s": "Shopify",
+      "img": "assets/products/shop/985f4b772c00d1129665.jpg",
+      "c": "mujer/camisas",
+      "pr": 37.99,
+      "why": "Archivado: calidad"
+    },
+    {
       "id": "interestprint-design-womens-sleeveless-v-neck-belted-dress",
       "n": "Vestido Midi Cinturon Geometrico · Blanco",
       "s": "InterestPrint",
@@ -11322,15 +11340,6 @@
       "why": "Archivado: calidad"
     },
     {
-      "id": "printful-351513427",
-      "n": "Vestido Silueta Contour Waves",
-      "s": "Printful",
-      "img": "https://files.cdn.printful.com/files/040/040694068d4525790a2e742c3a48f335_preview.png",
-      "c": "mujer/vestidos-monos-petos",
-      "pr": 42.99,
-      "why": "Archivado: calidad"
-    },
-    {
       "id": "printful-351513587",
       "n": "Vestido Ombré Golden Onyx",
       "s": "Printful",
@@ -11353,15 +11362,6 @@
       "n": "Vestido Velocity Pure",
       "s": "Printful",
       "img": "https://files.cdn.printful.com/files/8c2/8c2ccaa245225275602881b4c7863b8e_preview.png",
-      "c": "mujer/vestidos-monos-petos",
-      "pr": 42.99,
-      "why": "Archivado: calidad"
-    },
-    {
-      "id": "printful-351514660",
-      "n": "Vestido Tactical Voltage",
-      "s": "Printful",
-      "img": "https://files.cdn.printful.com/files/459/45926c2690dfc68fdc81ecedfa0a83b3_preview.png",
       "c": "mujer/vestidos-monos-petos",
       "pr": 42.99,
       "why": "Archivado: calidad"
@@ -11400,60 +11400,6 @@
       "img": "https://files.cdn.printful.com/files/56a/56a2e22738c7cd4c04905839b2a333db_preview.png",
       "c": "mujer/vestidos-monos-petos",
       "pr": 42.99,
-      "why": "Archivado: calidad"
-    },
-    {
-      "id": "printful-351528219",
-      "n": "Vestido Starlight Night",
-      "s": "Printful",
-      "img": "https://files.cdn.printful.com/files/b46/b463840ccc2644f8ea44dc473a4366dd_preview.png",
-      "c": "mujer/vestidos-monos-petos",
-      "pr": 42.99,
-      "why": "Archivado: calidad"
-    },
-    {
-      "id": "printful-397235572-white-baby-blue",
-      "n": "Camiseta raglán microcanalé DAZ Luxury · White/Baby Blue",
-      "s": "Printful",
-      "img": "https://files.cdn.printful.com/files/49c/49c52be39661b6c0bd79959e51f0af0e_preview.png",
-      "c": "mujer/camisetas-blusas-tops",
-      "pr": 35.99,
-      "why": "Archivado: calidad"
-    },
-    {
-      "id": "printful-397235572-white-black",
-      "n": "Camiseta raglán microcanalé DAZ Luxury · White/Black",
-      "s": "Printful",
-      "img": "https://files.cdn.printful.com/files/4cf/4cffbb7e990376ab5b0b9460cb3c72c2_preview.png",
-      "c": "mujer/camisetas-blusas-tops",
-      "pr": 35.99,
-      "why": "Archivado: calidad"
-    },
-    {
-      "id": "printful-397235572-white-pink",
-      "n": "Camiseta raglán microcanalé DAZ Luxury · White/Pink",
-      "s": "Printful",
-      "img": "https://files.cdn.printful.com/files/4f8/4f8cd79311056e5aca74fd0c2c347e7f_preview.png",
-      "c": "mujer/camisetas-blusas-tops",
-      "pr": 35.99,
-      "why": "Archivado: calidad"
-    },
-    {
-      "id": "printful-397235572-white-red",
-      "n": "Camiseta raglán microcanalé DAZ Luxury · White/Red",
-      "s": "Printful",
-      "img": "https://files.cdn.printful.com/files/bd9/bd9a893ea74ad266f6b0e7ee023751cb_preview.png",
-      "c": "mujer/camisetas-blusas-tops",
-      "pr": 35.99,
-      "why": "Archivado: calidad"
-    },
-    {
-      "id": "printful-397235572-white-true-royal",
-      "n": "Camiseta raglán microcanalé DAZ Luxury · White /True Royal",
-      "s": "Printful",
-      "img": "https://files.cdn.printful.com/files/d5f/d5f60dac36d5ebc264b51c02101739a8_preview.png",
-      "c": "mujer/camisetas-blusas-tops",
-      "pr": 35.99,
       "why": "Archivado: calidad"
     },
     {
@@ -11583,15 +11529,6 @@
       "why": "Lo quitaste tú (AGOTADO)"
     },
     {
-      "id": "shopify-doodle-rose-flower-cats-jpg-lace-low-cut-backless-cami-pajama-dress-model-d72",
-      "n": "Vestido de pijama con encaje · Blanco",
-      "s": "Shopify",
-      "img": "assets/products/shop/ea31bdded5f487a5fbc2.jpg",
-      "c": "mujer/batas-pijamas",
-      "pr": 28.99,
-      "why": "Archivado: calidad"
-    },
-    {
       "id": "shopify-leopard-pattern-jpg-lace-low-cut-backless-cami-pajama-dress-model-d72",
       "n": "Vestido lencero de pijama con encaje · Leopard Print And Black",
       "s": "Shopify",
@@ -11607,51 +11544,6 @@
       "img": "https://files.cdn.printful.com/files/f7c/f7cecbbaa454d5b61b01dd2f79448257_preview.png",
       "c": "mujer/bolsos-carteras",
       "pr": 41.99,
-      "why": "Archivado: calidad"
-    },
-    {
-      "id": "printful-374546510-blue-triblend",
-      "n": "Camiseta Triblend Gris Athletic · Blue Triblend",
-      "s": "Printful",
-      "img": "https://files.cdn.printful.com/files/31e/31ef0299893c8c92b15d125861afd32a_preview.png",
-      "c": "hombre/camiseta",
-      "pr": 39.99,
-      "why": "Archivado: calidad"
-    },
-    {
-      "id": "printful-374546510-clay-triblend",
-      "n": "Camiseta Triblend Gris Athletic · Clay Triblend",
-      "s": "Printful",
-      "img": "https://files.cdn.printful.com/files/185/185552fa1fc076d47896b294954387e0_preview.png",
-      "c": "hombre/camiseta",
-      "pr": 39.99,
-      "why": "Archivado: calidad"
-    },
-    {
-      "id": "printful-374546510-purple-triblend",
-      "n": "Camiseta Triblend Gris Athletic · Purple Triblend",
-      "s": "Printful",
-      "img": "https://files.cdn.printful.com/files/b17/b17bc3deb9751846e3295b6a94d7c36e_preview.png",
-      "c": "hombre/camiseta",
-      "pr": 39.99,
-      "why": "Archivado: calidad"
-    },
-    {
-      "id": "printful-374546510-red-triblend",
-      "n": "Camiseta Triblend Gris Athletic · Red Triblend",
-      "s": "Printful",
-      "img": "https://files.cdn.printful.com/files/658/658080e17cce1b6035cb74670cdc6296_preview.png",
-      "c": "mujer/camisetas-blusas-tops",
-      "pr": 39.99,
-      "why": "Archivado: calidad"
-    },
-    {
-      "id": "printful-374546510-solid-black-triblend",
-      "n": "Camiseta Triblend Gris Athletic · Solid Black Triblend",
-      "s": "Printful",
-      "img": "https://files.cdn.printful.com/files/7f0/7f0decbf30c52c5c7166413188a971b4_preview.png",
-      "c": "hombre/camiseta",
-      "pr": 39.99,
       "why": "Archivado: calidad"
     },
     {
@@ -11854,7 +11746,7 @@
     },
     {
       "id": "shopify-496005076-seamless-halloween-pattern-with-pumpkin-and-owls-on-turquoise-grunge-retro-background-jpg-womens-all-over-print-hawaiian-shirt-model-t58-2made-in-queens",
-      "n": "Camisa Hawaiana Geométrica Rosa DAZ · Verde",
+      "n": "Camisa hawaiana calabaza halloween · Verde",
       "s": "Shopify",
       "img": "assets/products/shop/82cf22a992c9f76beeea.jpg",
       "c": "mujer/camisas",
@@ -11863,7 +11755,7 @@
     },
     {
       "id": "shopify-african-ethnic-seamless-pattern-abstract-textured-background-with-african-animals-277270553-jpg-womens-all-over-print-hawaiian-shirt-model-t58-2made-in-queens",
-      "n": "Camisa Hawaiana Geométrica Rosa DAZ · Multicolor",
+      "n": "Camisa hawaiana calabaza halloween · Multicolor",
       "s": "Shopify",
       "img": "assets/products/shop/146f3310bef328cae899.jpg",
       "c": "hombre/camisas",
@@ -11872,7 +11764,7 @@
     },
     {
       "id": "shopify-blue-notes-jpg-womens-all-over-print-hawaiian-shirt-model-t58-2made-in-queens",
-      "n": "Camisa Hawaiana Geométrica Rosa DAZ · Blanco",
+      "n": "Camisa hawaiana calabaza halloween · Blanco",
       "s": "Shopify",
       "img": "assets/products/shop/88a2877b393219d20e03.jpg",
       "c": "mujer/camisas",
@@ -11899,7 +11791,7 @@
     },
     {
       "id": "shopify-music-notes-abstract-jpg-womens-all-over-print-hawaiian-shirt-model-t58-2made-in-queens",
-      "n": "Camisa Hawaiana Geométrica Rosa DAZ · White And Black",
+      "n": "Camisa hawaiana calabaza halloween · White And Black",
       "s": "Shopify",
       "img": "assets/products/shop/f5c281e1181239f8f404.jpg",
       "c": "mujer/camisas",
@@ -11908,7 +11800,7 @@
     },
     {
       "id": "shopify-shutterstock-639812614-jpg-womens-all-over-print-hawaiian-shirt-model-t58-2made-in-queens",
-      "n": "Camisa Hawaiana Geométrica Rosa DAZ · Black And White",
+      "n": "Camisa hawaiana calabaza halloween · Black And White",
       "s": "Shopify",
       "img": "assets/products/shop/4b570e3d5430834b602f.jpg",
       "c": "mujer/camisas",
@@ -11917,7 +11809,7 @@
     },
     {
       "id": "shopify-un-diamante-con-fondo-blanco-y-lineas-negras-3-removebg-preview-womens-all-over-print-hawaiian-shirt-model-t58-2made-in-queens",
-      "n": "Camisa Hawaiana Geométrica Rosa DAZ · Blanco",
+      "n": "Camisa hawaiana calabaza halloween · Blanco",
       "s": "Shopify",
       "img": "assets/products/shop/d46cb21b10f9cd5f361e.jpg",
       "c": "mujer/camisas",
@@ -11926,7 +11818,7 @@
     },
     {
       "id": "shopify-unicorn-colours-galaxy-universe-print-jpg-womens-all-over-print-hawaiian-shirt-model-t58-2made-in-queens",
-      "n": "Camisa Hawaiana Geométrica Rosa DAZ · Multicolor",
+      "n": "Camisa hawaiana calabaza halloween · Multicolor",
       "s": "Shopify",
       "img": "assets/products/shop/1b9484c488aca6fd9332.jpg",
       "c": "mujer/camisas",
@@ -12085,15 +11977,6 @@
       "c": "hombre/camiseta",
       "pr": 39.99,
       "why": "Archivado: imagen"
-    },
-    {
-      "id": "shopify-design-womens-seamless-bramade-in-usa",
-      "n": "Sujetador sin costuras esencial negro · Negro",
-      "s": "Shopify",
-      "img": "assets/products/shop/e842cea3b05b0a8e425a.jpg",
-      "c": "mujer/ropa-interior",
-      "pr": 30.99,
-      "why": "Archivado: calidad"
     },
     {
       "id": "printful-337184187-faded-eucalyptus",
@@ -17296,18 +17179,18 @@
     "CSV leído: telegram.csv",
     "Printify: 234 piezas leídas",
     "Printful: 769 piezas (0 actualizadas ahora)",
-    "⏱ lectura de proveedores: 22 s",
-    "Productos en catálogo: 2823 · a la vista: 924 · archivados: 1609",
+    "⏱ lectura de proveedores: 24 s",
+    "Productos en catálogo: 2823 · a la vista: 937 · archivados: 1596",
     "⏱ catálogo, precios y limpieza: 0 s",
     "Stripe: ventas leídas de 0 productos",
     "Firebase: visitas leídas de 2675 piezas",
-    "⏱ ventas, visitas y cupones: 3 s",
-    "Campaña activa: gala-invierno · 511 ofertas · 24 regalos",
+    "⏱ ventas, visitas y cupones: 4 s",
+    "Campaña activa: gala-invierno · 524 ofertas · 24 regalos",
     "⏱ revisión con IA: 0 s",
     "⏱ vigilante: 0 s",
     "⏱ estudio de fotos: 0 s",
-    "Stripe: 14 productos con enlace de pago nuevo en esta hora",
-    "⏱ enlaces de pago: 3 s",
+    "Stripe: 1 productos con enlace de pago nuevo en esta hora",
+    "⏱ enlaces de pago: 0 s",
     "Cambio actualizado: 1 USD = 0.9342 EUR",
     "Listo."
   ]

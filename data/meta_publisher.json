@@ -79,7 +79,7 @@
     "2026-12-15-22",
     "2026-12-16-1",
     "2026-12-16-13",
-    "2026-12-16-19"
+    "2026-12-16-22"
   ],
   "used": [
     "printful-345759651",
@@ -313,9 +313,9 @@
     "shopify-falda-daz-art-para-mujer",
     "shopify-falda-daz-premium-art-para-mujer",
     "printful-350347768-grill",
-    "interestprint-design-mens-double-breasted-coat",
-    "interestprint-design-mens-double-breasted-coat-1",
-    "interestprint-design-mens-double-breasted-coat-3"
+    "interestprint-design-mens-double-breasted-coat-4",
+    "printful-348134135-birch",
+    "shopify-zapatillas-de-cana-alta-dazmond-art-negro"
   ],
   "log": [
     {
@@ -1121,16 +1121,16 @@
       "facebook_error": "{\"error\":{\"message\":\"Error validating access token: Sessions for the user are not allowed because the user is not a confirmed user.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":464,\"fbtrace_id\":\"AK31OqyDGVyDxKJSiXd_hVJ\"}}"
     },
     {
-      "slot": "2026-12-16-19",
+      "slot": "2026-12-16-22",
       "ids": [
-        "interestprint-design-mens-double-breasted-coat",
-        "interestprint-design-mens-double-breasted-coat-1",
-        "interestprint-design-mens-double-breasted-coat-3"
+        "interestprint-design-mens-double-breasted-coat-4",
+        "printful-348134135-birch",
+        "shopify-zapatillas-de-cana-alta-dazmond-art-negro"
       ],
-      "instagram_error": "{\"error\":{\"message\":\"Error validating access token: Sessions for the user are not allowed because the user is not a confirmed user.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":464,\"fbtrace_id\":\"AZzmEsZQr7AFQ6ZZTVSj4LG\"}}",
-      "facebook_error": "{\"error\":{\"message\":\"Error validating access token: Sessions for the user are not allowed because the user is not a confirmed user.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":464,\"fbtrace_id\":\"AnFhNnkEY6VDg_Jqxlr3mle\"}}"
+      "instagram_error": "{\"error\":{\"message\":\"Error validating access token: Sessions for the user are not allowed because the user is not a confirmed user.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":464,\"fbtrace_id\":\"AfS2j0LMAU0N1S-zi546KdQ\"}}",
+      "facebook_error": "{\"error\":{\"message\":\"Error validating access token: Sessions for the user are not allowed because the user is not a confirmed user.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":464,\"fbtrace_id\":\"AtRRRHlRkEfqa1qDbR3kyHI\"}}"
     }
   ],
-  "last_ts": 1797455601.4480305,
+  "last_ts": 1797460376.626513,
   "last_err": "instagram_error: {\"error\":{\"message\":\"Error validating access token: Sessions for the user are not allowed because the user is not a confirmed user.\",\"code\":190,\"type\"; facebook_error: {\"error\":{\"message\":\"Error validating access token: Sessions for the user are not allowed because the user is not a confirmed user.\",\"type\":\"OAuthExce"
 }

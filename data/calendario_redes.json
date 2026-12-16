@@ -1020,49 +1020,52 @@
       ],
       "razon": "colección con página propia"
     },
-    "2026-12-16-19": {
-      "clave": "coleccion:blue-clothing-women",
+    "2026-12-16-22": {
+      "clave": "coleccion:white-dresses-women",
       "tipo": "coleccion",
       "temporada": "",
-      "titulo_en": "Blue Clothing for Women",
-      "titulo_es": "Ropa azul de mujer",
-      "url_en": "/collections/blue-clothing-women/",
-      "url_es": "/colecciones/ropa-azul-mujer/",
+      "titulo_en": "Women's White Dresses",
+      "titulo_es": "Vestidos blancos de mujer",
+      "url_en": "/collections/white-dresses-women/",
+      "url_es": "/colecciones/vestidos-blancos-mujer/",
       "ids": [
-        "shopify-design-cheerleading-uniform-lyq62-3",
-        "shopify-design-women-long-sleeve-blouse-3",
-        "printful-359397315-blue-jean",
-        "printful-358048607-pigment-light-blue",
-        "printful-368904495-solid-baby-blue-blend",
-        "shopify-design-womens-swimsuit-set-made-in-usa-azul-profundo",
-        "shopify-design-swimsuit-set-front-side-printingmade-in-usa-azul-medio-profundo"
+        "shopify-design-womens-long-sleeve-dress",
+        "interestprint-design-womens-halter-backless-maxi-dress-with-waist-bow-cutout",
+        "shopify-design-long-sleeve-high-neck-long-dress-1",
+        "shopify-design-v-neck-three-quarter-sleeve-dress",
+        "shopify-design-v-neck-three-quarter-sleeve-dress-1",
+        "printful-351513427",
+        "printful-351514660",
+        "printful-351528219",
+        "printful-337543998"
       ],
       "razon": "colección con página propia"
     },
-    "2026-12-16-22": {
-      "clave": "coleccion:green-clothing-men",
-      "tipo": "coleccion",
-      "temporada": "",
-      "titulo_en": "Green Clothing for Men",
-      "titulo_es": "Ropa verde de hombre",
-      "url_en": "/collections/green-clothing-men/",
-      "url_es": "/colecciones/ropa-verde-hombre/",
+    "2026-12-17-1": {
+      "clave": "guia:christmas:home-decor",
+      "tipo": "guia",
+      "temporada": "christmas",
+      "titulo_en": "Christmas home decor gifts",
+      "titulo_es": "Regalos de decoración para el hogar para Navidad",
+      "url_en": "/gifts/christmas-home-decor-gifts/",
+      "url_es": "/regalos/regalos-de-decoracion-para-el-hogar-para-navidad/",
       "ids": [
-        "shopify-camisa-un-logo-de-diamante-en-negro-y-dorado-lujo-arte-simple-removebg-preview-mens-crinkle-short-sleeve-shirt",
-        "printful-355648860-dark-army-green",
-        "printful-345652771-bottle-green",
-        "printful-359396971-light-green",
-        "shopify-sudaderaun-logo-de-diamante-en-negro-y-dorado-lujo-removebg-preview-high-neck-pullover-hoodie-for-men-model-h24",
-        "printful-345440561-forest-green",
-        "printful-345660622-forest-green",
-        "printful-368696860-forest-green",
-        "printful-383200450-military-green",
-        "shopify-abstract-colorful-art-jpg-mens-blazer-model-h64",
-        "printful-382723410-forest-green",
-        "printful-345638355-forest-green",
-        "printful-382667910"
+        "printify-6b18a57c376416e7e3089f93",
+        "printify-6b18a56f7f492c808604d271",
+        "shopify-copa-de-vino-sin-tallo-11-75-oz",
+        "shopify-vaso-de-chupito-daz-1-5-oz",
+        "shopify-vaso-de-whisky",
+        "shopify-copa-de-vino-12-oz",
+        "printful-350465229",
+        "printful-357199592",
+        "printful-380925198",
+        "printful-350210408",
+        "printful-350451408",
+        "printful-382734259",
+        "printful-350468176-black",
+        "printful-350464341"
       ],
-      "razon": "colección con página propia"
+      "razon": "guía de temporada con página propia"
     }
   },
   "dias": {
@@ -1109,9 +1112,15 @@
       "sin_tema": 0
     },
     "2026-12-16": {
-      "temas": 6,
+      "temas": 5,
       "guias": 0,
-      "colecciones": 6,
+      "colecciones": 5,
+      "sin_tema": 0
+    },
+    "2026-12-17": {
+      "temas": 1,
+      "guias": 1,
+      "colecciones": 0,
       "sin_tema": 0
     }
   },
