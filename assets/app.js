@@ -65,7 +65,7 @@
       b_top1: 'Nº 1 en Ventas', b_bestseller: 'Más vendido', b_lowstock: 'Pocas unidades disponibles', b_hot: 'Alta demanda', b_new: 'Novedad',
       secure: 'Pago 100 % seguro', more: 'Ver más piezas', sub_gift: 'Únete y recibe un {n} % de regalo en tu primera compra.', cookie_t: 'Usamos analítica para entender qué piezas gustan más y mejorar la tienda. ¿Nos lo permites?', accept: 'Aceptar', reject: 'Rechazar', until: 'Hasta el', gifts: 'Selección de regalos', offers_t: 'La selección de la campaña', view_all: 'Ver toda la selección', men_cta: 'Descubrir Hombre', women_cta: 'Descubrir Mujer',
       d_make: 'Detalles de confección', d_guide: 'Guía de tallas y cómo medirte',
-      g_unit: 'Unidades', g_size: 'Talla', g_both: 'Medidas en centímetros y pulgadas. En piezas hechas a medida es normal una pequeña variación.',
+      g_unit: 'Unidades', g_size: 'Talla', g_both: 'Medidas en centímetros y pulgadas. En piezas hechas bajo pedido es normal una pequeña variación.',
       g_body: 'Medidas del cuerpo: compáralas con las tuyas.', g_garment: 'Medidas de la prenda. Si prefieres un ajuste holgado, elige la talla mayor.',
       how_t: 'Cómo medirte', how_tip: 'Usa una cinta métrica flexible, sobre ropa ligera, sin apretar. Si dudas entre dos tallas, elige la mayor para un ajuste cómodo.',
       how_chest: 'Pecho: rodea con la cinta la parte más ancha del pecho, por debajo de las axilas y por la espalda. Mantenla recta y ajustada, sin apretar.',

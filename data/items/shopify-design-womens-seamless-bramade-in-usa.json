@@ -48,7 +48,7 @@
  "needs_studio": true,
  "page": true,
  "price_usd": 30.99,
- "rank": 95,
+ "rank": 508,
  "shipping_usd": 8.0,
  "shipping_worst_usd": 12.8,
  "shop_category": "Ropa y accesorios > Prendas de vestir > Lencería > Sujetadores",
@@ -68,6 +68,147 @@
    "Largo del tirante",
    "Altura de copa"
   ],
+  "norm": {
+   "alias": [
+    [],
+    [],
+    [],
+    []
+   ],
+   "body": false,
+   "cols": [
+    {
+     "cm": [
+      [
+       58.0,
+       58.0
+      ],
+      [
+       62.0,
+       62.0
+      ],
+      [
+       66.0,
+       66.0
+      ],
+      [
+       70.0,
+       70.0
+      ]
+     ],
+     "en": "Chest",
+     "es": "Pecho",
+     "in": [
+      [
+       22.8,
+       22.8
+      ],
+      [
+       24.4,
+       24.4
+      ],
+      [
+       26.0,
+       26.0
+      ],
+      [
+       27.6,
+       27.6
+      ]
+     ],
+     "k": "chest"
+    },
+    {
+     "cm": [
+      [
+       20.5,
+       20.5
+      ],
+      [
+       21.5,
+       21.5
+      ],
+      [
+       22.5,
+       22.5
+      ],
+      [
+       23.5,
+       23.5
+      ]
+     ],
+     "en": "Length",
+     "es": "Largo",
+     "in": [
+      [
+       8.1,
+       8.1
+      ],
+      [
+       8.5,
+       8.5
+      ],
+      [
+       8.9,
+       8.9
+      ],
+      [
+       9.3,
+       9.3
+      ]
+     ],
+     "k": "length"
+    },
+    {
+     "cm": [
+      [
+       17.0,
+       17.0
+      ],
+      [
+       18.0,
+       18.0
+      ],
+      [
+       19.0,
+       19.0
+      ],
+      [
+       20.0,
+       20.0
+      ]
+     ],
+     "en": "Cup Height",
+     "es": "Altura de copa",
+     "in": [
+      [
+       6.7,
+       6.7
+      ],
+      [
+       7.1,
+       7.1
+      ],
+      [
+       7.5,
+       7.5
+      ],
+      [
+       7.9,
+       7.9
+      ]
+     ],
+     "k": "other"
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "v": 1
+  },
   "notes_en": "Manual measurement may exist 1-2cm difference. Please check and compare the size carefully before buying!",
   "notes_es": "La medición manual puede presentar una diferencia de 1-2 cm. Por favor, compruebe y compare la talla cuidadosamente antes de comprar.",
   "rows": [
@@ -100,6 +241,7 @@
     "20cm / 7.9in"
    ]
   ],
+  "source": "proveedor",
   "unit": "cm / in"
  },
  "size_guide": [
