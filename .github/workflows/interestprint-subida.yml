@@ -1,0 +1,46 @@
+name: InterestPrint DAZMOND (30 productos nuevos al día)
+
+# Crea cada día los 30 siguientes productos de designs/interestprint/plan_interestprint.csv en InterestPrint.
+# Solo diseños de esta marca. Lo creado queda en designs/interestprint/subidos.json (nunca se repite).
+# No toca Stripe ni pagos. Las llaves nunca se imprimen.
+on:
+  schedule:
+    - cron: "17 7 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: interestprint-subida
+  cancel-in-progress: false
+
+jobs:
+  subir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      INTERESTPRINT_APPKEY: ${{ secrets.INTERESTPRINT_APPKEY }}
+      INTERESTPRINT_APPSECRET: ${{ secrets.INTERESTPRINT_APPSECRET }}
+      INTERESTPRINT_STOREID: ${{ secrets.INTERESTPRINT_STOREID }}
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Crear los 30 siguientes productos
+        run: python scripts/interestprint_subida.py --max 30
+      - name: Guardar lo creado
+        run: |
+          git config user.name "dazmond-bot"
+          git config user.email "dazmond-bot@users.noreply.github.com"
+          git add designs/interestprint/subidos.json
+          git diff --cached --quiet && exit 0
+          git commit -m "InterestPrint: productos creados hoy"
+          for i in 1 2 3 4 5; do
+            git pull --rebase -X theirs -q && git push && break
+            git rebase --abort 2>/dev/null || true
+            sleep $((i*7))
+          done
