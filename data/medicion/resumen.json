@@ -1,11 +1,11 @@
 {
-  "actualizado": "2026-12-16 03:05 UTC",
+  "actualizado": "2026-12-16 03:36 UTC",
   "desde": "20261205",
   "hoy": {
-    "visitantes": 0,
-    "visitantes_nuevos": 0,
-    "sesiones": 0,
-    "paginas": 0,
+    "visitantes": 1,
+    "visitantes_nuevos": 1,
+    "sesiones": 1,
+    "paginas": 1,
     "fichas": 0,
     "carritos": 0,
     "pagar_web": 0,
@@ -13,19 +13,27 @@
     "sesiones_con_ficha": 0,
     "sesiones_con_carrito": 0,
     "sesiones_con_pagar": 0,
-    "procedencia": {},
-    "dispositivo": {},
-    "idioma": {},
-    "zona_horaria": {},
+    "procedencia": {
+      "directo": 1
+    },
+    "dispositivo": {
+      "ordenador": 1
+    },
+    "idioma": {
+      "en": 1
+    },
+    "zona_horaria": {
+      "America/New_York": 1
+    },
     "productos_mas_vistos": [],
     "productos_en_carrito": [],
     "productos_a_pagar": []
   },
   "ultimos_7_dias": {
-    "visitantes": 38,
-    "visitantes_nuevos": 38,
-    "sesiones": 38,
-    "paginas": 42,
+    "visitantes": 39,
+    "visitantes_nuevos": 39,
+    "sesiones": 39,
+    "paginas": 43,
     "fichas": 9,
     "carritos": 0,
     "pagar_web": 0,
@@ -34,18 +42,18 @@
     "sesiones_con_carrito": 0,
     "sesiones_con_pagar": 0,
     "procedencia": {
-      "directo": 33,
+      "directo": 34,
       "facebook": 5
     },
     "dispositivo": {
-      "ordenador": 29,
+      "ordenador": 30,
       "movil": 9
     },
     "idioma": {
-      "en": 38
+      "en": 39
     },
     "zona_horaria": {
-      "America/New_York": 23,
+      "America/New_York": 24,
       "America/Los_Angeles": 9,
       "UTC": 3,
       "Asia/Shanghai": 3
@@ -56,11 +64,7 @@
         1
       ],
       [
-        "Sudadera DAZ Negro · Heather Grey",
-        1
-      ],
-      [
-        "Cojín Crest Medallion",
+        "Taza Diamond Plaque",
         1
       ],
       [
@@ -68,7 +72,15 @@
         1
       ],
       [
-        "Pantalón Sastre Colección Privada",
+        "Cojín Crest Medallion",
+        1
+      ],
+      [
+        "Vestido Midi Estampado DAZ",
+        1
+      ],
+      [
+        "Sudadera DAZ Negro · Heather Grey",
         1
       ],
       [
@@ -80,11 +92,7 @@
         1
       ],
       [
-        "Vestido Midi Estampado DAZ",
-        1
-      ],
-      [
-        "Taza Diamond Plaque",
+        "Pantalón Sastre Colección Privada",
         1
       ]
     ],
