@@ -32,7 +32,6 @@
  "available": true,
  "badge": null,
  "categories": [
-  "hombre/camiseta",
   "mujer/camisetas-blusas-tops"
  ],
  "cats_curador": "2026-12-15",
@@ -53,7 +52,7 @@
   "hombre/camiseta",
   "mujer/camisetas-blusas-tops"
  ],
- "gender": "unisex",
+ "gender": "women",
  "hidden": false,
  "id": "printful-374546510-clay-triblend",
  "img_checked": "2026-12-16",
@@ -72,9 +71,10 @@
   "campaign": "gala-invierno",
   "ends": "2026-12-31",
   "payment_link": "https://buy.stripe.com/4gM3cw1IM3akduSbCK1h842",
-  "pct": 7,
+  "pct": null,
   "price_usd": 37.0,
-  "ref_price_usd": 39.99
+  "ref_price_usd": null,
+  "sin_tachado": true
  },
  "page": true,
  "price_usd": 39.99,

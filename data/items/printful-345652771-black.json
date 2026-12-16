@@ -33,8 +33,7 @@
  "available": true,
  "badge": null,
  "categories": [
-  "hombre/chandal-sudaderas",
-  "mujer/chaqueta-sudadera-sueter"
+  "hombre/chandal-sudaderas"
  ],
  "cats_curador": "2026-12-15",
  "cg": "printful-345652771",
@@ -55,7 +54,7 @@
   "hombre/chandal-sudaderas",
   "mujer/chaqueta-sudadera-sueter"
  ],
- "gender": "unisex",
+ "gender": "men",
  "hidden": false,
  "id": "printful-345652771-black",
  "img_checked": "2026-12-08",
@@ -74,9 +73,10 @@
   "campaign": "gala-invierno",
   "ends": "2026-12-31",
   "payment_link": "https://buy.stripe.com/3cI8wQdru3akfD036e1h93V",
-  "pct": 6,
+  "pct": null,
   "price_usd": 60.0,
-  "ref_price_usd": 63.99
+  "ref_price_usd": null,
+  "sin_tachado": true
  },
  "page": true,
  "price_usd": 63.99,

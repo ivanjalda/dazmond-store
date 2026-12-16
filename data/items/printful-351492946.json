@@ -22,8 +22,7 @@
  "available": true,
  "badge": null,
  "categories": [
-  "hombre/camiseta",
-  "mujer/camisetas-blusas-tops"
+  "hombre/camiseta"
  ],
  "cats_curador": "2026-12-15",
  "cg": "printful-351492946",
@@ -44,7 +43,7 @@
   "hombre/camiseta",
   "mujer/camisetas-blusas-tops"
  ],
- "gender": "unisex",
+ "gender": "men",
  "hidden": false,
  "id": "printful-351492946",
  "img_checked": "2026-12-09",
@@ -63,9 +62,10 @@
   "campaign": "gala-invierno",
   "ends": "2026-12-31",
   "payment_link": "https://buy.stripe.com/bJe7sMgDG9yI1MabCK1ha3r",
-  "pct": 6,
+  "pct": null,
   "price_usd": 34.0,
-  "ref_price_usd": 35.99
+  "ref_price_usd": null,
+  "sin_tachado": true
  },
  "page": true,
  "price_usd": 35.99,

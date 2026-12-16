@@ -22,8 +22,7 @@
  "available": true,
  "badge": null,
  "categories": [
-  "hombre/chandal-sudaderas",
-  "mujer/chaqueta-sudadera-sueter"
+  "hombre/chandal-sudaderas"
  ],
  "cats_curador": "2026-12-15",
  "cg": "printful-355658645",
@@ -44,7 +43,7 @@
   "hombre/chandal-sudaderas",
   "mujer/chaqueta-sudadera-sueter"
  ],
- "gender": "unisex",
+ "gender": "men",
  "hidden": false,
  "id": "printful-355658645",
  "img_checked": "2026-12-09",
@@ -63,13 +62,14 @@
   "campaign": "gala-invierno",
   "ends": "2026-12-31",
   "payment_link": "https://buy.stripe.com/00w28sbjmbGQcqO6iq1hb25",
-  "pct": 5,
+  "pct": null,
   "price_usd": 74.0,
-  "ref_price_usd": 77.99
+  "ref_price_usd": null,
+  "sin_tachado": true
  },
  "page": true,
  "price_usd": 77.99,
- "rank": 1125,
+ "rank": 1131,
  "shipping_usd": 7.0,
  "shipping_worst_usd": 7.29,
  "shop_category": "Ropa y accesorios > Prendas de vestir > Ropa deportiva > Sudaderas para deporte y sudaderas con capucha > Sudaderas con capucha",

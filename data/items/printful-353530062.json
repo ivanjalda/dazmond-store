@@ -20,8 +20,7 @@
  "available": true,
  "badge": null,
  "categories": [
-  "hombre/pantalones-cortos",
-  "mujer/pantalones-cortos"
+  "hombre/pantalones-cortos"
  ],
  "cats_curador": "2026-12-15",
  "cg": "printful-353530062",
@@ -42,7 +41,7 @@
   "hombre/pantalones-cortos",
   "mujer/pantalones-cortos"
  ],
- "gender": "unisex",
+ "gender": "men",
  "hidden": false,
  "id": "printful-353530062",
  "img_checked": "2026-12-09",
@@ -61,13 +60,14 @@
   "campaign": "gala-invierno",
   "ends": "2026-12-31",
   "payment_link": "https://buy.stripe.com/bJe9AUbjm4eoaiG8qy1hb1K",
-  "pct": 5,
+  "pct": null,
   "price_usd": 53.0,
-  "ref_price_usd": 55.99
+  "ref_price_usd": null,
+  "sin_tachado": true
  },
  "page": true,
  "price_usd": 55.99,
- "rank": 1081,
+ "rank": 1087,
  "shipping_usd": 7.0,
  "shipping_worst_usd": 7.0,
  "shop_category": "Ropa y accesorios > Prendas de vestir > Ropa para dormir y para estar en casa > Ropa cómoda > Pantalones de estar por casa > Pantalones cortos",

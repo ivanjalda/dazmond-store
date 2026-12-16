@@ -24,8 +24,7 @@
  "available": true,
  "badge": null,
  "categories": [
-  "hombre/abrigo-chaqueta-sueter",
-  "mujer/chaqueta-sudadera-sueter"
+  "hombre/abrigo-chaqueta-sueter"
  ],
  "cats_curador": "2026-12-15",
  "cg": "printful-366730180",
@@ -46,7 +45,7 @@
   "hombre/abrigo-chaqueta-sueter",
   "mujer/chaqueta-sudadera-sueter"
  ],
- "gender": "unisex",
+ "gender": "men",
  "hidden": false,
  "id": "printful-366730180",
  "img_checked": "2026-12-09",
@@ -66,9 +65,10 @@
   "campaign": "gala-invierno",
   "ends": "2026-12-31",
   "payment_link": "https://buy.stripe.com/3cIaEYafieT22Qe7mu1ha3w",
-  "pct": 6,
+  "pct": null,
   "price_usd": 100.0,
-  "ref_price_usd": 105.99
+  "ref_price_usd": null,
+  "sin_tachado": true
  },
  "page": true,
  "price_usd": 105.99,

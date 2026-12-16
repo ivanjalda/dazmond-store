@@ -4,8 +4,8 @@
     "productos_a_la_venta": 1043,
     "articulos_catalogo_en": 6901,
     "articulos_catalogo_es": 6901,
-    "productos_con_error_grave": 17,
-    "excluidos_del_catalogo": 17,
+    "productos_con_error_grave": 499,
+    "excluidos_del_catalogo": 0,
     "tipos_de_error_grave": 2,
     "tipos_de_aviso": 1
   },
@@ -47,51 +47,85 @@
     },
     "precio_distinto": {
       "gravedad": "grave",
-      "articulos": 182,
-      "productos": 16,
+      "articulos": 6540,
+      "productos": 498,
       "ids": [
-        "printify-6b0a23775345eefc050c934d",
-        "printify-6b0e1826509affb3c900219b",
-        "printify-6b0e1810ec79e9c1cb0db86e",
-        "printify-6b0a235d57da105ac506da06",
-        "printify-6b0a236caec9e5ff69044e4b",
-        "printify-6b08d1ecf7ed4c973b05978a",
-        "printify-6b0a23625345eefc050c9328",
-        "printify-6b0e1800214056452001b447",
-        "printify-6b0e181c3e54c7dbe7059ad1",
-        "printify-6b08d1e9edc552ae3508a8f0",
-        "printify-6b0e182cf8e856821b07e8dd",
-        "printify-6b0e17e79376fbc4db09d8f1-black",
-        "printify-6b0e17e79376fbc4db09d8f1-oyster",
-        "printify-6b0e17fa693dc3d55a046253",
-        "printify-6b0a2366527d73062d024da8",
-        "printify-6b0e17ec214056452001b42a"
+        "printful-357300009-black",
+        "printful-357300009-white",
+        "printful-383192424-black",
+        "printful-383192424-hot-pink",
+        "printful-383192424-tahiti-blue",
+        "printful-383192424-white",
+        "printful-351511771",
+        "printful-351512708",
+        "printful-351513069",
+        "printful-351973407",
+        "printful-374546510-athletic-grey-triblend",
+        "printful-353935974-black-heather",
+        "printful-374479157-military-green",
+        "printful-374479157-storm",
+        "printful-374479157-white",
+        "printful-379237645",
+        "printful-350912308",
+        "printful-346239758",
+        "printful-346240693",
+        "printful-351975513-artichoke",
+        "printful-351975513-black",
+        "printful-351975513-latte",
+        "printful-351975513-vintage-black",
+        "printful-337634540",
+        "printful-351513341",
+        "printful-351513427",
+        "printful-351513587",
+        "printful-351513689",
+        "printful-351513767",
+        "printful-351514660",
+        "printful-351515362",
+        "printful-351516227",
+        "printful-351516955",
+        "printful-351517351",
+        "printful-351528219",
+        "printful-351972560",
+        "printful-383200891-stone",
+        "printful-397235572-white-baby-blue",
+        "printful-397235572-white-black",
+        "printful-397235572-white-pink",
+        "printful-397235572-white-red",
+        "printful-397235572-white-true-royal",
+        "printful-353946987-emerald-triblend",
+        "printful-353946987-mustard-triblend",
+        "printful-353946987-solid-black-triblend",
+        "printful-353946987-solid-white-triblend",
+        "printful-357300210-black",
+        "printful-374546510-blue-triblend",
+        "printful-374546510-clay-triblend",
+        "printful-374546510-mustard-triblend"
       ],
       "ejemplos": [
         {
-          "id": "printify-6b0a23775345eefc050c934d-M",
+          "id": "printful-357300009-black-S",
           "catalogo": "en",
-          "detalle": "catálogo 44.00 USD, tienda 46.99 USD"
+          "detalle": "catálogo 33.00 USD, tienda 34.99 USD"
         },
         {
-          "id": "printify-6b0a23775345eefc050c934d-L",
+          "id": "printful-357300009-black-M",
           "catalogo": "en",
-          "detalle": "catálogo 44.00 USD, tienda 46.99 USD"
+          "detalle": "catálogo 33.00 USD, tienda 34.99 USD"
         },
         {
-          "id": "printify-6b0a23775345eefc050c934d-XL",
+          "id": "printful-357300009-black-L",
           "catalogo": "en",
-          "detalle": "catálogo 44.00 USD, tienda 46.99 USD"
+          "detalle": "catálogo 33.00 USD, tienda 34.99 USD"
         },
         {
-          "id": "printify-6b0a23775345eefc050c934d-S",
+          "id": "printful-357300009-black-XL",
           "catalogo": "en",
-          "detalle": "catálogo 44.00 USD, tienda 46.99 USD"
+          "detalle": "catálogo 33.00 USD, tienda 34.99 USD"
         },
         {
-          "id": "printify-6b0a23775345eefc050c934d-2XL",
+          "id": "printful-357300009-black-2XL",
           "catalogo": "en",
-          "detalle": "catálogo 44.00 USD, tienda 46.99 USD"
+          "detalle": "catálogo 33.00 USD, tienda 34.99 USD"
         }
       ]
     },
@@ -107,11 +141,11 @@
         "printful-353949263-red",
         "printful-353949263-royal-blue",
         "printful-353949263-white",
+        "printful-350463068",
         "printful-355648860-black",
         "printful-355648860-dark-army-green",
         "printful-355648860-denim-blue",
         "printful-355648860-garnet-red",
-        "printful-350463068",
         "shopify-abstract-rainbow-art-jpg-mens-blazer-model-h64",
         "shopify-un-logo-de-diamante-en-negro-y-dorado-lujo-arte-simple-complejo-removebg-preview-mens-blazer-model-h64"
       ],
@@ -148,24 +182,6 @@
     "revisadas_en_cola": 6,
     "problemas": []
   },
-  "excluir_feed": [
-    "printify-6b08d1e9edc552ae3508a8f0",
-    "printify-6b08d1ecf7ed4c973b05978a",
-    "printify-6b0a235d57da105ac506da06",
-    "printify-6b0a23625345eefc050c9328",
-    "printify-6b0a2366527d73062d024da8",
-    "printify-6b0a236caec9e5ff69044e4b",
-    "printify-6b0a23775345eefc050c934d",
-    "printify-6b0e17e79376fbc4db09d8f1-black",
-    "printify-6b0e17e79376fbc4db09d8f1-oyster",
-    "printify-6b0e17ec214056452001b42a",
-    "printify-6b0e17fa693dc3d55a046253",
-    "printify-6b0e1800214056452001b447",
-    "printify-6b0e1810ec79e9c1cb0db86e",
-    "printify-6b0e181c3e54c7dbe7059ad1",
-    "printify-6b0e1826509affb3c900219b",
-    "printify-6b0e182cf8e856821b07e8dd",
-    "shopify-un-logo-de-diamante-en-negro-y-dorado-lujo-arte-simple-complejo-removebg-preview-mens-blazer-model-h64-1"
-  ],
-  "nota": ""
+  "excluir_feed": [],
+  "nota": "Demasiados productos con error grave a la vez (499): parece un fallo del generador, no se retira nada del catálogo hasta revisarlo."
 }
