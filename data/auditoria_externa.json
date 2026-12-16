@@ -1,10 +1,10 @@
 {
   "fecha": "2026-12-16",
   "totales": {
-    "productos_a_la_venta": 1031,
-    "articulos_catalogo_en": 6817,
-    "articulos_catalogo_es": 6817,
-    "productos_con_error_grave": 499,
+    "productos_a_la_venta": 1027,
+    "articulos_catalogo_en": 6786,
+    "articulos_catalogo_es": 6786,
+    "productos_con_error_grave": 497,
     "excluidos_del_catalogo": 0,
     "tipos_de_error_grave": 2,
     "tipos_de_aviso": 1
@@ -47,8 +47,8 @@
     },
     "precio_distinto": {
       "gravedad": "grave",
-      "articulos": 6540,
-      "productos": 498,
+      "articulos": 6508,
+      "productos": 496,
       "ids": [
         "printful-357300009-black",
         "printful-357300009-white",
@@ -183,5 +183,5 @@
     "problemas": []
   },
   "excluir_feed": [],
-  "nota": "Demasiados productos con error grave a la vez (499): parece un fallo del generador, no se retira nada del catálogo hasta revisarlo."
+  "nota": "Demasiados productos con error grave a la vez (497): parece un fallo del generador, no se retira nada del catálogo hasta revisarlo."
 }

@@ -1,25 +1,25 @@
 {
   "key": "",
   "owner": "891c8a9d330d7ced174a2a53929b4b26e365eca63e3fd0649e6c10ab07123735",
-  "updated": "2026-12-16 10:47 UTC",
+  "updated": "2026-12-16 12:07 UTC",
   "totals": {
     "catalogo": 2823,
-    "a_la_vista": 1036,
-    "disenos_a_la_vista": 655,
-    "ocultos": 1787,
+    "a_la_vista": 1034,
+    "disenos_a_la_vista": 653,
+    "ocultos": 1789,
     "ia_revisados": 2757,
     "ia_pendientes": 0,
-    "con_boton_de_pago": 1036,
+    "con_boton_de_pago": 1034,
     "sin_boton_de_pago": 0,
     "seccion_dudosa": 0,
     "ventas_30_dias": 0,
-    "visitas_30_dias": 3549,
+    "visitas_30_dias": 3565,
     "fotos_de_campana": 0
   },
   "reasons": {
-    "Oculto": 340,
+    "Oculto": 338,
     "Vigilante": 3,
-    "Archivado": 544,
+    "Archivado": 548,
     "Ya no está en el proveedor": 100,
     "No es un producto (venía de Shopify)": 1,
     "Lo quitaste tú (AGOTADO)": 799
@@ -30,12 +30,12 @@
       "ocultos": 388
     },
     "InterestPrint": {
-      "visibles": 119,
-      "ocultos": 338
+      "visibles": 118,
+      "ocultos": 339
     },
     "Shopify": {
-      "visibles": 214,
-      "ocultos": 911
+      "visibles": 213,
+      "ocultos": 912
     },
     "Printful": {
       "visibles": 619,
@@ -430,15 +430,6 @@
       "why": "Oculto"
     },
     {
-      "id": "interestprint-design-womens-v-neck-short-sleeve-4",
-      "n": "Camiseta estampada de corte V · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/13ec9c835a1bd9762523.jpg",
-      "c": "mujer/camisetas-blusas-tops",
-      "pr": 21.99,
-      "why": "Oculto"
-    },
-    {
       "id": "interestprint-design-womens-v-neck-short-sleeve-5",
       "n": "Camiseta estampada de corte V · Blanco",
       "s": "InterestPrint",
@@ -489,15 +480,6 @@
       "s": "InterestPrint",
       "img": "assets/products/shop/bbf719f53f46ab4fccfe.jpg",
       "c": "mujer/camisetas-blusas-tops",
-      "pr": 22.99,
-      "why": "Oculto"
-    },
-    {
-      "id": "interestprint-design-womens-square-neck-long-sleeve-bodysuit-2",
-      "n": "Body Never Define Me",
-      "s": "InterestPrint",
-      "img": "assets/products/interestprint-design-womens-square-neck-long-sleeve-bodysuit-2-4.webp",
-      "c": "mujer/vestidos-monos-petos",
       "pr": 22.99,
       "why": "Oculto"
     },
@@ -5056,6 +5038,15 @@
       "why": "Archivado: calidad"
     },
     {
+      "id": "interestprint-design-women-s-v-neck-lace-trim-camisole-2",
+      "n": "Camisola de encaje con cuello en V · Blanco",
+      "s": "InterestPrint",
+      "img": "assets/products/shop/b2bfdeaf48ace2334c69.jpg",
+      "c": "mujer/camisetas-blusas-tops",
+      "pr": 20.99,
+      "why": "Archivado: calidad"
+    },
+    {
       "id": "interestprint-design-all-over-print-cropped-shirt-1",
       "n": "Camiseta Cropped para mujer · Blanco",
       "s": "InterestPrint",
@@ -6127,6 +6118,15 @@
       "why": "Lo quitaste tú (AGOTADO)"
     },
     {
+      "id": "interestprint-design-womens-v-neck-short-sleeve-1",
+      "n": "Camiseta estampada de corte V · Blanco",
+      "s": "InterestPrint",
+      "img": "assets/products/shop/de6f99f41259c6775e77.jpg",
+      "c": "mujer/camisetas-blusas-tops",
+      "pr": 21.99,
+      "why": "Archivado: calidad"
+    },
+    {
       "id": "interestprint-design-womens-v-neck-short-sleeve-3",
       "n": "Camiseta estampada de corte V · Blanco",
       "s": "InterestPrint",
@@ -6574,6 +6574,24 @@
       "img": "assets/products/interestprint-design-womens-square-neck-long-sleeve-bodysuit-4.webp",
       "c": "mujer/vestidos-monos-petos",
       "pr": 22.99,
+      "why": "Archivado: calidad"
+    },
+    {
+      "id": "interestprint-design-womens-square-neck-long-sleeve-bodysuit-1",
+      "n": "Body Never Define Me",
+      "s": "InterestPrint",
+      "img": "assets/products/interestprint-design-womens-square-neck-long-sleeve-bodysuit-1-4.webp",
+      "c": "mujer/vestidos-monos-petos",
+      "pr": 22.99,
+      "why": "Archivado: calidad"
+    },
+    {
+      "id": "shopify-design-cheerleading-uniform-lyq62-1",
+      "n": "Conjunto Angel & Demon Fucsia",
+      "s": "Shopify",
+      "img": "assets/products/shopify-design-cheerleading-uniform-lyq62-1-1.webp",
+      "c": "mujer/conjuntos",
+      "pr": 24.99,
       "why": "Archivado: calidad"
     },
     {
@@ -16268,12 +16286,12 @@
     "CSV leído: telegram.csv",
     "Printify: 234 piezas leídas",
     "Printful: 769 piezas (0 actualizadas ahora)",
-    "⏱ lectura de proveedores: 21 s",
-    "Productos en catálogo: 2823 · a la vista: 1039 · archivados: 1444",
+    "⏱ lectura de proveedores: 25 s",
+    "Productos en catálogo: 2823 · a la vista: 1037 · archivados: 1448",
     "⏱ catálogo, precios y limpieza: 0 s",
     "Stripe: ventas leídas de 0 productos",
     "Firebase: visitas leídas de 2675 piezas",
-    "⏱ ventas, visitas y cupones: 3 s",
+    "⏱ ventas, visitas y cupones: 4 s",
     "Campaña activa: gala-invierno · 547 ofertas · 24 regalos",
     "⏱ revisión con IA: 0 s",
     "⏱ vigilante: 0 s",
