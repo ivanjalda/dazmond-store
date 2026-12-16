@@ -35,13 +35,13 @@
   "revisar_pago": [],
   "secciones_sin_ventas": [],
   "secciones": {
-    "mujer/vestidos-monos-petos": {
+    "mujer/camisetas-blusas-tops": {
       "vistas": 9,
       "clics_comprar": 0,
       "ventas_30d": 0,
       "tasa_clic": 0.0
     },
-    "mujer/camisetas-blusas-tops": {
+    "mujer/vestidos-monos-petos": {
       "vistas": 9,
       "clics_comprar": 0,
       "ventas_30d": 0,
@@ -109,9 +109,9 @@
     }
   },
   "productos": {
-    "shopify-design-womens-long-sleeve-dress": {
-      "nombre": "Vestido de Manga Larga Mármol",
-      "seccion": "mujer/vestidos-monos-petos",
+    "shopify-design-women-long-sleeve-blouse": {
+      "nombre": "Blusa de Terciopelo Monograma Dorado",
+      "seccion": "mujer/camisetas-blusas-tops",
       "vistas": 5,
       "carritos": 0,
       "clics_comprar": 0,
@@ -121,9 +121,9 @@
       "tasa_clic": 0.0,
       "tasa_compra": null
     },
-    "shopify-design-women-long-sleeve-blouse": {
-      "nombre": "Blusa de Terciopelo Monograma Dorado",
-      "seccion": "mujer/camisetas-blusas-tops",
+    "shopify-design-womens-long-sleeve-dress": {
+      "nombre": "Vestido de Manga Larga Mármol",
+      "seccion": "mujer/vestidos-monos-petos",
       "vistas": 5,
       "carritos": 0,
       "clics_comprar": 0,
@@ -435,7 +435,7 @@
     }
   },
   "claves_ambiguas": 201,
-  "actualizado": "2026-12-16 15:05 UTC",
+  "actualizado": "2026-12-16 15:27 UTC",
   "fecha": "2026-12-16",
   "alerta_pago": {
     "ultimo_aviso": "",
