@@ -1,70 +1,75 @@
 {
-  "actualizado": "2026-12-16 15:54 UTC",
+  "actualizado": "2026-12-16 18:26 UTC",
   "desde": "20261205",
   "hoy": {
-    "visitantes": 6,
-    "visitantes_nuevos": 6,
-    "sesiones": 6,
-    "paginas": 6,
-    "fichas": 0,
+    "visitantes": 8,
+    "visitantes_nuevos": 8,
+    "sesiones": 8,
+    "paginas": 8,
+    "fichas": 1,
     "carritos": 0,
     "pagar_web": 0,
     "intentos_sin_talla": 0,
-    "sesiones_con_ficha": 0,
+    "sesiones_con_ficha": 1,
     "sesiones_con_carrito": 0,
     "sesiones_con_pagar": 0,
     "procedencia": {
-      "directo": 5,
-      "google": 1
+      "directo": 6,
+      "google": 2
     },
     "dispositivo": {
-      "movil": 1,
-      "ordenador": 5
+      "movil": 2,
+      "ordenador": 6
     },
     "idioma": {
-      "en": 6
+      "en": 8
     },
     "zona_horaria": {
-      "America/New_York": 4,
+      "America/New_York": 6,
       "UTC": 2
     },
-    "productos_mas_vistos": [],
+    "productos_mas_vistos": [
+      [
+        "Zapatilla Slip-On Grace Glide",
+        1
+      ]
+    ],
     "productos_en_carrito": [],
     "productos_a_pagar": []
   },
   "ultimos_7_dias": {
-    "visitantes": 44,
-    "visitantes_nuevos": 44,
-    "sesiones": 44,
-    "paginas": 48,
-    "fichas": 9,
+    "visitantes": 46,
+    "visitantes_nuevos": 46,
+    "sesiones": 46,
+    "paginas": 50,
+    "fichas": 10,
     "carritos": 0,
     "pagar_web": 0,
     "intentos_sin_talla": 0,
-    "sesiones_con_ficha": 9,
+    "sesiones_con_ficha": 10,
     "sesiones_con_carrito": 0,
     "sesiones_con_pagar": 0,
     "procedencia": {
-      "directo": 38,
+      "directo": 39,
       "facebook": 5,
-      "google": 1
+      "google": 2
     },
     "dispositivo": {
-      "movil": 10,
-      "ordenador": 34
+      "movil": 11,
+      "ordenador": 35
     },
     "idioma": {
-      "en": 44
+      "en": 46
     },
     "zona_horaria": {
-      "America/New_York": 27,
+      "America/New_York": 29,
       "America/Los_Angeles": 9,
       "UTC": 5,
       "Asia/Shanghai": 3
     },
     "productos_mas_vistos": [
       [
-        "Pantalón Sastre Colección Privada",
+        "Zapatilla Slip-On Grace Glide",
         1
       ],
       [
@@ -72,15 +77,7 @@
         1
       ],
       [
-        "Cojín Crest Medallion",
-        1
-      ],
-      [
-        "Cárdigan de punto con botones · Blanco y Rosa",
-        1
-      ],
-      [
-        "Taza Diamond Plaque",
+        "Sudadera DAZ Negro · Heather Grey",
         1
       ],
       [
@@ -88,7 +85,11 @@
         1
       ],
       [
-        "Sudadera DAZ Negro · Heather Grey",
+        "Pantalón Sastre Colección Privada",
+        1
+      ],
+      [
+        "Cárdigan de punto con botones · Blanco y Rosa",
         1
       ],
       [
@@ -96,7 +97,15 @@
         1
       ],
       [
+        "Taza Diamond Plaque",
+        1
+      ],
+      [
         "Vestido Midi Estampado DAZ",
+        1
+      ],
+      [
+        "Cojín Crest Medallion",
         1
       ]
     ],
