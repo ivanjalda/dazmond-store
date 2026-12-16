@@ -78,7 +78,8 @@
     "2026-12-15-19",
     "2026-12-15-22",
     "2026-12-16-1",
-    "2026-12-16-13"
+    "2026-12-16-13",
+    "2026-12-16-19"
   ],
   "used": [
     "printful-345759651",
@@ -311,7 +312,10 @@
     "shopify-zapatillas-de-cana-alta-dazmond-art-negro",
     "shopify-falda-daz-art-para-mujer",
     "shopify-falda-daz-premium-art-para-mujer",
-    "printful-350347768-grill"
+    "printful-350347768-grill",
+    "interestprint-design-mens-double-breasted-coat",
+    "interestprint-design-mens-double-breasted-coat-1",
+    "interestprint-design-mens-double-breasted-coat-3"
   ],
   "log": [
     {
@@ -1115,8 +1119,18 @@
       ],
       "instagram_error": "{\"error\":{\"message\":\"Error validating access token: Sessions for the user are not allowed because the user is not a confirmed user.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":464,\"fbtrace_id\":\"Ajqi9naAEoc49G_BRzm8y6m\"}}",
       "facebook_error": "{\"error\":{\"message\":\"Error validating access token: Sessions for the user are not allowed because the user is not a confirmed user.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":464,\"fbtrace_id\":\"AK31OqyDGVyDxKJSiXd_hVJ\"}}"
+    },
+    {
+      "slot": "2026-12-16-19",
+      "ids": [
+        "interestprint-design-mens-double-breasted-coat",
+        "interestprint-design-mens-double-breasted-coat-1",
+        "interestprint-design-mens-double-breasted-coat-3"
+      ],
+      "instagram_error": "{\"error\":{\"message\":\"Error validating access token: Sessions for the user are not allowed because the user is not a confirmed user.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":464,\"fbtrace_id\":\"AZzmEsZQr7AFQ6ZZTVSj4LG\"}}",
+      "facebook_error": "{\"error\":{\"message\":\"Error validating access token: Sessions for the user are not allowed because the user is not a confirmed user.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":464,\"fbtrace_id\":\"AnFhNnkEY6VDg_Jqxlr3mle\"}}"
     }
   ],
-  "last_ts": 1797426862.149699,
+  "last_ts": 1797455601.4480305,
   "last_err": "instagram_error: {\"error\":{\"message\":\"Error validating access token: Sessions for the user are not allowed because the user is not a confirmed user.\",\"code\":190,\"type\"; facebook_error: {\"error\":{\"message\":\"Error validating access token: Sessions for the user are not allowed because the user is not a confirmed user.\",\"type\":\"OAuthExce"
 }

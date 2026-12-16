@@ -7582,6 +7582,20 @@
       "motivo": "Es un mockup digital plano y sintético que carece de texturas reales, pliegues naturales o iluminación fotográfica.",
       "puntos": 1.4,
       "fecha": "2026-12-16"
+    },
+    "https://files.cdn.printful.com/files/e93/e93ca63aad4c56bf3d457ebd4d9e80b0_preview.png": {
+      "ok": false,
+      "tipo": "mockup_digital",
+      "motivo": "Es una fotografía estándar de comercio electrónico que parece un mockup digital superpuesto en un modelo.",
+      "puntos": 5.6,
+      "fecha": "2026-12-16"
+    },
+    "https://files.cdn.printful.com/files/45e/45ebe81b9c875301280d76ac5eef7f6d_preview.png": {
+      "ok": false,
+      "tipo": "mockup_digital",
+      "motivo": "Es un mockup digital evidente donde el diseño del logo está superpuesto artificialmente sobre la prenda.",
+      "puntos": 3.6,
+      "fecha": "2026-12-16"
     }
   },
   "piezas": {
@@ -12981,6 +12995,22 @@
         "https://dazmond.com/assets/products/shop/343ab160c70bbefea8d6.jpg"
       ],
       "fecha": "2026-12-16"
+    },
+    "printful-359396971-light-green": {
+      "estado": "sin_foto",
+      "motivo": "Es una fotografía estándar de comercio electrónico que parece un mocku",
+      "fotos": [
+        "https://files.cdn.printful.com/files/e93/e93ca63aad4c56bf3d457ebd4d9e80b0_preview.png"
+      ],
+      "fecha": "2026-12-16"
+    },
+    "printful-383200450-military-green": {
+      "estado": "sin_foto",
+      "motivo": "Es un mockup digital evidente donde el diseño del logo está superpuest",
+      "fotos": [
+        "https://files.cdn.printful.com/files/45e/45ebe81b9c875301280d76ac5eef7f6d_preview.png"
+      ],
+      "fecha": "2026-12-16"
     }
   },
   "dias": {
@@ -13048,20 +13078,20 @@
       "sin_ia": 0
     },
     "2026-12-16": {
-      "miradas": 127,
+      "miradas": 129,
       "aprobadas": 3,
-      "rechazadas": 124,
+      "rechazadas": 126,
       "piezas_ok": 3,
-      "piezas_sin_foto": 64,
-      "pendientes": 1026,
-      "sin_ia": 0
+      "piezas_sin_foto": 66,
+      "pendientes": 1264,
+      "sin_ia": 16
     }
   },
   "actualizado": "2026-12-16",
   "resumen": {
     "aprobadas": 190,
-    "rechazadas": 893,
+    "rechazadas": 895,
     "piezas_con_foto": 87,
-    "piezas_sin_foto": 514
+    "piezas_sin_foto": 516
   }
 }
