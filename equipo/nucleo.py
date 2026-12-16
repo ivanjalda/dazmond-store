@@ -192,7 +192,7 @@ def http(url, timeout=12, metodo="GET", cabeceras=None, datos=None):
     t0 = time.time()
     try:
         with urllib.request.urlopen(req, timeout=timeout) as r:
-            cuerpo = r.read(400000) if metodo == "GET" else b""
+            cuerpo = r.read(400000) if metodo in ("GET", "POST") else b""
             return {"estado": r.status, "cuerpo": cuerpo.decode("utf-8", "replace"), "ms": int((time.time() - t0) * 1000), "cab": dict(r.headers)}
     except urllib.error.HTTPError as e:
         return {"estado": e.code, "cuerpo": "", "ms": int((time.time() - t0) * 1000), "cab": {}}
@@ -214,6 +214,13 @@ def gh(path, timeout=20):
 
 # ---------------------------------------------------------------- IA gratuita con respaldo (opcional, nunca obligatoria)
 _IA = {"n": 0, "max": 6}
+# Modelos de Gemini en orden (Google retira modelos para cuentas nuevas: 404). GEMINI_MODELS (separados por comas) los cambia.
+MODELOS_GEMINI = ["gemini-3.5-flash-lite", "gemini-3.6-flash", "gemini-3.1-flash-lite", "gemini-flash-lite-latest", "gemini-flash-latest"]
+
+
+def modelos_gemini():
+    pref = [m.strip() for m in os.environ.get("GEMINI_MODELS", "").split(",") if m.strip()]
+    return list(dict.fromkeys(pref + MODELOS_GEMINI))
 
 
 def ia(prompt, max_tokens=700):
@@ -221,16 +228,17 @@ def ia(prompt, max_tokens=700):
     if _IA["n"] >= _IA["max"]:
         return None
     _IA["n"] += 1
-    for k in ("GEMINI_API_KEY", "GEMINI_API_KEY_2", "GEMINI_API_KEY_3"):
-        key = os.environ.get(k)
-        if not key:
-            continue
-        r = http(f"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key={key}", 25, "POST",
-                 {"Content-Type": "application/json"}, json.dumps({"contents": [{"parts": [{"text": prompt}]}], "generationConfig": {"maxOutputTokens": max_tokens}}).encode())
-        try:
-            return json.loads(r["cuerpo"])["candidates"][0]["content"]["parts"][0]["text"].strip()
-        except Exception:
-            continue
+    claves = [os.environ.get(k) for k in ("GEMINI_API_KEY", "GEMINI_API_KEY_2", "GEMINI_API_KEY_3") if os.environ.get(k)]
+    for modelo in modelos_gemini():
+        for key in claves:
+            r = http(f"https://generativelanguage.googleapis.com/v1beta/models/{modelo}:generateContent?key={key}", 25, "POST",
+                     {"Content-Type": "application/json"}, json.dumps({"contents": [{"parts": [{"text": prompt}]}], "generationConfig": {"maxOutputTokens": max_tokens}}).encode())
+            if r["estado"] in (400, 404):
+                break  # modelo retirado o no disponible para esta cuenta: el siguiente modelo
+            try:
+                return json.loads(r["cuerpo"])["candidates"][0]["content"]["parts"][0]["text"].strip()
+            except Exception:
+                continue
     for url, key, modelo in (("https://api.groq.com/openai/v1/chat/completions", os.environ.get("GROQ_API_KEY"), "openai/gpt-oss-120b"),
                              ("https://openrouter.ai/api/v1/chat/completions", os.environ.get("OPENROUTER_API_KEY"), "meta-llama/llama-3.3-70b-instruct:free")):
         if not key:

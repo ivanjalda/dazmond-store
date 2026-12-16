@@ -45,8 +45,12 @@ Never invent measurements: if a number is unreadable, write "?"."""
 # ------------------------------------------------ llamada a Gemini con reparto del límite gratuito
 # Cada modelo de Gemini tiene su propio límite gratuito, y cada clave creada en un proyecto distinto de
 # Google también. Si uno se agota, se prueba el siguiente. Si es el límite "por minuto", se espera un minuto.
-FALLBACK_MODELS = ["gemini-3.1-flash-lite", "gemini-3.5-flash-lite", "gemini-3.5-flash-lite",
-                   "gemini-flash-lite-latest", "gemini-3.5-flash", "gemini-flash-latest"]
+# Modelos con visión (aceptan fotos), comprobados en la documentación de Google el 16/12/2026.
+# Google retira modelos para cuentas nuevas (404 «no longer available»): se prueban en orden.
+# La lista se puede cambiar sin tocar código con la variable GEMINI_MODELS (separados por comas).
+FALLBACK_MODELS = ["gemini-3.5-flash-lite", "gemini-3.6-flash", "gemini-3.1-flash-lite", "gemini-flash-lite-latest",
+                   "gemini-flash-latest", "gemini-4-hydrogen", "gemini-3.8-flash", "gemini-2.5-flash-lite"]
+RETIRED = {"gemini-2.0-flash", "gemini-2.0-flash-lite", "gemini-1.5-flash", "gemini-1.5-pro", "gemini-2.5-flash", "gemini-2.5-pro"}
 EXHAUSTED = set()   # (clave, modelo) agotados en esta hora
 DAY_LIMIT_HIT = False
 LAST_ERROR = ""
@@ -58,8 +62,14 @@ def _keys():
 
 
 def _models():
-    first = load_json("config.json", {}).get("ai", {}).get("model", "gemini-3.1-flash-lite")
-    return [first] + [m for m in FALLBACK_MODELS if m != first]
+    """Orden: GEMINI_MODELS (si existe) → modelo de config.json → lista de respaldo. Sin repetidos ni retirados."""
+    pref = [m.strip() for m in env("GEMINI_MODELS").split(",") if m.strip()]
+    first = load_json("config.json", {}).get("ai", {}).get("model") or ""
+    out = []
+    for m in pref + [first] + FALLBACK_MODELS:
+        if m and m not in out and (m not in RETIRED or m in pref):
+            out.append(m)
+    return out
 
 
 def generate(body, timeout=150, raw=False):
@@ -82,8 +92,9 @@ def generate(body, timeout=150, raw=False):
                     err = str(e)
                     LAST_ERROR = f"{m}: {err[:300]}"
                     low = err.lower()
-                    if "404" in err or "not found" in low or "not supported" in low:
-                        EXHAUSTED.add((key, m))  # modelo retirado: el siguiente
+                    if ("404" in err or "not found" in low or "not supported" in low or "no longer available" in low
+                            or "not available" in low or ("HTTP 400" in err and "model" in low) or "HTTP 403" in err):
+                        EXHAUSTED.add((key, m))  # modelo retirado o no permitido con esta clave: el siguiente
                         break
                     if "429" in err or "RESOURCE_EXHAUSTED" in err:
                         if "PerDay" not in err and "per day" not in low and attempt == 0:
@@ -331,7 +342,20 @@ def audit(image_path, claim):
 STUDIO_ERROR = ""
 
 
-def studio_photo(src_path, prompt, model="gemini-3.1-flash-image"):
+# Modelos que crean imágenes (Nano Banana), en orden; GEMINI_IMAGE_MODELS los cambia.
+IMAGE_MODELS = ["gemini-3.1-flash-image", "gemini-3.1-flash-lite-image", "gemini-nano-banana-2.1", "gemini-2.5-flash-image"]
+
+
+def _image_models(first=None):
+    pref = [m.strip() for m in env("GEMINI_IMAGE_MODELS").split(",") if m.strip()]
+    out = []
+    for m in pref + [first or ""] + IMAGE_MODELS:
+        if m and m not in out:
+            out.append(m)
+    return out
+
+
+def studio_photo(src_path, prompt, model=None):
     """Crea una foto nueva (modelo real, sitio real) con la prenda de la foto original. Devuelve bytes JPEG/PNG o None.
     Deja el motivo del fallo en STUDIO_ERROR ("bloqueado" si Google no lo permite con esta clave)."""
     global STUDIO_ERROR
@@ -343,24 +367,25 @@ def studio_photo(src_path, prompt, model="gemini-3.1-flash-image"):
     body = {"contents": [{"role": "user", "parts": [{"text": prompt},
                                                     {"inline_data": {"mime_type": "image/jpeg", "data": data}}]}],
             "generationConfig": {"responseModalities": ["TEXT", "IMAGE"]}}
-    for key in _keys():
-        url = "https://generativelanguage.googleapis.com/v1beta/models/" + model + ":generateContent?key=" + key
-        try:
-            res = request(url, "POST", body=body, timeout=180, retries=0)
-        except Exception as e:
-            err = str(e)
-            STUDIO_ERROR = err[:300]
-            low = err.lower()
-            if "429" in err or "403" in err or "billing" in low or "free tier" in low or "not available" in low or "404" in err:
-                STUDIO_ERROR = "bloqueado: " + err[:250]
-                continue
+    for model in _image_models(model):
+        for key in _keys():
+            url = "https://generativelanguage.googleapis.com/v1beta/models/" + model + ":generateContent?key=" + key
+            try:
+                res = request(url, "POST", body=body, timeout=180, retries=0)
+            except Exception as e:
+                err = str(e)
+                STUDIO_ERROR = err[:300]
+                low = err.lower()
+                if "429" in err or "403" in err or "billing" in low or "free tier" in low or "not available" in low or "404" in err:
+                    STUDIO_ERROR = "bloqueado: " + err[:250]
+                    continue
+                return None
+            for part in ((res.get("candidates") or [{}])[0].get("content") or {}).get("parts", []):
+                inline = part.get("inline_data") or part.get("inlineData")
+                if inline and inline.get("data"):
+                    return base64.b64decode(inline["data"])
+            STUDIO_ERROR = "sin imagen en la respuesta"
             return None
-        for part in ((res.get("candidates") or [{}])[0].get("content") or {}).get("parts", []):
-            inline = part.get("inline_data") or part.get("inlineData")
-            if inline and inline.get("data"):
-                return base64.b64decode(inline["data"])
-        STUDIO_ERROR = "sin imagen en la respuesta"
-        return None
     return None
 
 
