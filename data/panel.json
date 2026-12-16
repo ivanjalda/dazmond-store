@@ -1,25 +1,25 @@
 {
   "key": "",
   "owner": "891c8a9d330d7ced174a2a53929b4b26e365eca63e3fd0649e6c10ab07123735",
-  "updated": "2026-12-16 08:47 UTC",
+  "updated": "2026-12-16 09:47 UTC",
   "totals": {
     "catalogo": 2823,
-    "a_la_vista": 1044,
-    "disenos_a_la_vista": 658,
-    "ocultos": 1779,
+    "a_la_vista": 1039,
+    "disenos_a_la_vista": 657,
+    "ocultos": 1784,
     "ia_revisados": 2757,
     "ia_pendientes": 0,
-    "con_boton_de_pago": 1044,
+    "con_boton_de_pago": 1039,
     "sin_boton_de_pago": 0,
     "seccion_dudosa": 0,
     "ventas_30_dias": 0,
-    "visitas_30_dias": 3517,
+    "visitas_30_dias": 3536,
     "fotos_de_campana": 0
   },
   "reasons": {
-    "Oculto": 343,
+    "Oculto": 342,
     "Vigilante": 3,
-    "Archivado": 533,
+    "Archivado": 539,
     "Ya no está en el proveedor": 100,
     "No es un producto (venía de Shopify)": 1,
     "Lo quitaste tú (AGOTADO)": 799
@@ -30,8 +30,8 @@
       "ocultos": 388
     },
     "InterestPrint": {
-      "visibles": 127,
-      "ocultos": 330
+      "visibles": 122,
+      "ocultos": 335
     },
     "Shopify": {
       "visibles": 214,
@@ -139,6 +139,15 @@
       "v": 7
     },
     {
+      "id": "shopify-un-diamante-con-fondo-blanco-y-lineas-negras-arte-4-removebg-preview-womens-tank-top-front-printingmade-in-usa",
+      "n": "Camiseta Sin Mangas Gráfica",
+      "s": "Shopify",
+      "img": "assets/products/shop/5fe216bfb8f12dd6c318.jpg",
+      "c": "mujer/camisetas-blusas-tops",
+      "pr": 23.99,
+      "v": 6
+    },
+    {
       "id": "shopify-design-womens-long-sleeve-dress",
       "n": "Vestido de Manga Larga Mármol",
       "s": "Shopify",
@@ -163,15 +172,6 @@
       "img": "https://files.cdn.printful.com/files/69c/69cde56bd526681458d9760dd94bcb79_preview.png",
       "c": "hombre/polos",
       "pr": 25.0,
-      "v": 6
-    },
-    {
-      "id": "shopify-design-womens-v-neck-zip-top",
-      "n": "Túnica Dandelion Breeze Asimétrica",
-      "s": "Shopify",
-      "img": "assets/products/shop/9357621f67e943a57c3a.jpg",
-      "c": "mujer/camisetas-blusas-tops",
-      "pr": 23.99,
       "v": 6
     }
   ],
@@ -277,15 +277,6 @@
       "why": "Oculto"
     },
     {
-      "id": "interestprint-design-women-s-v-neck-lace-trim-camisole-1",
-      "n": "Camisola de encaje con cuello en V · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/e6196d4e66f9fc451e21.jpg",
-      "c": "mujer/camisetas-blusas-tops",
-      "pr": 20.99,
-      "why": "Oculto"
-    },
-    {
       "id": "interestprint-design-women-s-v-neck-lace-trim-camisole-2",
       "n": "Camisola de encaje con cuello en V · Blanco",
       "s": "InterestPrint",
@@ -359,7 +350,7 @@
     },
     {
       "id": "interestprint-design-all-over-print-tank-top-bkrev1-1",
-      "n": "Camiseta sin mangas firma Dazmond · Blanco",
+      "n": "Camiseta sin mangas Dazmond · Blanco",
       "s": "InterestPrint",
       "img": "assets/products/shop/debf27e718a1c9f25a6d.jpg",
       "c": "hombre/camiseta",
@@ -4480,6 +4471,15 @@
       "why": "Archivado: imagen"
     },
     {
+      "id": "interestprint-design-lace-trim-thong-9",
+      "n": "Tanga con borde festoneado · Blanco",
+      "s": "InterestPrint",
+      "img": "assets/products/shop/819002bf575a5bfc68c4.jpg",
+      "c": "mujer/ropa-interior",
+      "pr": 19.99,
+      "why": "Archivado: calidad"
+    },
+    {
       "id": "shopify-vestido-daz-de-manga-corta-para-mujer",
       "n": "Vestido Midi Esencial de Manga Corta · Blanco",
       "s": "Shopify",
@@ -5056,10 +5056,37 @@
       "why": "Archivado: imagen"
     },
     {
+      "id": "interestprint-design-women-s-v-neck-lace-trim-camisole",
+      "n": "Camisola de encaje con cuello en V · Blanco",
+      "s": "InterestPrint",
+      "img": "assets/products/shop/4ba4ecf40d70e60711d9.jpg",
+      "c": "mujer/camisetas-blusas-tops",
+      "pr": 20.99,
+      "why": "Archivado: calidad"
+    },
+    {
+      "id": "interestprint-design-all-over-print-cropped-shirt-1",
+      "n": "Camiseta Cropped para mujer · Blanco",
+      "s": "InterestPrint",
+      "img": "assets/products/shop/18cad3c866fc16442b13.jpg",
+      "c": "mujer/camisas",
+      "pr": 21.99,
+      "why": "Archivado: calidad"
+    },
+    {
       "id": "interestprint-design-all-over-print-cropped-shirt-2",
       "n": "Camiseta Cropped · Blanco",
       "s": "InterestPrint",
       "img": "assets/products/shop/93db6caef9d50c0e3cc7.jpg",
+      "c": "mujer/camisas",
+      "pr": 21.99,
+      "why": "Archivado: calidad"
+    },
+    {
+      "id": "interestprint-design-all-over-print-cropped-shirt-3",
+      "n": "Camiseta corta estampado calaveras · Blanco",
+      "s": "InterestPrint",
+      "img": "assets/products/shop/7f3f55765e34da66e621.jpg",
       "c": "mujer/camisas",
       "pr": 21.99,
       "why": "Archivado: calidad"
@@ -5099,6 +5126,15 @@
       "c": "mujer/camisetas-blusas-tops",
       "pr": 23.99,
       "why": "Archivado: imagen"
+    },
+    {
+      "id": "interestprint-design-womens-crop-tank-top-3",
+      "n": "Top corto estampado salpicado · Blanco",
+      "s": "InterestPrint",
+      "img": "assets/products/shop/a19363fa7bd95ba14699.jpg",
+      "c": "mujer/camisetas-blusas-tops",
+      "pr": 23.99,
+      "why": "Archivado: calidad"
     },
     {
       "id": "interestprint-design-womens-crop-tank-top-6",
@@ -5441,6 +5477,15 @@
       "c": "decor",
       "pr": 21.99,
       "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "interestprint-design-all-over-print-tank-top-bkrev1",
+      "n": "Camiseta sin mangas firma Dazmond · Blanco",
+      "s": "InterestPrint",
+      "img": "assets/products/shop/1ef2b9bedb22045d586e.jpg",
+      "c": "hombre/camiseta",
+      "pr": 21.99,
+      "why": "Archivado: calidad"
     },
     {
       "id": "interestprint-design-all-over-print-tank-top-bkrev1-3",
@@ -16196,12 +16241,12 @@
     "CSV leído: telegram.csv",
     "Printify: 234 piezas leídas",
     "Printful: 769 piezas (0 actualizadas ahora)",
-    "⏱ lectura de proveedores: 22 s",
-    "Productos en catálogo: 2823 · a la vista: 1047 · archivados: 1433",
+    "⏱ lectura de proveedores: 21 s",
+    "Productos en catálogo: 2823 · a la vista: 1042 · archivados: 1439",
     "⏱ catálogo, precios y limpieza: 0 s",
     "Stripe: ventas leídas de 0 productos",
     "Firebase: visitas leídas de 2675 piezas",
-    "⏱ ventas, visitas y cupones: 5 s",
+    "⏱ ventas, visitas y cupones: 3 s",
     "Campaña activa: gala-invierno · 547 ofertas · 24 regalos",
     "⏱ revisión con IA: 0 s",
     "⏱ vigilante: 0 s",
