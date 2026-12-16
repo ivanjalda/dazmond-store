@@ -1,11 +1,11 @@
 {
-  "actualizado": "2026-12-16 05:02 UTC",
+  "actualizado": "2026-12-16 06:00 UTC",
   "desde": "20261205",
   "hoy": {
-    "visitantes": 1,
-    "visitantes_nuevos": 1,
-    "sesiones": 1,
-    "paginas": 1,
+    "visitantes": 2,
+    "visitantes_nuevos": 2,
+    "sesiones": 2,
+    "paginas": 2,
     "fichas": 0,
     "carritos": 0,
     "pagar_web": 0,
@@ -14,26 +14,27 @@
     "sesiones_con_carrito": 0,
     "sesiones_con_pagar": 0,
     "procedencia": {
-      "directo": 1
+      "directo": 2
     },
     "dispositivo": {
-      "ordenador": 1
+      "ordenador": 2
     },
     "idioma": {
-      "en": 1
+      "en": 2
     },
     "zona_horaria": {
-      "America/New_York": 1
+      "America/New_York": 1,
+      "UTC": 1
     },
     "productos_mas_vistos": [],
     "productos_en_carrito": [],
     "productos_a_pagar": []
   },
   "ultimos_7_dias": {
-    "visitantes": 39,
-    "visitantes_nuevos": 39,
-    "sesiones": 39,
-    "paginas": 43,
+    "visitantes": 40,
+    "visitantes_nuevos": 40,
+    "sesiones": 40,
+    "paginas": 44,
     "fichas": 9,
     "carritos": 0,
     "pagar_web": 0,
@@ -42,23 +43,43 @@
     "sesiones_con_carrito": 0,
     "sesiones_con_pagar": 0,
     "procedencia": {
-      "directo": 34,
+      "directo": 35,
       "facebook": 5
     },
     "dispositivo": {
-      "ordenador": 30,
+      "ordenador": 31,
       "movil": 9
     },
     "idioma": {
-      "en": 39
+      "en": 40
     },
     "zona_horaria": {
       "America/New_York": 24,
       "America/Los_Angeles": 9,
-      "UTC": 3,
+      "UTC": 4,
       "Asia/Shanghai": 3
     },
     "productos_mas_vistos": [
+      [
+        "Vestido Midi Estampado DAZ",
+        1
+      ],
+      [
+        "Pantalón Sastre Colección Privada",
+        1
+      ],
+      [
+        "Sudadera DAZ Negro · Heather Grey",
+        1
+      ],
+      [
+        "Cárdigan de punto con botones · Blanco y Rosa",
+        1
+      ],
+      [
+        "Camisa Riviera Deco · Blanco",
+        1
+      ],
       [
         "Taza Maison Crest",
         1
@@ -68,31 +89,11 @@
         1
       ],
       [
-        "Camisa Riviera Deco · Blanco",
-        1
-      ],
-      [
         "Cojín Crest Medallion",
         1
       ],
       [
-        "Pantalón Sastre Colección Privada",
-        1
-      ],
-      [
         "Taza Monograma Diamond",
-        1
-      ],
-      [
-        "Cárdigan de punto con botones · Blanco y Rosa",
-        1
-      ],
-      [
-        "Sudadera DAZ Negro · Heather Grey",
-        1
-      ],
-      [
-        "Vestido Midi Estampado DAZ",
         1
       ]
     ],
