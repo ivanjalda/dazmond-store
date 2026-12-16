@@ -489,7 +489,7 @@
         "pantalon-hombre": "ya hay 2 diseños nuevos de esta prenda esta semana",
         "bermuda-hombre": "ya hay 2 diseños nuevos de esta prenda esta semana"
       },
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "error": "no encuentro 'Men's Joggers (AOP)' en el catálogo de Printify",
       "fit": 2
     },
@@ -666,15 +666,16 @@
       "fit": 2
     },
     "imperial-medallion-202612022-pattern__corbata-bolso-cojin.png": {
-      "status": "hecho",
+      "status": "error",
       "products": {},
       "omitidas": {
         "corbata": "ya hay 2 diseños nuevos de esta prenda esta semana",
         "bolso": "ya hay 2 diseños nuevos de esta prenda esta semana",
         "cojin": "ya hay 2 diseños nuevos de esta prenda esta semana"
       },
-      "date": "2026-12-15",
-      "fit": 2
+      "date": "2026-12-16",
+      "fit": 2,
+      "error": "diseño no válido para imprimir: fondo opaco en las esquinas (caja detrás del dibujo)"
     },
     "maison-plaque__camiseta-sudadera-capucha-bolso-taza.png": {
       "status": "hecho",
@@ -685,7 +686,7 @@
         "bolso": "ya hay 2 diseños nuevos de esta prenda esta semana",
         "taza": "ya hay 2 diseños nuevos de esta prenda esta semana"
       },
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "fit": 2
     },
     "own-the-room__camiseta-sudadera-capucha-sudadera.png": {
@@ -696,7 +697,7 @@
         "sudadera-capucha": "ya hay 2 diseños nuevos de esta prenda esta semana",
         "sudadera": "ya hay 2 diseños nuevos de esta prenda esta semana"
       },
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "fit": 2
     },
     "riviera-deco-202612023-pattern__camisa-hombre.png": {
@@ -814,7 +815,7 @@
         "sudadera": "ya hay 2 diseños nuevos de esta prenda esta semana",
         "taza": "ya hay 2 diseños nuevos de esta prenda esta semana"
       },
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "fit": 2
     },
     "signature-monogram-202612030-pattern__body-mujer-banador-mujer-banador-hombre.png": {
@@ -825,7 +826,7 @@
         "body-mujer": "ya hay 2 diseños nuevos de esta prenda esta semana",
         "banador-mujer": "ya hay 2 diseños nuevos de esta prenda esta semana"
       },
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "fit": 2
     },
     "born-to-stand-out__camiseta-sudadera-capucha-sudadera.png": {
@@ -883,15 +884,20 @@
     },
     "diamond-plaque-iii__camiseta-sudadera-capucha-bolso-taza.png": {
       "status": "hecho",
-      "products": {},
+      "products": {
+        "bolso": "6b21df9fb4badc5d670b6d79"
+      },
       "omitidas": {
         "camiseta": "ya hay 2 diseños nuevos de esta prenda esta semana",
         "sudadera-capucha": "ya hay 2 diseños nuevos de esta prenda esta semana",
         "bolso": "ya hay 2 diseños nuevos de esta prenda esta semana",
         "taza": "ya hay 2 diseños nuevos de esta prenda esta semana"
       },
-      "date": "2026-12-15",
-      "fit": 2
+      "date": "2026-12-16",
+      "fit": 2,
+      "fechas": {
+        "bolso": "2026-12-16"
+      }
     },
     "grand-lattice-202612042-pattern__corbata-bolso-cojin.png": {
       "status": "hecho",
@@ -917,7 +923,7 @@
         "pantalon-hombre": "ya hay 2 diseños nuevos de esta prenda esta semana",
         "bermuda-hombre": "ya hay 2 diseños nuevos de esta prenda esta semana"
       },
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "fit": 2
     },
     "signature-monogram-202612040-pattern__body-mujer-banador-mujer-banador-hombre.png": {
@@ -928,7 +934,7 @@
         "body-mujer": "ya hay 2 diseños nuevos de esta prenda esta semana",
         "banador-mujer": "ya hay 2 diseños nuevos de esta prenda esta semana"
       },
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "fit": 2
     },
     "baroque-medallion-202612050-pattern__body-mujer-banador-mujer-banador-hombre.png": {
@@ -993,7 +999,7 @@
         "sudadera": "ya hay 2 diseños nuevos de esta prenda esta semana",
         "taza": "ya hay 2 diseños nuevos de esta prenda esta semana"
       },
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "fit": 2
     },
     "gilded-trellis-202612053-pattern__pijama-boxer-hombre.png": {
@@ -1031,15 +1037,16 @@
       }
     },
     "riviera-deco-202612052-pattern__corbata-bolso-cojin.png": {
-      "status": "hecho",
+      "status": "error",
       "products": {},
       "omitidas": {
         "corbata": "ya hay 2 diseños nuevos de esta prenda esta semana",
         "bolso": "ya hay 2 diseños nuevos de esta prenda esta semana",
         "cojin": "ya hay 2 diseños nuevos de esta prenda esta semana"
       },
-      "date": "2026-12-15",
-      "fit": 2
+      "date": "2026-12-16",
+      "fit": 2,
+      "error": "diseño no válido para imprimir: fondo opaco en las esquinas (caja detrás del dibujo)"
     }
   }
 }

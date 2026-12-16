@@ -869,14 +869,19 @@
       "fecha": "2026-12-11",
       "ok": false,
       "motivo": "El patrón presenta una discontinuidad evidente en la costura central, lo cual es inaceptable para un producto de lujo."
+    },
+    "printify-6b21df9fb4badc5d670b6d79-black": {
+      "fecha": "2026-12-16",
+      "ok": false,
+      "motivo": "precio 27.99 $ por debajo de la banda de EE. UU. para bolso/mochila (28–140 $); la foto no se pudo verificar (sin juez d"
+    },
+    "printify-6b21df9fb4badc5d670b6d79-oyster": {
+      "fecha": "2026-12-16",
+      "ok": false,
+      "motivo": "El material de lona y el estampado tenue parecen de calidad promocional barata, no de lujo."
     }
   },
   "log": [
-    {
-      "t": "2026-12-07 20:47",
-      "ok": 0,
-      "no": 0
-    },
     {
       "t": "2026-12-07 21:47",
       "ok": 0,
@@ -1876,6 +1881,11 @@
       "t": "2026-12-15 23:47",
       "ok": 0,
       "no": 0
+    },
+    {
+      "t": "2026-12-16 00:56",
+      "ok": 0,
+      "no": 2
     }
   ],
   "envios": {},

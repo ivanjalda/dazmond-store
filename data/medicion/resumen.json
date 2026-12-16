@@ -1,11 +1,11 @@
 {
-  "actualizado": "2026-12-15 23:52 UTC",
+  "actualizado": "2026-12-16 01:05 UTC",
   "desde": "20261205",
   "hoy": {
-    "visitantes": 4,
-    "visitantes_nuevos": 4,
-    "sesiones": 4,
-    "paginas": 4,
+    "visitantes": 0,
+    "visitantes_nuevos": 0,
+    "sesiones": 0,
+    "paginas": 0,
     "fichas": 0,
     "carritos": 0,
     "pagar_web": 0,
@@ -13,83 +13,46 @@
     "sesiones_con_ficha": 0,
     "sesiones_con_carrito": 0,
     "sesiones_con_pagar": 0,
-    "procedencia": {
-      "directo": 4
-    },
-    "dispositivo": {
-      "ordenador": 4
-    },
-    "idioma": {
-      "en": 4
-    },
-    "zona_horaria": {
-      "America/New_York": 4
-    },
+    "procedencia": {},
+    "dispositivo": {},
+    "idioma": {},
+    "zona_horaria": {},
     "productos_mas_vistos": [],
     "productos_en_carrito": [],
     "productos_a_pagar": []
   },
   "ultimos_7_dias": {
-    "visitantes": 55,
-    "visitantes_nuevos": 55,
-    "sesiones": 57,
-    "paginas": 62,
-    "fichas": 19,
+    "visitantes": 38,
+    "visitantes_nuevos": 38,
+    "sesiones": 38,
+    "paginas": 42,
+    "fichas": 9,
     "carritos": 0,
     "pagar_web": 0,
     "intentos_sin_talla": 0,
-    "sesiones_con_ficha": 19,
+    "sesiones_con_ficha": 9,
     "sesiones_con_carrito": 0,
     "sesiones_con_pagar": 0,
     "procedencia": {
-      "directo": 42,
-      "facebook": 12,
-      "google": 3
+      "directo": 33,
+      "facebook": 5
     },
     "dispositivo": {
-      "ordenador": 38,
-      "movil": 19
+      "ordenador": 29,
+      "movil": 9
     },
     "idioma": {
-      "en": 54,
-      "es": 3
+      "en": 38
     },
     "zona_horaria": {
-      "America/New_York": 27,
-      "America/Los_Angeles": 18,
-      "UTC": 4,
-      "Asia/Shanghai": 3,
-      "America/Caracas": 3,
-      "Europe/Berlin": 1,
-      "America/Phoenix": 1
+      "America/New_York": 23,
+      "America/Los_Angeles": 9,
+      "UTC": 3,
+      "Asia/Shanghai": 3
     },
     "productos_mas_vistos": [
       [
-        "Vestido de Manga Larga Mármol",
-        5
-      ],
-      [
-        "Pantalón Sastre Colección Privada",
-        1
-      ],
-      [
-        "Taza Maison Crest",
-        1
-      ],
-      [
-        "Taza Diamond Plaque",
-        1
-      ],
-      [
-        "Sudadera DAZ Negro · Heather Grey",
-        1
-      ],
-      [
-        "Camisa Riviera Deco · Blanco",
-        1
-      ],
-      [
-        "Taza Monograma Diamond",
+        "Cojín Crest Medallion",
         1
       ],
       [
@@ -97,11 +60,31 @@
         1
       ],
       [
+        "Taza Monograma Diamond",
+        1
+      ],
+      [
+        "Taza Maison Crest",
+        1
+      ],
+      [
+        "Sudadera DAZ Negro · Heather Grey",
+        1
+      ],
+      [
+        "Pantalón Sastre Colección Privada",
+        1
+      ],
+      [
+        "Camisa Riviera Deco · Blanco",
+        1
+      ],
+      [
         "Vestido Midi Estampado DAZ",
         1
       ],
       [
-        "Cojín Crest Medallion",
+        "Taza Diamond Plaque",
         1
       ]
     ],
@@ -110,7 +93,7 @@
   },
   "excluido": {
     "paginas_de_pruebas": 0,
-    "paginas_internas": 2
+    "paginas_internas": 0
   },
   "nota": "Solo clientes reales. Robots, pruebas (?prueba=1) e internas (?interno=1) van aparte. Las cifras de pagos de Stripe no se publican aquí: llegan solo por Telegram."
 }

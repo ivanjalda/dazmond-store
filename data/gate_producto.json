@@ -1,5 +1,27 @@
 {
-  "productos": {},
+  "productos": {
+    "printify-6b21df9fb4badc5d670b6d79-black": {
+      "v": 1,
+      "estado": "rechazado",
+      "motivos": [
+        "precio 27.99 $ por debajo de la banda de EE. UU. para bolso/mochila (28–140 $)",
+        "la foto no se pudo verificar (sin juez de IA disponible o sin cuota)"
+      ],
+      "avisos": [],
+      "foto": "https://images-api.printify.com/mockup/6b21df9fb4badc5d670b6d79/119445/109797/diamond-plaque-iii-tote.jpg?camera_label=front",
+      "fecha": "2026-12-16",
+      "precio_fuera_de_banda": true,
+      "precio_bloquea": true
+    }
+  },
   "fotos": {},
-  "fuera_de_banda": {}
+  "fuera_de_banda": {
+    "printify-6b21df9fb4badc5d670b6d79-black": {
+      "nombre": "Bolso Tote Diamond Plaque III · Negro",
+      "precio": 27.99,
+      "margen": 20.1,
+      "motivo": "precio 27.99 $ por debajo de la banda de EE. UU. para bolso/mochila (28–140 $)",
+      "fecha": "2026-12-16"
+    }
+  }
 }
