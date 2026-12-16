@@ -1,0 +1,11 @@
+{
+ "api": {
+  "estado": "error",
+  "ruta_probada": "product/create",
+  "ultima_prueba": "2026-12-16 11:49:10",
+  "ultimo_error": "HTTP 200: <br />\n<b>Fatal error</b>:  require_once(): Failed opening required '/data/wwwroot/app_interestprint_com/app//model/api/productApiModel.php' (include_path='.:/usr/local/php/lib/php') in <b>/data/wwwroot/app_interestprint_com/app/controller/apiController.php</b> on line <b>29</b><br />\n"
+ },
+ "creados": {},
+ "marca": "DAZMOND & Co.",
+ "rechazados": {}
+}
