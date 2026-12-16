@@ -1,0 +1,117 @@
+{
+ "marca": "DAZMOND & Co.",
+ "generado": "2026-12-16T17:01:03.977047+00:00",
+ "total": 12,
+ "tope": 200,
+ "motores": [
+  {
+   "id": "datos_frescos",
+   "rol": "Analista de Datos",
+   "desc": "Datos que llevan demasiado tiempo sin actualizarse",
+   "fuente": "data/*.json",
+   "freq": "diaria",
+   "modulo": "m_datos_frescos",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "datos_validos",
+   "rol": "Analista de Datos",
+   "desc": "Archivos de datos con JSON válido",
+   "fuente": "data/*.json",
+   "freq": "diaria",
+   "modulo": "m_datos_validos",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "duplicados_producto",
+   "rol": "Analista de Datos",
+   "desc": "Productos con identificador repetido",
+   "fuente": "data/products.json",
+   "freq": "semanal",
+   "modulo": "m_duplicados_producto",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "enlaces_externos_https",
+   "rol": "Ingeniería Web",
+   "desc": "Enlaces que usan http:// en vez de https://",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_enlaces_externos_https",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "favicon",
+   "rol": "Ingeniería Web",
+   "desc": "Favicon declarado en todas las páginas",
+   "fuente": "HTML del sitio",
+   "freq": "mensual",
+   "modulo": "m_favicon",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "fichas_completas",
+   "rol": "Analista de Conversión",
+   "desc": "Fichas de producto completas (nombre, descripción, imagen)",
+   "fuente": "data/products.json",
+   "freq": "diaria",
+   "modulo": "m_fichas_completas",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "metas_duplicadas",
+   "rol": "Jefa de SEO",
+   "desc": "Meta descripciones repetidas en varias páginas",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_metas_duplicadas",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "precios_sanos",
+   "rol": "Analista de Datos",
+   "desc": "Precios del catálogo dentro de un rango coherente (solo aviso)",
+   "fuente": "data/products.json",
+   "freq": "diaria",
+   "modulo": "m_precios_sanos",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "robots_sitemap",
+   "rol": "Cumplimiento y Transparencia",
+   "desc": "robots.txt presente y con el sitemap indicado",
+   "fuente": "robots.txt",
+   "freq": "semanal",
+   "modulo": "m_robots_sitemap",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "sitemap_cobertura",
+   "rol": "Jefa de SEO",
+   "desc": "Páginas públicas que faltan en el sitemap",
+   "fuente": "sitemap.xml",
+   "freq": "semanal",
+   "modulo": "m_sitemap_cobertura",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "sitemap_huerfanos",
+   "rol": "Jefa de SEO",
+   "desc": "URLs del sitemap que ya no tienen página",
+   "fuente": "sitemap.xml",
+   "freq": "semanal",
+   "modulo": "m_sitemap_huerfanos",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "titulos_duplicados",
+   "rol": "Jefa de SEO",
+   "desc": "Títulos repetidos en varias páginas",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_titulos_duplicados",
+   "creado": "2026-12-16"
+  }
+ ],
+ "ultima_pasada": "2026-12-16"
+}

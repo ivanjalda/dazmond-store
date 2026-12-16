@@ -1,0 +1,23 @@
+{
+ "estado": "aviso",
+ "resumen": "2823 productos con precio dudoso (solo aviso: no se cambia ningún precio ni Stripe)",
+ "acciones": [
+  "Revisar esos precios en el origen del catálogo"
+ ],
+ "muestra": [
+  "printify-6b18a534b845db90f10a58f2 (sin precio numérico)",
+  "printify-6b18a5434ec5fb41f309c26e (sin precio numérico)",
+  "printify-6b18a57c376416e7e3089f93 (sin precio numérico)",
+  "printify-6b18a53923a19c64ed0dba7f (sin precio numérico)",
+  "printify-6b18a52b376416e7e3089f46 (sin precio numérico)",
+  "printify-6b18a56f7f492c808604d271 (sin precio numérico)",
+  "printify-6b06675510baa70da607308a (sin precio numérico)",
+  "printify-6b0667586db425f6b50b968e (sin precio numérico)"
+ ],
+ "n": 2823,
+ "segundos": 0.55,
+ "rol": "Analista de Datos",
+ "motor": "precios_sanos",
+ "fecha": "2026-12-16",
+ "firma": "— Equipo de Motores · DAZMOND & Co., Analista de Datos"
+}

@@ -1,0 +1,59 @@
+name: Fábrica de motores
+
+# Cada noche: prueba los motores, crea los próximos motores nuevos (hasta 200) y pasa todos.
+# Gratis (GitHub Actions). No toca precios ni pagos. Repositorio público: nunca imprime secretos.
+on:
+  schedule:
+    - cron: "23 2 * * *"
+  workflow_dispatch:
+    inputs:
+      cuantos:
+        description: "Cuántos motores nuevos crear ahora (1-15)"
+        required: false
+        default: "12"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fabrica-motores
+  cancel-in-progress: false
+
+env:
+  PYTHONDONTWRITEBYTECODE: "1"
+
+jobs:
+  fabrica:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      FABRICA_MAX: ${{ inputs.cuantos }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
+      GEMINI_API_KEY_3: ${{ secrets.GEMINI_API_KEY_3 }}
+      GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+      OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 5
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Probar los motores (si algo falla, no se publica)
+        run: python motores/pruebas.py
+      - name: Fabricar los motores nuevos de esta noche
+        run: python scripts/fabrica_motores.py
+      - name: Pasar todos los motores (estado del día)
+        run: python motores/ejecutar.py
+      - name: Guardar resultados
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A motores estado data
+          git diff --cached --quiet && exit 0
+          git commit -m "Fábrica de motores: motores nuevos y revisión diaria"
+          for i in 1 2 3; do git pull --rebase -X ours && git push && exit 0; git rebase --abort 2>/dev/null; sleep 6; done
+          exit 1
