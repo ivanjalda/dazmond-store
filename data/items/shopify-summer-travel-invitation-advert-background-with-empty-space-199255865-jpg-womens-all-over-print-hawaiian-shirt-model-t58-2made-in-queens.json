@@ -1,15 +1,16 @@
 {
  "ai_cats": [
+  "hombre/camisas",
   "mujer/camisas"
  ],
  "ai_color": "multi",
  "ai_copy": true,
  "ai_done": true,
- "ai_gender": "women",
+ "ai_gender": "unisex",
  "ai_material": "95% polyester, 5% elastane",
  "ai_type": "shirt",
  "ai_ver": 2,
- "art_note": "The lifestyle shots use heavy digital compositing with unnatural beach backgrounds, while product flatlays are standard studio renders.",
+ "art_note": "The model imagery relies on artificial compositing and marketplace-style cutouts, detracting from a true luxury aesthetic.",
  "art_score": 4,
  "audited": "2026-12-03",
  "available": true,
@@ -17,43 +18,42 @@
  "categories": [
   "hombre/camisas"
  ],
- "cats_curador": "2026-12-16",
+ "cats_curador": "2026-12-03",
  "cg": "t-camisa-hawaiana-daz-luxury-para-mujer-hecha-en-queens",
  "color": "multi",
  "color_en": "Multi",
  "created": "2026-11-19",
- "desc_en": "This piece redefines relaxed elegance through a sophisticated graphic design. Each panel is individually cut and sewn to ensure a seamless, flawless pattern throughout the garment. The silhouette features short sleeves, a V-neckline, and a subtle side slit for fluid movement. Crafted on demand to preserve the exclusivity of our global community. Available with tracked international shipping.",
- "desc_es": "Esta pieza redefine la elegancia relajada con un diseño gráfico sofisticado. Cada panel se corta y cose de forma individual para asegurar un patrón impecable y continuo en toda la prenda. La silueta presenta mangas cortas, cuello en V y una sutil abertura lateral que aporta movimiento. Confeccionada bajo demanda para preservar la exclusividad de nuestra comunidad global. Disponible con envíos internacionales con seguimiento.",
- "details_en": "· 95% polyester, 5% elastane\n· Short sleeves\n· V-neck\n· Side slit\n· Machine wash cold\n· Made to order",
- "details_es": "· 95 % poliéster, 5 % elastano\n· Mangas cortas\n· Cuello en V\n· Abertura lateral\n· Lavado a máquina con agua fría\n· Fabricado bajo pedido",
+ "desc_en": "This piece embodies summer lightness through a fluid and distinctive design. Crafted with attention to detail, it features short sleeves and an elegant V-neckline that impart a relaxed yet sophisticated air. Each panel is precisely cut and sewn to ensure flawless pattern alignment. A versatile garment conceived to accompany moments of leisure and travel with absolute distinction. Available made to order to preserve the exclusivity of the collection.",
+ "desc_es": "Esta pieza encarna la ligereza estival a través de un diseño fluido y distintivo. Confeccionada con atención al detalle, presenta mangas cortas y un elegante cuello en V que aportan un aire relajado pero sofisticado. Cada panel está cortado y cosido de manera precisa para asegurar una continuidad impecable en el estampado. Una prenda versátil concebida para acompañar los momentos de descanso y los desplazamientos con absoluta distinción. Disponible bajo demanda para preservar la exclusividad de la colección.",
+ "details_en": "· 95% polyester, 5% elastane\n· Short sleeves\n· V-neck\n· Side slit\n· Machine wash cold\n· Made-to-order piece\n· Tracked international shipping available",
+ "details_es": "· 95 % poliéster, 5 % elastano\n· Mangas cortas\n· Cuello en V\n· Abertura lateral\n· Lavado a máquina con agua fría\n· Producto confeccionado bajo pedido\n· Envío mundial disponible",
  "display_images": [
-  "assets/products/shop/85a51adc9fb8410b5f88.jpg",
-  "assets/products/shop/b6a5ae41352b255c868b.jpg"
+  "assets/products/shop/0c3a2dedd8de60d2e46a.jpg",
+  "assets/products/shop/14ce3d29185e48190fe6.jpg"
  ],
  "draft": false,
  "fam": "camisa-hawaiana-luxury",
  "fixed_cats": [
-  "mujer/camisas"
+  "hombre/camisas"
  ],
- "gender": "men",
+ "gender": "unisex",
  "hidden": false,
- "id": "shopify-watercolor-pineapple-jpg-womens-all-over-print-hawaiian-shirt-model-t58-2made-in-queens",
+ "id": "shopify-summer-travel-invitation-advert-background-with-empty-space-199255865-jpg-womens-all-over-print-hawaiian-shirt-model-t58-2made-in-queens",
  "img_checked": "2026-11-23",
- "locked_copy": true,
  "look": [
-  "shopify-design-womens-asymmetrical-neck-button-up-shirt",
-  "shopify-design-all-over-print-womens-cotton-underwear-6",
-  "shopify-purple-stars-sport-top-high-waisted-bikini-swimsuit-model-s07",
-  "interestprint-design-new-sleeveless-polo-tank-top"
+  "printify-6b18a534b845db90f10a58f2",
+  "printify-6b18a52b376416e7e3089f46",
+  "printify-6b06675510baa70da607308a",
+  "shopify-design-all-over-print-womens-cotton-underwear-8"
  ],
  "material": "95% polyester, 5% elastane",
  "name_en": "Paw Print Hawaiian Shirt · Multi",
  "name_es": "Camisa hawaiana estampado huellas · Multi",
  "needs_review": false,
  "needs_studio": true,
- "page": true,
+ "page": false,
  "price_usd": 37.99,
- "rank": 383,
+ "rank": 623,
  "shipping_usd": 8.0,
  "shipping_worst_usd": 12.8,
  "shop_category": "Ropa y accesorios > Prendas de vestir > Prendas de ropa superiores > Camisas",
@@ -67,9 +67,9 @@
   ],
   "headers_es": [
    "TALLA",
-   "LONGITUD (A)",
-   "ANCHO DE PECHO (B)",
-   "MANGAS (C)"
+   "LARGO(A)",
+   "ANCHO DE PECHO(B)",
+   "MANGAS(C)"
   ],
   "norm": {
    "alias": [
@@ -368,8 +368,8 @@
    ],
    "v": 1
   },
-  "notes_en": "",
-  "notes_es": "",
+  "notes_en": "Measurements are provided in inches.",
+  "notes_es": "Las medidas se proporcionan en pulgadas.",
   "rows": [
    [
     "2XS",
@@ -451,9 +451,8 @@
   "5XL"
  ],
  "source_title": "Camisa Hawaiana DAZ Luxury para Mujer (Hecha en Queens)",
- "stripe_payment_link": "https://buy.stripe.com/3cI5kE2MQ3akbmK22a1gQ2u",
+ "stripe_payment_link": "https://buy.stripe.com/3cI8wQafi5isfD0bCK1gQ2m",
  "supplier": "Shopify",
- "supplier_id": "watercolor-pineapple-jpg-womens-all-over-print-hawaiian-shirt-model-t58-2made-in-queens",
- "titulo_unico": "2026-12-12",
+ "supplier_id": "summer-travel-invitation-advert-background-with-empty-space-199255865-jpg-womens-all-over-print-hawaiian-shirt-model-t58-2made-in-queens",
  "visual_verified": true
 }
