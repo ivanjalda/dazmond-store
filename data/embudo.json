@@ -20,11 +20,11 @@
     "tasa_clic_a_venta": null,
     "intentos_sin_talla": 0,
     "dias_con_datos": 11,
-    "robots_30d": 574
+    "robots_30d": 593
   },
   "global_hoy": {
-    "visitantes": 4,
-    "sesiones": 4,
+    "visitantes": 0,
+    "sesiones": 0,
     "fichas": 0,
     "carritos": 0,
     "pagar": 0,
@@ -116,7 +116,7 @@
       "carritos": 0,
       "clics_comprar": 0,
       "ventas_30d": 0,
-      "vistas_7d": 5,
+      "vistas_7d": 0,
       "clics_7d": 0,
       "tasa_clic": 0.0,
       "tasa_compra": null
@@ -248,7 +248,7 @@
       "carritos": 0,
       "clics_comprar": 0,
       "ventas_30d": 0,
-      "vistas_7d": 1,
+      "vistas_7d": 0,
       "clics_7d": 0,
       "tasa_clic": 0.0,
       "tasa_compra": null
@@ -265,18 +265,6 @@
       "tasa_clic": 0.0,
       "tasa_compra": null
     },
-    "printify-6b0f646dab3469c58701e652-white": {
-      "nombre": "Camisa Riviera Deco · Blanco",
-      "seccion": "hombre/camisas",
-      "vistas": 7,
-      "carritos": 0,
-      "clics_comprar": 0,
-      "ventas_30d": 0,
-      "vistas_7d": 1,
-      "clics_7d": 0,
-      "tasa_clic": 0.0,
-      "tasa_compra": null
-    },
     "printify-6b0a23775345eefc050c934d": {
       "nombre": "Sudadera Quiet Power",
       "seccion": "hombre/chandal-sudaderas",
@@ -285,6 +273,18 @@
       "clics_comprar": 0,
       "ventas_30d": 0,
       "vistas_7d": 0,
+      "clics_7d": 0,
+      "tasa_clic": 0.0,
+      "tasa_compra": null
+    },
+    "printify-6b0f646dab3469c58701e652-white": {
+      "nombre": "Camisa Riviera Deco · Blanco",
+      "seccion": "hombre/camisas",
+      "vistas": 7,
+      "carritos": 0,
+      "clics_comprar": 0,
+      "ventas_30d": 0,
+      "vistas_7d": 1,
       "clics_7d": 0,
       "tasa_clic": 0.0,
       "tasa_compra": null
@@ -380,7 +380,7 @@
       "carritos": 0,
       "clics_comprar": 0,
       "ventas_30d": 0,
-      "vistas_7d": 1,
+      "vistas_7d": 0,
       "clics_7d": 0,
       "tasa_clic": 0.0,
       "tasa_compra": null
@@ -435,8 +435,8 @@
     }
   },
   "claves_ambiguas": 201,
-  "actualizado": "2026-12-15 23:53 UTC",
-  "fecha": "2026-12-15",
+  "actualizado": "2026-12-16 01:06 UTC",
+  "fecha": "2026-12-16",
   "alerta_pago": {
     "ultimo_aviso": "",
     "activa_hoy": false,
@@ -788,6 +788,18 @@
       "intentos": 0,
       "prod": {},
       "robots": 415
+    },
+    {
+      "fecha": "2026-12-16",
+      "visitantes": 0,
+      "sesiones": 0,
+      "paginas": 0,
+      "fichas": 0,
+      "carritos": 0,
+      "pagar": 0,
+      "intentos": 0,
+      "prod": {},
+      "robots": 19
     }
   ]
 }

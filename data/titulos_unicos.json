@@ -1,113 +1,49 @@
 {
-  "fecha": "2026-12-15",
+  "fecha": "2026-12-16",
   "ultimo": {
-    "piezas_repetidas_antes": 36,
-    "piezas_repetidas_despues": 11,
-    "disenos_renombrados": 30,
-    "piezas_renombradas": 25,
-    "nombres_por_ia": 25,
-    "nombres_de_apoyo": 0,
+    "piezas_repetidas_antes": 9,
+    "piezas_repetidas_despues": 3,
+    "disenos_renombrados": 7,
+    "piezas_renombradas": 6,
+    "nombres_por_ia": 3,
+    "nombres_de_apoyo": 1,
     "nombres_con_numero": 0,
-    "pendientes": 4,
-    "nombres_repetidos_antes": 30
+    "pendientes": 0,
+    "nombres_repetidos_antes": 5
   },
   "detalle": {
     "ejemplos": [
       {
-        "id": "interestprint-design-sleeveless-mini-dress",
-        "antes_en": "Geometric Grid Mini Dress · White",
-        "despues_en": "Geometric Grid Mini Dress · White",
-        "antes_es": "Vestido mini rejilla geométrica · Blanco",
-        "despues_es": "Vestido mini de rejilla geométrica · Blanco",
+        "id": "shopify-sombrero-de-pescador-daz-luxury",
+        "antes_en": "Diamond Bucket Hat · Black",
+        "despues_en": "Diamond Print Bucket Hat · Black",
+        "antes_es": "Sombrero de Pescador Diamond · Negro",
+        "despues_es": "Sombrero de pescador con estampado de diamante · Negro",
         "via": "ia"
       },
       {
-        "id": "interestprint-design-sleeveless-mini-dress-2",
-        "antes_en": "Geometric Grid Mini Dress · White",
-        "despues_en": "Minimalist Grid Mini Dress · White",
-        "antes_es": "Vestido mini rejilla geométrica · Blanco",
-        "despues_es": "Vestido mini de entramado minimalista · Blanco",
+        "id": "shopify-sombrero-de-pescador-daz-luxury-1",
+        "antes_en": "Diamond Bucket Hat · Black",
+        "despues_en": "Daz Diamond Bucket Hat · Black",
+        "antes_es": "Sombrero de Pescador Diamond · Negro",
+        "despues_es": "Sombrero de pescador daz diamond · Negro",
         "via": "ia"
       },
       {
-        "id": "interestprint-design-womens-hooded-puffer-coat",
-        "antes_en": "Essential Hooded Puffer Coat · White",
-        "despues_en": "Urban Hooded Puffer Coat · White",
-        "antes_es": "Abrigo Acolchado Esencial · Blanco",
-        "despues_es": "Abrigo acolchado urbano · Blanco",
+        "id": "shopify-design-womens-short-sleeve-dress-made-in-usa",
+        "antes_en": "DAZMond Short Diamond Dress · Black",
+        "despues_en": "Ruby Diamond Print Short Sleeve Dress · Black",
+        "antes_es": "Vestido Corto Diamante DAZMond · Negro",
+        "despues_es": "Vestido de manga corta con estampado de diamante rubí · Negro",
         "via": "ia"
       },
       {
-        "id": "interestprint-design-womens-hooded-puffer-coat-2",
-        "antes_en": "Essential Hooded Puffer Coat · White",
-        "despues_en": "Leopard Print Puffer Coat · White",
-        "antes_es": "Abrigo Acolchado Esencial · Blanco",
-        "despues_es": "Abrigo acolchado estampado leopardo · Blanco",
-        "via": "ia"
-      },
-      {
-        "id": "interestprint-design-womens-long-sleeve-blouse-ay008-1",
-        "antes_en": "Fluid Swirl Print Blouse · White",
-        "despues_en": "Monogram Fluid Blouse · White",
-        "antes_es": "Blusa estampado fluido · Blanco",
-        "despues_es": "Blusa fluida monograma · Blanco",
-        "via": "ia"
-      },
-      {
-        "id": "interestprint-design-womens-long-sleeve-blouse-ay008-12",
-        "antes_en": "Fluid Swirl Print Blouse · White",
-        "despues_en": "Marble Swirl Print Blouse · White",
-        "antes_es": "Blusa estampado fluido · Blanco",
-        "despues_es": "Blusa estampado mármol · Blanco",
-        "via": "ia"
-      },
-      {
-        "id": "interestprint-design-womens-long-sleeve-blouse-ay008-3",
-        "antes_en": "Fluid Swirl Print Blouse · White",
-        "despues_en": "Urban Collage Print Blouse · White",
-        "antes_es": "Blusa estampado fluido · Blanco",
-        "despues_es": "Blusa estampado collage · Blanco",
-        "via": "ia"
-      },
-      {
-        "id": "interestprint-design-womens-long-sleeve-top-skirt-set",
-        "antes_en": "Long Sleeve Top and Skirt Set · White",
-        "despues_en": "D Logo Terry Set · White",
-        "antes_es": "Conjunto de Top y Falda · Blanco",
-        "despues_es": "Conjunto terry logo D · Blanco",
-        "via": "ia"
-      },
-      {
-        "id": "interestprint-design-womens-long-sleeve-top-skirt-set-4",
-        "antes_en": "Long Sleeve Top and Skirt Set · White",
-        "despues_en": "Abstract Nebula Terry Set · White",
-        "antes_es": "Conjunto de Top y Falda · Blanco",
-        "despues_es": "Conjunto terry nebulosa abstracta · Blanco",
-        "via": "ia"
-      },
-      {
-        "id": "interestprint-design-women-s-long-sleeve-v-neck-ruffle-mini-dress",
-        "antes_en": "Star Ruffle Mini Dress · White",
-        "despues_en": "Stellar Print Ruffle Dress · White",
-        "antes_es": "Vestido Mini Estrellas Volantes · Blanco",
-        "despues_es": "Vestido mini estampado estrellas · Blanco",
-        "via": "ia"
-      },
-      {
-        "id": "interestprint-design-women-s-long-sleeve-v-neck-ruffle-mini-dress-1",
-        "antes_en": "Star Ruffle Mini Dress · White",
-        "despues_en": "Nautical Anchor Ruffle Dress · White",
-        "antes_es": "Vestido Mini Estrellas Volantes · Blanco",
-        "despues_es": "Vestido mini estampado anclas · Blanco",
-        "via": "ia"
-      },
-      {
-        "id": "interestprint-design-womens-long-sleeve-1-4-zip-quick-dry-shirt-2",
-        "antes_en": "Quarter Zip Shirt · White",
-        "despues_en": "Technical Performance Zip Shirt · White",
-        "antes_es": "Camisa con Cremallera Cuarto · Blanco",
-        "despues_es": "Camisa técnica con cremallera · Blanco",
-        "via": "ia"
+        "id": "shopify-design-womens-short-sleeve-dress-made-in-usa-1",
+        "antes_en": "DAZMond Short Diamond Dress · Negro",
+        "despues_en": "Women's Dazmond Short Diamond Dress · Negro",
+        "antes_es": "Vestido Corto Diamante DAZMond · Negro",
+        "despues_es": "Vestido Corto Diamante DAZMond para mujer · Negro",
+        "via": "apoyo"
       }
     ]
   },
@@ -195,11 +131,23 @@
       "pendientes": 4,
       "nombres_repetidos_antes": 30,
       "fecha": "2026-12-15"
+    },
+    {
+      "piezas_repetidas_antes": 9,
+      "piezas_repetidas_despues": 3,
+      "disenos_renombrados": 7,
+      "piezas_renombradas": 6,
+      "nombres_por_ia": 3,
+      "nombres_de_apoyo": 1,
+      "nombres_con_numero": 0,
+      "pendientes": 0,
+      "nombres_repetidos_antes": 5,
+      "fecha": "2026-12-16"
     }
   ],
   "contadores": {
-    "total_piezas_renombradas": 265,
-    "vueltas": 7
+    "total_piezas_renombradas": 271,
+    "vueltas": 8
   },
   "completo": true
 }

@@ -1,41 +1,40 @@
 {
-  "fecha": "2026-12-15",
+  "fecha": "2026-12-16",
   "ultimo": {
-    "piezas_puntuadas": 1083,
-    "nota_media_antes": 78.6,
-    "nota_media_despues": 78.6,
-    "bajo_umbral_antes": 10,
-    "bajo_umbral_despues": 9,
+    "piezas_puntuadas": 1043,
+    "nota_media_antes": 78.5,
+    "nota_media_despues": 78.5,
+    "bajo_umbral_antes": 8,
+    "bajo_umbral_despues": 7,
     "reescritas": 1,
-    "intentos": 10,
+    "intentos": 8,
     "sin_respuesta_ia": 0,
-    "rechazadas": 9
+    "rechazadas": 7
   },
   "detalle": {
     "ejemplos": [
       {
-        "id": "printify-6b0a23625345eefc050c9328",
-        "nota_antes": 57,
-        "antes_en": "A refined expression of contemporary design. This piece transcends the everyday to integrate into your space with understated elegance. Every detail reflects the refined aesthetic of the house. Crafted to order to ensure exclusivity with every delivery.",
-        "despues_en": "This unisex mug features a white and gold finish. Available in 11oz and 15oz sizes, each piece is crafted to order. We provide international shipping with tracking for every delivery.",
-        "antes_es": "Una expresión refinada de diseño contemporáneo. Esta pieza trasciende lo cotidiano para integrarse en su espacio con elegancia discreta. Cada detalle refleja la estética depurada de la casa. Creada bajo pedido para asegurar exclusividad en cada entrega.",
-        "despues_es": "Esta taza unisex presenta un acabado en blanco y oro. Disponible en tamaños de 11oz y 15oz, cada pieza se fabrica bajo pedido. Realizamos envíos internacionales con seguimiento para todas las entregas.",
+        "id": "printful-357199592",
+        "nota_antes": 50,
+        "antes_en": "The Pure Reflection case merges absolute clarity with a distinctive graphic design. This essential piece protects your device with millimeter precision while exhibiting a refined profile. Conceived for daily wear, it maintains intact elegance and reflects a modern aesthetic. Available made to order with tracked international shipping.",
+        "despues_en": "The transparent DAZMOND & Co. Pure Reflection phone case combines a rigid polycarbonate back with flexible polyurethane sides. This unisex piece features a precise fit with a raised edge, and is offered for iPhone 15, iPhone 15 Plus, iPhone 15 Pro, and iPhone 15 Pro Max. Each item is made to order and dispatched with tracked international shipping.",
+        "antes_es": "La funda Pure Reflection combina una claridad absoluta con un diseño gráfico distintivo. Esta pieza esencial protege su dispositivo con precisión milimétrica mientras exhibe un perfil refinado. Concebida para el uso diario, mantiene la elegancia intacta y refleja una estética moderna. Disponible bajo demanda con envío internacional.",
+        "despues_es": "La funda transparente Pure Reflection de DAZMOND & Co. combina una trasera rígida de policarbonato con laterales flexibles de poliuretano. Esta pieza unisex presenta un ajuste preciso con un borde elevado, disponible para iPhone 15, iPhone 15 Plus, iPhone 15 Pro e iPhone 15 Pro Max. Cada artículo se elabora a pedido y se envía con seguimiento internacional.",
         "nota_despues": 70
       }
     ],
     "motivos_de_rechazo": {
-      "datos inventados": 7,
-      "no mejora lo bastante": 2
+      "datos inventados": 7
     },
     "fallos_mas_comunes": {
-      "pocas ventajas claras": 694,
-      "1 frases de relleno": 474,
-      "2 frases de relleno": 385,
-      "no usa la composición/cuidados que sí existen": 368,
-      "3 frases de relleno": 172,
-      "sin ajuste/talla": 108,
-      "muy larga": 71,
-      "4 frases de relleno": 64
+      "pocas ventajas claras": 672,
+      "1 frases de relleno": 458,
+      "2 frases de relleno": 374,
+      "no usa la composición/cuidados que sí existen": 354,
+      "3 frases de relleno": 170,
+      "sin ajuste/talla": 106,
+      "muy larga": 67,
+      "4 frases de relleno": 62
     }
   },
   "historico": [
@@ -122,11 +121,23 @@
       "sin_respuesta_ia": 0,
       "rechazadas": 9,
       "fecha": "2026-12-15"
+    },
+    {
+      "piezas_puntuadas": 1043,
+      "nota_media_antes": 78.5,
+      "nota_media_despues": 78.5,
+      "bajo_umbral_antes": 8,
+      "bajo_umbral_despues": 7,
+      "reescritas": 1,
+      "intentos": 8,
+      "sin_respuesta_ia": 0,
+      "rechazadas": 7,
+      "fecha": "2026-12-16"
     }
   ],
   "contadores": {
-    "total_reescritas": 97,
-    "vueltas": 7
+    "total_reescritas": 98,
+    "vueltas": 8
   },
   "completo": true
 }
