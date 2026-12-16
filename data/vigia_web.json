@@ -1505,18 +1505,26 @@
       "ssl": 66
     },
     {
-      "t": "2026-12-16T19:54",
+      "t": "2026-12-16T18:26",
       "web": true,
       "cat": true,
-      "ms": 455,
+      "ms": 144,
       "lentas": 0,
       "ssl": 66
     },
     {
-      "t": "2026-12-16T22:33",
+      "t": "2026-12-16T21:13",
       "web": true,
       "cat": true,
-      "ms": 178,
+      "ms": 143,
+      "lentas": 0,
+      "ssl": 66
+    },
+    {
+      "t": "2026-12-16T23:43",
+      "web": true,
+      "cat": true,
+      "ms": 105,
       "lentas": 0,
       "ssl": 66
     }
@@ -1528,7 +1536,7 @@
     "cat_avisado": false
   },
   "ultima": {
-    "t": "2026-12-16 22:33",
+    "t": "2026-12-16 23:43",
     "web_ok": true,
     "catalogo_ok": true,
     "ssl_dias": 66,
@@ -1538,7 +1546,7 @@
         "n": "portada",
         "ok": true,
         "code": 200,
-        "ms": 108,
+        "ms": 54,
         "motivo": "",
         "lenta": false
       },
@@ -1546,7 +1554,7 @@
         "n": "sitemap",
         "ok": true,
         "code": 200,
-        "ms": 108,
+        "ms": 51,
         "motivo": "",
         "lenta": false
       },
@@ -1554,7 +1562,7 @@
         "n": "tienda",
         "ok": true,
         "code": 200,
-        "ms": 126,
+        "ms": 57,
         "motivo": "",
         "lenta": false
       },
@@ -1562,7 +1570,7 @@
         "n": "ficha",
         "ok": true,
         "code": 200,
-        "ms": 152,
+        "ms": 52,
         "motivo": "",
         "lenta": false
       },
@@ -1570,16 +1578,16 @@
         "n": "catalogo",
         "ok": true,
         "code": 200,
-        "ms": 400,
+        "ms": 311,
         "motivo": "",
         "lenta": false
       }
     ]
   },
   "resumen_30d": {
-    "vueltas": 190,
+    "vueltas": 191,
     "disponibilidad_web_pct": 100.0,
     "disponibilidad_catalogo_pct": 100.0,
-    "tiempo_medio_ms": 212
+    "tiempo_medio_ms": 209
   }
 }

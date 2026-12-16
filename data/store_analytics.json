@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T21:39:06Z",
+  "updated": "2026-12-16T22:58:11Z",
   "note": "El motor diario rellena este archivo. Ventas: desde Stripe. Visitas y clics: desde Firebase cuando esté conectado.",
   "products": {
     "printful-demo-001": {
@@ -518,9 +518,9 @@
       "revenue_30d": 0.0
     },
     "shopify-design-womens-long-sleeve-dress-1": {
-      "views": 2,
+      "views": 3,
       "clicks": 0,
-      "views_today": 0,
+      "views_today": 1,
       "sales_30d": 0,
       "sales_today": 0,
       "visual_verified": true,
@@ -545,9 +545,9 @@
       "revenue_30d": 0.0
     },
     "shopify-design-womens-long-sleeve-dress": {
-      "views": 6,
+      "views": 7,
       "clicks": 0,
-      "views_today": 0,
+      "views_today": 1,
       "sales_30d": 0,
       "sales_today": 0,
       "visual_verified": true,
@@ -581,33 +581,24 @@
       "revenue_30d": 0.0
     },
     "shopify-design-women-long-sleeve-blouse-4": {
-      "views": 6,
+      "views": 7,
       "clicks": 0,
-      "views_today": 2,
+      "views_today": 3,
       "sales_30d": 0,
       "sales_today": 0,
       "visual_verified": true,
       "revenue_30d": 0.0
     },
     "shopify-design-women-long-sleeve-blouse-3": {
-      "views": 2,
+      "views": 3,
       "clicks": 0,
-      "views_today": 1,
+      "views_today": 2,
       "sales_30d": 0,
       "sales_today": 0,
       "visual_verified": true,
       "revenue_30d": 0.0
     },
     "shopify-design-women-long-sleeve-blouse-2": {
-      "views": 1,
-      "clicks": 0,
-      "views_today": 0,
-      "sales_30d": 0,
-      "sales_today": 0,
-      "visual_verified": true,
-      "revenue_30d": 0.0
-    },
-    "shopify-design-women-long-sleeve-blouse-1": {
       "views": 2,
       "clicks": 0,
       "views_today": 1,
@@ -616,10 +607,19 @@
       "visual_verified": true,
       "revenue_30d": 0.0
     },
-    "shopify-design-women-long-sleeve-blouse": {
-      "views": 6,
+    "shopify-design-women-long-sleeve-blouse-1": {
+      "views": 3,
       "clicks": 0,
       "views_today": 2,
+      "sales_30d": 0,
+      "sales_today": 0,
+      "visual_verified": true,
+      "revenue_30d": 0.0
+    },
+    "shopify-design-women-long-sleeve-blouse": {
+      "views": 7,
+      "clicks": 0,
+      "views_today": 3,
       "sales_30d": 0,
       "sales_today": 0,
       "visual_verified": true,
@@ -653,18 +653,18 @@
       "revenue_30d": 0.0
     },
     "shopify-design-womens-asymmetrical-neck-button-up-shirt-2": {
-      "views": 1,
+      "views": 2,
       "clicks": 0,
-      "views_today": 0,
+      "views_today": 1,
       "sales_30d": 0,
       "sales_today": 0,
       "visual_verified": true,
       "revenue_30d": 0.0
     },
     "shopify-design-womens-asymmetrical-neck-button-up-shirt-1": {
-      "views": 1,
+      "views": 2,
       "clicks": 0,
-      "views_today": 0,
+      "views_today": 1,
       "sales_30d": 0,
       "sales_today": 0,
       "visual_verified": true,
@@ -689,18 +689,18 @@
       "revenue_30d": 0.0
     },
     "shopify-design-v-neck-three-quarter-sleeve-dress-1": {
-      "views": 1,
+      "views": 2,
       "clicks": 0,
-      "views_today": 0,
+      "views_today": 1,
       "sales_30d": 0,
       "sales_today": 0,
       "visual_verified": true,
       "revenue_30d": 0.0
     },
     "shopify-design-womens-asymmetrical-neck-button-up-shirt": {
-      "views": 5,
+      "views": 6,
       "clicks": 0,
-      "views_today": 1,
+      "views_today": 2,
       "sales_30d": 0,
       "sales_today": 0,
       "visual_verified": true,
@@ -725,9 +725,9 @@
       "revenue_30d": 0.0
     },
     "shopify-design-v-neck-three-quarter-sleeve-dress": {
-      "views": 1,
+      "views": 2,
       "clicks": 0,
-      "views_today": 0,
+      "views_today": 1,
       "sales_30d": 0,
       "sales_today": 0,
       "visual_verified": true,
@@ -743,18 +743,18 @@
       "revenue_30d": 0.0
     },
     "shopify-design-women-s-long-sleeve-v-neck-ruffle-mini-dress-10": {
-      "views": 1,
+      "views": 2,
       "clicks": 0,
-      "views_today": 0,
+      "views_today": 1,
       "sales_30d": 0,
       "sales_today": 0,
       "visual_verified": true,
       "revenue_30d": 0.0
     },
     "shopify-design-women-s-long-sleeve-v-neck-ruffle-mini-dress-9": {
-      "views": 1,
+      "views": 2,
       "clicks": 0,
-      "views_today": 0,
+      "views_today": 1,
       "sales_30d": 0,
       "sales_today": 0,
       "visual_verified": true,
@@ -770,9 +770,9 @@
       "revenue_30d": 0.0
     },
     "shopify-design-women-s-long-sleeve-v-neck-ruffle-mini-dress-7": {
-      "views": 5,
+      "views": 6,
       "clicks": 0,
-      "views_today": 0,
+      "views_today": 1,
       "sales_30d": 0,
       "sales_today": 0,
       "visual_verified": true,
@@ -5171,45 +5171,45 @@
       "revenue_30d": 0.0
     },
     "shopify-design-womens-swimsuit-set-made-in-usa-negro": {
-      "views": 1,
+      "views": 2,
       "clicks": 0,
-      "views_today": 0,
+      "views_today": 1,
       "sales_30d": 0,
       "sales_today": 0,
       "visual_verified": true,
       "revenue_30d": 0.0
     },
     "shopify-design-womens-swimsuit-set-made-in-usa-rojo-anaranjado": {
-      "views": 1,
+      "views": 2,
       "clicks": 0,
-      "views_today": 0,
+      "views_today": 1,
       "sales_30d": 0,
       "sales_today": 0,
       "visual_verified": true,
       "revenue_30d": 0.0
     },
     "shopify-design-womens-swimsuit-set-made-in-usa-rosa-fuerte": {
-      "views": 1,
+      "views": 2,
       "clicks": 0,
-      "views_today": 0,
+      "views_today": 1,
       "sales_30d": 0,
       "sales_today": 0,
       "visual_verified": true,
       "revenue_30d": 0.0
     },
     "shopify-design-womens-swimsuit-set-made-in-usa-azul-profundo": {
-      "views": 1,
+      "views": 2,
       "clicks": 0,
-      "views_today": 0,
+      "views_today": 1,
       "sales_30d": 0,
       "sales_today": 0,
       "visual_verified": true,
       "revenue_30d": 0.0
     },
     "shopify-design-womens-swimsuit-set-made-in-usa-verde-zhonghu": {
-      "views": 1,
+      "views": 2,
       "clicks": 0,
-      "views_today": 0,
+      "views_today": 1,
       "sales_30d": 0,
       "sales_today": 0,
       "visual_verified": true,
@@ -5225,9 +5225,9 @@
       "revenue_30d": 0.0
     },
     "shopify-design-womens-seamless-underwearmade-in-usa-2": {
-      "views": 1,
+      "views": 2,
       "clicks": 0,
-      "views_today": 0,
+      "views_today": 1,
       "sales_30d": 0,
       "sales_today": 0,
       "visual_verified": true,
@@ -5252,27 +5252,27 @@
       "revenue_30d": 0.0
     },
     "shopify-design-womens-seamless-underwearmade-in-usa-1": {
-      "views": 1,
+      "views": 2,
       "clicks": 0,
-      "views_today": 0,
+      "views_today": 1,
       "sales_30d": 0,
       "sales_today": 0,
       "visual_verified": true,
       "revenue_30d": 0.0
     },
     "shopify-design-womens-seamless-underwearmade-in-usa": {
-      "views": 1,
+      "views": 2,
       "clicks": 0,
-      "views_today": 0,
+      "views_today": 1,
       "sales_30d": 0,
       "sales_today": 0,
       "visual_verified": true,
       "revenue_30d": 0.0
     },
     "shopify-design-womens-seamless-bramade-in-usa-1": {
-      "views": 1,
+      "views": 2,
       "clicks": 0,
-      "views_today": 0,
+      "views_today": 1,
       "sales_30d": 0,
       "sales_today": 0,
       "visual_verified": true,
@@ -5315,9 +5315,9 @@
       "revenue_30d": 0.0
     },
     "shopify-design-womens-short-sleeve-dress-made-in-usa-1": {
-      "views": 1,
+      "views": 2,
       "clicks": 0,
-      "views_today": 0,
+      "views_today": 1,
       "sales_30d": 0,
       "sales_today": 0,
       "visual_verified": true,
@@ -6305,18 +6305,18 @@
       "revenue_30d": 0.0
     },
     "shopify-design-womens-drop-shoulder-cardigan-1": {
-      "views": 1,
+      "views": 2,
       "clicks": 0,
-      "views_today": 0,
+      "views_today": 1,
       "sales_30d": 0,
       "sales_today": 0,
       "visual_verified": true,
       "revenue_30d": 0.0
     },
     "shopify-design-womens-drop-shoulder-cardigan": {
-      "views": 1,
+      "views": 2,
       "clicks": 0,
-      "views_today": 0,
+      "views_today": 1,
       "sales_30d": 0,
       "sales_today": 0,
       "visual_verified": true,
@@ -19994,9 +19994,9 @@
       "revenue_30d": 0.0
     },
     "shopify-edredon-daz": {
-      "views": 2,
+      "views": 3,
       "clicks": 0,
-      "views_today": 0,
+      "views_today": 1,
       "sales_30d": 0,
       "sales_today": 0,
       "visual_verified": true,
