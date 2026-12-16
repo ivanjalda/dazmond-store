@@ -106,6 +106,12 @@ def catalogo():
         return _CAT["v"]
     idx = (leer("data/index.json", {}) or {}).get("products", [])
     full = {p.get("id"): p for p in (leer("data/products.json", {}) or {}).get("products", [])}
+    try:  # textos veraces (sin «Silk», «Made in USA», «Limited», «couture»…): las mismas reglas que la web
+        import sys as _sys
+        _sys.path.insert(0, ruta("scripts"))
+        from dz_common import envio_veraz as _veraz
+    except Exception:
+        _veraz = lambda t: t  # noqa: E731
     out = []
     for i in idx:
         if not i.get("available", True) or not i.get("page", True):
@@ -115,10 +121,10 @@ def catalogo():
             continue
         cat = (i.get("categories") or f.get("categories") or [""])[0]
         out.append({
-            "id": i["id"], "name_en": i.get("name_en") or f.get("name_en") or "", "name_es": i.get("name_es") or f.get("name_es") or "",
+            "id": i["id"], "name_en": _veraz(i.get("name_en") or f.get("name_en") or ""), "name_es": _veraz(i.get("name_es") or f.get("name_es") or ""),
             "price": float((f.get("offer") or {}).get("price_usd") or i.get("price_usd") or f.get("price_usd") or 0),
             "cat": cat, "color": i.get("color") or f.get("color") or "", "img": i.get("img") or "",
-            "imgs": f.get("display_images") or [], "desc_en": f.get("desc_en") or "", "desc_es": f.get("desc_es") or "",
+            "imgs": f.get("display_images") or [], "desc_en": _veraz(f.get("desc_en") or ""), "desc_es": _veraz(f.get("desc_es") or ""),
             "sizes": f.get("sizes") or [], "cost": f.get("cost_usd"), "ship": float(f.get("shipping_worst_usd") or f.get("shipping_usd") or 0), "created": i.get("created") or f.get("created") or "",
             "rank": i.get("rank") or 0, "art": _nota(i.get("art_score") if i.get("art_score") is not None else f.get("atractivo")), "fam": i.get("fam") or "",
             "badge": i.get("badge") or "", "material": f.get("material") or "", "supplier": f.get("supplier") or "",

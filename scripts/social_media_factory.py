@@ -167,9 +167,9 @@ def build_video(lang, items, camp, cfg, photos):
     card_clip(intro, [("DAZMOND & Co.", 92, GOLD, "(h-text_h)/2-90"),
                       (title.upper(), 40, PEARL, "(h-text_h)/2+40")], 2.6)
     clips.append(intro)
-    badges = {"es": {"top1": "Nº 1 en Ventas", "bestseller": "Más vendido", "lowstock": "Edición Limitada · Últimas unidades",
+    badges = {"es": {"top1": "Nº 1 en Ventas", "bestseller": "Más vendido", "lowstock": "Pocas unidades disponibles",
                      "hot": "Alta demanda", "new": "Novedad"},
-              "en": {"top1": "No. 1 Best Seller", "bestseller": "Best Seller", "lowstock": "Limited Edition · Last pieces",
+              "en": {"top1": "No. 1 Best Seller", "bestseller": "Best Seller", "lowstock": "Low stock",
                      "hot": "In high demand", "new": "New"}}[lang]
     for i, p in enumerate(items):
         o = p.get("offer")
@@ -222,8 +222,8 @@ def build_post(lang, i, p, photo, camp, cfg):
 def captions(lang, items, camp, cfg):
     site = cfg.get("site_url", "https://dazmond.com")
     names = ", ".join(p[f"name_{lang}"] for p in items[:3])
-    tags_es = "#DAZMOND #ModaDeLujo #AltaCostura #EstiloAmericano #EdicionLimitada #LujoAccesible"
-    tags_en = "#DAZMOND #LuxuryFashion #Couture #AmericanStyle #LimitedEdition #AffordableLuxury"
+    tags_es = "#DAZMOND #ModaDeLujo #ModaDeAutor #EstiloAmericano #HechoBajoPedido #LujoAccesible"
+    tags_en = "#DAZMOND #LuxuryFashion #DesignerFashion #AmericanStyle #MadeToOrder #AffordableLuxury"
     head = camp[lang]["title"] if camp.get("active") else ""
     if lang == "es":
         tiktok = f"{head + ' · ' if head else ''}Piezas confeccionadas bajo demanda: {names}. Descúbrelas en dazmond.com ✦\n\n{tags_es}"

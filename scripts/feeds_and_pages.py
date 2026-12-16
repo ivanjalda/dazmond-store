@@ -105,7 +105,10 @@ def curador_excluye(p):
 
 
 def visible(products):
+    from dz_common import enlaces_pago_caidos
+    caidos = enlaces_pago_caidos()  # enlace de pago desactivado o con otro precio: no se puede comprar, no se enseña
     return [p for p in products if p.get("available") and not p.get("hidden") and not curador_excluye(p)
+            and p["id"] not in caidos
             and p.get("price_usd", 0) > 0 and p.get("display_images")
             and not str(p.get("supplier_id", "")).upper().startswith("DEMO-")]
 
@@ -134,8 +137,26 @@ def seo_aplicado(pid):
     return _SEO["d"].get(pid, {})
 
 
+def pie_empresa(lang="en"):
+    """Misma identidad en el pie de TODAS las páginas generadas (Google Merchant Center «Misrepresentation»):
+    empresa, dirección, teléfono, correo y enlaces a las políticas. Los datos salen de data/config.json."""
+    cfg = load_json("config.json", {})
+    co = esc(cfg.get("company") or "Community16 LLC")
+    addr = esc(cfg.get("company_address") or "500 4th St NW, Suite 102 #1327, Albuquerque, NM 87102, USA")
+    mail = esc(cfg.get("contact_email") or "info@dazmond.com")
+    phone = esc(cfg.get("phone") or "+1 (505) 437-5675")
+    tel = re.sub(r"[^0-9+]", "", phone)
+    L = {"en": ("About us", "Contact", "Shipping", "Returns &amp; refunds", "Privacy", "Terms", "Operated by"),
+         "es": ("Quiénes somos", "Contacto", "Envíos", "Devoluciones", "Privacidad", "Condiciones", "Operado por")}[lang if lang == "es" else "en"]
+    links = " · ".join(f'<a href="{u}">{t}</a>' for u, t in zip(
+        ("/about/", "/contact/", "/policies/shipping/", "/policies/returns/", "/policies/privacy/", "/policies/terms/"), L[:6]))
+    return (f'<p class="muted" style="text-align:center;font-size:12px;line-height:1.7;margin-top:14px">{links}<br>'
+            f'DAZMOND &amp; Co.&reg; · {L[6]} {co} · {addr}<br>'
+            f'<a href="mailto:{mail}">{mail}</a> · <a href="tel:{tel}">{phone}</a></p>')
+
+
 def product_page(p, site, cat_names):
-    name_es, name_en = p.get("name_es", ""), p.get("name_en", "")
+    name_es, name_en = envio_veraz(p.get("name_es", "")), envio_veraz(p.get("name_en", ""))  # sin «Silk», «Made in USA»… (Merchant Center)
     price = (p.get("offer") or {}).get("price_usd", p["price_usd"])
     imgs = [absolute(site, u) for u in p.get("display_images", [])]
     cat = cat_names.get(p["categories"][0], ("", ""))
@@ -164,9 +185,9 @@ def product_page(p, site, cat_names):
         ld["offers"]["priceValidUntil"] = str(p["offer"]["ends"])[:10]
     sizes = " · ".join(esc(s) for s in p.get("sizes", []))
     seo = seo_aplicado(p["id"])
-    titulo = esc(seo.get("title") or titulo_seo(f"{name_en} — DAZMOND & Co.", f"{name_en} — DAZMOND", f"{name_en} | DAZMOND", name_en))
-    meta_desc = esc(seo.get("meta") or envio_veraz(p.get('desc_en', ''))[:155])
-    alt0 = esc(seo.get("alt") or name_en)
+    titulo = esc(envio_veraz(seo.get("title") or "") or titulo_seo(f"{name_en} — DAZMOND & Co.", f"{name_en} — DAZMOND", f"{name_en} | DAZMOND", name_en))
+    meta_desc = esc(envio_veraz(seo.get("meta") or p.get('desc_en', ''))[:155])
+    alt0 = esc(envio_veraz(seo.get("alt") or "") or name_en)
     buy = (p.get("offer") or {}).get("payment_link") or p.get("stripe_payment_link") or ""
     return f"""<!DOCTYPE html>
 <html lang="en">
@@ -221,7 +242,7 @@ def product_page(p, site, cat_names):
 <div class="footer-cols"><div><h4 data-i18n="f_house"></h4><a href="../../#/identidad" data-i18n="f_identity"></a><a href="../../#/c/decor" data-i18n="f_decor"></a></div>
 <div><h4 data-i18n="f_help"></h4><a href="../../policies/shipping/" data-i18n="l_envios"></a><a href="../../policies/returns/" data-i18n="l_devoluciones"></a><a href="../../contact/">Contact · Contacto</a><a href="../../style-guide/">Size &amp; Style Guide</a><a href="../../guia-de-estilo/">Guía de tallas y estilo</a><a href="../../shop/">Shop by collection</a><a href="../../tienda/">Comprar por colección</a></div>
 <div><h4 data-i18n="f_legal"></h4><a href="../../#/legal/aviso" data-i18n="l_aviso"></a><a href="../../policies/privacy/" data-i18n="l_privacidad"></a><a href="../../policies/terms/" data-i18n="l_terminos"></a><a href="../../policies/cookies/" data-i18n="l_cookies"></a></div></div>
-<p class="secure" data-i18n="secure"></p><div class="payments"><span title="Visa" aria-label="Visa"><svg viewBox="0 0 50 32" role="img"><rect width="50" height="32" rx="4" fill="#fff"/><text x="25" y="21" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700" font-style="italic" fill="#1A1F71">VISA</text></svg></span><span title="Mastercard" aria-label="Mastercard"><svg viewBox="0 0 50 32" role="img"><rect width="50" height="32" rx="4" fill="#fff"/><circle cx="20" cy="16" r="9" fill="#EB001B"/><circle cx="30" cy="16" r="9" fill="#F79E1B"/><path d="M25 8.5a9 9 0 010 15 9 9 0 010-15z" fill="#FF5F00"/></svg></span><span title="American Express" aria-label="American Express"><svg viewBox="0 0 50 32" role="img"><rect width="50" height="32" rx="4" fill="#2E77BC"/><text x="25" y="20" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="10" font-weight="700" fill="#fff">AMEX</text></svg></span><span title="Apple Pay" aria-label="Apple Pay"><svg viewBox="0 0 50 32" role="img"><rect width="50" height="32" rx="4" fill="#fff"/><text x="25" y="20" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="9" font-weight="700" fill="#000">Apple Pay</text></svg></span><span title="Google Pay" aria-label="Google Pay"><svg viewBox="0 0 50 32" role="img"><rect width="50" height="32" rx="4" fill="#fff"/><text x="25" y="20" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="700"><tspan fill="#4285F4">G</tspan><tspan fill="#5F6368"> Pay</tspan></text></svg></span><span title="Amazon Pay" aria-label="Amazon Pay"><svg viewBox="0 0 50 32" role="img"><rect width="50" height="32" rx="4" fill="#fff"/><text x="25" y="17" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="9" font-weight="700" fill="#232F3E">amazon</text><path d="M14 21q11 5 22 0" stroke="#FF9900" stroke-width="1.8" fill="none"/><text x="25" y="29" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="6" fill="#232F3E">pay</text></svg></span><span title="Stripe" aria-label="Stripe"><svg viewBox="0 0 50 32" role="img"><rect width="50" height="32" rx="4" fill="#635BFF"/><text x="25" y="20" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="700" fill="#fff">stripe</text></svg></span></div><p class="copyright" id="copyright"></p></footer>
+<p class="secure" data-i18n="secure"></p><div class="payments"><span title="Visa" aria-label="Visa"><svg viewBox="0 0 50 32" role="img"><rect width="50" height="32" rx="4" fill="#fff"/><text x="25" y="21" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700" font-style="italic" fill="#1A1F71">VISA</text></svg></span><span title="Mastercard" aria-label="Mastercard"><svg viewBox="0 0 50 32" role="img"><rect width="50" height="32" rx="4" fill="#fff"/><circle cx="20" cy="16" r="9" fill="#EB001B"/><circle cx="30" cy="16" r="9" fill="#F79E1B"/><path d="M25 8.5a9 9 0 010 15 9 9 0 010-15z" fill="#FF5F00"/></svg></span><span title="American Express" aria-label="American Express"><svg viewBox="0 0 50 32" role="img"><rect width="50" height="32" rx="4" fill="#2E77BC"/><text x="25" y="20" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="10" font-weight="700" fill="#fff">AMEX</text></svg></span><span title="Apple Pay" aria-label="Apple Pay"><svg viewBox="0 0 50 32" role="img"><rect width="50" height="32" rx="4" fill="#fff"/><text x="25" y="20" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="9" font-weight="700" fill="#000">Apple Pay</text></svg></span><span title="Google Pay" aria-label="Google Pay"><svg viewBox="0 0 50 32" role="img"><rect width="50" height="32" rx="4" fill="#fff"/><text x="25" y="20" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="700"><tspan fill="#4285F4">G</tspan><tspan fill="#5F6368"> Pay</tspan></text></svg></span><span title="Amazon Pay" aria-label="Amazon Pay"><svg viewBox="0 0 50 32" role="img"><rect width="50" height="32" rx="4" fill="#fff"/><text x="25" y="17" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="9" font-weight="700" fill="#232F3E">amazon</text><path d="M14 21q11 5 22 0" stroke="#FF9900" stroke-width="1.8" fill="none"/><text x="25" y="29" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="6" fill="#232F3E">pay</text></svg></span><span title="Stripe" aria-label="Stripe"><svg viewBox="0 0 50 32" role="img"><rect width="50" height="32" rx="4" fill="#635BFF"/><text x="25" y="20" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="700" fill="#fff">stripe</text></svg></span></div><p class="copyright" id="copyright"></p>{pie_empresa("en")}</footer>
 <div class="overlay" id="searchOverlay" hidden><div class="overlay-inner"><div class="search-row"><input type="search" id="searchInput" aria-label="Search · Buscar" data-i18n-ph="search_ph" autocomplete="off"><button class="icon-btn" data-close="searchOverlay" aria-label="Close · Cerrar">✕</button></div><div class="grid" id="searchResults"></div></div></div>
 <aside class="drawer" id="cartDrawer" hidden><div class="drawer-head"><h3 data-i18n="cart"></h3><button class="icon-btn" data-close="cartDrawer" aria-label="Close · Cerrar">✕</button></div><div id="cartItems" class="drawer-body"></div><div class="drawer-foot" id="cartFoot"></div></aside>
 <div class="backdrop" id="backdrop" hidden></div>
@@ -264,7 +285,7 @@ def feed(lang, products, site, cat_names, rate, excluir=None):
     for p in products:
         if p["id"] in excluir:
             continue
-        name = p.get(f"name_{lang}", p.get("name_en", ""))
+        name = envio_veraz(p.get(f"name_{lang}", p.get("name_en", "")))  # nombres veraces (sin «Silk», «Made in USA»…)
         if lang == "en" and " · " in name:  # «Camiseta X · Blanco» → el color del nombre inglés va en inglés
             cabeza, cola = name.rsplit(" · ", 1)
             name = f"{cabeza} · {color_en(cola)}"
@@ -343,14 +364,16 @@ def policy_pages(cfg, site):
 <p><b>Production time:</b> every piece is made to order, which takes 2 to 7 business days after payment.</p>
 <p><b>Delivery time:</b> tracked international shipping, usually 5 to 15 business days depending on the destination.</p>
 <p><b>Tracking:</b> you will receive a tracking number by email as soon as your order ships.</p>
-<p><b>Countries:</b> we ship to the United States, Canada, the United Kingdom, the European Union and most other countries. Import taxes or duties outside the United States, if any, are paid by the buyer.</p>
+<p><b>Where it ships from:</b> each piece is printed and made to order by our production partners (Printful, Printify and InterestPrint) and ships directly from their facility in the United States, Europe or Asia, so one order with several pieces may arrive in separate packages.</p>
+<p><b>Countries:</b> we ship to the United States, Canada, the United Kingdom, most of the European Union and the other countries listed at checkout. Import taxes or duties outside the United States, if any, are paid by the buyer.</p>
 <p>Questions: {m} · {tel}</p>
 <h2>Política de envíos</h2>
 <p><b>Envío gratis en todos los pedidos.</b> El precio que ves es el precio final; el envío está incluido.</p>
 <p><b>Confección:</b> cada pieza se fabrica bajo pedido, entre 2 y 7 días laborables después del pago.</p>
 <p><b>Entrega:</b> envío internacional con seguimiento, normalmente entre 5 y 15 días laborables según el destino.</p>
 <p><b>Seguimiento:</b> recibirás el número de seguimiento por correo cuando salga tu pedido.</p>
-<p>Los impuestos o aranceles de importación fuera de EE. UU., si los hubiera, corren a cargo del comprador. Dudas: {m}</p>"""),
+<p><b>Desde dónde se envía:</b> cada pieza la imprimen y confeccionan bajo pedido nuestros socios de producción (Printful, Printify e InterestPrint) y sale directamente de su taller en EE. UU., Europa o Asia; un pedido con varias piezas puede llegar en paquetes separados.</p>
+<p><b>Países:</b> EE. UU., Canadá, Reino Unido, la mayor parte de la Unión Europea y los demás países que aparecen en la página de pago. Los impuestos o aranceles de importación fuera de EE. UU., si los hubiera, corren a cargo del comprador. Dudas: {m}</p>"""),
         "policies/returns": ("Return &amp; Refund Policy · Devoluciones", f"""
 <h2>Return &amp; Refund Policy</h2>
 <p>Every piece is made to order just for you, so we cannot accept returns for change of mind or wrong size. Please check the size guide on each product page before ordering.</p>
@@ -390,18 +413,25 @@ def policy_pages(cfg, site):
         "policies/terms": ("Terms of Service · Condiciones", f"""
 <h2>Terms of Service</h2>
 <p>This store, dazmond.com, and the DAZMOND &amp; Co. brand are operated by {co}, {addr}.</p>
-<p>Prices are shown in US dollars and include shipping. Payment is processed securely by Stripe. Each piece is made to order once payment is confirmed.</p>
+<p>Prices are shown in US dollars and include shipping; the total shown on the product page is the total charged at checkout. Payment is processed securely by Stripe under the merchant name Community16. Each piece is printed and made to order by our production partners once payment is confirmed.</p>
 <p>By purchasing you accept these terms and our <a href="../shipping/">Shipping</a> and <a href="../returns/">Return</a> policies. Governing law: State of New Mexico, USA, without prejudice to the rights granted by the law of your country of residence.</p>
 <h2>Condiciones</h2>
 <p>Esta tienda y la marca DAZMOND &amp; Co. pertenecen a {co}, {addr}. Los precios se muestran en dólares e incluyen el envío. El pago lo procesa Stripe de forma segura. Cada pieza se fabrica tras confirmarse el pago. Ley aplicable: Nuevo México (EE. UU.), sin perjuicio de los derechos que te reconozca la ley de tu país.</p>"""),
         "about": ("About Us · Quiénes somos", f"""
 <h2>About DAZMOND &amp; Co.</h2>
-<p>DAZMOND &amp; Co. is an American fashion house founded in the United States. Every piece is an original design, made to order by our partner workshops and shipped internationally with tracking.</p>
-<p>DAZMOND &amp; Co. is owned and operated by {co}, a limited liability company registered in the State of New Mexico, USA (EIN on file).</p>
-<p><b>Address:</b> {addr}<br><b>Email:</b> {m}<br><b>Phone:</b> {tel}</p>
-<p>Secure payments by Stripe · Free tracked shipping · 30-day replacement or refund for damaged or wrong items. See our <a href="../policies/">store policies</a>.</p>
+<p>DAZMOND &amp; Co.&reg; is an online fashion and lifestyle brand owned and operated by <b>{co}</b>, a limited liability company registered in the State of New Mexico, USA. DAZMOND &amp; Co. is a registered trademark of {co} in the United States (U.S. Reg. No. 8,505,796). The brand was previously sold under the name Dazshopping; dazmond.com is now its only official store.</p>
+<h3>How your order is made</h3>
+<p>We create the designs and artwork; the pieces themselves are <b>printed and made to order</b> (print-on-demand) by our production partners Printful, Printify and InterestPrint in their facilities in the United States, Europe and Asia. Nothing is made before you order it, and each order ships directly from the partner facility that produces it.</p>
+<p><b>Production:</b> 2 to 7 business days after payment. <b>Delivery:</b> tracked shipping, usually 5 to 15 business days depending on the destination. Shipping is free and already included in the price you see; the total shown on the product page is the total you pay at checkout.</p>
+<h3>Payment</h3>
+<p>Checkout is processed securely by Stripe. The Stripe checkout page, and usually your card statement, show the merchant name <b>Community16</b>, the company behind DAZMOND &amp; Co. We never see or store your card details.</p>
+<h3>Contact</h3>
+<p><b>Company:</b> {co}<br><b>Business address:</b> {addr} (mailing address; we do not have a walk-in store and items are not returned to this address)<br><b>Email:</b> {m} — we answer within 24 to 48 hours, Monday to Friday<br><b>Phone:</b> {tel} — Monday to Friday, 9:00 to 17:00 (Mountain Time)</p>
+<p>Damaged, defective or wrong item: free replacement or full refund within 30 days of delivery. See our <a href="../policies/shipping/">shipping</a> and <a href="../policies/returns/">returns</a> policies and all <a href="../policies/">store policies</a>.</p>
 <h2>Quiénes somos</h2>
-<p>DAZMOND &amp; Co. pertenece a {co}, sociedad registrada en Nuevo México (EE. UU.). Dirección: {addr}. Correo: {m}. Teléfono: {tel}. Pagos seguros con Stripe, envío gratis con seguimiento y reposición o reembolso en 30 días si la pieza llega dañada o equivocada.</p>"""),
+<p>DAZMOND &amp; Co.&reg; es una marca de moda y estilo de vida que pertenece a <b>{co}</b>, sociedad registrada en Nuevo México (EE. UU.), titular de la marca registrada en EE. UU. (n.º 8.505.796). Antes se vendía con el nombre Dazshopping; hoy su única tienda oficial es dazmond.com.</p>
+<p>Nosotros creamos los diseños; las piezas se <b>imprimen y confeccionan bajo pedido</b> en los talleres de nuestros socios de producción Printful, Printify e InterestPrint (EE. UU., Europa y Asia), y cada pedido se envía directamente desde el taller que lo fabrica. Confección: 2 a 7 días laborables. Entrega con seguimiento: normalmente 5 a 15 días laborables. El envío es gratis y ya está incluido: el total que ves en la ficha es el total que pagas.</p>
+<p>El pago lo procesa Stripe; en la página de pago (y normalmente en tu extracto) aparece el nombre <b>Community16</b>, la empresa de DAZMOND &amp; Co. Dirección postal: {addr} (no es tienda ni dirección de devoluciones). Correo: {m}. Teléfono: {tel}.</p>"""),
         "policies": ("Store Policies · Políticas de la tienda", f"""
 <ul>
 <li><a href="shipping/">Shipping Policy · Envíos</a></li>
@@ -415,12 +445,13 @@ def policy_pages(cfg, site):
 <p>{co} · {addr} · {m} · {tel}</p>"""),
         "contact": ("Contact &amp; About Us · Contacto", f"""
 <h2>About DAZMOND &amp; Co.</h2>
-<p>DAZMOND &amp; Co. is an American fashion house with original designs, made to order and shipped internationally with tracking.</p>
+<p>DAZMOND &amp; Co. is a fashion and lifestyle brand of {co} (New Mexico, USA). Our designs are printed and made to order by our production partners and shipped with tracking. <a href="../about/">How your order is made</a>.</p>
 <h2>Contact us</h2>
 <p><b>Email:</b> {m} — we answer within 24 to 48 hours, Monday to Friday.</p>
 <p><b>Phone:</b> {tel} — Monday to Friday, 9:00 to 17:00 (Mountain Time).</p>
 <p><b>Company:</b> {co}</p>
-<p><b>Address:</b> {addr}</p>
+<p><b>Business address:</b> {addr} (mailing address; no walk-in store)</p>
+<p><b>Payments:</b> processed by Stripe under the merchant name Community16.</p>
 <p><b>Trademark:</b> DAZMOND &amp; Co.&reg; is a registered trademark of {co} in the United States (U.S. Reg. No. 8,505,796).</p>
 <h2>Contacto</h2>
 <p>Escríbenos a {m} o llama al {tel}; respondemos en 24 a 48 horas, de lunes a viernes. Empresa: {co}. Dirección: {addr}.</p>"""),
@@ -452,7 +483,7 @@ def policy_pages(cfg, site):
 </div></section></main>
 <footer class="footer"><div class="footer-logo">Dazmond <span>&amp;</span> Co.</div>
 <p class="muted" style="text-align:center">{nav}</p>
-<p class="copyright">© {NOW.year} DAZMOND &amp; Co.&reg; · {co} · {addr} · {mail}</p></footer>
+<p class="copyright">© {NOW.year} DAZMOND &amp; Co.&reg; · {co} · {addr} · {mail} · {phone}</p></footer>
 </body>
 </html>
 """
@@ -597,7 +628,7 @@ def landing_shell(lang, title, desc, canon, alt, body, ld):
 <main>{body}</main>
 <footer class="footer"><div class="footer-logo">Dazmond <span>&amp;</span> Co.</div>
 <div class="lp-links"><a href="/policies/shipping/">{LANDING_TXT[lang]['ship_l']}</a><a href="/policies/returns/">{LANDING_TXT[lang]['ret_l']}</a><a href="/contact/">{LANDING_TXT[lang]['contact']}</a><a href="{'/style-guide/' if lang == 'en' else '/guia-de-estilo/'}">{'Size &amp; Style Guide' if lang == 'en' else 'Guía de tallas y estilo'}</a></div>
-<p class="copyright">© Community16 LLC · DAZMOND &amp; Co.</p></footer>
+<p class="copyright">© Community16 LLC · DAZMOND &amp; Co.</p>{pie_empresa(lang)}</footer>
 </body>
 </html>
 """
@@ -619,7 +650,7 @@ def landing_page(lang, sec, items, site, secs_ok):
         desc = f"{name} de DAZMOND & Co.: {len(items)} diseños originales hechos por encargo. Envío gratis con seguimiento a EE. UU., precios en USD desde {low:,.2f} $."
     cards = []
     for p in items:
-        nm = p.get(f"name_{lang}") or p.get("name_en", "")
+        nm = envio_veraz(p.get(f"name_{lang}") or p.get("name_en", ""))
         price = (p.get("offer") or {}).get("price_usd", p["price_usd"])
         img = absolute(site, p["display_images"][0])
         pr = f"${price:,.2f}" if lang == "en" else f"{price:,.2f} $"
@@ -757,6 +788,10 @@ def main():
     ids = {p["id"] for p in show}
     for p in products:
         p["page"] = p["id"] in ids
+    # copias con textos veraces para TODAS las páginas y catálogos (sin «Silk», «Made in USA», «Limited»…);
+    # products.json no se toca: solo cambia lo que ve el cliente, Google y las redes
+    show = [dict(p, **{k: envio_veraz(p[k]) for k in ("name_en", "name_es", "desc_en", "desc_es", "details_en", "details_es")
+                       if isinstance(p.get(k), str)}) for p in show]
     from dz_common import save_json
     data = load_json("products.json", {})
     data["products"] = products

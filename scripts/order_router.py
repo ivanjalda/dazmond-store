@@ -239,7 +239,7 @@ def correo_confirmacion(cfg, a, producto, size, qty, ref):
 <hr style="border:none;border-top:1px solid #2a2a2a;margin:24px 0">
 <p style="color:#aaa"><i>We have received your order.</i> Thank you for your purchase: <b>{producto}</b>{talla} · Qty: {qty}.
 Your piece is made to order; we will email you the tracking link as soon as it leaves our atelier.</p>
-<p style="color:#888;font-size:12px;margin-top:24px">¿Dudas? / Questions? support@dazmond.com · dazmond.com/policies/shipping/</p>
+<p style="color:#888;font-size:12px;margin-top:24px">¿Dudas? / Questions? info@dazmond.com · dazmond.com/policies/shipping/</p>
 </div></div>"""
     brevo("/smtp/email", {"sender": {"name": "DAZMOND & Co.", "email": remitente},
                           "to": [{"email": a["email"], "name": a.get("name") or a["email"]}],

@@ -1,14 +1,14 @@
 /* DAZMOND & Co. — Concierge DAZMOND (asistente virtual de la casa, inglés y español).
    Acompaña al cliente: busca piezas en data/index.json (el mismo que ya carga la tienda), ayuda con la talla
    (lleva al recomendador y a la guía de tallas de la ficha) y responde sobre envíos, devoluciones, pagos y pedidos
-   usando SOLO lo que dicen policies/ y los textos de la tienda. Lo que no sabe pasa a una persona (support@dazmond.com).
+   usando SOLO lo que dicen policies/ y los textos de la tienda. Lo que no sabe pasa a una persona (info@dazmond.com).
    Sin servidor, sin cuentas y sin recoger datos: todo ocurre en el navegador. sessionStorage solo recuerda que ya se saludó. */
 (function () {
   'use strict';
   if (window.__dzConcierge) return;
   window.__dzConcierge = true;
 
-  var SUPPORT = 'support@dazmond.com';
+  var SUPPORT = 'info@dazmond.com';  // el mismo correo que la web, las políticas y Merchant Center
   var GREET_KEY = 'dz_cc_greeted';
   var GREET_MS = 20000;
   /* Carpeta raíz de la tienda: la de este script (assets/chat.js) o DZ_BASE en las fichas */

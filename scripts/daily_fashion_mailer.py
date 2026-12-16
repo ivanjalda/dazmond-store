@@ -68,7 +68,7 @@ TEXT = {
         "all": "Ver toda la colección",
         "foot": "Recibes este correo porque te suscribiste en dazmond.com.",
         "unsub": "Darse de baja",
-        "badge": {"top1": "Nº 1 en Ventas", "bestseller": "Más vendido", "lowstock": "Edición Limitada · Últimas unidades",
+        "badge": {"top1": "Nº 1 en Ventas", "bestseller": "Más vendido", "lowstock": "Pocas unidades disponibles",
                   "hot": "Alta demanda", "new": "Novedad"},
     },
     "en": {
@@ -81,7 +81,7 @@ TEXT = {
         "all": "View the full collection",
         "foot": "You are receiving this email because you subscribed at dazmond.com.",
         "unsub": "Unsubscribe",
-        "badge": {"top1": "No. 1 Best Seller", "bestseller": "Best Seller", "lowstock": "Limited Edition · Last pieces",
+        "badge": {"top1": "No. 1 Best Seller", "bestseller": "Best Seller", "lowstock": "Low stock",
                   "hot": "In high demand", "new": "New"},
     },
 }

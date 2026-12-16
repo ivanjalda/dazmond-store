@@ -78,7 +78,7 @@ def correo(cfg, email, nombre, producto, envios):
 {filas}
 <hr style="border:none;border-top:1px solid #2a2a2a;margin:24px 0">
 <p style="color:#aaa"><i>Your order is on its way.</i> Your <b>{producto}</b> has left our atelier. Use the link above to track it.</p>
-<p style="color:#888;font-size:12px;margin-top:24px">¿Dudas? / Questions? support@dazmond.com · dazmond.com</p>
+<p style="color:#888;font-size:12px;margin-top:24px">¿Dudas? / Questions? info@dazmond.com · dazmond.com</p>
 </div></div>"""
     brevo("/smtp/email", {"sender": {"name": "DAZMOND & Co.", "email": remitente},
                           "to": [{"email": email, "name": nombre or email}],

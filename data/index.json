@@ -1,52 +1,6 @@
 {
   "products": [
     {
-      "id": "printify-6b18a534b845db90f10a58f2",
-      "name_es": "Sudadera Dazmond Bold Logo II",
-      "name_en": "Dazmond Bold Logo II Hoodie",
-      "price_usd": 46.99,
-      "badge": "new",
-      "categories": [
-        "hombre/chandal-sudaderas",
-        "mujer/chaqueta-sudadera-sueter"
-      ],
-      "available": true,
-      "rank": 121,
-      "created": "2026-12-09",
-      "page": true,
-      "supplier_id": "6b18a534b845db90f10a58f2",
-      "fam": "bold-logo-ii",
-      "cg": "printify-6b18a534b845db90f10a58f2",
-      "color": "Black",
-      "color_en": "Black",
-      "color_es": "Negro",
-      "art_score": 6,
-      "img": "https://images-api.printify.com/mockup/6b18a534b845db90f10a58f2/32920/98424/bold-logo-ii-hoodie.jpg?camera_label=front"
-    },
-    {
-      "id": "printify-6b18a5434ec5fb41f309c26e",
-      "name_es": "Sudadera Born To Stand Out",
-      "name_en": "Born To Stand Out Hoodie",
-      "price_usd": 46.99,
-      "badge": "new",
-      "categories": [
-        "hombre/chandal-sudaderas",
-        "mujer/chaqueta-sudadera-sueter"
-      ],
-      "available": true,
-      "rank": 122,
-      "created": "2026-12-09",
-      "page": true,
-      "supplier_id": "6b18a5434ec5fb41f309c26e",
-      "fam": "born-to-stand",
-      "cg": "printify-6b18a5434ec5fb41f309c26e",
-      "color": "Black",
-      "color_en": "Black",
-      "color_es": "Negro",
-      "art_score": 6,
-      "img": "https://images-api.printify.com/mockup/6b18a5434ec5fb41f309c26e/32920/98424/born-to-stand-out-hoodie.jpg?camera_label=front"
-    },
-    {
       "id": "printify-6b18a57c376416e7e3089f93",
       "name_es": "Taza D Monogram II",
       "name_en": "D Monogram II Mug",
@@ -537,7 +491,7 @@
     {
       "id": "shopify-design-women-long-sleeve-blouse",
       "name_es": "Blusa de Terciopelo Monograma Dorado",
-      "name_en": "Golden Monogram Silk Velvet Blouse",
+      "name_en": "Golden Monogram Velvet-touch Blouse",
       "price_usd": 23.99,
       "categories": [
         "mujer/camisetas-blusas-tops"
@@ -557,8 +511,8 @@
     },
     {
       "id": "shopify-design-women-long-sleeve-blouse-4",
-      "name_es": "Blusa de Terciopelo de Seda Golden Heraldry",
-      "name_en": "Golden Heraldry Silk Velvet Blouse",
+      "name_es": "Blusa de Tejido con tacto de terciopelo Golden Heraldry",
+      "name_en": "Golden Heraldry Velvet-touch Blouse",
       "price_usd": 23.99,
       "categories": [
         "mujer/camisetas-blusas-tops"
@@ -609,7 +563,7 @@
       "available": true,
       "rank": 777,
       "created": "2026-11-19",
-      "page": false,
+      "page": true,
       "supplier_id": "design-womens-v-neck-short-sleeve-4",
       "fam": "women-s-v",
       "cg": "t-design-women-s-v-neck-short-sleeve",
@@ -649,7 +603,7 @@
       "available": true,
       "rank": 566,
       "created": "2026-11-19",
-      "page": false,
+      "page": true,
       "supplier_id": "design-womens-square-neck-long-sleeve-bodysuit-2",
       "fam": "body-never-define",
       "cg": "t-body-dazmond-never-define-me-de-manga-larga",
@@ -1078,8 +1032,8 @@
     },
     {
       "id": "shopify-design-women-long-sleeve-blouse-1",
-      "name_es": "Blusa de seda con notas musicales",
-      "name_en": "Musical Note Silk Blouse",
+      "name_es": "Blusa efecto seda con notas musicales",
+      "name_en": "Musical Note Silky Blouse",
       "price_usd": 23.99,
       "categories": [
         "mujer/camisetas-blusas-tops"
@@ -1099,8 +1053,8 @@
     },
     {
       "id": "shopify-design-women-long-sleeve-blouse-2",
-      "name_es": "Blusa de seda con estampado de estrellas",
-      "name_en": "Star Pattern Silk Blouse",
+      "name_es": "Blusa efecto seda con estampado de estrellas",
+      "name_en": "Star Pattern Silky Blouse",
       "price_usd": 23.99,
       "categories": [
         "mujer/camisetas-blusas-tops"
@@ -1120,8 +1074,8 @@
     },
     {
       "id": "shopify-design-women-long-sleeve-blouse-3",
-      "name_es": "Blusa de seda con líneas geométricas",
-      "name_en": "Geometric Linear Silk Blouse",
+      "name_es": "Blusa efecto seda con líneas geométricas",
+      "name_en": "Geometric Linear Silky Blouse",
       "price_usd": 23.99,
       "categories": [
         "mujer/camisetas-blusas-tops"
@@ -4913,8 +4867,8 @@
     },
     {
       "id": "printful-338164409",
-      "name_es": "Vestido Bodycon Artisan Lace",
-      "name_en": "Artisan Lace Bodycon Dress",
+      "name_es": "Vestido Bodycon Designer Lace",
+      "name_en": "Designer Lace Bodycon Dress",
       "price_usd": 42.99,
       "offer": {
         "price_usd": 40.0,
@@ -5766,8 +5720,8 @@
     },
     {
       "id": "printful-357300210-black",
-      "name_es": "Camiseta Aura Silk-Touch · Negro",
-      "name_en": "Aura Silk-Touch Muscle Tee · Black",
+      "name_es": "Camiseta Aura Silky-Touch · Negro",
+      "name_en": "Aura Silky-Touch Muscle Tee · Black",
       "price_usd": 34.99,
       "offer": {
         "price_usd": 33.0,
@@ -24358,37 +24312,6 @@
       "img": "https://images-api.printify.com/mockup/6b066762255f2587670ee04f/80176/47003/bolsa-daz-luxury-de-almuerzo-de-poliester.jpg?camera_label=front"
     },
     {
-      "id": "printify-6b0a23775345eefc050c934d",
-      "name_es": "Sudadera Quiet Power",
-      "name_en": "Quiet Power Hoodie",
-      "price_usd": 46.99,
-      "offer": {
-        "price_usd": 44.0,
-        "ref_price_usd": null,
-        "pct": null,
-        "campaign": "gala-invierno",
-        "ends": "2026-12-31",
-        "sin_tachado": true,
-        "payment_link": "https://buy.stripe.com/3cI14o0EIfX68ay4ai1hd32"
-      },
-      "categories": [
-        "hombre/chandal-sudaderas",
-        "mujer/chaqueta-sudadera-sueter"
-      ],
-      "available": true,
-      "rank": 125,
-      "created": "2026-11-28",
-      "page": true,
-      "supplier_id": "6b0a23775345eefc050c934d",
-      "fam": "quiet-power-hoodie",
-      "cg": "printify-6b0a23775345eefc050c934d",
-      "color": "Black",
-      "color_en": "Black",
-      "color_es": "Negro",
-      "art_score": 6,
-      "img": "https://images-api.printify.com/mockup/6b0a23775345eefc050c934d/32920/98424/quiet-power-hoodie.jpg?camera_label=front"
-    },
-    {
       "id": "printify-6b06756c10baa70da60745ec",
       "name_es": "Copa de vino sin tallo",
       "name_en": "Stemless Wine Glass",
@@ -24429,28 +24352,6 @@
       "color_es": "Negro",
       "art_score": 5,
       "img": "https://images-api.printify.com/mockup/6b07806db4135d2dee0d5e27/119445/109797/gold-plaque-tote.jpg?camera_label=front"
-    },
-    {
-      "id": "printify-6b0f646dab3469c58701e652-white",
-      "name_es": "Camisa Riviera Deco · Blanco",
-      "name_en": "Riviera Deco Shirt · White",
-      "price_usd": 63.99,
-      "badge": "new",
-      "categories": [
-        "hombre/camisas"
-      ],
-      "available": true,
-      "rank": 144,
-      "created": "2026-12-02",
-      "page": true,
-      "supplier_id": "6b0f646dab3469c58701e652-white",
-      "fam": "riviera-deco-pattern",
-      "cg": "printify-6b0f646dab3469c58701e652",
-      "color": "White",
-      "color_en": "White",
-      "color_es": "Blanco",
-      "art_score": 5,
-      "img": "https://images-api.printify.com/mockup/6b0f646dab3469c58701e652/77592/34138/riviera-deco-202612023-pattern-resort-shirt.jpg?camera_label=front"
     },
     {
       "id": "printify-6b06756394a3ebd30609d3e4",
@@ -24606,37 +24507,6 @@
       "color_es": "Plateado",
       "art_score": 9,
       "img": "https://images-api.printify.com/mockup/6b06755d6db425f6b50bacc5/73415/17466/tarjetero-daz.jpg?camera_label=front"
-    },
-    {
-      "id": "printify-6b0e1810ec79e9c1cb0db86e",
-      "name_es": "Sudadera Maison Crest",
-      "name_en": "Maison Crest Hoodie",
-      "price_usd": 46.99,
-      "offer": {
-        "price_usd": 44.0,
-        "ref_price_usd": null,
-        "pct": null,
-        "campaign": "gala-invierno",
-        "ends": "2026-12-31",
-        "sin_tachado": true,
-        "payment_link": "https://buy.stripe.com/4gM14o1IM7qA62q4ai1hf2G"
-      },
-      "categories": [
-        "hombre/chandal-sudaderas",
-        "mujer/chaqueta-sudadera-sueter"
-      ],
-      "available": true,
-      "rank": 101,
-      "created": "2026-12-01",
-      "page": true,
-      "supplier_id": "6b0e1810ec79e9c1cb0db86e",
-      "fam": "maison-crest-hoodie",
-      "cg": "printify-6b0e1810ec79e9c1cb0db86e",
-      "color": "Black",
-      "color_en": "Black",
-      "color_es": "Negro",
-      "art_score": 8,
-      "img": "https://images-api.printify.com/mockup/6b0e1810ec79e9c1cb0db86e/32920/98424/maison-crest-hoodie.jpg?camera_label=front"
     },
     {
       "id": "printful-350468176-blue",
@@ -25557,7 +25427,7 @@
     {
       "id": "printify-6b0667499a7ef0f8180ceea5",
       "name_es": "Conjunto de Pijama Mariposas",
-      "name_en": "Butterfly Silk Touch Pajama Set",
+      "name_en": "Butterfly Silky Touch Pajama Set",
       "price_usd": 48.99,
       "categories": [
         "mujer/batas-pijamas"
@@ -25682,8 +25552,8 @@
     },
     {
       "id": "printify-6b066a5662f038c4f00b002f",
-      "name_es": "Conjunto Pijama Mariposas Seda",
-      "name_en": "Butterfly Silk Pajama Set",
+      "name_es": "Conjunto Pijama Mariposas Efecto seda",
+      "name_en": "Butterfly Silky Pajama Set",
       "price_usd": 48.99,
       "categories": [
         "mujer/batas-pijamas"

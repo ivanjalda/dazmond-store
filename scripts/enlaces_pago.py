@@ -24,9 +24,9 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from dz_common import NOW, TODAY, env, load_json, notify, save_json, stripe  # noqa: E402
 
 ARCHIVO = "enlaces_pago.json"
-MAX_POR_VUELTA = 300
+MAX_POR_VUELTA = 600  # 16/12/2026: más enlaces por vuelta (Merchant Center: nada que no se pueda comprar)
 PAUSA = 0.25            # segundos entre peticiones (Stripe aguanta mucho más)
-REVISAR_OK_CADA = 7     # días antes de volver a mirar un enlace que estaba bien
+REVISAR_OK_CADA = 3     # días antes de volver a mirar un enlace que estaba bien
 MAX_LINEAS_AVISO = 10
 PROBLEMAS = ("inactivo", "precio", "sin_talla", "no_existe")
 TEXTO = {"inactivo": "enlace desactivado", "precio": "precio distinto al de la web",

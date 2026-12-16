@@ -19,15 +19,15 @@
       tr3_t: 'Pago seguro', tr3_d: 'Tarjeta y monederos digitales con Stripe',
       tr4_t: 'Marca registrada ®', tr4_d: 'DAZMOND & Co. · Registro EE. UU. nº 8.505.796',
       hero_title: 'DAZMOND & Co.',
-      hero_text: 'Prendas únicas, ediciones irrepetibles y una forma nueva de entender el lujo: exclusivo, cercano y a un precio accesible.',
+      hero_text: 'Diseños originales de DAZMOND, impresos y confeccionados bajo pedido para ti, con envío gratis y seguimiento.',
       hero_cta: 'Descubrir la colección',
       private_eyebrow: 'Colección Privada', private_title: 'Dos universos, una firma',
       men: 'Hombre', women: 'Mujer', explore: 'Explorar',
-      couture_eyebrow: 'Alta Costura a Medida', couture_title: 'El lujo que se crea para ti',
+      couture_eyebrow: 'Hecho bajo pedido', couture_title: 'El lujo que se crea para ti',
       p1_t: 'Confección Bajo Demanda', p1_d: 'Cada pieza se produce solo cuando la pides. Sin excedentes, sin prisas, con mimo en cada detalle.',
-      p2_t: 'Ediciones Irrepetibles', p2_d: 'Diseños en tiradas limitadas que no encontrarás en ninguna otra parte.',
-      p3_t: 'Experiencia VIP', p3_d: 'Atención personal, envío con seguimiento a todo el mundo y pago protegido de principio a fin.',
-      shoes_eyebrow: 'Calzado', shoes_title: 'El Arte del Calzado a Medida',
+      p2_t: 'Diseños Propios', p2_d: 'Estampados y diseños creados por la casa DAZMOND, impresos bajo pedido por nuestros talleres asociados.',
+      p3_t: 'Experiencia VIP', p3_d: 'Atención personal, envío internacional con seguimiento y pago protegido de principio a fin.',
+      shoes_eyebrow: 'Calzado', shoes_title: 'Calzado de diseño bajo pedido',
       shoes_text: 'Botas, zapatos elegantes y zapatillas producidos bajo pedido para hombre y mujer. Diseño de autor, acabados cuidados y una pisada que se reconoce.',
       shoes_cta: 'Ver calzado', featured: 'Las piezas más deseadas',
       tb1_t: 'Envío gratuito', tb1_d: 'Sin mínimos, en todos los pedidos',
@@ -62,7 +62,7 @@
       orders_note: 'Tras cada compra recibirás el recibo y el seguimiento en tu correo.',
       thanks_t: 'Gracias por tu compra', thanks_d: 'Hemos recibido tu pedido. En breve recibirás la confirmación por correo electrónico.',
       back: 'Volver a la tienda',
-      b_top1: 'Nº 1 en Ventas', b_bestseller: 'Más vendido', b_lowstock: 'Edición Limitada · Últimas unidades', b_hot: 'Alta demanda', b_new: 'Novedad',
+      b_top1: 'Nº 1 en Ventas', b_bestseller: 'Más vendido', b_lowstock: 'Pocas unidades disponibles', b_hot: 'Alta demanda', b_new: 'Novedad',
       secure: 'Pago 100 % seguro', more: 'Ver más piezas', sub_gift: 'Únete y recibe un {n} % de regalo en tu primera compra.', cookie_t: 'Usamos analítica para entender qué piezas gustan más y mejorar la tienda. ¿Nos lo permites?', accept: 'Aceptar', reject: 'Rechazar', until: 'Hasta el', gifts: 'Selección de regalos', offers_t: 'La selección de la campaña', view_all: 'Ver toda la selección', men_cta: 'Descubrir Hombre', women_cta: 'Descubrir Mujer',
       d_make: 'Detalles de confección', d_guide: 'Guía de tallas y cómo medirte',
       g_unit: 'Unidades', g_size: 'Talla', g_both: 'Medidas en centímetros y pulgadas. En piezas hechas a medida es normal una pequeña variación.',
@@ -95,14 +95,14 @@
       tr3_t: 'Secure checkout', tr3_d: 'Card and digital wallets via Stripe',
       tr4_t: 'Registered trademark ®', tr4_d: 'DAZMOND & Co. · U.S. Reg. No. 8,505,796',
       hero_title: 'DAZMOND & Co.',
-      hero_text: 'One-of-a-kind pieces, limited editions and a new way to experience luxury: exclusive, personal and accessibly priced.',
+      hero_text: 'Original DAZMOND designs, printed and made to order for you, with free tracked shipping.',
       hero_cta: 'Discover the collection',
       private_eyebrow: 'Private Collection', private_title: 'Two worlds, one signature',
       men: 'Men', women: 'Women', explore: 'Explore',
-      couture_eyebrow: 'Made-to-Measure Couture', couture_title: 'Luxury created for you',
+      couture_eyebrow: 'Made to Order', couture_title: 'Luxury created for you',
       p1_t: 'Made to Order', p1_d: 'Every piece is produced only when you order it. No overstock, no rush, care in every detail.',
-      p2_t: 'One-of-a-Kind Editions', p2_d: 'Limited-run designs you will not find anywhere else.',
-      p3_t: 'VIP Experience', p3_d: 'Personal attention, worldwide tracked shipping and protected payment from start to finish.',
+      p2_t: 'Original Designs', p2_d: 'Prints and designs created by the DAZMOND house, printed to order by our production partners.',
+      p3_t: 'VIP Experience', p3_d: 'Personal attention, international tracked shipping and protected payment from start to finish.',
       shoes_eyebrow: 'Footwear', shoes_title: 'The Art of Made-to-Order Footwear',
       shoes_text: 'Boots, dress shoes and sneakers produced to order for men and women. Signature design, refined finishes and a step that stands out.',
       shoes_cta: 'Shop footwear', featured: 'The most coveted pieces',
@@ -138,7 +138,7 @@
       orders_note: 'After each purchase you will receive your receipt and tracking by email.',
       thanks_t: 'Thank you for your order', thanks_d: 'We have received your order. You will receive an email confirmation shortly.',
       back: 'Back to the store',
-      b_top1: 'No. 1 Best Seller', b_bestseller: 'Best Seller', b_lowstock: 'Limited Edition · Last pieces', b_hot: 'In high demand', b_new: 'New',
+      b_top1: 'No. 1 Best Seller', b_bestseller: 'Best Seller', b_lowstock: 'Low stock', b_hot: 'In high demand', b_new: 'New',
       secure: '100% secure payment', more: 'Show more pieces', sub_gift: 'Join and get {n}% off your first order.', cookie_t: 'We use analytics to understand which pieces you love and improve the store. May we?', accept: 'Accept', reject: 'Decline', until: 'Until', gifts: 'The gift selection', offers_t: 'The campaign selection', view_all: 'View the full selection', men_cta: 'Discover Men', women_cta: 'Discover Women',
       d_make: 'Tailoring details', d_guide: 'Size guide & how to measure',
       g_unit: 'Units', g_size: 'Size', g_both: 'Measurements in centimetres and inches. A small variation is normal in made-to-order pieces.',
@@ -620,7 +620,7 @@
     const sc = p.size_chart, cols = normOK(sc) ? sc.norm.cols.filter(c => REC_KEYS.includes(c.k)) : [];
     if (!cols.length) {
       return `<details class="fit" id="fit"><summary>${t('fit_none_t')}</summary><div class="fit-body"><p>${t('fit_none')}</p>
-        <a class="btn btn-block" id="fitAsk" href="mailto:support@dazmond.com?subject=${encodeURIComponent(t('fit_mail') + ': ' + (p['name_' + S.lang] || p.name_en) + ' (' + p.id + ')')}">${t('fit_ask')}</a></div></details>`;
+        <a class="btn btn-block" id="fitAsk" href="mailto:${esc(S.cfg.contact_email || 'info@dazmond.com')}?subject=${encodeURIComponent(t('fit_mail') + ': ' + (p['name_' + S.lang] || p.name_en) + ' (' + p.id + ')')}">${t('fit_ask')}</a></div></details>`;
     }
     const u = defaultUnit();
     return `<details class="fit" id="fit"><summary>${t('fit_t')}</summary><div class="fit-body"><p class="note" style="margin-top:0">${t('fit_help')}</p>
@@ -686,7 +686,7 @@
       if (bet.length === 1 && !oks.length) say(t('fit_between').replace(/\{a\}/g, `<b>${esc(label(bet[0].between[0]))}</b>`).replace(/\{b\}/g, `<b>${esc(label(bet[0].between[1]))}</b>`) + ' ' + seeGuide(), 'warn');
       else say(t('fit_diff').replace('{l}', idx.map(i => esc(label(i))).join(' / ')) + ' ' + seeGuide(), 'warn');
     };
-    const askLink = () => `<a href="mailto:support@dazmond.com?subject=${encodeURIComponent(t('fit_mail') + ': ' + (p['name_' + S.lang] || p.name_en) + ' (' + p.id + ')')}">${t('fit_ask')}</a>`;
+    const askLink = () => `<a href="mailto:${esc(S.cfg.contact_email || 'info@dazmond.com')}?subject=${encodeURIComponent(t('fit_mail') + ': ' + (p['name_' + S.lang] || p.name_en) + ' (' + p.id + ')')}">${t('fit_ask')}</a>`;
     const seeGuide = () => `<a href="#guideBox" data-openguide>${t('fit_see')}</a>`;
     if (nrm && fields.length) {
       fields.forEach(f => { f.addEventListener('input', calc); });
@@ -989,18 +989,18 @@
       <p>DAZMOND &amp; Co. es una casa de moda americana, con marca registrada en los Estados Unidos, nacida de una idea sencilla: el lujo de verdad no consiste en pagar más, sino en llevar algo que nadie más lleva.</p>
       <p class="quote">«El lujo de verdad es llevar lo que nadie más lleva.»</p>
       <h2>Por qué somos diferentes</h2>
-      <p>Producimos cada pieza solo cuando alguien la pide. Así evitamos los excedentes, cuidamos cada detalle y podemos ofrecer prendas únicas, en ediciones limitadas, a precios accesibles.</p>
-      <p>Diseñamos en clave de alta costura —líneas limpias, negro absoluto, detalles en oro— y lo llevamos a todo el mundo con envío internacional y pago protegido.</p>
+      <p>Nosotros creamos los diseños y cada pieza se imprime y confecciona solo cuando alguien la pide, en los talleres de nuestros socios de producción (Printful, Printify e InterestPrint), que la envían directamente con seguimiento. Así evitamos los excedentes y mantenemos precios accesibles.</p>
+      <p>Nuestro estilo: líneas limpias, negro absoluto y detalles en oro. Envío internacional con seguimiento y pago protegido con Stripe.</p>
       <h2>Cómo estamos cambiando la industria</h2>
-      <p>Frente a la moda que fabrica millones de copias, nosotros apostamos por la pieza irrepetible, el consumo consciente y una relación directa contigo, sin intermediarios.</p>`
+      <p>Frente a la moda que fabrica millones de copias, nosotros apostamos por el diseño propio, el consumo consciente y una relación directa contigo, sin intermediarios.</p>`
       : `
       <p>DAZMOND &amp; Co. is an American fashion house with a trademark registered in the United States, born from a simple idea: true luxury is not about paying more, but about wearing something no one else wears.</p>
       <p class="quote">“True luxury is wearing what no one else wears.”</p>
       <h2>Why we are different</h2>
-      <p>We produce each piece only when someone orders it. That means no overstock, care in every detail, and one-of-a-kind, limited-edition garments at accessible prices.</p>
-      <p>We design with a couture sensibility — clean lines, absolute black, touches of gold — and deliver worldwide with international shipping and protected payment.</p>
+      <p>We create the designs, and each piece is printed and made only when someone orders it, by our production partners (Printful, Printify and InterestPrint), who ship it directly with tracking. That means no overstock and accessible prices.</p>
+      <p>Our style: clean lines, absolute black and touches of gold. International tracked shipping and protected payment through Stripe.</p>
       <h2>How we are changing the industry</h2>
-      <p>Where fashion makes millions of copies, we choose the unrepeatable piece, conscious consumption and a direct relationship with you, with no middlemen.</p>`}
+      <p>Where fashion makes millions of copies, we choose original design, conscious consumption and a direct relationship with you, with no middlemen.</p>`}
       <h2 id="campanas">${es ? 'Campañas y Publicidad' : 'Campaigns & Advertising'}</h2>
       <p>${es ? 'Lookbooks y campañas de la casa.' : 'House lookbooks and campaigns.'}</p>
     </div><div class="lookbook">${lb}</div></section>`;

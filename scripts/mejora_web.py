@@ -23,7 +23,7 @@ import urllib.request
 from datetime import datetime, timezone
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from dz_common import ROOT, load_json, notify, save_json  # noqa: E402
+from dz_common import ROOT, afirmacion_prohibida, load_json, notify, save_json  # noqa: E402
 
 NOW = datetime.now(timezone.utc)
 TODAY = NOW.strftime("%Y-%m-%d")
@@ -98,8 +98,16 @@ def clean_txt(s, n):
     return re.sub(r"\s+", " ", str(s or "")).strip()[:n]
 
 
+def _sin_afirmaciones(bloque):
+    """Merchant Center («Misrepresentation»): un texto de la IA con «edición limitada», «artesanal», «alta costura»,
+    «Made in USA», materiales (seda, algodón…), «best seller», descuentos o «worldwide» se descarta entero."""
+    return not any(afirmacion_prohibida(v) for k, v in (bloque or {}).items() if k != "cat" and isinstance(v, str))
+
+
 def validate(t, ok):
-    """Solo se aceptan secciones que existen y tienen productos suficientes; textos cortos."""
+    """Solo se aceptan secciones que existen y tienen productos suficientes; textos cortos y veraces."""
+    t = {k: (v if not isinstance(v, dict) or _sin_afirmaciones(v) else {}) for k, v in (t or {}).items()}
+    t["spotlight"] = [s for s in (t.get("spotlight") or []) if isinstance(s, dict) and _sin_afirmaciones(s)]
     out = {"date": TODAY}
     tb = t.get("topbar") or {}
     if tb.get("text_es") and tb.get("text_en"):

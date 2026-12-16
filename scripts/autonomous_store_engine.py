@@ -1080,7 +1080,12 @@ ITEM_SKIP = ("cost_usd", "margin_pct", "markup_adjust", "price_history", "score"
 def write_web_files(plist):
     """index.json (ligero, para listas y búsqueda) + items/<código>.json (la ficha completa al abrirla)."""
     lite = []
-    plist = [p for p in plist if not p.get("hidden")]
+    try:  # enlace de pago desactivado o con otro precio (enlaces_pago.py): no se puede comprar, no se enseña
+        from dz_common import enlaces_pago_caidos
+        _caidos = enlaces_pago_caidos()
+    except Exception:
+        _caidos = set()
+    plist = [p for p in plist if not p.get("hidden") and p["id"] not in _caidos]
     try:  # guardia final: lista del dueño, calzado por género (tigre = hombre, conejo = mujer) y sin repetidos
         import catalogo_guardia
         _inf = {}
@@ -1091,6 +1096,9 @@ def write_web_files(plist):
         print(f"[guardia] no se pudo aplicar: {str(_e)[:150]}", flush=True)
     for p in plist:
         x = {k: p[k] for k in LITE if k in p and p[k] not in (None, "", [])}
+        for k in ("name_en", "name_es"):  # nombres veraces en la web (sin «Silk», «Made in USA»… · Merchant Center)
+            if x.get(k):
+                x[k] = envio_veraz(x[k])
         imgs = p.get("display_images") or []
         if imgs:
             x["img"] = imgs[0]
@@ -1103,7 +1111,7 @@ def write_web_files(plist):
         name = f"{p['id']}.json"
         wanted.add(name)
         item = {k: v for k, v in p.items() if k not in ITEM_SKIP}
-        for k in ("desc_en", "desc_es"):  # en la web, envío veraz (internacional con seguimiento, no «a todo el mundo»)
+        for k in ("desc_en", "desc_es", "name_en", "name_es", "details_en", "details_es"):  # en la web, envío veraz (internacional con seguimiento, no «a todo el mundo»)
             if item.get(k):
                 item[k] = envio_veraz(item[k])
         path = os.path.join(items_dir, name)

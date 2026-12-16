@@ -243,7 +243,74 @@ _VERAZ = [
     (r"\benv[ií]os? (?:internacionales? )?(?:a|en|por) (?:todo el mundo|el mundo entero)\b", "envío internacional con seguimiento"),
     (r"\s+(?:en|de) (?:todo el mundo|el mundo entero|nivel mundial)\b", ""),   # «exclusividad en todo el mundo»; «para todo el mundo» (= para todos) se respeta
     (r"\b(clients|customers|collectors|buyers) globally\b", r"\1"),
+] + [
+    # 16/12/2026 · Google Merchant Center «Misrepresentation»: nada de afirmaciones que la tienda no puede demostrar.
+    # Cada pieza se imprime bajo pedido en talleres de Printful, Printify o InterestPrint (EE. UU., Europa y Asia):
+    # no es hecha a mano, ni alta costura, ni a medida, ni edición limitada, ni «Made in USA» verificable,
+    # y los tejidos «silk velvet» del proveedor son poliéster con tacto de terciopelo, no seda.
+    # Las sustituciones son idempotentes (aplicarlas dos veces no cambia nada).
+    (r"\s*\((?:made in (?:the )?u\.?s\.?a?\.?|hech[oa]s? en (?:los )?(?:ee\. ?uu\.?|eeuu|estados unidos|usa))\)", ""),
+    (r"\s*[-·,]?\s*\bmade in (?:the )?(?:u\.?s\.?a\b\.?|united states)", ""),
+    (r"\s*[-·,]?\s*\b(?:hech[oa]s?|fabricad[oa]s?|confeccionad[oa]s?) en (?:los )?(?:ee\. ?uu\.?|eeuu|estados unidos|usa)\b", ""),
+    (r"\bhaute couture\b", "designer fashion"),
+    (r"\bcouture\b", "designer"),
+    (r"\balta costura\b", "diseño de autor"),
+    (r"\bmade[- ]to[- ]measure\b", "made-to-order"),
+    (r"\ba medida\b(?! que)", "bajo pedido"),
+    (r"\b(?:hand[- ]?made|hand[- ]?crafted|hand[- ]?sewn)\b", "made to order"),
+    (r"\bartisan(?:al)? craft(?:ed|smanship)?\b", "made-to-order production"),
+    (r"\bartisan(?:al|[- ]made)?\b", "designer"),
+    (r"\b(?:hech[oa]s? a mano|confecci[oó]n artesanal)\b", "bajo pedido"),
+    (r"\bartesanal(?:es)?\b", "de autor"),
+    (r"\s+(?:in|of) limited (?:units|quantities|numbers|runs?|editions?)\b", ""),
+    (r"\s+and limited (?:units|quantities)\b", ""),
+    (r"\s+(?:with|in) limited (?:units|quantities|stock)\b", ""),
+    (r"\blimited (?:units|quantities|stock)(?: available)?\b", "made to order"),
+    (r"\s+(?:con|en) unidades limitadas\b", ""),
+    (r"\bunidades limitadas(?: disponibles)?\b", "hecho bajo pedido"),
+    (r"\s+and limited\b(?= (?:character|experience))", ""),
+    (r"\s+with limited availability\b", ""),
+    (r"\s+(?:con|de) disponibilidad limitada\b", ""),
+    (r"\blimited[- ](?:edition|run)s?\b", "made-to-order"),
+    (r"\bone[- ]of[- ]a[- ]kind\b", "original"),
+    (r"\s*[-·,]?\s*\b(?:last|final) (?:pieces|units)(?: available)?\b", ""),
+    (r"\s+(?:en|de) (?:tiradas?|ediciones?|edici[oó]n|unidades) limitadas?\b", ""),
+    (r"\bedici(?:[oó]n|ones) limitadas?\b", "diseño original"),
+    (r"\btiradas? limitadas?\b", "diseños originales"),
+    (r"\birrepetibles\b", "originales"),
+    (r"\birrepetible\b", "original"),
+    (r"\s*[-·,]?\s*\b[uú]ltimas unidades\b", ""),
+    (r"\bsilk[- ]velvet\b", "velvet-touch"),
+    (r"\bsilk\b(?![- ]?(?:screen|road))", "silky"),
+    (r"\bterciopelo de seda\b", "tejido con tacto de terciopelo"),
+    (r"(?<!efecto )\b(?:de )?seda\b", "efecto seda"),
 ]
+
+# Palabras que nunca pueden ir en textos generales de la web (barra superior, portada, banners de la IA):
+# si aparecen, el texto se descarta entero (no se intenta arreglar).
+_AFIRMACION_PROHIBIDA = re.compile(
+    r"made in (?:the )?usa|hech[oa]s? en (?:ee|usa|estados)|hand[- ]?made|hand[- ]?crafted|artisan|artesan|a mano\b"
+    r"|couture|alta costura|made[- ]to[- ]measure|\ba medida\b(?! que)|tailor|sastrer|limited|limitad|irrepetible"
+    r"|one[- ]of[- ]a[- ]kind|last pieces|[uú]ltimas unidades|\bsilk|\bseda\b|cashmere|cachemir|\bwool\b|\blana\b"
+    r"|genuine leather|cuero aut|piel aut|\bcotton\b|algod[oó]n|worldwide|todo el mundo|best[- ]?sell|m[aá]s vendid"
+    r"|\b#?1\b|n[º°o]\.? ?1|\breviews?\b|rese[ñn]as|stars?\b|estrellas|guarantee|garant[ií]a|% ?off|descuento",
+    re.I)
+
+
+def enlaces_pago_caidos():
+    """Ids de producto cuyo enlace de pago de Stripe está desactivado, ya no existe o cobra otro precio
+    (lo comprueba cada día scripts/enlaces_pago.py, solo leyendo). Esas piezas NO se pueden comprar tal cual:
+    salen de la web y de los catálogos (Google: «producto que no se puede pedir» = tergiversación)."""
+    try:
+        e = load_json("enlaces_pago.json", {}).get("enlaces", {})
+    except Exception:
+        return set()
+    return {v.get("producto") for v in e.values() if v.get("estado") in ("inactivo", "no_existe", "precio")}
+
+
+def afirmacion_prohibida(texto):
+    """True si un texto general (banner, portada) contiene una afirmación que la tienda no puede demostrar."""
+    return bool(texto and _AFIRMACION_PROHIBIDA.search(str(texto)))
 
 
 def envio_veraz(texto):
