@@ -1,6 +1,6 @@
 # Canales RSS para Pinterest (DAZMOND)
 
-Aquí tienes 113 canales listos. Cada uno reúne las piezas de una sección o colección con su foto, título, precio y enlace a la ficha.
+Aquí tienes 112 canales listos. Cada uno reúne las piezas de una sección o colección con su foto, título, precio y enlace a la ficha.
 Se actualizan solos cada vez que la tienda se actualiza.
 
 ## Qué falta (solo tú puedes hacerlo, con tu cuenta de empresa de Pinterest)
@@ -28,10 +28,10 @@ Este paquete solo prepara los canales. Hasta que tú los conectes en Pinterest, 
 - Women's Jackets, Sweatshirts & Sweaters (50 piezas): https://dazmond.com/feeds/rss/shop-womens-jackets-sweatshirts-and-sweaters.xml
 - Women's Dresses, Jumpsuits & Dungarees (50 piezas): https://dazmond.com/feeds/rss/shop-womens-dresses-jumpsuits-and-dungarees.xml
 - Women's T-Shirts, Blouses & Tops (50 piezas): https://dazmond.com/feeds/rss/shop-womens-t-shirts-blouses-and-tops.xml
-- Women's Shirts (13 piezas): https://dazmond.com/feeds/rss/shop-womens-shirts.xml
+- Women's Shirts (12 piezas): https://dazmond.com/feeds/rss/shop-womens-shirts.xml
 - Women's Sets (10 piezas): https://dazmond.com/feeds/rss/shop-womens-sets.xml
 - Women's Robes & Pajamas (19 piezas): https://dazmond.com/feeds/rss/shop-womens-robes-and-pajamas.xml
-- Women's Lingerie & Underwear (21 piezas): https://dazmond.com/feeds/rss/shop-womens-lingerie-and-underwear.xml
+- Women's Lingerie & Underwear (20 piezas): https://dazmond.com/feeds/rss/shop-womens-lingerie-and-underwear.xml
 - Women's Swimwear (50 piezas): https://dazmond.com/feeds/rss/shop-womens-swimwear.xml
 - Women's Trousers (28 piezas): https://dazmond.com/feeds/rss/shop-womens-trousers.xml
 - Women's Skirts (10 piezas): https://dazmond.com/feeds/rss/shop-womens-skirts.xml
@@ -55,7 +55,6 @@ Este paquete solo prepara los canales. Hasta que tú los conectes en Pinterest, 
 - Women's Matching Sets (22 piezas): https://dazmond.com/feeds/rss/collection-matching-sets-women.xml
 - Men's Hoodies & Sweatshirts (42 piezas): https://dazmond.com/feeds/rss/collection-hoodies-men.xml
 - Women's T-Shirts & Tops (26 piezas): https://dazmond.com/feeds/rss/collection-t-shirts-women.xml
-- Women's Shirts (7 piezas): https://dazmond.com/feeds/rss/collection-shirts-women.xml
 - Men's Joggers & Sweatpants (23 piezas): https://dazmond.com/feeds/rss/collection-joggers-men.xml
 - Women's Joggers & Sweatpants (17 piezas): https://dazmond.com/feeds/rss/collection-joggers-women.xml
 - Men's Jackets & Coats (22 piezas): https://dazmond.com/feeds/rss/collection-jackets-men.xml
