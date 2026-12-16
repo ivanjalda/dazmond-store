@@ -1,5 +1,5 @@
 # Comprobador del cobro
 
-**1037 de 1037 fichas (100.0 %) con botón de pago de Stripe; 0 con enlace distinto al catálogo; 0 sin enlace.**
+**898 de 898 fichas (100.0 %) con botón de pago de Stripe; 0 con enlace distinto al catálogo; 0 sin enlace.**
 
 — Maison · Observatorio, equipo de BELLATRIX (DAZMOND)

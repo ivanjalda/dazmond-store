@@ -2,5 +2,5 @@
 
 | Búsqueda | Productos | Intención de compra | Variante |
 |---|---|---|---|
-| faldas de mujer | 10 | comprar faldas de mujer | faldas de mujer luxury |
+| faldas de mujer | 8 | comprar faldas de mujer | faldas de mujer luxury |
 | botas de hombre | 7 | comprar botas de hombre | botas de hombre luxury |

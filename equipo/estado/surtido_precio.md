@@ -1,6 +1,6 @@
 # Analista de escalones de precio
 
-**0 escalones de precio vacíos entre tramos con ventas; 69 % del catálogo cuesta menos de $50.**
+**0 escalones de precio vacíos entre tramos con ventas; 65 % del catálogo cuesta menos de $50.**
 
 | Género | Familia | Tramo vacío | Vecinos |
 |---|---|---|---|

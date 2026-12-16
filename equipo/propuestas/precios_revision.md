@@ -3,19 +3,9 @@
 ## Atípicos
 | Producto | Precio | Mediana categoría | Categoría |
 |---|---|---|---|
-| High Neck Hooded Sweatshirt | 26.99 | 50.0 | hombre/chandal-sudaderas |
-| Stand collar sweatshirt · White | 23.99 | 50.0 | hombre/chandal-sudaderas |
-| Black Tie-Dye Dazmond Hoodie · Black | 93.0 | 50.0 | hombre/chandal-sudaderas |
-| Black Tie-Dye Dazmond Hoodie · Mulled Berry | 93.0 | 50.0 | hombre/chandal-sudaderas |
-| Black Tie-Dye Dazmond Hoodie · Navy | 93.0 | 50.0 | hombre/chandal-sudaderas |
-| Apex Quarter-Zip Sweatshirt · Black | 95.0 | 50.0 | hombre/chandal-sudaderas |
-| Apex Quarter-Zip Sweatshirt · Black Heather | 95.0 | 50.0 | hombre/chandal-sudaderas |
-| Apex Quarter-Zip Sweatshirt · Collegiate Navy | 95.0 | 50.0 | hombre/chandal-sudaderas |
-| Apex Quarter-Zip Sweatshirt · White | 95.0 | 50.0 | hombre/chandal-sudaderas |
 | D Monogram II Cushion | 82.99 | 43.99 | decor |
 | Shot of Spirit Glass | 22.99 | 43.99 | decor |
 | Crystal Whiskey Glass | 23.99 | 43.99 | decor |
-| Soul Manifest Can Cooler | 14.99 | 43.99 | decor |
 | Pure Reflection Case | 22.99 | 43.99 | decor |
 | Ceramic Mug with Yellow Interior | 20.99 | 43.99 | decor |
 | Stardust Union Mug | 22.99 | 43.99 | decor |
@@ -32,17 +22,27 @@
 | DAZ Luxury Knitted T-Shirt | 74.99 | 36.0 | hombre/camiseta |
 | Step Matrix Flip-Flops | 28.0 | 53.99 | calzado-hombre/sandalias-chanclas-hombre |
 | Gratitude Edition Flip-Flops | 28.0 | 53.99 | calzado-hombre/sandalias-chanclas-hombre |
-| All-Over Print T-Shirt Dress | 58.0 | 31.0 | mujer/camisetas-blusas-tops |
-| Hydra-Flow Long Sleeve Crop Top | 62.0 | 31.0 | mujer/camisetas-blusas-tops |
+| All-Over Print T-Shirt Dress | 58.0 | 32.0 | mujer/camisetas-blusas-tops |
+| Hydra-Flow Long Sleeve Crop Top | 62.0 | 32.0 | mujer/camisetas-blusas-tops |
 | Monogram Signature Cotton Briefs | 21.99 | 40.0 | hombre/ropa-interior |
 | Dark Stellar Bikini | 23.99 | 57.0 | mujer/trajes-bano |
 | Ruched One-Piece Swimsuit | 24.99 | 57.0 | mujer/trajes-bano |
-| One-Shoulder Mesh Swimsuit · White | 24.99 | 57.0 | mujer/trajes-bano |
 | Ruffled Plunge Swimwear White · White | 24.99 | 57.0 | mujer/trajes-bano |
+| White Criss Cross Back Swimwear · DAZMOND & Co. | 25.99 | 57.0 | mujer/trajes-bano |
 | White Criss Cross Back Swimwear DAZMOND & Co. | 25.99 | 57.0 | mujer/trajes-bano |
-| White Criss Cross Back Swimwear · White | 25.99 | 57.0 | mujer/trajes-bano |
-| Off-shoulder ruffle one-piece swimsuit · White | 26.99 | 57.0 | mujer/trajes-bano |
 | Ruby Icon Seamless Bikini · Black | 28.99 | 57.0 | mujer/trajes-bano |
+| Women's DAZ Luxury Knitted Cardigan | 83.99 | 39.99 | mujer/chaqueta-sudadera-sueter |
+| Soleil d'Or Aria Dress | 57.0 | 25.99 | mujer/vestidos-monos-petos |
+| All-Over Print Midi Slip Dress | 59.99 | 25.99 | mujer/vestidos-monos-petos |
+| All-Over Print Midi Dress | 59.99 | 25.99 | mujer/vestidos-monos-petos |
+| DAZ Luxury Printed Midi Dress | 59.99 | 25.99 | mujer/vestidos-monos-petos |
+| Geometric Muse Dress | 50.99 | 25.99 | mujer/vestidos-monos-petos |
+| DAZMOND Baseball Cap | 23.99 | 61.0 | hombre/camisas |
+| Signature Logo Button Shirt · White | 24.99 | 61.0 | hombre/camisas |
+| Monogram Privé Long Sleeve Shirt | 24.99 | 61.0 | hombre/camisas |
+| Diamond Emblem Wrinkled Shirt · White | 29.99 | 61.0 | hombre/camisas |
+| Textured Button Down Shirt · White | 29.99 | 61.0 | hombre/camisas |
+| Diamond Emblem Wrinkled Shirt · Black | 29.99 | 61.0 | hombre/camisas |
 
 ## Venta con pérdida tras Stripe
 | Producto | Precio | Coste + envío |

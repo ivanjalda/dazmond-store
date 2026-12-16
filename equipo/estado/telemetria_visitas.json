@@ -4,16 +4,16 @@
  "nombre": "Comprobador de la medición de visitas",
  "fecha": "2026-12-16",
  "ok": true,
- "seg": 0.0,
+ "seg": 0.2,
  "ventas": false,
- "resumen": "Medición de visitas CONECTADA: Cloudflare sí, script sí, Firebase sí; vistas por ficha leídas (30 d): 3470; panel propio activo.",
+ "resumen": "Medición de visitas CONECTADA: Cloudflare sí, script sí, Firebase sí; vistas por ficha leídas (30 d): 3592; panel propio activo.",
  "acciones": [],
  "necesita_dueno": [],
  "datos": {
   "cloudflare_token": true,
   "script": true,
   "firebase": true,
-  "vistas_fichas_30d": 3470,
+  "vistas_fichas_30d": 3592,
   "panel_propio": true
  },
  "firma": "— Maison · Observatorio, equipo de BELLATRIX (DAZMOND)"

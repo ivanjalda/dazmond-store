@@ -7,6 +7,6 @@
 
 - Best Men'S Hoodies And Sweatshirts For Luxury
 - Best Men'S T-Shirts For Quiet Luxury
-- Best Women'S Dresses And Jumpsuits For Made To Order
+- Best Men'S Hats And Scarves For Made To Order
 
 — Maison · Salón de Ventas, equipo de BELLATRIX (DAZMOND)

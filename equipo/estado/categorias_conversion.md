@@ -1,6 +1,6 @@
 # Auditor de las páginas de categoría
 
-**60 páginas de categoría: 0 con algún fallo; más repetido: ninguno.**
+**62 páginas de categoría: 0 con algún fallo; más repetido: ninguno.**
 
 | Categoría | Fallos | Qué |
 |---|---|---|

@@ -4,13 +4,13 @@
  "nombre": "Comprobador del cobro",
  "fecha": "2026-12-16",
  "ok": true,
- "seg": 2.5,
+ "seg": 1.7,
  "ventas": false,
- "resumen": "1037 de 1037 fichas (100.0 %) con botón de pago de Stripe; 0 con enlace distinto al catálogo; 0 sin enlace.",
+ "resumen": "898 de 898 fichas (100.0 %) con botón de pago de Stripe; 0 con enlace distinto al catálogo; 0 sin enlace.",
  "acciones": [],
  "necesita_dueno": [],
  "datos": {
-  "con": 1037,
+  "con": 898,
   "sin": 0,
   "pct": 100.0,
   "distinto": 0

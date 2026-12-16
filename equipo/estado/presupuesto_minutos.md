@@ -1,21 +1,21 @@
 # Contador de minutos de Actions
 
-**≈4289 minutos de Actions en 7 días (≈613 min/día) en 10 flujos activos; el mayor: Tienda cada hora (bot, diseños, productos y pedi (≈3342 min).**
+**≈9370 minutos de Actions en 7 días (≈1339 min/día) en 12 flujos activos; el mayor: Tienda cada hora (bot, diseños, productos y pedi (≈7658 min).**
 
 ## Acciones
-- Revisar Tienda cada hora (bot, diseños, productos y pedi: ≈3342 min en 7 días (189 ejecuciones de 17.7 min)
+- Revisar Tienda cada hora (bot, diseños, productos y pedi: ≈7658 min en 7 días (205 ejecuciones de 37.4 min)
 
 | Flujo | Ejecuciones 7 d | Mediana min | Minutos ≈ |
 |---|---|---|---|
-| Tienda cada hora (bot, diseños, productos y pedi | 189 | 17.7 | 3342 |
-| Médico (mantenimiento cada hora) y mejora diaria | 201 | 3.4 | 687 |
-| Motor diario DAZMOND | 10 | 13.1 | 130 |
-| Publicar la web | 37 | 1.9 | 70 |
-| Filtro de producto DAZMOND (pruebas en seco y li | 1 | 33.6 | 34 |
-| Capa de aprendizaje (puntúa motores y propone ca | 6 | 2.4 | 14 |
-| Director DAZMOND (coordina motores e informa a Y | 9 | 0.7 | 6 |
-| Equipo Maison (motores diarios) | 8 | 0.8 | 6 |
-| C16 SEO diario (IndexNow + mapa del sitio) | 1 | 0.4 | 0 |
-| pages-build-deployment | 0 | 0.6 | 0 |
+| Tienda cada hora (bot, diseños, productos y pedi | 205 | 37.4 | 7658 |
+| Médico (mantenimiento cada hora) y mejora diaria | 215 | 6.5 | 1392 |
+| Motor diario DAZMOND | 11 | 10.8 | 119 |
+| Filtro de producto DAZMOND (pruebas en seco y li | 2 | 40.7 | 81 |
+| Publicar la web | 42 | 1.9 | 79 |
+| Capa de aprendizaje (puntúa motores y propone ca | 7 | 2.4 | 17 |
+| InterestPrint DAZMOND (30 productos nuevos al dí | 2 | 4.2 | 8 |
+| Equipo Maison (motores diarios) | 9 | 0.8 | 7 |
+| Director DAZMOND (coordina motores e informa a Y | 10 | 0.6 | 6 |
+| Fábrica de motores | 1 | 2.7 | 3 |
 
 — Maison · Guardia, equipo de BELLATRIX (DAZMOND)

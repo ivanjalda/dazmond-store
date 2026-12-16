@@ -7,13 +7,13 @@
 
 | Día | Canal | Tema | Pieza |
 |---|---|---|---|
-| 2026-12-16 | Instagram | Novedades | Magenta Constellation Mini Dress |
-| 2026-12-17 | Pinterest | Novedades | Dark Stellar Bikini |
-| 2026-12-18 | TikTok | Novedades | Deep Sleep Canvas Comforter |
-| 2026-12-19 | Instagram | Novedades | Midnight Botanical Skater Skirt |
+| 2026-12-16 | Instagram | Novedades | Dark Stellar Bikini |
+| 2026-12-17 | Pinterest | Novedades | Deep Sleep Canvas Comforter |
+| 2026-12-18 | TikTok | Novedades | Midnight Botanical Skater Skirt |
+| 2026-12-19 | Instagram | Novedades | Geometric Linear Silky Blouse |
 | 2026-12-20 | Pausa / respuestas | Novedades |  |
-| 2026-12-21 | Pinterest | Novedades | Celestial Asymmetry Blouse |
-| 2026-12-22 | TikTok | Novedades | Sapphire Kisses & Diamonds Briefs |
-| 2026-12-23 | Instagram | Cómo combinarlo | Stellar Nexus Asymmetrical Shirt |
+| 2026-12-21 | Pinterest | Novedades | Sapphire Kisses & Diamonds Briefs |
+| 2026-12-22 | TikTok | Novedades | Stellar Nexus Asymmetrical Shirt |
+| 2026-12-23 | Instagram | Cómo combinarlo | Golden Monogram Velvet-touch Blouse |
 
 — Maison · Salón de Ventas, equipo de BELLATRIX (DAZMOND)

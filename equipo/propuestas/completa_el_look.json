@@ -3,28 +3,6 @@
  "nota": "Solo enlaces entre piezas del mismo negocio; sin descuentos.",
  "looks": [
   {
-   "pieza": "shopify-design-women-s-long-sleeve-v-neck-ruffle-mini-dress-13",
-   "nombre": "Magenta Constellation Mini Dress",
-   "completa": [
-    {
-     "id": "shopify-bolsa-daz-luxury-de-almuerzo-de-poliester",
-     "nombre": "Royal Velvet Lunch Bag",
-     "precio": 42.99
-    },
-    {
-     "id": "shopify-zuecos-de-espuma-daz",
-     "nombre": "Cosmic Bliss Clogs",
-     "precio": 29.99
-    },
-    {
-     "id": "shopify-chaqueta-un-diamante-con-fondo-blanco-y-lineas-negras-arte-4-removebg-preview-custom-womens-cardigan-model-h73-1",
-     "nombre": "Button-front knit cardigan · White",
-     "precio": 28.99
-    }
-   ],
-   "suma_usd": 125.96
-  },
-  {
    "pieza": "shopify-purple-stars-sport-top-high-waisted-bikini-swimsuit-model-s07",
    "nombre": "Dark Stellar Bikini",
    "completa": [
@@ -40,7 +18,7 @@
     },
     {
      "id": "shopify-design-women-long-sleeve-blouse-3",
-     "nombre": "Geometric Linear Silk Blouse",
+     "nombre": "Geometric Linear Silky Blouse",
      "precio": 23.99
     }
    ],
@@ -82,7 +60,7 @@
   },
   {
    "pieza": "shopify-design-women-long-sleeve-blouse-3",
-   "nombre": "Geometric Linear Silk Blouse",
+   "nombre": "Geometric Linear Silky Blouse",
    "completa": [
     {
      "id": "shopify-falda-daz-premium-art-para-mujer",
@@ -130,7 +108,7 @@
    "completa": [
     {
      "id": "shopify-design-women-long-sleeve-blouse-3",
-     "nombre": "Geometric Linear Silk Blouse",
+     "nombre": "Geometric Linear Silky Blouse",
      "precio": 23.99
     },
     {
@@ -164,6 +142,28 @@
    "suma_usd": 138.96
   },
   {
+   "pieza": "shopify-design-women-long-sleeve-blouse",
+   "nombre": "Golden Monogram Velvet-touch Blouse",
+   "completa": [
+    {
+     "id": "shopify-falda-daz-premium-art-para-mujer",
+     "nombre": "Botanical Jade and Gold Skater Skirt",
+     "precio": 43.99
+    },
+    {
+     "id": "shopify-chaqueta-un-diamante-con-fondo-blanco-y-lineas-negras-arte-4-removebg-preview-custom-womens-cardigan-model-h73-1",
+     "nombre": "Button-front knit cardigan · White",
+     "precio": 28.99
+    },
+    {
+     "id": "shopify-bolsa-daz-luxury-de-almuerzo-de-poliester",
+     "nombre": "Royal Velvet Lunch Bag",
+     "precio": 42.99
+    }
+   ],
+   "suma_usd": 139.96
+  },
+  {
    "pieza": "shopify-design-womens-long-sleeve-dress",
    "nombre": "Marble Long Sleeve Dress",
    "completa": [
@@ -186,30 +186,8 @@
    "suma_usd": 126.96
   },
   {
-   "pieza": "shopify-design-women-long-sleeve-blouse",
-   "nombre": "Golden Monogram Silk Velvet Blouse",
-   "completa": [
-    {
-     "id": "shopify-falda-daz-premium-art-para-mujer",
-     "nombre": "Botanical Jade and Gold Skater Skirt",
-     "precio": 43.99
-    },
-    {
-     "id": "shopify-chaqueta-un-diamante-con-fondo-blanco-y-lineas-negras-arte-4-removebg-preview-custom-womens-cardigan-model-h73-1",
-     "nombre": "Button-front knit cardigan · White",
-     "precio": 28.99
-    },
-    {
-     "id": "shopify-bolsa-daz-luxury-de-almuerzo-de-poliester",
-     "nombre": "Royal Velvet Lunch Bag",
-     "precio": 42.99
-    }
-   ],
-   "suma_usd": 139.96
-  },
-  {
    "pieza": "shopify-design-women-long-sleeve-blouse-2",
-   "nombre": "Star Pattern Silk Blouse",
+   "nombre": "Star Pattern Silky Blouse",
    "completa": [
     {
      "id": "shopify-falda-daz-premium-art-para-mujer",
@@ -228,28 +206,6 @@
     }
    ],
    "suma_usd": 139.96
-  },
-  {
-   "pieza": "shopify-design-long-sleeve-high-neck-long-dress-2",
-   "nombre": "Star Print High-neck Maxi Dress",
-   "completa": [
-    {
-     "id": "shopify-bolsa-daz-luxury-de-almuerzo-de-poliester",
-     "nombre": "Royal Velvet Lunch Bag",
-     "precio": 42.99
-    },
-    {
-     "id": "shopify-zuecos-de-espuma-daz",
-     "nombre": "Cosmic Bliss Clogs",
-     "precio": 29.99
-    },
-    {
-     "id": "shopify-chaqueta-un-diamante-con-fondo-blanco-y-lineas-negras-arte-4-removebg-preview-custom-womens-cardigan-model-h73-1",
-     "nombre": "Button-front knit cardigan · White",
-     "precio": 28.99
-    }
-   ],
-   "suma_usd": 128.96
   },
   {
    "pieza": "shopify-design-all-over-print-womens-overall",
@@ -332,12 +288,12 @@
      "precio": 46.99
     },
     {
-     "id": "interestprint-design-all-over-print-mens-dress-pants-1",
-     "nombre": "Private Collection Tailored Trousers",
-     "precio": 29.99
+     "id": "printful-353529998-heather-grey",
+     "nombre": "Blessed Fleece Shorts · Heather Grey",
+     "precio": 45.0
     }
    ],
-   "suma_usd": 133.96
+   "suma_usd": 148.97
   },
   {
    "pieza": "shopify-balon-de-futbol-daz-luxury",
@@ -357,7 +313,7 @@
    "completa": [
     {
      "id": "shopify-design-women-long-sleeve-blouse-3",
-     "nombre": "Geometric Linear Silk Blouse",
+     "nombre": "Geometric Linear Silky Blouse",
      "precio": 23.99
     },
     {
@@ -374,7 +330,7 @@
    "completa": [
     {
      "id": "shopify-design-women-long-sleeve-blouse-3",
-     "nombre": "Geometric Linear Silk Blouse",
+     "nombre": "Geometric Linear Silky Blouse",
      "precio": 23.99
     },
     {
@@ -395,12 +351,56 @@
      "precio": 29.99
     },
     {
-     "id": "interestprint-design-all-over-print-mens-dress-pants-1",
-     "nombre": "Private Collection Tailored Trousers",
-     "precio": 29.99
+     "id": "printful-353529998-heather-grey",
+     "nombre": "Blessed Fleece Shorts · Heather Grey",
+     "precio": 45.0
     }
    ],
-   "suma_usd": 81.97
+   "suma_usd": 96.98
+  },
+  {
+   "pieza": "shopify-design-women-long-sleeve-blouse-1",
+   "nombre": "Musical Note Silky Blouse",
+   "completa": [
+    {
+     "id": "shopify-falda-daz-premium-art-para-mujer",
+     "nombre": "Botanical Jade and Gold Skater Skirt",
+     "precio": 43.99
+    },
+    {
+     "id": "shopify-chaqueta-un-diamante-con-fondo-blanco-y-lineas-negras-arte-4-removebg-preview-custom-womens-cardigan-model-h73-1",
+     "nombre": "Button-front knit cardigan · White",
+     "precio": 28.99
+    },
+    {
+     "id": "shopify-bolsa-daz-luxury-de-almuerzo-de-poliester",
+     "nombre": "Royal Velvet Lunch Bag",
+     "precio": 42.99
+    }
+   ],
+   "suma_usd": 139.96
+  },
+  {
+   "pieza": "shopify-design-womens-long-sleeve-dress-1",
+   "nombre": "Mystic Long Sleeve Dress",
+   "completa": [
+    {
+     "id": "shopify-bolsa-daz-luxury-de-almuerzo-de-poliester",
+     "nombre": "Royal Velvet Lunch Bag",
+     "precio": 42.99
+    },
+    {
+     "id": "shopify-zuecos-de-espuma-daz",
+     "nombre": "Cosmic Bliss Clogs",
+     "precio": 29.99
+    },
+    {
+     "id": "shopify-chaqueta-un-diamante-con-fondo-blanco-y-lineas-negras-arte-4-removebg-preview-custom-womens-cardigan-model-h73-1",
+     "nombre": "Button-front knit cardigan · White",
+     "precio": 28.99
+    }
+   ],
+   "suma_usd": 126.96
   }
  ]
 }

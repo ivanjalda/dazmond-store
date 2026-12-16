@@ -4,23 +4,23 @@
  "nombre": "Aplicador de títulos SEO",
  "fecha": "2026-12-16",
  "ok": true,
- "seg": 3.8,
+ "seg": 8.9,
  "ventas": true,
- "resumen": "251 fichas con título/descripción/alt reescritos y verificados en vivo; 249 rechazadas por calidad.",
+ "resumen": "234 fichas con título/descripción/alt reescritos y verificados en vivo; 266 rechazadas por calidad.",
  "acciones": [
   "Rechazadas (118): el título ya no empieza por el nombre actual del producto",
-  "Rechazadas (86): la descripción no termina en frase completa",
-  "Rechazadas (25): mezcla español en una página en inglés",
-  "Rechazadas (15): el producto ya no está a la venta"
+  "Rechazadas (76): la descripción no termina en frase completa",
+  "Rechazadas (42): el producto ya no está a la venta",
+  "Rechazadas (25): mezcla español en una página en inglés"
  ],
  "necesita_dueno": [],
  "datos": {
-  "aplicados": 251,
+  "aplicados": 234,
   "rechazados": {
-   "la descripción no termina en frase completa": 86,
+   "la descripción no termina en frase completa": 76,
+   "el producto ya no está a la venta": 42,
    "el título ya no empieza por el nombre actual del producto": 118,
    "mezcla español en una página en inglés": 25,
-   "el producto ya no está a la venta": 15,
    "el título no lleva la marca": 5
   },
   "propuestos": 500

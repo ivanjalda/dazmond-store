@@ -4,15 +4,22 @@
  "nombre": "Detector de duplicados",
  "fecha": "2026-12-16",
  "ok": true,
- "seg": 3.7,
+ "seg": 8.1,
  "ventas": false,
- "resumen": "0 fotos principales repetidas y 0 nombres+color repetidos.",
- "acciones": [],
+ "resumen": "0 fotos principales repetidas y 1 nombres+color repetidos.",
+ "acciones": [
+  "Revisar 1 nombres repetidos (ejemplo: interestprint-design-criss-cross-back-one-piece-swimsuit)"
+ ],
  "necesita_dueno": [],
  "datos": {
   "fotos_repetidas": 0,
-  "nombres_repetidos": 0,
-  "ejemplos": []
+  "nombres_repetidos": 1,
+  "ejemplos": [
+   [
+    "interestprint-design-criss-cross-back-one-piece-swimsuit",
+    "interestprint-design-criss-cross-back-one-piece-swimsuit-1"
+   ]
+  ]
  },
  "firma": "— Maison · Escaparate (SEO y catálogo), equipo de BELLATRIX (DAZMOND)"
 }

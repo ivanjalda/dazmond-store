@@ -6,20 +6,20 @@
  "ok": true,
  "seg": 0.0,
  "ventas": true,
- "resumen": "Embudo 7 días: 39 sesiones → 9 fichas → 0 carritos → 0 pagos; la mayor fuga: ficha→carrito.",
+ "resumen": "Embudo 7 días: 46 sesiones → 10 fichas → 0 carritos → 0 pagos; la mayor fuga: ficha→carrito.",
  "acciones": [
-  "Corregir «ficha→carrito» (0 %, 0 de 9): Ficha: botón de compra sin desplazarse, tallas claras y envío/devolución junto al precio"
+  "Corregir «ficha→carrito» (0 %, 0 de 10): Ficha: botón de compra sin desplazarse, tallas claras y envío/devolución junto al precio"
  ],
  "necesita_dueno": [],
  "datos": {
   "etapas": [
    [
     "sesión",
-    39
+    46
    ],
    [
     "ficha",
-    9
+    10
    ],
    [
     "carrito",
@@ -33,7 +33,7 @@
   "pasos": [
    [
     "sesión→ficha",
-    23.1
+    21.7
    ],
    [
     "ficha→carrito",
@@ -44,7 +44,7 @@
     0
    ]
   ],
-  "movil_pct": 23
+  "movil_pct": 24
  },
  "firma": "— Maison · Salón de Ventas, equipo de BELLATRIX (DAZMOND)"
 }
