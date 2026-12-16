@@ -9,7 +9,7 @@
 - Quiet luxury, loud impact: the Dark Stellar Bikini.
 - The gift they will actually keep: Deep Sleep Canvas Comforter.
 - Made to order, never mass-produced: meet the Midnight Botanical Skater Skirt.
-- 3 ways to style the Chromatic Splash Sweatshirt this season.
-- POV: you walk in and the Geometric Linear Silk Blouse steals the room.
+- 3 ways to style the Geometric Linear Silk Blouse this season.
+- POV: you walk in and the Celestial Asymmetry Blouse steals the room.
 
 — Maison · Salón de Ventas, equipo de BELLATRIX (DAZMOND)

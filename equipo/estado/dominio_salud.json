@@ -2,21 +2,17 @@
  "motor": "dominio_salud",
  "grupo": "guardia",
  "nombre": "Vigilante del dominio y su DNS",
- "fecha": "2026-12-10",
+ "fecha": "2026-12-16",
  "ok": true,
- "seg": 0.1,
+ "seg": 0.6,
  "ventas": false,
- "resumen": "DNS de dazmond.com: 3/4; falta: archivo CNAME correcto.",
- "acciones": [
-  "DNS: archivo CNAME correcto"
- ],
- "necesita_dueno": [
-  "En Cloudflare corregir el DNS: archivo CNAME correcto"
- ],
+ "resumen": "DNS de dazmond.com: 4/4; falta: nada.",
+ "acciones": [],
+ "necesita_dueno": [],
  "datos": {
   "a": [
-   "185.199.108.153",
    "185.199.111.153",
+   "185.199.108.153",
    "185.199.109.153",
    "185.199.110.153"
   ],
@@ -27,7 +23,7 @@
    "A apunta a GitHub Pages": true,
    "las 4 direcciones A": true,
    "www tiene CNAME": true,
-   "archivo CNAME correcto": false
+   "dominio personalizado configurado (archivo CNAME o despliegue por Actions)": true
   }
  },
  "firma": "— Maison · Guardia, equipo de BELLATRIX (DAZMOND)"

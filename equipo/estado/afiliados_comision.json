@@ -2,7 +2,7 @@
  "motor": "afiliados_comision",
  "grupo": "ventas",
  "nombre": "Calculador del programa de afiliados",
- "fecha": "2026-12-10",
+ "fecha": "2026-12-16",
  "ok": true,
  "seg": 0.0,
  "ventas": true,
@@ -15,7 +15,7 @@
   "categorias": [
    {
     "cat": "robes and pajamas",
-    "n": 28,
+    "n": 27,
     "margen_pct": 19.7,
     "comision_pct": 6.9
    },
@@ -38,38 +38,38 @@
     "comision_pct": 6.4
    },
    {
+    "cat": "tops and blouses",
+    "n": 78,
+    "margen_pct": 17.6,
+    "comision_pct": 6.2
+   },
+   {
     "cat": "pants",
     "n": 35,
     "margen_pct": 17.6,
     "comision_pct": 6.2
    },
    {
-    "cat": "tops and blouses",
-    "n": 82,
-    "margen_pct": 17.4,
-    "comision_pct": 6.1
-   },
-   {
     "cat": "swimwear",
-    "n": 61,
+    "n": 60,
     "margen_pct": 17.6,
     "comision_pct": 6.1
    },
    {
     "cat": "shorts",
-    "n": 21,
+    "n": 20,
     "margen_pct": 17.4,
     "comision_pct": 6.1
    },
    {
     "cat": "hoodies and sweatshirts",
-    "n": 117,
+    "n": 113,
     "margen_pct": 17.1,
     "comision_pct": 6.0
    },
    {
     "cat": "bags and wallets",
-    "n": 32,
+    "n": 30,
     "margen_pct": 17.2,
     "comision_pct": 6.0
    },
@@ -87,25 +87,25 @@
    },
    {
     "cat": "shirts",
-    "n": 73,
+    "n": 75,
     "margen_pct": 16.8,
     "comision_pct": 5.9
    },
    {
     "cat": "polo shirts",
-    "n": 51,
+    "n": 43,
     "margen_pct": 17.0,
     "comision_pct": 5.9
    },
    {
     "cat": "home decor",
-    "n": 60,
-    "margen_pct": 16.6,
+    "n": 57,
+    "margen_pct": 16.5,
     "comision_pct": 5.8
    },
    {
     "cat": "jackets and sweaters",
-    "n": 74,
+    "n": 72,
     "margen_pct": 16.5,
     "comision_pct": 5.8
    },
@@ -129,13 +129,13 @@
    },
    {
     "cat": "underwear",
-    "n": 32,
-    "margen_pct": 8.6,
+    "n": 28,
+    "margen_pct": 8.5,
     "comision_pct": 3.0
    },
    {
     "cat": "dresses and jumpsuits",
-    "n": 83,
+    "n": 81,
     "margen_pct": 8.0,
     "comision_pct": 2.8
    }

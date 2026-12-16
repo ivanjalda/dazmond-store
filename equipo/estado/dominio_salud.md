@@ -1,15 +1,12 @@
 # Vigilante del dominio y su DNS
 
-**DNS de dazmond.com: 3/4; falta: archivo CNAME correcto.**
-
-## Acciones
-- DNS: archivo CNAME correcto
+**DNS de dazmond.com: 4/4; falta: nada.**
 
 | Comprobación | Resultado |
 |---|---|
 | A apunta a GitHub Pages | sí |
 | las 4 direcciones A | sí |
 | www tiene CNAME | sí |
-| archivo CNAME correcto | NO |
+| dominio personalizado configurado (archivo CNAME o despliegue por Actions) | sí |
 
 — Maison · Guardia, equipo de BELLATRIX (DAZMOND)

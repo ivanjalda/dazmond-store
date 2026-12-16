@@ -11,8 +11,8 @@
 | t-shirts | 18.4 | 6.4 |
 | skirts | 18.4 | 6.4 |
 | swim trunks | 18.3 | 6.4 |
+| tops and blouses | 17.6 | 6.2 |
 | pants | 17.6 | 6.2 |
-| tops and blouses | 17.4 | 6.1 |
 | swimwear | 17.6 | 6.1 |
 | shorts | 17.4 | 6.1 |
 | hoodies and sweatshirts | 17.1 | 6.0 |

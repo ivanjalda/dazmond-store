@@ -1,4 +1,4 @@
-# DAZMOND & Co. · búsquedas en español sin página (2026-12-10)
+# DAZMOND & Co. · búsquedas en español sin página (2026-12-16)
 
 | Búsqueda | Productos | Intención de compra | Variante |
 |---|---|---|---|

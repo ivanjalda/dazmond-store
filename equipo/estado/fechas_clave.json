@@ -2,67 +2,68 @@
  "motor": "fechas_clave",
  "grupo": "ventas",
  "nombre": "Calendario de ventas",
- "fecha": "2026-12-15",
+ "fecha": "2026-12-16",
  "ok": true,
- "seg": 0.0,
+ "seg": 0.1,
  "ventas": true,
- "resumen": "Próxima fecha fuerte: Navidad en 10 días; 2 fechas en los próximos 60 días.",
+ "resumen": "Próxima fecha fuerte: Navidad en 9 días; 3 fechas en los próximos 60 días.",
  "acciones": [
   "Navidad: ya no llega con entrega física; cambiar el mensaje",
-  "Año Nuevo: ya no llega con entrega física; cambiar el mensaje"
+  "Año Nuevo: ya no llega con entrega física; cambiar el mensaje",
+  "San Valentín: pedido límite en 38 días; preparar página de regalos y correo"
  ],
  "necesita_dueno": [],
  "datos": {
   "fechas": [
    [
     "Navidad",
-    10,
+    9,
     "ya no llega: vender como «regalo digital» o «próxima temporada»"
    ],
    [
     "Año Nuevo",
-    17,
+    16,
     "ya no llega: vender como «regalo digital» o «próxima temporada»"
    ],
    [
     "San Valentín",
-    61,
-    "faltan 39 días"
+    60,
+    "faltan 38 días"
    ],
    [
     "Día de la Madre (EE. UU.)",
-    146,
-    "faltan 124 días"
+    145,
+    "faltan 123 días"
    ],
    [
     "Día del Padre (EE. UU.)",
-    188,
-    "faltan 166 días"
+    187,
+    "faltan 165 días"
    ],
    [
     "4 de julio",
-    201,
-    "faltan 179 días"
+    200,
+    "faltan 178 días"
    ],
    [
     "Vuelta al cole",
-    243,
-    "faltan 221 días"
+    242,
+    "faltan 220 días"
    ],
    [
     "Halloween",
-    320,
-    "faltan 298 días"
+    319,
+    "faltan 297 días"
    ],
    [
     "Acción de Gracias",
-    346,
-    "faltan 324 días"
+    345,
+    "faltan 323 días"
    ],
    [
     "Black Friday / Cyber Monday",
-    347,
-    "faltan 325 días"
+    346,
+    "faltan 324 días"
    ]
   ]
  },

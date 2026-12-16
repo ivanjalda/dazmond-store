@@ -2,17 +2,17 @@
  "motor": "salud_workflows",
  "grupo": "guardia",
  "nombre": "Médico de las ejecuciones",
- "fecha": "2026-12-15",
+ "fecha": "2026-12-16",
  "ok": true,
- "seg": 0.7,
+ "seg": 0.8,
  "ventas": false,
- "resumen": "23 ejecuciones recientes: 0 fallidas en 0 flujos.",
+ "resumen": "24 ejecuciones recientes: 0 fallidas en 0 flujos.",
  "acciones": [],
  "necesita_dueno": [],
  "datos": {
   "flujos": {
    "Médico (mantenimiento cada hora) y mejora diaria": [
-    10,
+    11,
     0,
     ""
    ],
@@ -22,12 +22,12 @@
     ""
    ],
    "Director DAZMOND (coordina motores e informa a YARVIS)": [
-    2,
+    1,
     0,
     ""
    ],
    "Motor diario DAZMOND": [
-    1,
+    2,
     0,
     ""
    ]
