@@ -1,11 +1,11 @@
 {
-  "actualizado": "2026-12-16 12:16 UTC",
+  "actualizado": "2026-12-16 13:14 UTC",
   "desde": "20261205",
   "hoy": {
-    "visitantes": 4,
-    "visitantes_nuevos": 4,
-    "sesiones": 4,
-    "paginas": 4,
+    "visitantes": 5,
+    "visitantes_nuevos": 5,
+    "sesiones": 5,
+    "paginas": 5,
     "fichas": 0,
     "carritos": 0,
     "pagar_web": 0,
@@ -14,28 +14,29 @@
     "sesiones_con_carrito": 0,
     "sesiones_con_pagar": 0,
     "procedencia": {
-      "directo": 3,
+      "directo": 4,
       "google": 1
     },
     "dispositivo": {
+      "movil": 1,
       "ordenador": 4
     },
     "idioma": {
-      "en": 4
+      "en": 5
     },
     "zona_horaria": {
       "America/New_York": 3,
-      "UTC": 1
+      "UTC": 2
     },
     "productos_mas_vistos": [],
     "productos_en_carrito": [],
     "productos_a_pagar": []
   },
   "ultimos_7_dias": {
-    "visitantes": 42,
-    "visitantes_nuevos": 42,
-    "sesiones": 42,
-    "paginas": 46,
+    "visitantes": 43,
+    "visitantes_nuevos": 43,
+    "sesiones": 43,
+    "paginas": 47,
     "fichas": 9,
     "carritos": 0,
     "pagar_web": 0,
@@ -44,26 +45,34 @@
     "sesiones_con_carrito": 0,
     "sesiones_con_pagar": 0,
     "procedencia": {
-      "directo": 36,
+      "directo": 37,
       "facebook": 5,
       "google": 1
     },
     "dispositivo": {
-      "ordenador": 33,
-      "movil": 9
+      "movil": 10,
+      "ordenador": 33
     },
     "idioma": {
-      "en": 42
+      "en": 43
     },
     "zona_horaria": {
       "America/New_York": 26,
       "America/Los_Angeles": 9,
-      "UTC": 4,
+      "UTC": 5,
       "Asia/Shanghai": 3
     },
     "productos_mas_vistos": [
       [
-        "Vestido Midi Estampado DAZ",
+        "Taza Monograma Diamond",
+        1
+      ],
+      [
+        "Sudadera DAZ Negro · Heather Grey",
+        1
+      ],
+      [
+        "Pantalón Sastre Colección Privada",
         1
       ],
       [
@@ -71,7 +80,11 @@
         1
       ],
       [
-        "Sudadera DAZ Negro · Heather Grey",
+        "Cojín Crest Medallion",
+        1
+      ],
+      [
+        "Vestido Midi Estampado DAZ",
         1
       ],
       [
@@ -83,19 +96,7 @@
         1
       ],
       [
-        "Cojín Crest Medallion",
-        1
-      ],
-      [
         "Taza Maison Crest",
-        1
-      ],
-      [
-        "Taza Monograma Diamond",
-        1
-      ],
-      [
-        "Pantalón Sastre Colección Privada",
         1
       ]
     ],

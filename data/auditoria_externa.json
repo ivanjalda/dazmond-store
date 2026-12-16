@@ -1,10 +1,10 @@
 {
   "fecha": "2026-12-16",
   "totales": {
-    "productos_a_la_venta": 1027,
-    "articulos_catalogo_en": 6786,
-    "articulos_catalogo_es": 6786,
-    "productos_con_error_grave": 497,
+    "productos_a_la_venta": 925,
+    "articulos_catalogo_en": 6058,
+    "articulos_catalogo_es": 6058,
+    "productos_con_error_grave": 477,
     "excluidos_del_catalogo": 0,
     "tipos_de_error_grave": 2,
     "tipos_de_aviso": 1
@@ -47,44 +47,24 @@
     },
     "precio_distinto": {
       "gravedad": "grave",
-      "articulos": 6508,
-      "productos": 496,
+      "articulos": 6298,
+      "productos": 476,
       "ids": [
         "printful-357300009-black",
         "printful-357300009-white",
         "printful-383192424-black",
-        "printful-383192424-hot-pink",
-        "printful-383192424-tahiti-blue",
         "printful-383192424-white",
         "printful-346239758",
         "printful-346240693",
         "printful-337634540",
-        "printful-351511771",
-        "printful-351512708",
-        "printful-351513069",
-        "printful-351973407",
         "printful-374546510-athletic-grey-triblend",
         "printful-353935974-black-heather",
-        "printful-374479157-military-green",
-        "printful-374479157-storm",
-        "printful-374479157-white",
-        "printful-379237645",
-        "printful-350912308",
         "printful-351975513-artichoke",
         "printful-351975513-black",
-        "printful-351975513-latte",
-        "printful-351975513-vintage-black",
-        "printful-338164409",
-        "printful-351513341",
         "printful-351513427",
-        "printful-351513587",
         "printful-351513689",
-        "printful-351513767",
         "printful-351514660",
-        "printful-351515362",
         "printful-351516227",
-        "printful-351516955",
-        "printful-351517351",
         "printful-351528219",
         "printful-351972560",
         "printful-383200891-stone",
@@ -99,7 +79,27 @@
         "printful-353946987-solid-white-triblend",
         "printful-357300210-black",
         "printful-374546510-blue-triblend",
-        "printful-374546510-clay-triblend"
+        "printful-374546510-clay-triblend",
+        "printful-374546510-mustard-triblend",
+        "printful-374546510-purple-triblend",
+        "printful-374546510-red-triblend",
+        "printful-374546510-solid-black-triblend",
+        "printful-388090129-khaki",
+        "printful-388090129-vintage-white",
+        "printful-388090129-washed-black",
+        "printful-388090129-washed-maroon",
+        "printful-400730106",
+        "printful-337184187-faded-black",
+        "printful-337647274-black",
+        "printful-337647274-dusty-rose",
+        "printful-337647274-white",
+        "printful-348134135-camel",
+        "printful-348134135-navy",
+        "printful-353943023-faded-black",
+        "printful-353943023-faded-bone",
+        "printful-353943023-faded-eucalyptus",
+        "printful-353943023-faded-khaki",
+        "printful-368164279-grey-triblend"
       ],
       "ejemplos": [
         {
@@ -131,11 +131,10 @@
     },
     "titulo_idioma_dudoso": {
       "gravedad": "aviso",
-      "articulos": 81,
-      "productos": 14,
+      "articulos": 74,
+      "productos": 13,
       "ids": [
         "shopify-vaso-de-chupito-daz-1-5-oz",
-        "shopify-leopard-pattern-jpg-lace-low-cut-backless-cami-pajama-dress-model-d72",
         "printful-353949263-black",
         "printful-353949263-midnight-navy",
         "printful-353949263-red",
@@ -156,32 +155,39 @@
           "detalle": "ES: of en «Vaso de Chupito Shot of Spirit - Transparente | DAZMOND & Co.»"
         },
         {
-          "id": "shopify-leopard-pattern-jpg-lace-low-cu-0e3a8a2868",
+          "id": "printful-353949263-black-XS",
           "catalogo": "es",
-          "detalle": "ES: and en «Vestido lencero de pijama con encaje · Leopard Print And Black»"
+          "detalle": "ES: the en «Camiseta The Dazmond Essence · Negro | DAZMOND & Co.»"
         },
         {
-          "id": "shopify-leopard-pattern-jpg-lace-low-cu-97c0d8cef6",
+          "id": "printful-353949263-black-S",
           "catalogo": "es",
-          "detalle": "ES: and en «Vestido lencero de pijama con encaje · Leopard Print And Black»"
+          "detalle": "ES: the en «Camiseta The Dazmond Essence · Negro | DAZMOND & Co.»"
         },
         {
-          "id": "shopify-leopard-pattern-jpg-lace-low-cu-ce5373b229",
+          "id": "printful-353949263-black-M",
           "catalogo": "es",
-          "detalle": "ES: and en «Vestido lencero de pijama con encaje · Leopard Print And Black»"
+          "detalle": "ES: the en «Camiseta The Dazmond Essence · Negro | DAZMOND & Co.»"
         },
         {
-          "id": "shopify-leopard-pattern-jpg-lace-low-cu-d0c716bf40",
+          "id": "printful-353949263-black-L",
           "catalogo": "es",
-          "detalle": "ES: and en «Vestido lencero de pijama con encaje · Leopard Print And Black»"
+          "detalle": "ES: the en «Camiseta The Dazmond Essence · Negro | DAZMOND & Co.»"
         }
       ]
     }
   },
   "redes": {
-    "revisadas_en_cola": 5,
-    "problemas": []
+    "revisadas_en_cola": 6,
+    "problemas": [
+      {
+        "cola": "2026-12-16-13",
+        "tipo": "revision_redes",
+        "detalle": "«Camiseta de Manga Larga Athletic Heather · Military Green» ya no está a la venta",
+        "gravedad": "grave"
+      }
+    ]
   },
   "excluir_feed": [],
-  "nota": "Demasiados productos con error grave a la vez (497): parece un fallo del generador, no se retira nada del catálogo hasta revisarlo."
+  "nota": "Demasiados productos con error grave a la vez (477): parece un fallo del generador, no se retira nada del catálogo hasta revisarlo."
 }
