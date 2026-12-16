@@ -1,7 +1,7 @@
 {
  "marca": "DAZMOND & Co.",
- "generado": "2026-12-16T17:01:03.977047+00:00",
- "total": 12,
+ "generado": "2026-12-16T17:02:28.945348+00:00",
+ "total": 24,
  "tope": 200,
  "motores": [
   {
@@ -41,6 +41,87 @@
    "creado": "2026-12-16"
   },
   {
+   "id": "enlaces_rotos_about",
+   "rol": "Ingeniería Web",
+   "desc": "Enlaces internos rotos en la sección about",
+   "fuente": "HTML del sitio",
+   "freq": "diaria",
+   "modulo": "m_enlaces_rotos_about",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "enlaces_rotos_colecciones",
+   "rol": "Ingeniería Web",
+   "desc": "Enlaces internos rotos en la sección colecciones",
+   "fuente": "HTML del sitio",
+   "freq": "diaria",
+   "modulo": "m_enlaces_rotos_colecciones",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "enlaces_rotos_collections",
+   "rol": "Ingeniería Web",
+   "desc": "Enlaces internos rotos en la sección collections",
+   "fuente": "HTML del sitio",
+   "freq": "diaria",
+   "modulo": "m_enlaces_rotos_collections",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "enlaces_rotos_contact",
+   "rol": "Ingeniería Web",
+   "desc": "Enlaces internos rotos en la sección contact",
+   "fuente": "HTML del sitio",
+   "freq": "diaria",
+   "modulo": "m_enlaces_rotos_contact",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "enlaces_rotos_data",
+   "rol": "Ingeniería Web",
+   "desc": "Enlaces internos rotos en la sección data",
+   "fuente": "HTML del sitio",
+   "freq": "diaria",
+   "modulo": "m_enlaces_rotos_data",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "enlaces_rotos_editors_picks",
+   "rol": "Ingeniería Web",
+   "desc": "Enlaces internos rotos en la sección editors-picks",
+   "fuente": "HTML del sitio",
+   "freq": "diaria",
+   "modulo": "m_enlaces_rotos_editors_picks",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "enlaces_rotos_equipo",
+   "rol": "Ingeniería Web",
+   "desc": "Enlaces internos rotos en la sección equipo",
+   "fuente": "HTML del sitio",
+   "freq": "diaria",
+   "modulo": "m_enlaces_rotos_equipo",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "enlaces_rotos_faq",
+   "rol": "Ingeniería Web",
+   "desc": "Enlaces internos rotos en la sección faq",
+   "fuente": "HTML del sitio",
+   "freq": "diaria",
+   "modulo": "m_enlaces_rotos_faq",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "enlaces_rotos_raiz",
+   "rol": "Ingeniería Web",
+   "desc": "Enlaces internos rotos en la sección (raíz)",
+   "fuente": "HTML del sitio",
+   "freq": "diaria",
+   "modulo": "m_enlaces_rotos_raiz",
+   "creado": "2026-12-16"
+  },
+  {
    "id": "favicon",
    "rol": "Ingeniería Web",
    "desc": "Favicon declarado en todas las páginas",
@@ -50,12 +131,30 @@
    "creado": "2026-12-16"
   },
   {
+   "id": "feed_valido",
+   "rol": "Analista de Datos",
+   "desc": "Feeds RSS/Atom con XML válido",
+   "fuente": "feeds RSS/XML",
+   "freq": "semanal",
+   "modulo": "m_feed_valido",
+   "creado": "2026-12-16"
+  },
+  {
    "id": "fichas_completas",
    "rol": "Analista de Conversión",
    "desc": "Fichas de producto completas (nombre, descripción, imagen)",
    "fuente": "data/products.json",
    "freq": "diaria",
    "modulo": "m_fichas_completas",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "lang_html",
+   "rol": "Cumplimiento y Transparencia",
+   "desc": "Atributo lang en <html> de todas las páginas",
+   "fuente": "HTML del sitio",
+   "freq": "mensual",
+   "modulo": "m_lang_html",
    "creado": "2026-12-16"
   },
   {
@@ -110,6 +209,15 @@
    "fuente": "HTML del sitio",
    "freq": "semanal",
    "modulo": "m_titulos_duplicados",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "viewport",
+   "rol": "Ingeniería Web",
+   "desc": "Meta viewport para móvil en todas las páginas",
+   "fuente": "HTML del sitio",
+   "freq": "mensual",
+   "modulo": "m_viewport",
    "creado": "2026-12-16"
   }
  ],

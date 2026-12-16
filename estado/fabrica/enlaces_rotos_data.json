@@ -1,0 +1,23 @@
+{
+ "estado": "aviso",
+ "resumen": "18 enlaces internos rotos en data",
+ "acciones": [
+  "Corregir o quitar los enlaces que apuntan a páginas que no existen"
+ ],
+ "muestra": [
+  "data/guardia/index.html -> /collections/shirts-women/",
+  "data/guardia/index.html -> /collections/shorts-women/",
+  "data/guardia/index.html -> /collections/white-polos-men/",
+  "data/guardia/index.html -> /collections/gray-polos-men/",
+  "data/guardia/index.html -> policies/shipping/",
+  "data/guardia/index.html -> policies/returns/",
+  "data/guardia/index.html -> contact/",
+  "data/guardia/index.html -> style-guide/"
+ ],
+ "n": 18,
+ "segundos": 0.0,
+ "rol": "Ingeniería Web",
+ "motor": "enlaces_rotos_data",
+ "fecha": "2026-12-16",
+ "firma": "— Equipo de Motores · DAZMOND & Co., Ingeniería Web"
+}
