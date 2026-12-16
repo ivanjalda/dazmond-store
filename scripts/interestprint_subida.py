@@ -180,8 +180,9 @@ def interpretar(status, txt):
     try:
         res = json.loads(txt)
     except Exception:
-        if status in (404, 405) or "<html" in txt.lower():
-            return "no_existe", f"HTTP {status}, respuesta no es JSON"
+        if status in (404, 405) or "<html" in txt.lower() or re.search(r"fatal error|failed opening required", txt, re.I):
+            m = re.search(r"Failed opening required '[^']*/([^/']+\.php)'", txt)
+            return "no_existe", f"HTTP {status}, no es JSON" + (f" (falta en su servidor: {m.group(1)})" if m else "")
         return "error", f"HTTP {status}: {limpio(txt)}"
     if not isinstance(res, dict):
         return "error", limpio(res)
