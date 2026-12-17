@@ -1,6 +1,6 @@
 # Canales RSS para Pinterest (DAZMOND)
 
-Aquí tienes 106 canales listos. Cada uno reúne las piezas de una sección o colección con su foto, título, precio y enlace a la ficha.
+Aquí tienes 104 canales listos. Cada uno reúne las piezas de una sección o colección con su foto, título, precio y enlace a la ficha.
 Se actualizan solos cada vez que la tienda se actualiza.
 
 ## Qué falta (solo tú puedes hacerlo, con tu cuenta de empresa de Pinterest)
@@ -68,10 +68,10 @@ Este paquete solo prepara los canales. Hasta que tú los conectes en Pinterest, 
 - Men's Navy Hoodies & Sweatshirts (9 piezas): https://dazmond.com/feeds/rss/collection-navy-hoodies-men.xml
 - Men's Gray Hoodies & Sweatshirts (7 piezas): https://dazmond.com/feeds/rss/collection-gray-hoodies-men.xml
 - Men's Black T-Shirts (32 piezas): https://dazmond.com/feeds/rss/collection-black-t-shirts-men.xml
-- Men's White T-Shirts (27 piezas): https://dazmond.com/feeds/rss/collection-white-t-shirts-men.xml
+- Men's White T-Shirts (26 piezas): https://dazmond.com/feeds/rss/collection-white-t-shirts-men.xml
 - Women's Black T-Shirts & Tops (9 piezas): https://dazmond.com/feeds/rss/collection-black-t-shirts-women.xml
 - Women's White T-Shirts & Tops (16 piezas): https://dazmond.com/feeds/rss/collection-white-t-shirts-women.xml
-- Men's White Shirts (27 piezas): https://dazmond.com/feeds/rss/collection-white-shirts-men.xml
+- Men's White Shirts (28 piezas): https://dazmond.com/feeds/rss/collection-white-shirts-men.xml
 - Men's Black Polo Shirts (10 piezas): https://dazmond.com/feeds/rss/collection-black-polos-men.xml
 - Men's White Shorts (12 piezas): https://dazmond.com/feeds/rss/collection-white-shorts-men.xml
 - Men's Black Joggers & Sweatpants (11 piezas): https://dazmond.com/feeds/rss/collection-black-joggers-men.xml
@@ -92,12 +92,11 @@ Este paquete solo prepara los canales. Hasta que tú los conectes en Pinterest, 
 - Women's White Robes & Pajamas (15 piezas): https://dazmond.com/feeds/rss/collection-white-pajamas-women.xml
 - Black Vacation Outfits (24 piezas): https://dazmond.com/feeds/rss/collection-black-vacation-outfits.xml
 - White Vacation Outfits (50 piezas): https://dazmond.com/feeds/rss/collection-white-vacation-outfits.xml
-- Men's White Vacation Outfits (28 piezas): https://dazmond.com/feeds/rss/collection-white-vacation-outfits-men.xml
+- Men's White Vacation Outfits (29 piezas): https://dazmond.com/feeds/rss/collection-white-vacation-outfits-men.xml
 - Women's Black Vacation Outfits (9 piezas): https://dazmond.com/feeds/rss/collection-black-vacation-outfits-women.xml
 - Women's White Vacation Outfits (50 piezas): https://dazmond.com/feeds/rss/collection-white-vacation-outfits-women.xml
 - Black Resort Wear (7 piezas): https://dazmond.com/feeds/rss/collection-black-resort-wear.xml
 - White Resort Wear (50 piezas): https://dazmond.com/feeds/rss/collection-white-resort-wear.xml
-- Men's White Resort Wear (20 piezas): https://dazmond.com/feeds/rss/collection-white-resort-wear-men.xml
 - Women's White Resort Wear (50 piezas): https://dazmond.com/feeds/rss/collection-white-resort-wear-women.xml
 - Black Loungewear (23 piezas): https://dazmond.com/feeds/rss/collection-black-loungewear.xml
 - White Loungewear (42 piezas): https://dazmond.com/feeds/rss/collection-white-loungewear.xml
@@ -112,7 +111,6 @@ Este paquete solo prepara los canales. Hasta que tú los conectes en Pinterest, 
 - Green Clothing for Men (13 piezas): https://dazmond.com/feeds/rss/collection-green-clothing-men.xml
 - Blue Clothing for Men (8 piezas): https://dazmond.com/feeds/rss/collection-blue-clothing-men.xml
 - Gray Clothing for Men (20 piezas): https://dazmond.com/feeds/rss/collection-gray-clothing-men.xml
-- Beige Clothing for Men (7 piezas): https://dazmond.com/feeds/rss/collection-beige-clothing-men.xml
 - Black Clothing for Women (35 piezas): https://dazmond.com/feeds/rss/collection-black-clothing-women.xml
 - White Clothing for Women (50 piezas): https://dazmond.com/feeds/rss/collection-white-clothing-women.xml
 - Red Clothing for Women (7 piezas): https://dazmond.com/feeds/rss/collection-red-clothing-women.xml
