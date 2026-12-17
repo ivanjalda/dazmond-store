@@ -1,25 +1,25 @@
 {
   "key": "",
   "owner": "891c8a9d330d7ced174a2a53929b4b26e365eca63e3fd0649e6c10ab07123735",
-  "updated": "2026-12-17 08:03 UTC",
+  "updated": "2026-12-17 09:03 UTC",
   "totals": {
     "catalogo": 2843,
-    "a_la_vista": 932,
-    "disenos_a_la_vista": 590,
-    "ocultos": 1911,
+    "a_la_vista": 928,
+    "disenos_a_la_vista": 588,
+    "ocultos": 1915,
     "ia_revisados": 2759,
     "ia_pendientes": 0,
-    "con_boton_de_pago": 932,
+    "con_boton_de_pago": 928,
     "sin_boton_de_pago": 0,
     "seccion_dudosa": 0,
     "ventas_30_dias": 0,
-    "visitas_30_dias": 3695,
+    "visitas_30_dias": 3710,
     "fotos_de_campana": 0
   },
   "reasons": {
-    "Oculto": 288,
+    "Oculto": 285,
     "Vigilante": 2,
-    "Archivado": 721,
+    "Archivado": 728,
     "Ya no está en el proveedor": 100,
     "No es un producto (venía de Shopify)": 1,
     "Lo quitaste tú (AGOTADO)": 799
@@ -30,16 +30,16 @@
       "ocultos": 408
     },
     "Shopify": {
-      "visibles": 178,
-      "ocultos": 947
+      "visibles": 177,
+      "ocultos": 948
     },
     "InterestPrint": {
-      "visibles": 76,
-      "ocultos": 381
+      "visibles": 75,
+      "ocultos": 382
     },
     "Printful": {
-      "visibles": 594,
-      "ocultos": 175
+      "visibles": 592,
+      "ocultos": 177
     }
   },
   "guard": [
@@ -120,6 +120,15 @@
       "v": 8
     },
     {
+      "id": "printify-6b07806db4135d2dee0d5e27-black",
+      "n": "Bolso Tote Placa Dorada · Negro",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b07806db4135d2dee0d5e27/119445/109797/gold-plaque-tote.jpg?camera_label=front",
+      "c": "mujer/bolsos-carteras",
+      "pr": 27.99,
+      "v": 8
+    },
+    {
       "id": "shopify-design-women-long-sleeve-blouse",
       "n": "Blusa de Terciopelo Monograma Dorado",
       "s": "Shopify",
@@ -153,15 +162,6 @@
       "img": "https://images-api.printify.com/mockup/6b066744255f2587670ee018/75685/24428/conjunto-de-pijama-corto-daz-art-para-mujer.jpg?camera_label=front",
       "c": "mujer/batas-pijamas",
       "pr": 48.99,
-      "v": 7
-    },
-    {
-      "id": "printify-6b07806db4135d2dee0d5e27-black",
-      "n": "Bolso Tote Placa Dorada · Negro",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b07806db4135d2dee0d5e27/119445/109797/gold-plaque-tote.jpg?camera_label=front",
-      "c": "mujer/bolsos-carteras",
-      "pr": 27.99,
       "v": 7
     },
     {
@@ -478,15 +478,6 @@
       "n": "Top fluido con fruncidos · Blanco",
       "s": "InterestPrint",
       "img": "assets/products/shop/7bc3f5d4f0d746512328.jpg",
-      "c": "mujer/camisetas-blusas-tops",
-      "pr": 22.99,
-      "why": "Oculto"
-    },
-    {
-      "id": "interestprint-design-spaghetti-strap-tank-top-2",
-      "n": "Top fluido con fruncidos · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/2ff3c9d486b5b24772a1.jpg",
       "c": "mujer/camisetas-blusas-tops",
       "pr": 22.99,
       "why": "Oculto"
@@ -970,7 +961,7 @@
     },
     {
       "id": "interestprint-design-criss-cross-back-one-piece-swimsuit-4",
-      "n": "Bañador Blanco Criss Cross Back · Blanco",
+      "n": "Bañador entero espalda cruzada · Blanco",
       "s": "InterestPrint",
       "img": "assets/products/shop/ceb564ed9490ab9b6c17.jpg",
       "c": "mujer/trajes-bano",
@@ -1266,15 +1257,6 @@
       "why": "Oculto"
     },
     {
-      "id": "interestprint-design-womens-long-sleeve-top-skirt-set-7",
-      "n": "Conjunto terry logo D · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/c8d68a898e4c86af4adb.jpg",
-      "c": "mujer/conjuntos",
-      "pr": 27.99,
-      "why": "Oculto"
-    },
-    {
       "id": "interestprint-design-womens-long-sleeve-top-skirt-set-9",
       "n": "Conjunto terry logo D · Blanco",
       "s": "InterestPrint",
@@ -1321,7 +1303,7 @@
     },
     {
       "id": "interestprint-design-sleeveless-high-low-hem-dress-7",
-      "n": "Vestido Asimétrico Sin Mangas · Blanco",
+      "n": "Vestido asimétrico con monograma · Blanco",
       "s": "InterestPrint",
       "img": "assets/products/shop/71ae029f93e595983898.jpg",
       "c": "mujer/vestidos-monos-petos",
@@ -1330,7 +1312,7 @@
     },
     {
       "id": "interestprint-design-sleeveless-high-low-hem-dress-8",
-      "n": "Vestido Asimétrico Sin Mangas · Blanco",
+      "n": "Vestido asimétrico con monograma · Blanco",
       "s": "InterestPrint",
       "img": "assets/products/shop/df98c304bb5fe07f90d3.jpg",
       "c": "mujer/vestidos-monos-petos",
@@ -1338,17 +1320,8 @@
       "why": "Oculto"
     },
     {
-      "id": "interestprint-design-womens-long-sleeve-1-4-zip-quick-dry-shirt-1",
-      "n": "Camisa activa con estampado calaveras · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/ac24fc6abb0391c1b46a.jpg",
-      "c": "mujer/camisas",
-      "pr": 25.99,
-      "why": "Oculto"
-    },
-    {
       "id": "interestprint-design-womens-long-sleeve-1-4-zip-quick-dry-shirt-3",
-      "n": "Camisa activa con estampado calaveras · Blanco",
+      "n": "Camisa activa con cremallera minimalista · Blanco",
       "s": "InterestPrint",
       "img": "assets/products/shop/ced64dd2af7bb642a3b8.jpg",
       "c": "mujer/camisas",
@@ -2662,7 +2635,7 @@
     },
     {
       "id": "shopify-sombrero-de-pescador-daz-luxury-3",
-      "n": "Sombrero de Pescador Diamond · Verde",
+      "n": "Sombrero de pescador motivo diamante · Verde",
       "s": "Shopify",
       "img": "assets/products/shop/30269e0895c70778fd08.jpg",
       "c": "hombre/gorro-bufanda",
@@ -2671,7 +2644,7 @@
     },
     {
       "id": "shopify-sombrero-de-pescador-daz-luxury-4",
-      "n": "Sombrero de Pescador Diamond · Khaki",
+      "n": "Sombrero de pescador motivo diamante · Khaki",
       "s": "Shopify",
       "img": "assets/products/shop/ba25f1a913123b1d046e.jpg",
       "c": "hombre/gorro-bufanda",
@@ -2680,7 +2653,7 @@
     },
     {
       "id": "shopify-sombrero-de-pescador-daz-luxury-5",
-      "n": "Sombrero de Pescador Diamond · Purple / Black",
+      "n": "Sombrero de pescador motivo diamante · Purple / Black",
       "s": "Shopify",
       "img": "assets/products/shop/5609374b76859bc8bf07.jpg",
       "c": "hombre/gorro-bufanda",
@@ -2802,7 +2775,7 @@
       "img": "https://images-api.printify.com/mockup/6b232872d71edbb1440c2902/32920/98424/house-seal-iii-hoodie.jpg?camera_label=front",
       "c": "hombre/chandal-sudaderas",
       "pr": 46.99,
-      "why": "Archivado: revision"
+      "why": "Archivado: calidad"
     },
     {
       "id": "printify-6b233eeb8428d47cae05e2db",
@@ -5667,6 +5640,15 @@
       "why": "Lo quitaste tú (AGOTADO)"
     },
     {
+      "id": "interestprint-design-spaghetti-strap-tank-top",
+      "n": "Top fluido con fruncidos · Blanco",
+      "s": "InterestPrint",
+      "img": "assets/products/shop/328497b1390cb11b8a74.jpg",
+      "c": "mujer/camisetas-blusas-tops",
+      "pr": 22.99,
+      "why": "Archivado: calidad"
+    },
+    {
       "id": "shopify-blusa-suelta-daz-premium-de-manga-corta-con-escote-redondo-para-mujer",
       "n": "Blusa Blusa Suelta Daz",
       "s": "Shopify",
@@ -8044,7 +8026,7 @@
     },
     {
       "id": "interestprint-design-criss-cross-back-one-piece-swimsuit-2",
-      "n": "Bañador Blanco Criss Cross Back · Blanco",
+      "n": "Bañador entero espalda cruzada · Blanco",
       "s": "InterestPrint",
       "img": "assets/products/shop/c263b87a2178be35cbfc.jpg",
       "c": "mujer/trajes-bano",
@@ -9096,10 +9078,28 @@
       "why": "Archivado: calidad"
     },
     {
+      "id": "interestprint-design-womens-long-sleeve-top-skirt-set-5",
+      "n": "Conjunto terry logo D · Blanco",
+      "s": "InterestPrint",
+      "img": "assets/products/shop/9e31a9f9c304cb458225.jpg",
+      "c": "mujer/conjuntos",
+      "pr": 27.99,
+      "why": "Archivado: calidad"
+    },
+    {
       "id": "interestprint-design-womens-long-sleeve-top-skirt-set-6",
       "n": "Conjunto terry logo D · Blanco",
       "s": "InterestPrint",
       "img": "assets/products/shop/52386d4c531006adc53b.jpg",
+      "c": "mujer/conjuntos",
+      "pr": 27.99,
+      "why": "Archivado: imagen"
+    },
+    {
+      "id": "interestprint-design-womens-long-sleeve-top-skirt-set-7",
+      "n": "Conjunto terry logo D · Blanco",
+      "s": "InterestPrint",
+      "img": "assets/products/shop/c8d68a898e4c86af4adb.jpg",
       "c": "mujer/conjuntos",
       "pr": 27.99,
       "why": "Archivado: imagen"
@@ -9709,7 +9709,7 @@
     },
     {
       "id": "interestprint-design-sleeveless-high-low-hem-dress-1",
-      "n": "Vestido Asimétrico Sin Mangas · Blanco",
+      "n": "Vestido asimétrico con monograma · Blanco",
       "s": "InterestPrint",
       "img": "assets/products/shop/b82cb666f7f2086b5a78.jpg",
       "c": "mujer/vestidos-monos-petos",
@@ -9718,7 +9718,7 @@
     },
     {
       "id": "interestprint-design-sleeveless-high-low-hem-dress-10",
-      "n": "Vestido Asimétrico Sin Mangas · Blanco",
+      "n": "Vestido asimétrico con monograma · Blanco",
       "s": "InterestPrint",
       "img": "assets/products/shop/76e44febcb8af7164faa.jpg",
       "c": "mujer/vestidos-monos-petos",
@@ -9727,7 +9727,7 @@
     },
     {
       "id": "interestprint-design-sleeveless-high-low-hem-dress-11",
-      "n": "Vestido Asimétrico Sin Mangas · Blanco",
+      "n": "Vestido asimétrico con monograma · Blanco",
       "s": "InterestPrint",
       "img": "assets/products/shop/b896d5549d76e0ee5af7.jpg",
       "c": "mujer/vestidos-monos-petos",
@@ -9736,7 +9736,7 @@
     },
     {
       "id": "interestprint-design-sleeveless-high-low-hem-dress-12",
-      "n": "Vestido Asimétrico Sin Mangas · Blanco",
+      "n": "Vestido asimétrico con monograma · Blanco",
       "s": "InterestPrint",
       "img": "assets/products/shop/51530f7e78f0950e0356.jpg",
       "c": "mujer/vestidos-monos-petos",
@@ -9745,7 +9745,7 @@
     },
     {
       "id": "interestprint-design-sleeveless-high-low-hem-dress-13",
-      "n": "Vestido Asimétrico Sin Mangas · Blanco",
+      "n": "Vestido asimétrico con monograma · Blanco",
       "s": "InterestPrint",
       "img": "assets/products/shop/9387c86e1db79d9a30f1.jpg",
       "c": "mujer/vestidos-monos-petos",
@@ -9763,7 +9763,7 @@
     },
     {
       "id": "interestprint-design-sleeveless-high-low-hem-dress-2",
-      "n": "Vestido Asimétrico Sin Mangas · Blanco",
+      "n": "Vestido asimétrico con monograma · Blanco",
       "s": "InterestPrint",
       "img": "assets/products/shop/de066e75c78b297989b5.jpg",
       "c": "mujer/vestidos-monos-petos",
@@ -9772,7 +9772,7 @@
     },
     {
       "id": "interestprint-design-sleeveless-high-low-hem-dress-5",
-      "n": "Vestido Asimétrico Sin Mangas · Blanco",
+      "n": "Vestido asimétrico con monograma · Blanco",
       "s": "InterestPrint",
       "img": "assets/products/shop/b4bcd85c7ecd312af123.jpg",
       "c": "mujer/vestidos-monos-petos",
@@ -9781,7 +9781,7 @@
     },
     {
       "id": "interestprint-design-sleeveless-high-low-hem-dress-6",
-      "n": "Vestido Asimétrico Sin Mangas · Blanco",
+      "n": "Vestido asimétrico con monograma · Blanco",
       "s": "InterestPrint",
       "img": "assets/products/shop/be66316261124ee4692c.jpg",
       "c": "mujer/vestidos-monos-petos",
@@ -9790,7 +9790,7 @@
     },
     {
       "id": "interestprint-design-sleeveless-high-low-hem-dress-9",
-      "n": "Vestido Asimétrico Sin Mangas · Blanco",
+      "n": "Vestido asimétrico con monograma · Blanco",
       "s": "InterestPrint",
       "img": "assets/products/shop/4f326b846f6778fbe13e.jpg",
       "c": "mujer/vestidos-monos-petos",
@@ -10473,6 +10473,15 @@
       "why": "Lo quitaste tú (AGOTADO)"
     },
     {
+      "id": "interestprint-design-womens-long-sleeve-1-4-zip-quick-dry-shirt",
+      "n": "Camisa activa con cremallera minimalista · Blanco",
+      "s": "InterestPrint",
+      "img": "assets/products/shop/aaa1c982a0b2a1eadd4e.jpg",
+      "c": "mujer/camisas",
+      "pr": 25.99,
+      "why": "Archivado: calidad"
+    },
+    {
       "id": "interestprint-design-womens-long-sleeve-1-4-zip-quick-dry-shirt-2",
       "n": "Camisa técnica con cremallera · Blanco",
       "s": "InterestPrint",
@@ -10483,7 +10492,7 @@
     },
     {
       "id": "interestprint-design-womens-long-sleeve-1-4-zip-quick-dry-shirt-5",
-      "n": "Camisa activa con estampado calaveras · Blanco",
+      "n": "Camisa activa con cremallera minimalista · Blanco",
       "s": "InterestPrint",
       "img": "assets/products/shop/fe6848e6a80d1426d454.jpg",
       "c": "mujer/camisas",
@@ -10492,7 +10501,7 @@
     },
     {
       "id": "interestprint-design-womens-long-sleeve-1-4-zip-quick-dry-shirt-6",
-      "n": "Camisa activa con estampado calaveras · Blanco",
+      "n": "Camisa activa con cremallera minimalista · Blanco",
       "s": "InterestPrint",
       "img": "assets/products/shop/56eec7f8a1a76fc63216.jpg",
       "c": "mujer/camisas",
@@ -11535,6 +11544,15 @@
       "why": "Archivado: calidad"
     },
     {
+      "id": "printful-350210408",
+      "n": "Zapatilla Slip-On Grace Glide",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/b7d/b7d73215333c96dbd932794007cb9415_preview.png",
+      "c": "decor",
+      "pr": 65.99,
+      "why": "Archivado: calidad"
+    },
+    {
       "id": "printful-351513341",
       "n": "Vestido Imperial Plum Ombré",
       "s": "Printful",
@@ -11604,6 +11622,15 @@
       "img": "https://files.cdn.printful.com/files/56a/56a2e22738c7cd4c04905839b2a333db_preview.png",
       "c": "mujer/vestidos-monos-petos",
       "pr": 42.99,
+      "why": "Archivado: calidad"
+    },
+    {
+      "id": "printful-383200891-stone",
+      "n": "Camiseta Oversize de Cuello Alto · Stone",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/9fc/9fca03f4eb83acf0f87d9a8528fdf134_preview.png",
+      "c": "hombre/camiseta",
+      "pr": 38.99,
       "why": "Archivado: calidad"
     },
     {
@@ -12181,6 +12208,15 @@
       "c": "hombre/camiseta",
       "pr": 39.99,
       "why": "Archivado: imagen"
+    },
+    {
+      "id": "shopify-design-womens-seamless-bramade-in-usa",
+      "n": "Sujetador sin costuras esencial negro · Negro",
+      "s": "Shopify",
+      "img": "assets/products/shop/e842cea3b05b0a8e425a.jpg",
+      "c": "mujer/ropa-interior",
+      "pr": 30.99,
+      "why": "Archivado: calidad"
     },
     {
       "id": "printful-337184187-faded-eucalyptus",
@@ -17383,16 +17419,17 @@
     "CSV leído: telegram.csv",
     "Printify: 254 piezas leídas",
     "Printful: 769 piezas (0 actualizadas ahora)",
-    "⏱ lectura de proveedores: 26 s",
-    "Productos en catálogo: 2843 · a la vista: 934 · archivados: 1621",
+    "⏱ lectura de proveedores: 23 s",
+    "Productos en catálogo: 2843 · a la vista: 930 · archivados: 1628",
     "⏱ catálogo, precios y limpieza: 0 s",
     "Stripe: ventas leídas de 0 productos",
     "Firebase: visitas leídas de 2675 piezas",
-    "⏱ ventas, visitas y cupones: 5 s",
-    "Campaña activa: gala-invierno · 524 ofertas · 24 regalos",
+    "⏱ ventas, visitas y cupones: 3 s",
+    "Campaña activa: gala-invierno · 523 ofertas · 24 regalos",
     "⏱ revisión con IA: 0 s",
-    "⏱ vigilante: 3 s",
+    "⏱ vigilante: 8 s",
     "⏱ estudio de fotos: 0 s",
+    "Stripe: 1 productos con enlace de pago nuevo en esta hora",
     "⏱ enlaces de pago: 0 s",
     "Cambio actualizado: 1 USD = 0.9342 EUR",
     "Listo."

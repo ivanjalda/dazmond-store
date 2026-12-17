@@ -1,12 +1,12 @@
 {
   "fecha": "2026-12-17",
   "ultimo": {
-    "paginas_revisadas": 1175,
-    "enlaces_locales": 47700,
-    "enlaces_rotos": 8,
-    "destinos_rotos": 8,
+    "paginas_revisadas": 1169,
+    "enlaces_locales": 47462,
+    "enlaces_rotos": 9,
+    "destinos_rotos": 9,
     "sitemap_quitadas": 0,
-    "sitemap_total": 1194
+    "sitemap_total": 1188
   },
   "detalle": {
     "destinos_rotos": {
@@ -31,6 +31,11 @@
         "ejemplo": "index.html"
       },
       "collections/hats-men": {
+        "tipo": "a",
+        "paginas": 1,
+        "ejemplo": "index.html"
+      },
+      "collections/sneakers-women": {
         "tipo": "a",
         "paginas": 1,
         "ejemplo": "index.html"
@@ -135,12 +140,12 @@
       "fecha": "2026-12-16"
     },
     {
-      "paginas_revisadas": 1175,
-      "enlaces_locales": 47700,
-      "enlaces_rotos": 8,
-      "destinos_rotos": 8,
+      "paginas_revisadas": 1169,
+      "enlaces_locales": 47462,
+      "enlaces_rotos": 9,
+      "destinos_rotos": 9,
       "sitemap_quitadas": 0,
-      "sitemap_total": 1194,
+      "sitemap_total": 1188,
       "fecha": "2026-12-17"
     }
   ]
