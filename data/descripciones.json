@@ -1,40 +1,31 @@
 {
-  "fecha": "2026-12-16",
+  "fecha": "2026-12-17",
   "ultimo": {
-    "piezas_puntuadas": 1043,
-    "nota_media_antes": 78.5,
-    "nota_media_despues": 78.5,
+    "piezas_puntuadas": 928,
+    "nota_media_antes": 77.8,
+    "nota_media_despues": 77.8,
     "bajo_umbral_antes": 8,
-    "bajo_umbral_despues": 7,
-    "reescritas": 1,
+    "bajo_umbral_despues": 8,
+    "reescritas": 0,
     "intentos": 8,
     "sin_respuesta_ia": 0,
-    "rechazadas": 7
+    "rechazadas": 8
   },
   "detalle": {
-    "ejemplos": [
-      {
-        "id": "printful-357199592",
-        "nota_antes": 50,
-        "antes_en": "The Pure Reflection case merges absolute clarity with a distinctive graphic design. This essential piece protects your device with millimeter precision while exhibiting a refined profile. Conceived for daily wear, it maintains intact elegance and reflects a modern aesthetic. Available made to order with tracked international shipping.",
-        "despues_en": "The transparent DAZMOND & Co. Pure Reflection phone case combines a rigid polycarbonate back with flexible polyurethane sides. This unisex piece features a precise fit with a raised edge, and is offered for iPhone 15, iPhone 15 Plus, iPhone 15 Pro, and iPhone 15 Pro Max. Each item is made to order and dispatched with tracked international shipping.",
-        "antes_es": "La funda Pure Reflection combina una claridad absoluta con un diseño gráfico distintivo. Esta pieza esencial protege su dispositivo con precisión milimétrica mientras exhibe un perfil refinado. Concebida para el uso diario, mantiene la elegancia intacta y refleja una estética moderna. Disponible bajo demanda con envío internacional.",
-        "despues_es": "La funda transparente Pure Reflection de DAZMOND & Co. combina una trasera rígida de policarbonato con laterales flexibles de poliuretano. Esta pieza unisex presenta un ajuste preciso con un borde elevado, disponible para iPhone 15, iPhone 15 Plus, iPhone 15 Pro e iPhone 15 Pro Max. Cada artículo se elabora a pedido y se envía con seguimiento internacional.",
-        "nota_despues": 70
-      }
-    ],
+    "ejemplos": [],
     "motivos_de_rechazo": {
-      "datos inventados": 7
+      "datos inventados": 7,
+      "no mejora lo bastante": 1
     },
     "fallos_mas_comunes": {
-      "pocas ventajas claras": 672,
-      "1 frases de relleno": 458,
-      "2 frases de relleno": 374,
-      "no usa la composición/cuidados que sí existen": 354,
-      "3 frases de relleno": 170,
-      "sin ajuste/talla": 106,
-      "muy larga": 67,
-      "4 frases de relleno": 62
+      "pocas ventajas claras": 631,
+      "1 frases de relleno": 401,
+      "no usa la composición/cuidados que sí existen": 331,
+      "2 frases de relleno": 328,
+      "3 frases de relleno": 156,
+      "sin ajuste/talla": 96,
+      "4 frases de relleno": 58,
+      "muy larga": 51
     }
   },
   "historico": [
@@ -133,11 +124,23 @@
       "sin_respuesta_ia": 0,
       "rechazadas": 7,
       "fecha": "2026-12-16"
+    },
+    {
+      "piezas_puntuadas": 928,
+      "nota_media_antes": 77.8,
+      "nota_media_despues": 77.8,
+      "bajo_umbral_antes": 8,
+      "bajo_umbral_despues": 8,
+      "reescritas": 0,
+      "intentos": 8,
+      "sin_respuesta_ia": 0,
+      "rechazadas": 8,
+      "fecha": "2026-12-17"
     }
   ],
   "contadores": {
     "total_reescritas": 98,
-    "vueltas": 8
+    "vueltas": 9
   },
   "completo": true
 }
