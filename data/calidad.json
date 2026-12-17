@@ -879,6 +879,26 @@
       "fecha": "2026-12-16",
       "ok": false,
       "motivo": "El material de lona y el estampado tenue parecen de calidad promocional barata, no de lujo."
+    },
+    "printify-6b2328633bfb620f7102dae9": {
+      "fecha": "2026-12-17",
+      "ok": false,
+      "motivo": "precio 51.99 $ por encima de la banda de EE. UU. para taza/vaso (10–35 $); la foto no se pudo verificar (sin juez de IA "
+    },
+    "printify-6b2328849d57cfdb440b9769": {
+      "fecha": "2026-12-17",
+      "ok": false,
+      "motivo": "precio 51.99 $ por encima de la banda de EE. UU. para taza/vaso (10–35 $); la foto no se pudo verificar (sin juez de IA "
+    },
+    "printify-6b23288a3715fb3e4a0605b0-black": {
+      "fecha": "2026-12-17",
+      "ok": false,
+      "motivo": "precio 27.99 $ por debajo de la banda de EE. UU. para bolso/mochila (28–140 $); la foto no se pudo verificar (sin juez d"
+    },
+    "printify-6b23288a3715fb3e4a0605b0-oyster": {
+      "fecha": "2026-12-17",
+      "ok": false,
+      "motivo": "precio 27.99 $ por debajo de la banda de EE. UU. para bolso/mochila (28–140 $); la foto no se pudo verificar (sin juez d"
     }
   },
   "log": [
@@ -1873,25 +1893,35 @@
       "no": 0
     },
     {
-      "t": "2026-12-16 17:15",
+      "t": "2026-12-16 18:53",
       "ok": 0,
       "no": 0
     },
     {
-      "t": "2026-12-16 20:20",
+      "t": "2026-12-16 21:39",
       "ok": 0,
       "no": 0
     },
     {
-      "t": "2026-12-16 22:58",
+      "t": "2026-12-17 00:35",
       "ok": 0,
-      "no": 0
+      "no": 4
     }
   ],
   "envios": {},
   "intentos": {
     "printify-6b08d1dfedc552ae3508a8e1": 1,
     "printify-6b08d1f7c87e8df47b0948ca": 1,
-    "printify-6b08d1dcedc552ae3508a8dd-oyster": 1
+    "printify-6b08d1dcedc552ae3508a8dd-oyster": 1,
+    "printify-6b232855d71edbb1440c28cc": 1,
+    "printify-6b232872d71edbb1440c2902": 1,
+    "printify-6b2328633bfb620f7102dae9": 1,
+    "printify-6b2328849d57cfdb440b9769": 1,
+    "printify-6b23285eae1a70c6dc0f8c97": 1,
+    "printify-6b23287df027c46fb10d8ed9": 1,
+    "printify-6b23284f3bfb620f7102dacf": 1,
+    "printify-6b23286cd71edbb1440c28f4": 1,
+    "printify-6b23288a3715fb3e4a0605b0-black": 1,
+    "printify-6b23288a3715fb3e4a0605b0-oyster": 1
   }
 }

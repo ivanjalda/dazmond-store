@@ -1,6 +1,6 @@
 # Canales RSS para Pinterest (DAZMOND)
 
-Aquí tienes 104 canales listos. Cada uno reúne las piezas de una sección o colección con su foto, título, precio y enlace a la ficha.
+Aquí tienes 106 canales listos. Cada uno reúne las piezas de una sección o colección con su foto, título, precio y enlace a la ficha.
 Se actualizan solos cada vez que la tienda se actualiza.
 
 ## Qué falta (solo tú puedes hacerlo, con tu cuenta de empresa de Pinterest)
@@ -18,25 +18,25 @@ Este paquete solo prepara los canales. Hasta que tú los conectes en Pinterest, 
 - Men's Coats, Jackets & Sweaters (25 piezas): https://dazmond.com/feeds/rss/shop-mens-coats-jackets-and-sweaters.xml
 - Men's Suit Jackets & Blazers (8 piezas): https://dazmond.com/feeds/rss/shop-mens-suit-jackets-and-blazers.xml
 - Men's Polo Shirts (12 piezas): https://dazmond.com/feeds/rss/shop-mens-polo-shirts.xml
-- Men's Shirts (31 piezas): https://dazmond.com/feeds/rss/shop-mens-shirts.xml
-- Men's T-Shirts (46 piezas): https://dazmond.com/feeds/rss/shop-mens-t-shirts.xml
+- Men's Shirts (32 piezas): https://dazmond.com/feeds/rss/shop-mens-shirts.xml
+- Men's T-Shirts (47 piezas): https://dazmond.com/feeds/rss/shop-mens-t-shirts.xml
 - Men's Shorts (13 piezas): https://dazmond.com/feeds/rss/shop-mens-shorts.xml
 - Men's Tracksuits & Sweatshirts (50 piezas): https://dazmond.com/feeds/rss/shop-mens-tracksuits-and-sweatshirts.xml
 - Men's Swimwear (14 piezas): https://dazmond.com/feeds/rss/shop-mens-swimwear.xml
 - Men's Bags & Wallets (11 piezas): https://dazmond.com/feeds/rss/shop-mens-bags-and-wallets.xml
 - Men's Hats & Scarves (14 piezas): https://dazmond.com/feeds/rss/shop-mens-hats-and-scarves.xml
 - Women's Jackets, Sweatshirts & Sweaters (47 piezas): https://dazmond.com/feeds/rss/shop-womens-jackets-sweatshirts-and-sweaters.xml
-- Women's Dresses, Jumpsuits & Dungarees (38 piezas): https://dazmond.com/feeds/rss/shop-womens-dresses-jumpsuits-and-dungarees.xml
+- Women's Dresses, Jumpsuits & Dungarees (40 piezas): https://dazmond.com/feeds/rss/shop-womens-dresses-jumpsuits-and-dungarees.xml
 - Women's T-Shirts, Blouses & Tops (50 piezas): https://dazmond.com/feeds/rss/shop-womens-t-shirts-blouses-and-tops.xml
-- Women's Shirts (11 piezas): https://dazmond.com/feeds/rss/shop-womens-shirts.xml
+- Women's Shirts (10 piezas): https://dazmond.com/feeds/rss/shop-womens-shirts.xml
 - Women's Sets (9 piezas): https://dazmond.com/feeds/rss/shop-womens-sets.xml
 - Women's Robes & Pajamas (18 piezas): https://dazmond.com/feeds/rss/shop-womens-robes-and-pajamas.xml
-- Women's Lingerie & Underwear (15 piezas): https://dazmond.com/feeds/rss/shop-womens-lingerie-and-underwear.xml
+- Women's Lingerie & Underwear (14 piezas): https://dazmond.com/feeds/rss/shop-womens-lingerie-and-underwear.xml
 - Women's Swimwear (50 piezas): https://dazmond.com/feeds/rss/shop-womens-swimwear.xml
 - Women's Trousers (28 piezas): https://dazmond.com/feeds/rss/shop-womens-trousers.xml
 - Women's Skirts (9 piezas): https://dazmond.com/feeds/rss/shop-womens-skirts.xml
 - Women's Bags & Wallets (15 piezas): https://dazmond.com/feeds/rss/shop-womens-bags-and-wallets.xml
-- Women's Hats & Scarves (17 piezas): https://dazmond.com/feeds/rss/shop-womens-hats-and-scarves.xml
+- Women's Hats & Scarves (16 piezas): https://dazmond.com/feeds/rss/shop-womens-hats-and-scarves.xml
 - Women's Sneakers (9 piezas): https://dazmond.com/feeds/rss/shop-womens-sneakers.xml
 - Women's Sandals & Flip-Flops (16 piezas): https://dazmond.com/feeds/rss/shop-womens-sandals-and-flip-flops.xml
 - Men's Sneakers (10 piezas): https://dazmond.com/feeds/rss/shop-mens-sneakers.xml
@@ -54,12 +54,12 @@ Este paquete solo prepara los canales. Hasta que tú los conectes en Pinterest, 
 - Matching Sets (22 piezas): https://dazmond.com/feeds/rss/collection-matching-sets.xml
 - Women's Matching Sets (21 piezas): https://dazmond.com/feeds/rss/collection-matching-sets-women.xml
 - Men's Hoodies & Sweatshirts (36 piezas): https://dazmond.com/feeds/rss/collection-hoodies-men.xml
-- Women's T-Shirts & Tops (20 piezas): https://dazmond.com/feeds/rss/collection-t-shirts-women.xml
+- Women's T-Shirts & Tops (22 piezas): https://dazmond.com/feeds/rss/collection-t-shirts-women.xml
 - Men's Joggers & Sweatpants (23 piezas): https://dazmond.com/feeds/rss/collection-joggers-men.xml
 - Women's Joggers & Sweatpants (17 piezas): https://dazmond.com/feeds/rss/collection-joggers-women.xml
 - Men's Jackets & Coats (22 piezas): https://dazmond.com/feeds/rss/collection-jackets-men.xml
 - Women's Jackets & Coats (11 piezas): https://dazmond.com/feeds/rss/collection-jackets-women.xml
-- Women's Dresses (23 piezas): https://dazmond.com/feeds/rss/collection-dresses-women.xml
+- Women's Dresses (25 piezas): https://dazmond.com/feeds/rss/collection-dresses-women.xml
 - Women's Jumpsuits (12 piezas): https://dazmond.com/feeds/rss/collection-jumpsuits-women.xml
 - Women's Bikinis (38 piezas): https://dazmond.com/feeds/rss/collection-bikinis-women.xml
 - Women's Sandals & Slides (7 piezas): https://dazmond.com/feeds/rss/collection-sandals-women.xml
@@ -67,10 +67,10 @@ Este paquete solo prepara los canales. Hasta que tú los conectes en Pinterest, 
 - Men's White Hoodies & Sweatshirts (17 piezas): https://dazmond.com/feeds/rss/collection-white-hoodies-men.xml
 - Men's Navy Hoodies & Sweatshirts (9 piezas): https://dazmond.com/feeds/rss/collection-navy-hoodies-men.xml
 - Men's Gray Hoodies & Sweatshirts (7 piezas): https://dazmond.com/feeds/rss/collection-gray-hoodies-men.xml
-- Men's Black T-Shirts (31 piezas): https://dazmond.com/feeds/rss/collection-black-t-shirts-men.xml
+- Men's Black T-Shirts (32 piezas): https://dazmond.com/feeds/rss/collection-black-t-shirts-men.xml
 - Men's White T-Shirts (27 piezas): https://dazmond.com/feeds/rss/collection-white-t-shirts-men.xml
-- Women's Black T-Shirts & Tops (8 piezas): https://dazmond.com/feeds/rss/collection-black-t-shirts-women.xml
-- Women's White T-Shirts & Tops (15 piezas): https://dazmond.com/feeds/rss/collection-white-t-shirts-women.xml
+- Women's Black T-Shirts & Tops (9 piezas): https://dazmond.com/feeds/rss/collection-black-t-shirts-women.xml
+- Women's White T-Shirts & Tops (17 piezas): https://dazmond.com/feeds/rss/collection-white-t-shirts-women.xml
 - Men's White Shirts (28 piezas): https://dazmond.com/feeds/rss/collection-white-shirts-men.xml
 - Men's Black Polo Shirts (10 piezas): https://dazmond.com/feeds/rss/collection-black-polos-men.xml
 - Men's White Shorts (12 piezas): https://dazmond.com/feeds/rss/collection-white-shorts-men.xml
@@ -80,7 +80,7 @@ Este paquete solo prepara los canales. Hasta que tú los conectes en Pinterest, 
 - Women's White Joggers & Sweatpants (10 piezas): https://dazmond.com/feeds/rss/collection-white-joggers-women.xml
 - Men's White Jackets & Coats (20 piezas): https://dazmond.com/feeds/rss/collection-white-jackets-men.xml
 - Women's White Jackets & Coats (9 piezas): https://dazmond.com/feeds/rss/collection-white-jackets-women.xml
-- Women's White Dresses (13 piezas): https://dazmond.com/feeds/rss/collection-white-dresses-women.xml
+- Women's White Dresses (15 piezas): https://dazmond.com/feeds/rss/collection-white-dresses-women.xml
 - Women's White Swimwear (50 piezas): https://dazmond.com/feeds/rss/collection-white-swimwear-women.xml
 - Women's White Bikinis (36 piezas): https://dazmond.com/feeds/rss/collection-white-bikinis-women.xml
 - Men's Black Hats & Beanies (9 piezas): https://dazmond.com/feeds/rss/collection-black-hats-men.xml
@@ -92,11 +92,12 @@ Este paquete solo prepara los canales. Hasta que tú los conectes en Pinterest, 
 - Women's White Robes & Pajamas (15 piezas): https://dazmond.com/feeds/rss/collection-white-pajamas-women.xml
 - Black Vacation Outfits (24 piezas): https://dazmond.com/feeds/rss/collection-black-vacation-outfits.xml
 - White Vacation Outfits (50 piezas): https://dazmond.com/feeds/rss/collection-white-vacation-outfits.xml
-- Men's White Vacation Outfits (29 piezas): https://dazmond.com/feeds/rss/collection-white-vacation-outfits-men.xml
+- Men's White Vacation Outfits (28 piezas): https://dazmond.com/feeds/rss/collection-white-vacation-outfits-men.xml
 - Women's Black Vacation Outfits (9 piezas): https://dazmond.com/feeds/rss/collection-black-vacation-outfits-women.xml
 - Women's White Vacation Outfits (50 piezas): https://dazmond.com/feeds/rss/collection-white-vacation-outfits-women.xml
 - Black Resort Wear (7 piezas): https://dazmond.com/feeds/rss/collection-black-resort-wear.xml
 - White Resort Wear (50 piezas): https://dazmond.com/feeds/rss/collection-white-resort-wear.xml
+- Men's White Resort Wear (20 piezas): https://dazmond.com/feeds/rss/collection-white-resort-wear-men.xml
 - Women's White Resort Wear (50 piezas): https://dazmond.com/feeds/rss/collection-white-resort-wear-women.xml
 - Black Loungewear (23 piezas): https://dazmond.com/feeds/rss/collection-black-loungewear.xml
 - White Loungewear (42 piezas): https://dazmond.com/feeds/rss/collection-white-loungewear.xml
@@ -112,10 +113,11 @@ Este paquete solo prepara los canales. Hasta que tú los conectes en Pinterest, 
 - Blue Clothing for Men (8 piezas): https://dazmond.com/feeds/rss/collection-blue-clothing-men.xml
 - Gray Clothing for Men (20 piezas): https://dazmond.com/feeds/rss/collection-gray-clothing-men.xml
 - Beige Clothing for Men (7 piezas): https://dazmond.com/feeds/rss/collection-beige-clothing-men.xml
-- Black Clothing for Women (34 piezas): https://dazmond.com/feeds/rss/collection-black-clothing-women.xml
+- Black Clothing for Women (35 piezas): https://dazmond.com/feeds/rss/collection-black-clothing-women.xml
 - White Clothing for Women (50 piezas): https://dazmond.com/feeds/rss/collection-white-clothing-women.xml
-- Pink Clothing for Women (7 piezas): https://dazmond.com/feeds/rss/collection-pink-clothing-women.xml
+- Red Clothing for Women (7 piezas): https://dazmond.com/feeds/rss/collection-red-clothing-women.xml
+- Pink Clothing for Women (8 piezas): https://dazmond.com/feeds/rss/collection-pink-clothing-women.xml
 - Green Clothing for Women (8 piezas): https://dazmond.com/feeds/rss/collection-green-clothing-women.xml
-- Blue Clothing for Women (9 piezas): https://dazmond.com/feeds/rss/collection-blue-clothing-women.xml
+- Blue Clothing for Women (11 piezas): https://dazmond.com/feeds/rss/collection-blue-clothing-women.xml
 - Gray Clothing for Women (7 piezas): https://dazmond.com/feeds/rss/collection-gray-clothing-women.xml
-- Purple Clothing for Women (9 piezas): https://dazmond.com/feeds/rss/collection-purple-clothing-women.xml
+- Purple Clothing for Women (10 piezas): https://dazmond.com/feeds/rss/collection-purple-clothing-women.xml

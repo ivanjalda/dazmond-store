@@ -1,11 +1,31 @@
 {
-  "actualizado": "2026-12-16 23:43 UTC",
+  "actualizado": "2026-12-17 01:20 UTC",
   "desde": "20261205",
   "hoy": {
-    "visitantes": 11,
-    "visitantes_nuevos": 11,
-    "sesiones": 11,
-    "paginas": 11,
+    "visitantes": 0,
+    "visitantes_nuevos": 0,
+    "sesiones": 0,
+    "paginas": 0,
+    "fichas": 0,
+    "carritos": 0,
+    "pagar_web": 0,
+    "intentos_sin_talla": 0,
+    "sesiones_con_ficha": 0,
+    "sesiones_con_carrito": 0,
+    "sesiones_con_pagar": 0,
+    "procedencia": {},
+    "dispositivo": {},
+    "idioma": {},
+    "zona_horaria": {},
+    "productos_mas_vistos": [],
+    "productos_en_carrito": [],
+    "productos_a_pagar": []
+  },
+  "ultimos_7_dias": {
+    "visitantes": 38,
+    "visitantes_nuevos": 38,
+    "sesiones": 38,
+    "paginas": 42,
     "fichas": 1,
     "carritos": 0,
     "pagar_web": 0,
@@ -14,98 +34,25 @@
     "sesiones_con_carrito": 0,
     "sesiones_con_pagar": 0,
     "procedencia": {
-      "directo": 9,
-      "google": 2
-    },
-    "dispositivo": {
-      "movil": 2,
-      "ordenador": 9
-    },
-    "idioma": {
-      "en": 11
-    },
-    "zona_horaria": {
-      "America/New_York": 9,
-      "UTC": 2
-    },
-    "productos_mas_vistos": [
-      [
-        "Zapatilla Slip-On Grace Glide",
-        1
-      ]
-    ],
-    "productos_en_carrito": [],
-    "productos_a_pagar": []
-  },
-  "ultimos_7_dias": {
-    "visitantes": 49,
-    "visitantes_nuevos": 49,
-    "sesiones": 49,
-    "paginas": 53,
-    "fichas": 10,
-    "carritos": 0,
-    "pagar_web": 0,
-    "intentos_sin_talla": 0,
-    "sesiones_con_ficha": 10,
-    "sesiones_con_carrito": 0,
-    "sesiones_con_pagar": 0,
-    "procedencia": {
-      "directo": 42,
+      "directo": 31,
       "facebook": 5,
       "google": 2
     },
     "dispositivo": {
-      "movil": 11,
-      "ordenador": 38
+      "movil": 6,
+      "ordenador": 32
     },
     "idioma": {
-      "en": 49
+      "en": 38
     },
     "zona_horaria": {
-      "America/New_York": 32,
-      "America/Los_Angeles": 9,
-      "UTC": 5,
-      "Asia/Shanghai": 3
+      "America/New_York": 27,
+      "America/Los_Angeles": 6,
+      "UTC": 5
     },
     "productos_mas_vistos": [
       [
         "Zapatilla Slip-On Grace Glide",
-        1
-      ],
-      [
-        "Cárdigan de punto con botones · Blanco y Rosa",
-        1
-      ],
-      [
-        "Taza Maison Crest",
-        1
-      ],
-      [
-        "Taza Monograma Diamond",
-        1
-      ],
-      [
-        "Pantalón Sastre Colección Privada",
-        1
-      ],
-      [
-        "Camisa Riviera Deco · Blanco",
-        1
-      ],
-      [
-        "Vestido Midi Estampado DAZ",
-        1
-      ],
-      [
-        "Taza Diamond Plaque",
-        1
-      ],
-      [
-        "Sudadera DAZ Negro · Heather Grey",
-        1
-      ],
-      [
-        "Cojín Crest Medallion",
         1
       ]
     ],
