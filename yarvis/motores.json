@@ -1,6 +1,6 @@
 {
  "negocio": "DAZMOND",
- "actualizado": "2026-12-16T17:23:35+00:00",
+ "actualizado": "2026-12-17T13:25:01+00:00",
  "motores_oficiales": [
   {
    "id": "product_intelligence",
@@ -122,7 +122,7 @@
    "paso": "1. Leer lo que me mandaste",
    "salidas": "disenos/, data/suppliers/telegram.csv",
    "permisos": "escribe diseños nuevos",
-   "ultimo_resultado": null
+   "ultimo_resultado": "success"
   },
   {
    "id": "asistente",
@@ -206,7 +206,7 @@
    "paso": "2. Convertir diseños",
    "salidas": "Printify, data/disenos.json",
    "permisos": "crea productos en Printify",
-   "ultimo_resultado": null
+   "ultimo_resultado": "success"
   },
   {
    "id": "fabrica_printful",
@@ -228,7 +228,7 @@
    "paso": "3. Motor de la tienda",
    "salidas": "data/products.json",
    "permisos": "cambia catálogo y precios",
-   "ultimo_resultado": null
+   "ultimo_resultado": "success"
   },
   {
    "id": "calidad",
@@ -239,7 +239,7 @@
    "paso": "3-bis.",
    "salidas": "data/calidad.json",
    "permisos": "oculta o aprueba",
-   "ultimo_resultado": null
+   "ultimo_resultado": "success"
   },
   {
    "id": "ai_vision",
@@ -280,7 +280,7 @@
    "paso": "3a.",
    "salidas": "data/",
    "permisos": "arreglos reversibles",
-   "ultimo_resultado": null
+   "ultimo_resultado": "success"
   },
   {
    "id": "doctor",
@@ -321,7 +321,7 @@
    "paso": "3b.",
    "salidas": "p/, feeds/, sitemap.xml",
    "permisos": "regenera páginas",
-   "ultimo_resultado": null
+   "ultimo_resultado": "success"
   },
   {
    "id": "order_router",
@@ -332,7 +332,7 @@
    "paso": "4. Enviar los pedidos",
    "salidas": "Printful, Printify, InterestPrint",
    "permisos": "crea pedidos pagados por clientes",
-   "ultimo_resultado": null
+   "ultimo_resultado": "success"
   },
   {
    "id": "seguimiento_pedidos",
@@ -343,7 +343,7 @@
    "paso": "4b.",
    "salidas": "Brevo, Telegram",
    "permisos": "correos a clientes",
-   "ultimo_resultado": null
+   "ultimo_resultado": "success"
   },
   {
    "id": "medicion",
@@ -354,7 +354,7 @@
    "paso": "4c.",
    "salidas": "data/medicion/",
    "permisos": "solo lectura",
-   "ultimo_resultado": null
+   "ultimo_resultado": "success"
   },
   {
    "id": "daily_fashion_mailer",
@@ -406,7 +406,7 @@
    "paso": "3c.",
    "salidas": "Instagram, Facebook",
    "permisos": "publica tras revisión y 2 h sin veto",
-   "ultimo_resultado": null
+   "ultimo_resultado": "success"
   },
   {
    "id": "revision_redes",
@@ -417,7 +417,7 @@
    "paso": "3c.",
    "salidas": "data/cola_redes.json",
    "permisos": "solo revisa",
-   "ultimo_resultado": null
+   "ultimo_resultado": "success"
   },
   {
    "id": "meta_publisher",
@@ -428,7 +428,7 @@
    "paso": "3c.",
    "salidas": "Instagram, Facebook",
    "permisos": "publica",
-   "ultimo_resultado": null
+   "ultimo_resultado": "success"
   },
   {
    "id": "shopify_import",
