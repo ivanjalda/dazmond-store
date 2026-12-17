@@ -12,9 +12,9 @@
 | DAZ Luxury White Mug | 22.99 | 43.99 | decor |
 | Obsidian Gloss Mug | 21.99 | 43.99 | decor |
 | Noir Soul Manifest Mug | 21.99 | 43.99 | decor |
+| Deep Sleep Canvas Comforter | 107.99 | 43.99 | decor |
 | Daz Luxury Hard Suitcase | 244.99 | 43.99 | decor |
 | DAZ Luxury Art Hard Suitcase | 244.99 | 43.99 | decor |
-| Deep Sleep Canvas Comforter | 107.99 | 43.99 | decor |
 | Cosmic Cocoon Hooded Blanket | 86.99 | 43.99 | decor |
 | Stemless Wine Glass | 23.99 | 43.99 | decor |
 | Daz Crystal Shot Glass | 22.99 | 43.99 | decor |
@@ -28,21 +28,21 @@
 | Dark Stellar Bikini | 23.99 | 57.0 | mujer/trajes-bano |
 | Ruched One-Piece Swimsuit | 24.99 | 57.0 | mujer/trajes-bano |
 | Ruffled Plunge Swimwear White · White | 24.99 | 57.0 | mujer/trajes-bano |
+| Criss Cross Back One Piece Swimsuit · DAZMOND & Co. | 25.99 | 57.0 | mujer/trajes-bano |
+| Criss Cross Back Swimsuit | 25.99 | 57.0 | mujer/trajes-bano |
 | White Criss Cross Back Swimwear · DAZMOND & Co. | 25.99 | 57.0 | mujer/trajes-bano |
-| White Criss Cross Back Swimwear DAZMOND & Co. | 25.99 | 57.0 | mujer/trajes-bano |
 | Ruby Icon Seamless Bikini · Black | 28.99 | 57.0 | mujer/trajes-bano |
-| Women's DAZ Luxury Knitted Cardigan | 83.99 | 39.99 | mujer/chaqueta-sudadera-sueter |
 | Soleil d'Or Aria Dress | 57.0 | 25.99 | mujer/vestidos-monos-petos |
 | All-Over Print Midi Slip Dress | 59.99 | 25.99 | mujer/vestidos-monos-petos |
 | All-Over Print Midi Dress | 59.99 | 25.99 | mujer/vestidos-monos-petos |
 | DAZ Luxury Printed Midi Dress | 59.99 | 25.99 | mujer/vestidos-monos-petos |
 | Geometric Muse Dress | 50.99 | 25.99 | mujer/vestidos-monos-petos |
+| Women's DAZ Luxury Knitted Cardigan | 83.99 | 39.99 | mujer/chaqueta-sudadera-sueter |
 | DAZMOND Baseball Cap | 23.99 | 61.0 | hombre/camisas |
-| Signature Logo Button Shirt · White | 24.99 | 61.0 | hombre/camisas |
 | Monogram Privé Long Sleeve Shirt | 24.99 | 61.0 | hombre/camisas |
+| Signature Logo Button Shirt · White | 24.99 | 61.0 | hombre/camisas |
 | Diamond Emblem Wrinkled Shirt · White | 29.99 | 61.0 | hombre/camisas |
 | Textured Button Down Shirt · White | 29.99 | 61.0 | hombre/camisas |
-| Diamond Emblem Wrinkled Shirt · Black | 29.99 | 61.0 | hombre/camisas |
 
 ## Venta con pérdida tras Stripe
 | Producto | Precio | Coste + envío |

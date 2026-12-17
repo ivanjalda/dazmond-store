@@ -1,14 +1,12 @@
 # Preparador de Google Merchant
 
-**100 % de los productos listos para listados gratuitos de Google; faltas más frecuentes: material (508), color (1).**
+**100 % de los productos listos para listados gratuitos de Google; faltas más frecuentes: material (500).**
 
 ## Acciones
-- Completar material en 508 productos
-- Completar color en 1 productos
+- Completar material en 500 productos
 
 | Atributo que falta | Productos |
 |---|---|
-| material | 508 |
-| color | 1 |
+| material | 500 |
 
 — Maison · Escaparate (SEO y catálogo), equipo de BELLATRIX (DAZMOND)

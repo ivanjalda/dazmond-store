@@ -2,21 +2,21 @@
  "motor": "lazy_dimensiones",
  "grupo": "escaparate",
  "nombre": "Auditor de carga de imágenes",
- "fecha": "2026-12-10",
+ "fecha": "2026-12-17",
  "ok": true,
- "seg": 0.0,
+ "seg": 0.2,
  "ventas": false,
- "resumen": "10259 imágenes en 1338 páginas: 10259 sin ancho/alto, 262 páginas con la imagen principal en carga diferida y 1474 imágenes secundarias sin lazy.",
+ "resumen": "8870 imágenes en 1143 páginas: 8838 sin ancho/alto, 246 páginas con la imagen principal en carga diferida y 1133 imágenes secundarias sin lazy.",
  "acciones": [
-  "Poner width/height a 10259 imágenes (generador)",
-  "Quitar loading=lazy de la imagen principal en 262 páginas"
+  "Poner width/height a 8838 imágenes (generador)",
+  "Quitar loading=lazy de la imagen principal en 246 páginas"
  ],
  "necesita_dueno": [],
  "datos": {
-  "imagenes": 10259,
-  "sin_dimensiones": 10259,
-  "principal_lazy": 262,
-  "secundarias_sin_lazy": 1474
+  "imagenes": 8870,
+  "sin_dimensiones": 8838,
+  "principal_lazy": 246,
+  "secundarias_sin_lazy": 1133
  },
  "firma": "— Maison · Escaparate (SEO y catálogo), equipo de BELLATRIX (DAZMOND)"
 }

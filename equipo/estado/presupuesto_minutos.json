@@ -2,35 +2,35 @@
  "motor": "presupuesto_minutos",
  "grupo": "guardia",
  "nombre": "Contador de minutos de Actions",
- "fecha": "2026-12-16",
+ "fecha": "2026-12-17",
  "ok": true,
- "seg": 9.5,
+ "seg": 11.1,
  "ventas": false,
- "resumen": "≈9370 minutos de Actions en 7 días (≈1339 min/día) en 12 flujos activos; el mayor: Tienda cada hora (bot, diseños, productos y pedi (≈7658 min).",
+ "resumen": "≈8140 minutos de Actions en 7 días (≈1163 min/día) en 12 flujos activos; el mayor: Tienda cada hora (bot, diseños, productos y pedi (≈7057 min).",
  "acciones": [
-  "Revisar Tienda cada hora (bot, diseños, productos y pedi: ≈7658 min en 7 días (205 ejecuciones de 37.4 min)"
+  "Revisar Tienda cada hora (bot, diseños, productos y pedi: ≈7057 min en 7 días (198 ejecuciones de 35.6 min)"
  ],
  "necesita_dueno": [],
  "datos": {
-  "total_min_7d": 9370,
+  "total_min_7d": 8140,
   "flujos": [
    [
     "Tienda cada hora (bot, diseños, productos y pedi",
-    205,
-    37.4,
-    7658
+    198,
+    35.6,
+    7057
    ],
    [
     "Médico (mantenimiento cada hora) y mejora diaria",
-    215,
-    6.5,
-    1392
+    205,
+    3.8,
+    779
    ],
    [
     "Motor diario DAZMOND",
     11,
-    10.8,
-    119
+    11.0,
+    121
    ],
    [
     "Filtro de producto DAZMOND (pruebas en seco y li",
@@ -40,9 +40,9 @@
    ],
    [
     "Publicar la web",
-    42,
-    1.9,
-    79
+    29,
+    2.0,
+    57
    ],
    [
     "Capa de aprendizaje (puntúa motores y propone ca",
@@ -52,9 +52,9 @@
    ],
    [
     "InterestPrint DAZMOND (30 productos nuevos al dí",
-    2,
-    4.2,
-    8
+    3,
+    3.1,
+    9
    ],
    [
     "Equipo Maison (motores diarios)",
@@ -64,21 +64,21 @@
    ],
    [
     "Director DAZMOND (coordina motores e informa a Y",
-    10,
-    0.6,
+    9,
+    0.7,
     6
    ],
    [
     "Fábrica de motores",
-    1,
-    2.7,
-    3
+    2,
+    2.4,
+    5
    ],
    [
     "C16 SEO diario (IndexNow + mapa del sitio)",
-    1,
-    0.4,
-    0
+    2,
+    0.5,
+    1
    ],
    [
     "pages-build-deployment",

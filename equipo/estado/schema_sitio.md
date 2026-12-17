@@ -1,11 +1,9 @@
 # Auditor de datos estructurados del sitio
 
-**Datos del sitio: 4/7; falta: buscador del sitio (SearchAction), migas (BreadcrumbList) en categorías, FAQPage en /faq/.**
+**Datos del sitio: 6/7; falta: buscador del sitio (SearchAction).**
 
 ## Acciones
 - Añadir «buscador del sitio (SearchAction)»
-- Añadir «migas (BreadcrumbList) en categorías»
-- Añadir «FAQPage en /faq/»
 
 | Comprobación | Resultado |
 |---|---|
@@ -14,7 +12,7 @@
 | buscador del sitio (SearchAction) | NO |
 | logo y correo en Organization | sí |
 | redes (sameAs) | sí |
-| migas (BreadcrumbList) en categorías | NO |
-| FAQPage en /faq/ | NO |
+| migas (BreadcrumbList) en categorías | sí |
+| FAQPage en /faq/ | sí |
 
 — Maison · Escaparate (SEO y catálogo), equipo de BELLATRIX (DAZMOND)

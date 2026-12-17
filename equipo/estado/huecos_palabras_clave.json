@@ -2,31 +2,22 @@
  "motor": "huecos_palabras_clave",
  "grupo": "escaparate",
  "nombre": "Cazador de palabras clave",
- "fecha": "2026-12-10",
+ "fecha": "2026-12-17",
  "ok": true,
- "seg": 4.3,
+ "seg": 10.1,
  "ventas": true,
- "resumen": "28 búsquedas con ≥4 productos y sin página propia; la mayor: «women's white dresses and jumpsuits» (52 productos).",
+ "resumen": "28 búsquedas con ≥4 productos y sin página propia; la mayor: «women's white tops and blouses» (26 productos).",
  "acciones": [
-  "Crear página para «women's white dresses and jumpsuits» (52 productos)",
-  "Crear página para «women's white tops and blouses» (47 productos)",
-  "Crear página para «women's white jackets and sweaters» (25 productos)"
+  "Crear página para «women's white tops and blouses» (26 productos)",
+  "Crear página para «white home decor» (20 productos)",
+  "Crear página para «women's white jackets and sweaters» (20 productos)"
  ],
  "necesita_dueno": [],
  "datos": {
   "huecos": [
    {
-    "kw": "women's white dresses and jumpsuits",
-    "productos": 52,
-    "clave": [
-     "women's",
-     "dresses and jumpsuits",
-     "white"
-    ]
-   },
-   {
     "kw": "women's white tops and blouses",
-    "productos": 47,
+    "productos": 26,
     "clave": [
      "women's",
      "tops and blouses",
@@ -34,17 +25,8 @@
     ]
    },
    {
-    "kw": "women's white jackets and sweaters",
-    "productos": 25,
-    "clave": [
-     "women's",
-     "jackets and sweaters",
-     "white"
-    ]
-   },
-   {
     "kw": "white home decor",
-    "productos": 24,
+    "productos": 20,
     "clave": [
      "",
      "home decor",
@@ -52,11 +34,29 @@
     ]
    },
    {
+    "kw": "women's white jackets and sweaters",
+    "productos": 20,
+    "clave": [
+     "women's",
+     "jackets and sweaters",
+     "white"
+    ]
+   },
+   {
     "kw": "men's white jackets and sweaters",
-    "productos": 22,
+    "productos": 19,
     "clave": [
      "men's",
      "jackets and sweaters",
+     "white"
+    ]
+   },
+   {
+    "kw": "women's white dresses and jumpsuits",
+    "productos": 17,
+    "clave": [
+     "women's",
+     "dresses and jumpsuits",
      "white"
     ]
    },
@@ -88,15 +88,6 @@
     ]
    },
    {
-    "kw": "women's black dresses and jumpsuits",
-    "productos": 11,
-    "clave": [
-     "women's",
-     "dresses and jumpsuits",
-     "black"
-    ]
-   },
-   {
     "kw": "black home decor",
     "productos": 11,
     "clave": [
@@ -115,21 +106,21 @@
     ]
    },
    {
-    "kw": "women's white skirts",
-    "productos": 9,
-    "clave": [
-     "women's",
-     "skirts",
-     "white"
-    ]
-   },
-   {
     "kw": "men's white hats and scarves",
     "productos": 9,
     "clave": [
      "men's",
      "hats and scarves",
      "white"
+    ]
+   },
+   {
+    "kw": "women's black dresses and jumpsuits",
+    "productos": 8,
+    "clave": [
+     "women's",
+     "dresses and jumpsuits",
+     "black"
     ]
    },
    {
@@ -142,21 +133,12 @@
     ]
    },
    {
-    "kw": "women's black underwear",
+    "kw": "women's white skirts",
     "productos": 7,
     "clave": [
      "women's",
-     "underwear",
-     "black"
-    ]
-   },
-   {
-    "kw": "women's polo shirts",
-    "productos": 7,
-    "clave": [
-     "women's",
-     "polo shirts",
-     ""
+     "skirts",
+     "white"
     ]
    },
    {
@@ -178,15 +160,6 @@
     ]
    },
    {
-    "kw": "women's purple dresses and jumpsuits",
-    "productos": 6,
-    "clave": [
-     "women's",
-     "dresses and jumpsuits",
-     "purple"
-    ]
-   },
-   {
     "kw": "men's robes and pajamas",
     "productos": 6,
     "clave": [
@@ -196,8 +169,26 @@
     ]
    },
    {
-    "kw": "women's black tops and blouses",
+    "kw": "women's polo shirts",
     "productos": 6,
+    "clave": [
+     "women's",
+     "polo shirts",
+     ""
+    ]
+   },
+   {
+    "kw": "men's white polo shirts",
+    "productos": 5,
+    "clave": [
+     "men's",
+     "polo shirts",
+     "white"
+    ]
+   },
+   {
+    "kw": "women's black tops and blouses",
+    "productos": 5,
     "clave": [
      "women's",
      "tops and blouses",
@@ -205,21 +196,12 @@
     ]
    },
    {
-    "kw": "men's black jackets and sweaters",
-    "productos": 5,
-    "clave": [
-     "men's",
-     "jackets and sweaters",
-     "black"
-    ]
-   },
-   {
-    "kw": "women's white sneakers",
+    "kw": "women's shorts",
     "productos": 5,
     "clave": [
      "women's",
-     "sneakers",
-     "white"
+     "shorts",
+     ""
     ]
    },
    {
@@ -232,12 +214,12 @@
     ]
    },
    {
-    "kw": "women's white matching sets",
+    "kw": "women's black underwear",
     "productos": 4,
     "clave": [
      "women's",
-     "matching sets",
-     "white"
+     "underwear",
+     "black"
     ]
    },
    {
@@ -250,10 +232,28 @@
     ]
    },
    {
+    "kw": "men's black jackets and sweaters",
+    "productos": 4,
+    "clave": [
+     "men's",
+     "jackets and sweaters",
+     "black"
+    ]
+   },
+   {
     "kw": "men's white sneakers",
     "productos": 4,
     "clave": [
      "men's",
+     "sneakers",
+     "white"
+    ]
+   },
+   {
+    "kw": "women's white sneakers",
+    "productos": 4,
+    "clave": [
+     "women's",
      "sneakers",
      "white"
     ]

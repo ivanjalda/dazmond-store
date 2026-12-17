@@ -2,17 +2,27 @@
  "motor": "salud_workflows",
  "grupo": "guardia",
  "nombre": "Médico de las ejecuciones",
- "fecha": "2026-12-16",
+ "fecha": "2026-12-17",
  "ok": true,
- "seg": 0.8,
+ "seg": 1.0,
  "ventas": false,
- "resumen": "22 ejecuciones recientes: 0 fallidas en 0 flujos.",
+ "resumen": "23 ejecuciones recientes: 0 fallidas en 0 flujos.",
  "acciones": [],
  "necesita_dueno": [],
  "datos": {
   "flujos": {
    "Médico (mantenimiento cada hora) y mejora diaria": [
-    7,
+    10,
+    0,
+    ""
+   ],
+   "Tienda cada hora (bot, diseños, productos y pedidos)": [
+    9,
+    0,
+    ""
+   ],
+   "InterestPrint DAZMOND (30 productos nuevos al día)": [
+    1,
     0,
     ""
    ],
@@ -21,28 +31,13 @@
     0,
     ""
    ],
-   "Fábrica de motores": [
-    1,
-    0,
-    ""
-   ],
-   "Publicar la web": [
-    3,
-    0,
-    ""
-   ],
-   "Tienda cada hora (bot, diseños, productos y pedidos)": [
-    7,
-    0,
-    ""
-   ],
    "Motor diario DAZMOND": [
     1,
     0,
     ""
    ],
-   "InterestPrint DAZMOND (30 productos nuevos al día)": [
-    2,
+   "Fábrica de motores": [
+    1,
     0,
     ""
    ]
