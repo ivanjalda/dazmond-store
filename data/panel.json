@@ -1,15 +1,15 @@
 {
   "key": "",
   "owner": "891c8a9d330d7ced174a2a53929b4b26e365eca63e3fd0649e6c10ab07123735",
-  "updated": "2026-12-17 20:03 UTC",
+  "updated": "2026-12-17 21:03 UTC",
   "totals": {
     "catalogo": 2843,
-    "a_la_vista": 901,
-    "disenos_a_la_vista": 578,
-    "ocultos": 1942,
+    "a_la_vista": 900,
+    "disenos_a_la_vista": 577,
+    "ocultos": 1943,
     "ia_revisados": 2759,
     "ia_pendientes": 0,
-    "con_boton_de_pago": 901,
+    "con_boton_de_pago": 900,
     "sin_boton_de_pago": 0,
     "seccion_dudosa": 0,
     "ventas_30_dias": 0,
@@ -17,9 +17,9 @@
     "fotos_de_campana": 0
   },
   "reasons": {
-    "Oculto": 267,
+    "Oculto": 265,
     "Vigilante": 2,
-    "Archivado": 773,
+    "Archivado": 776,
     "Ya no está en el proveedor": 100,
     "No es un producto (venía de Shopify)": 1,
     "Lo quitaste tú (AGOTADO)": 799
@@ -34,8 +34,8 @@
       "ocultos": 955
     },
     "InterestPrint": {
-      "visibles": 69,
-      "ocultos": 388
+      "visibles": 68,
+      "ocultos": 389
     },
     "Printful": {
       "visibles": 578,
@@ -1077,15 +1077,6 @@
       "why": "Oculto"
     },
     {
-      "id": "interestprint-design-all-over-print-midi-skirt-3",
-      "n": "Falda Midi Estampada Caution · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/bd1b87690baa2883fa90.jpg",
-      "c": "mujer/falda",
-      "pr": 23.99,
-      "why": "Oculto"
-    },
-    {
       "id": "interestprint-design-all-over-print-midi-skirt-7",
       "n": "Falda Midi Estampada Caution · Blanco",
       "s": "InterestPrint",
@@ -1353,15 +1344,6 @@
       "img": "https://files.cdn.printful.com/files/dfd/dfd5c84766774a8bebd0e09d528cb721_preview.png",
       "c": "mujer/camisetas-blusas-tops",
       "pr": 32.99,
-      "why": "Oculto"
-    },
-    {
-      "id": "shopify-un-logo-de-diamante-en-negro-y-dorado-lujo-arte-simple-complejo-removebg-preview-womens-all-over-print-hawaiian-shirt-model-t58-2made-in-queens",
-      "n": "Camisa hawaiana calabaza halloween · Multicolor",
-      "s": "Shopify",
-      "img": "assets/products/shop/d9cf55dc9b478cbd15f5.jpg",
-      "c": "mujer/camisas",
-      "pr": 37.99,
       "why": "Oculto"
     },
     {
@@ -8241,6 +8223,24 @@
       "why": "Archivado: calidad"
     },
     {
+      "id": "interestprint-design-all-over-print-midi-skirt-2",
+      "n": "Falda Midi Estampada Caution · Blanco",
+      "s": "InterestPrint",
+      "img": "assets/products/shop/3a159c4524153723e063.jpg",
+      "c": "mujer/falda",
+      "pr": 23.99,
+      "why": "Archivado: calidad"
+    },
+    {
+      "id": "interestprint-design-all-over-print-midi-skirt-3",
+      "n": "Falda Midi Estampada Caution · Blanco",
+      "s": "InterestPrint",
+      "img": "assets/products/shop/bd1b87690baa2883fa90.jpg",
+      "c": "mujer/falda",
+      "pr": 23.99,
+      "why": "Archivado: imagen"
+    },
+    {
       "id": "interestprint-design-all-over-print-midi-skirt-4",
       "n": "Falda Midi Estampada Caution · Blanco",
       "s": "InterestPrint",
@@ -12223,6 +12223,15 @@
       "n": "Camisa hawaiana calabaza halloween · Amarillo",
       "s": "Shopify",
       "img": "assets/products/shop/458d83f5ba389cc5c42e.jpg",
+      "c": "mujer/camisas",
+      "pr": 37.99,
+      "why": "Archivado: calidad"
+    },
+    {
+      "id": "shopify-seamless-pattern-based-on-traditional-asian-elements-paisley-119114329-jpg-womens-all-over-print-hawaiian-shirt-model-t58-2made-in-queens",
+      "n": "Camisa hawaiana calabaza halloween · Multicolor",
+      "s": "Shopify",
+      "img": "assets/products/shop/ae106a1ffb8f71ca7de0.jpg",
       "c": "mujer/camisas",
       "pr": 37.99,
       "why": "Archivado: calidad"
@@ -17663,7 +17672,7 @@
     "Printify: 254 piezas leídas",
     "Printful: 769 piezas (0 actualizadas ahora)",
     "⏱ lectura de proveedores: 24 s",
-    "Productos en catálogo: 2843 · a la vista: 903 · archivados: 1673",
+    "Productos en catálogo: 2843 · a la vista: 902 · archivados: 1676",
     "⏱ catálogo, precios y limpieza: 0 s",
     "Stripe: ventas leídas de 0 productos",
     "Firebase: visitas leídas de 2675 piezas",
@@ -17672,7 +17681,6 @@
     "⏱ revisión con IA: 0 s",
     "⏱ vigilante: 0 s",
     "⏱ estudio de fotos: 0 s",
-    "Stripe: 1 productos con enlace de pago nuevo en esta hora",
     "⏱ enlaces de pago: 0 s",
     "Cambio actualizado: 1 USD = 0.9336 EUR",
     "Listo."
