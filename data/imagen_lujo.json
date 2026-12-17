@@ -27071,6 +27071,45 @@
       ],
       "img": "assets/products/shop/0e8de4f9b767771d3c1d.jpg",
       "fecha": "2026-12-17"
+    },
+    "shopify-ropa-interior-femenina-daz-1": {
+      "nota": 7.06,
+      "criterios": {
+        "composicion": 7,
+        "nitidez": 8,
+        "sin_distorsion": 8,
+        "encuadre": 8,
+        "armonia": 6,
+        "modelo": null,
+        "llamativo": 5
+      },
+      "defectos": [
+        "fondo plano y sin profundidad",
+        "presentacion de producto basica tipo mock-up",
+        "falta de estetica de lujo"
+      ],
+      "img": "assets/products/shop/9c798f8e1975cb6dba80.jpg",
+      "fecha": "2026-12-17"
+    },
+    "interestprint-design-all-over-print-midi-skirt-12": {
+      "nota": 4.64,
+      "criterios": {
+        "composicion": 5,
+        "nitidez": 7,
+        "sin_distorsion": 5,
+        "encuadre": 5,
+        "armonia": 4,
+        "modelo": 3,
+        "llamativo": 3
+      },
+      "defectos": [
+        "imagen generada por IA",
+        "recorte deficiente sin cabeza",
+        "estilo de ropa poco lujoso",
+        "fondo blanco plano sin contexto"
+      ],
+      "img": "assets/products/shop/c41da6a8d023888db7e7.jpg",
+      "fecha": "2026-12-17"
     }
   },
   "dias": {
@@ -27135,19 +27174,19 @@
       "avisado": true
     },
     "2026-12-17": {
-      "revisadas": 12,
-      "ocultas": 5,
+      "revisadas": 14,
+      "ocultas": 6,
       "vuelven": 0,
       "avisado": false
     }
   },
   "base_visibles": 1190,
   "resumen": {
-    "fecha": "2026-12-17 10:45",
-    "puntuadas": 1385,
+    "fecha": "2026-12-17 10:59",
+    "puntuadas": 1387,
     "media": 6.67,
-    "por_debajo": 309,
+    "por_debajo": 310,
     "minimo": 6.0,
-    "ocultas_ahora": 231
+    "ocultas_ahora": 232
   }
 }
