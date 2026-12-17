@@ -1357,20 +1357,6 @@
       "motivo": "Es una fotografía real de un modelo luciendo una camiseta de manga larga sobre fondo blanco, con buena iluminación y pliegues naturales.",
       "puntos": 8.6,
       "fecha": "2026-12-17"
-    },
-    "https://files.cdn.printful.com/files/fe3/fe356d2856c935186f97c388d6f4a9ea_preview.png": {
-      "ok": true,
-      "tipo": "foto_prenda_puesta",
-      "motivo": "Es una fotografía de un modelo vistiendo una camiseta de manga larga blanca sobre un fondo blanco con iluminación de estudio.",
-      "puntos": 8.0,
-      "fecha": "2026-12-17"
-    },
-    "https://files.cdn.printful.com/files/874/8741ed3e471e66217787fa00868a4d52_preview.png": {
-      "ok": true,
-      "tipo": "foto_prenda_puesta",
-      "motivo": "Fotografía de estudio profesional de una modelo real luciendo la camiseta verde con buena iluminación y pliegues naturales.",
-      "puntos": 9.2,
-      "fecha": "2026-12-17"
     }
   },
   "rechazadas": {
@@ -7975,25 +7961,60 @@
       "puntos": 5.6,
       "fecha": "2026-12-17"
     },
+    "https://files.cdn.printful.com/files/fe3/fe356d2856c935186f97c388d6f4a9ea_preview.png": {
+      "ok": false,
+      "tipo": "mockup_digital",
+      "motivo": "Es un mockup digital estándar donde el diseño del logo se ve artificialmente superpuesto sobre la camiseta.",
+      "puntos": 3.6,
+      "fecha": "2026-12-17"
+    },
     "https://files.cdn.printful.com/files/a94/a94a1e181aa9f8ad933df3e2c671767c_preview.png": {
       "ok": false,
       "tipo": "mockup_digital",
-      "motivo": "Se observa una plantilla digital de una prenda con un diseño superpuesto sobre una modelo real.",
-      "puntos": 4.6,
+      "motivo": "Es un mockup digital estándar donde el diseño del logo se ve superpuesto artificialmente sobre la prenda.",
+      "puntos": 5.6,
       "fecha": "2026-12-17"
     },
     "https://files.cdn.printful.com/files/6cb/6cbdd5de3b9f9449389d3cc656c256a1_preview.png": {
       "ok": false,
       "tipo": "mockup_digital",
-      "motivo": "Es una fotografía de stock típica de mockup con modelo sobre fondo blanco aislada digitalmente.",
+      "motivo": "Es un mockup digital estándar donde el diseño del logo se ve artificialmente superpuesto sobre la prenda.",
+      "puntos": 3.6,
+      "fecha": "2026-12-17"
+    },
+    "https://files.cdn.printful.com/files/874/8741ed3e471e66217787fa00868a4d52_preview.png": {
+      "ok": false,
+      "tipo": "mockup_digital",
+      "motivo": "Es un mockup digital estándar donde el diseño del logo se ve superpuesto artificialmente sobre la prenda.",
+      "puntos": 3.6,
+      "fecha": "2026-12-17"
+    },
+    "https://files.cdn.printful.com/files/f29/f290815ae207f33b6f169573e5a61d34_preview.png": {
+      "ok": false,
+      "tipo": "mockup_digital",
+      "motivo": "Es una imagen de stock típica de mockup donde la prenda ha sido añadida digitalmente sobre la modelo.",
+      "puntos": 5.6,
+      "fecha": "2026-12-17"
+    },
+    "https://files.cdn.printful.com/files/8c3/8c330787611688e95233ea55bf1267d5_preview.png": {
+      "ok": false,
+      "tipo": "mockup_digital",
+      "motivo": "La prenda presenta una textura artificial y el logo parece superpuesto digitalmente sobre la tela.",
+      "puntos": 3.6,
+      "fecha": "2026-12-17"
+    },
+    "https://files.cdn.printful.com/files/728/72816c52bcb21b1f0af0ca75d2541eb0_preview.png": {
+      "ok": false,
+      "tipo": "mockup_digital",
+      "motivo": "Es un mockup digital estándar donde el logo ha sido superpuesto artificialmente sobre una prenda de stock.",
       "puntos": 5.6,
       "fecha": "2026-12-17"
     },
     "https://files.cdn.printful.com/files/877/87726892b33cccd0f4f996efb0a5f3aa_preview.png": {
       "ok": false,
       "tipo": "mockup_digital",
-      "motivo": "Es un mockup digital donde el logo de diamante y el tono del polo están superpuestos digitalmente sobre el modelo.",
-      "puntos": 4.4,
+      "motivo": "Es un mockup digital estándar donde el diseño está superpuesto artificialmente sobre la prenda.",
+      "puntos": 3.6,
       "fecha": "2026-12-17"
     },
     "https://files.cdn.printful.com/files/1c2/1c2b63b5993d13a66fcef307889f475b_preview.png": {
@@ -8148,27 +8169,6 @@
       "tipo": "mockup_digital",
       "motivo": "Es un mockup digital estándar sin texturas reales ni iluminación fotográfica profesional.",
       "puntos": 2.0,
-      "fecha": "2026-12-17"
-    },
-    "https://files.cdn.printful.com/files/7c1/7c1a9a167b5d02f07f9ebff28ff0dd9c_preview.png": {
-      "ok": false,
-      "tipo": "mockup_digital",
-      "motivo": "Es un mockup digital evidente con una textura de tela artificial y falta de sombras naturales.",
-      "puntos": 2.6,
-      "fecha": "2026-12-17"
-    },
-    "https://files.cdn.printful.com/files/aed/aed44fe5ec2c5ce311f770ba15f70c9d_preview.png": {
-      "ok": false,
-      "tipo": "mockup_digital",
-      "motivo": "Es un mockup digital estándar con una textura de tela artificial y falta de sombras naturales realistas.",
-      "puntos": 2.6,
-      "fecha": "2026-12-17"
-    },
-    "https://files.cdn.printful.com/files/cfe/cfe914da0bac6d8eb4d7276498604219_preview.png": {
-      "ok": false,
-      "tipo": "mockup_digital",
-      "motivo": "Es un mockup digital evidente con una textura de tela artificial y falta de sombras naturales realistas.",
-      "puntos": 2.6,
       "fecha": "2026-12-17"
     }
   },
@@ -13907,9 +13907,8 @@
       "fecha": "2026-12-17"
     },
     "printful-359396971-white": {
-      "estado": "ok",
-      "elegida": "https://files.cdn.printful.com/files/fe3/fe356d2856c935186f97c388d6f4a9ea_preview.png",
-      "puntos": 8.0,
+      "estado": "sin_foto",
+      "motivo": "Es un mockup digital estándar donde el diseño del logo se ve artificia",
       "fotos": [
         "https://files.cdn.printful.com/files/fe3/fe356d2856c935186f97c388d6f4a9ea_preview.png"
       ],
@@ -13917,7 +13916,7 @@
     },
     "printful-359397315-black": {
       "estado": "sin_foto",
-      "motivo": "Se observa una plantilla digital de una prenda con un diseño superpues",
+      "motivo": "Es un mockup digital estándar donde el diseño del logo se ve superpues",
       "fotos": [
         "https://files.cdn.printful.com/files/a94/a94a1e181aa9f8ad933df3e2c671767c_preview.png"
       ],
@@ -13925,24 +13924,47 @@
     },
     "printful-359397315-grey": {
       "estado": "sin_foto",
-      "motivo": "Es una fotografía de stock típica de mockup con modelo sobre fondo bla",
+      "motivo": "Es un mockup digital estándar donde el diseño del logo se ve artificia",
       "fotos": [
         "https://files.cdn.printful.com/files/6cb/6cbdd5de3b9f9449389d3cc656c256a1_preview.png"
       ],
       "fecha": "2026-12-17"
     },
     "printful-359397315-light-green": {
-      "estado": "ok",
-      "elegida": "https://files.cdn.printful.com/files/874/8741ed3e471e66217787fa00868a4d52_preview.png",
-      "puntos": 9.2,
+      "estado": "sin_foto",
+      "motivo": "Es un mockup digital estándar donde el diseño del logo se ve superpues",
       "fotos": [
         "https://files.cdn.printful.com/files/874/8741ed3e471e66217787fa00868a4d52_preview.png"
       ],
       "fecha": "2026-12-17"
     },
+    "printful-359397315-navy": {
+      "estado": "sin_foto",
+      "motivo": "Es una imagen de stock típica de mockup donde la prenda ha sido añadid",
+      "fotos": [
+        "https://files.cdn.printful.com/files/f29/f290815ae207f33b6f169573e5a61d34_preview.png"
+      ],
+      "fecha": "2026-12-17"
+    },
+    "printful-359397315-violet": {
+      "estado": "sin_foto",
+      "motivo": "La prenda presenta una textura artificial y el logo parece superpuesto",
+      "fotos": [
+        "https://files.cdn.printful.com/files/8c3/8c330787611688e95233ea55bf1267d5_preview.png"
+      ],
+      "fecha": "2026-12-17"
+    },
+    "printful-359397315-white": {
+      "estado": "sin_foto",
+      "motivo": "Es un mockup digital estándar donde el logo ha sido superpuesto artifi",
+      "fotos": [
+        "https://files.cdn.printful.com/files/728/72816c52bcb21b1f0af0ca75d2541eb0_preview.png"
+      ],
+      "fecha": "2026-12-17"
+    },
     "printful-374479601-navy": {
       "estado": "sin_foto",
-      "motivo": "Es un mockup digital donde el logo de diamante y el tono del polo está",
+      "motivo": "Es un mockup digital estándar donde el diseño está superpuesto artific",
       "fotos": [
         "https://files.cdn.printful.com/files/877/87726892b33cccd0f4f996efb0a5f3aa_preview.png"
       ],
@@ -14123,30 +14145,6 @@
         "https://files.cdn.printful.com/files/302/3024710c48d9cdf514d4fe8f4d354720_preview.png"
       ],
       "fecha": "2026-12-17"
-    },
-    "printful-368696860-forest-green": {
-      "estado": "sin_foto",
-      "motivo": "Es un mockup digital evidente con una textura de tela artificial y fal",
-      "fotos": [
-        "https://files.cdn.printful.com/files/7c1/7c1a9a167b5d02f07f9ebff28ff0dd9c_preview.png"
-      ],
-      "fecha": "2026-12-17"
-    },
-    "printful-368696860-navy-blazer": {
-      "estado": "sin_foto",
-      "motivo": "Es un mockup digital estándar con una textura de tela artificial y fal",
-      "fotos": [
-        "https://files.cdn.printful.com/files/aed/aed44fe5ec2c5ce311f770ba15f70c9d_preview.png"
-      ],
-      "fecha": "2026-12-17"
-    },
-    "printful-368696860-team-red": {
-      "estado": "sin_foto",
-      "motivo": "Es un mockup digital evidente con una textura de tela artificial y fal",
-      "fotos": [
-        "https://files.cdn.printful.com/files/cfe/cfe914da0bac6d8eb4d7276498604219_preview.png"
-      ],
-      "fecha": "2026-12-17"
     }
   },
   "dias": {
@@ -14224,19 +14222,19 @@
     },
     "2026-12-17": {
       "miradas": 82,
-      "aprobadas": 6,
-      "rechazadas": 76,
-      "piezas_ok": 6,
-      "piezas_sin_foto": 64,
-      "pendientes": 608,
+      "aprobadas": 4,
+      "rechazadas": 78,
+      "piezas_ok": 4,
+      "piezas_sin_foto": 66,
+      "pendientes": 611,
       "sin_ia": 11
     }
   },
   "actualizado": "2026-12-17",
   "resumen": {
-    "aprobadas": 196,
-    "rechazadas": 971,
-    "piezas_con_foto": 93,
-    "piezas_sin_foto": 578
+    "aprobadas": 194,
+    "rechazadas": 973,
+    "piezas_con_foto": 91,
+    "piezas_sin_foto": 580
   }
 }
