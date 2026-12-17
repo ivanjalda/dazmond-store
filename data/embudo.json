@@ -20,12 +20,12 @@
     "tasa_clic_a_venta": null,
     "intentos_sin_talla": 0,
     "dias_con_datos": 12,
-    "robots_30d": 848
+    "robots_30d": 880
   },
   "global_hoy": {
-    "visitantes": 11,
-    "sesiones": 11,
-    "fichas": 1,
+    "visitantes": 0,
+    "sesiones": 0,
+    "fichas": 0,
     "carritos": 0,
     "pagar": 0,
     "intentos": 0
@@ -212,7 +212,7 @@
       "carritos": 0,
       "clics_comprar": 0,
       "ventas_30d": 0,
-      "vistas_7d": 1,
+      "vistas_7d": 0,
       "clics_7d": 0,
       "tasa_clic": 0.0,
       "tasa_compra": null
@@ -260,7 +260,7 @@
       "carritos": 0,
       "clics_comprar": 0,
       "ventas_30d": 0,
-      "vistas_7d": 1,
+      "vistas_7d": 0,
       "clics_7d": 0,
       "tasa_clic": 0.0,
       "tasa_compra": null
@@ -308,7 +308,7 @@
       "carritos": 0,
       "clics_comprar": 0,
       "ventas_30d": 0,
-      "vistas_7d": 1,
+      "vistas_7d": 0,
       "clics_7d": 0,
       "tasa_clic": 0.0,
       "tasa_compra": null
@@ -320,7 +320,7 @@
       "carritos": 0,
       "clics_comprar": 0,
       "ventas_30d": 0,
-      "vistas_7d": 1,
+      "vistas_7d": 0,
       "clics_7d": 0,
       "tasa_clic": 0.0,
       "tasa_compra": null
@@ -332,7 +332,7 @@
       "carritos": 0,
       "clics_comprar": 0,
       "ventas_30d": 0,
-      "vistas_7d": 1,
+      "vistas_7d": 0,
       "clics_7d": 0,
       "tasa_clic": 0.0,
       "tasa_compra": null
@@ -344,7 +344,7 @@
       "carritos": 0,
       "clics_comprar": 0,
       "ventas_30d": 0,
-      "vistas_7d": 1,
+      "vistas_7d": 0,
       "clics_7d": 0,
       "tasa_clic": 0.0,
       "tasa_compra": null
@@ -428,7 +428,7 @@
       "carritos": 0,
       "clics_comprar": 0,
       "ventas_30d": 0,
-      "vistas_7d": 1,
+      "vistas_7d": 0,
       "clics_7d": 0,
       "tasa_clic": 0.0,
       "tasa_compra": null
@@ -447,8 +447,8 @@
     }
   },
   "claves_ambiguas": 201,
-  "actualizado": "2026-12-16 23:57 UTC",
-  "fecha": "2026-12-16",
+  "actualizado": "2026-12-17 01:22 UTC",
+  "fecha": "2026-12-17",
   "alerta_pago": {
     "ultimo_aviso": "",
     "activa_hoy": false,
@@ -817,7 +817,19 @@
           0
         ]
       },
-      "robots": 274
+      "robots": 275
+    },
+    {
+      "fecha": "2026-12-17",
+      "visitantes": 0,
+      "sesiones": 0,
+      "paginas": 0,
+      "fichas": 0,
+      "carritos": 0,
+      "pagar": 0,
+      "intentos": 0,
+      "prod": {},
+      "robots": 31
     }
   ]
 }

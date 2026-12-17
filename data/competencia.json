@@ -1,109 +1,67 @@
 {
-  "fecha": "2026-12-16",
+  "fecha": "2026-12-17",
   "competidores": [
     {
-      "url": "https://www.buckmason.com/",
-      "dominio": "buckmason.com",
-      "titulo": "Buck Mason® Official Site",
-      "descripcion": "Buck Mason makes updated, modern American classics with a commitment to timelessness, quality, and our California roots.",
-      "oferta_primer_bloque": "Shop New Arrivals Click to view our Accessibility Statement or contact us with accessibility-related questions Shipping On Us Over $150 & 365-Day Returns Order By 12/18 To Receive Before The Holidays",
+      "url": "https://kith.com/",
+      "dominio": "kith.com",
+      "titulo": "Kith – HomepageMenu BarsKith LogoAvatarMagnifying GlassBagKith LogoCloseMagnifying GlassCaretCaretCaretCaretCaretCaretCa",
+      "descripcion": "Apparel, Footwear, Sneakers, Boots, Shoes, Bags, Accessories, Lifestyle, Men's, Women's, Kid's, Ronnie Fieg, Men's Shoes & Footwear, Men's Accessories, Women's Shoes & Footwear, Women's Clothing, Wome",
+      "oferta_primer_bloque": "Kith Women Palette | Active The Tonic Bar by Erewhon at Kith Women Kith Women Palette | Active",
       "barra_superior": [],
       "llamadas_accion": [
-        "explore the collaboration",
-        "shop best sellers",
-        "shop men",
-        "shop new arrivals",
-        "shop outerwear",
-        "shop shirts",
-        "shop sweaters",
-        "shop sweats"
+        "explore kids & baby",
+        "explore mens",
+        "explore womens",
+        "new arrivals",
+        "shop all",
+        "shop all kith home",
+        "shop footwear",
+        "shop kids"
       ],
       "confianza": {
         "devoluciones": false,
         "envio_gratis": false,
         "pagos": false,
-        "opiniones": false,
+        "opiniones": true,
         "garantia": false
       },
       "guia_tallas": false,
-      "enlaces_menu": 27,
-      "enlaces_totales": 110,
+      "enlaces_menu": 797,
+      "enlaces_totales": 800,
       "datos_estructurados": [
-        "Organization",
-        "WebSite"
-      ],
-      "ficha_con_product_offer": false,
-      "precio_visible": true,
-      "formato_precio": "$N",
-      "idiomas": [
-        "en"
-      ],
-      "tipo": "portada"
-    },
-    {
-      "url": "https://www.indochino.com/",
-      "dominio": "indochino.com",
-      "titulo": "INDOCHINO | Custom Men's Made-to-Measure Suits",
-      "descripcion": "Explore Indochino: Custom clothing for the modern man. We're innovating the way men dress. Shop made-to-measure suits, shirts & accessories.",
-      "oferta_primer_bloque": "INDOCHINO Shop Custom Men's Made-to-Measure Suits Get expert guidance in person. Made-to-measure starts here. Start with your style. End with a perfect fit. Visit a showroom near you and find your perfect fit with expert guidance.",
-      "barra_superior": [],
-      "llamadas_accion": [
-        "new arrivals",
-        "shop all accessories",
-        "shop all blazers",
-        "shop all business suits",
-        "shop all casual wear",
-        "shop all outerwear",
-        "shop all pants",
-        "shop all ready to wear"
-      ],
-      "confianza": {
-        "devoluciones": false,
-        "envio_gratis": true,
-        "pagos": false,
-        "opiniones": true,
-        "garantia": true
-      },
-      "guia_tallas": false,
-      "enlaces_menu": 773,
-      "enlaces_totales": 777,
-      "datos_estructurados": [
-        "ContactPoint",
         "EntryPoint",
+        "ImageObject",
         "Organization",
-        "PostalAddress",
+        "Person",
         "SearchAction",
         "WebSite"
       ],
       "ficha_con_product_offer": false,
-      "precio_visible": true,
-      "formato_precio": "$N",
+      "precio_visible": false,
+      "formato_precio": "",
       "idiomas": [
-        "en"
+        "en",
+        "en-at",
+        "en-be",
+        "en-bg",
+        "en-ca",
+        "en-ch",
+        "en-cz",
+        "en-de"
       ],
       "tipo": "portada"
     },
     {
-      "url": "https://bonobos.com/",
-      "dominio": "bonobos.com",
-      "titulo": "Bonobos Official: Men’s Clothing & Accessories",
-      "descripcion": "Shop men's clothing with Bonobos. Find the latest in men's fashion with casual and formal clothes options, including dress shirts, pants, and more.",
-      "oferta_primer_bloque": "30-40% Off Dashing Through the Holidays 40% Off All Sweaters, Including Cashmere : Order by Saturday 12/19 for Free U.S. Delivery Holiday Shipping: Order by Saturday 12/19 for Free U.S. Delivery",
-      "barra_superior": [
-        "Enable Accessibility",
-        "GET 25% OFF",
-        "FIND YOUR FIT",
-        "FIND A LOCATION"
-      ],
+      "url": "https://www.reiss.com/us/en/",
+      "dominio": "reiss.com",
+      "titulo": "Reiss US - Womenswear, Menswear, & Accessories",
+      "descripcion": "Discover timeless style with Reiss. Shop premium womenswear, menswear and accessories. Download the Reiss app today and enjoy 15% off your first app order. T&Cs apply.",
+      "oferta_primer_bloque": "DRESSES TOPS OVERSHIRTS Cotton-Blend Draped Off-Shoulder Top in Black Single-Breasted Blazer With Gilet Insert Tailored-Fit in Bordeaux Organza Bib-Detail Blouse with Silk in Ivory",
+      "barra_superior": [],
       "llamadas_accion": [
-        "cashmere shop",
-        "corduroy shop",
-        "flannel shop",
-        "fleece shop",
-        "layer shop",
-        "new arrivals fit for festivities",
-        "performance & tech shop",
-        "shop all blazers"
+        "shop men's",
+        "shop women's",
+        "view all"
       ],
       "confianza": {
         "devoluciones": false,
@@ -113,8 +71,8 @@
         "garantia": false
       },
       "guia_tallas": true,
-      "enlaces_menu": 255,
-      "enlaces_totales": 366,
+      "enlaces_menu": 109,
+      "enlaces_totales": 115,
       "datos_estructurados": [
         "Organization"
       ],
@@ -122,14 +80,42 @@
       "precio_visible": true,
       "formato_precio": "$N",
       "idiomas": [
-        "en"
+        "en-us"
       ],
       "tipo": "portada"
     }
   ],
-  "saltadas": [],
-  "comparacion": [],
-  "propuestas": [],
+  "saltadas": [
+    {
+      "url": "https://www.theory.com/",
+      "motivo": "HTTP Error 403: Forbidden"
+    }
+  ],
+  "comparacion": [
+    "Kith y Reiss nos superan ampliamente en amplitud de navegación, al contar con decenas o cientos de enlaces en menú frente a nuestro único enlace registrado.",
+    "Superamos a Kith en claridad de producto al mostrar precios visibles de entrada y ofrecer guía de tallas y calculadora activa.",
+    "Kith nos supera en marcado técnico con datos estructurados de búsqueda interna e imágenes, aunque nosotros tenemos la ventaja de incluir dirección postal física."
+  ],
+  "propuestas": [
+    {
+      "mejora": "Desplegar el menú principal con categorías directas para hombre, mujer, calzado y decoración en lugar de un solo enlace genérico",
+      "donde": "menu",
+      "medida": "Aumentar un 15% las páginas vistas por sesión en los primeros 30 días",
+      "motivo": "Nuestras señales solo registran 1 enlace de menú frente a los 797 de Kith y 109 de Reiss"
+    },
+    {
+      "mejora": "Activar el distintivo visual de envío gratis y confección bajo pedido en los bloques de confianza de la portada",
+      "donde": "confianza",
+      "medida": "Reducir la tasa de rebote en portada en un 8% en un plazo de 30 días",
+      "motivo": "El análisis de nuestras señales indica envio_gratis en false en los elementos de confianza a pesar de ser un beneficio real del servicio"
+    },
+    {
+      "mejora": "Implementar datos estructurados de caja de búsqueda (SearchAction) e imágenes principales (ImageObject) en la cabecera",
+      "donde": "datos",
+      "medida": "Aumentar un 20% las impresiones en Google Search Console en 60 días",
+      "motivo": "Kith aprovecha SearchAction e ImageObject para destacar en buscadores, mientras DAZMOND solo incluye datos de Organización y Sitio Web"
+    }
+  ],
   "nuestras": {
     "portada": {
       "dominio": "",
@@ -358,6 +344,33 @@
         "buckmason.com",
         "indochino.com",
         "bonobos.com"
+      ]
+    },
+    {
+      "fecha": "2026-12-17",
+      "propuestas": [
+        {
+          "mejora": "Desplegar el menú principal con categorías directas para hombre, mujer, calzado y decoración en lugar de un solo enlace genérico",
+          "donde": "menu",
+          "medida": "Aumentar un 15% las páginas vistas por sesión en los primeros 30 días",
+          "motivo": "Nuestras señales solo registran 1 enlace de menú frente a los 797 de Kith y 109 de Reiss"
+        },
+        {
+          "mejora": "Activar el distintivo visual de envío gratis y confección bajo pedido en los bloques de confianza de la portada",
+          "donde": "confianza",
+          "medida": "Reducir la tasa de rebote en portada en un 8% en un plazo de 30 días",
+          "motivo": "El análisis de nuestras señales indica envio_gratis en false en los elementos de confianza a pesar de ser un beneficio real del servicio"
+        },
+        {
+          "mejora": "Implementar datos estructurados de caja de búsqueda (SearchAction) e imágenes principales (ImageObject) en la cabecera",
+          "donde": "datos",
+          "medida": "Aumentar un 20% las impresiones en Google Search Console en 60 días",
+          "motivo": "Kith aprovecha SearchAction e ImageObject para destacar en buscadores, mientras DAZMOND solo incluye datos de Organización y Sitio Web"
+        }
+      ],
+      "dominios": [
+        "kith.com",
+        "reiss.com"
       ]
     }
   ]

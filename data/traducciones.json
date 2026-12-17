@@ -1,33 +1,33 @@
 {
-  "fecha": "2026-12-16",
+  "fecha": "2026-12-17",
   "ultimo": {
-    "piezas_revisadas": 1043,
+    "piezas_revisadas": 932,
     "piezas_con_mezcla_antes": 6,
-    "piezas_con_mezcla_despues": 5,
-    "name_en_con_espanol_antes": 1,
-    "name_en_con_espanol_despues": 0,
-    "name_es_con_ingles_antes": 3,
-    "name_es_con_ingles_despues": 3,
+    "piezas_con_mezcla_despues": 6,
+    "name_en_con_espanol_antes": 2,
+    "name_en_con_espanol_despues": 2,
+    "name_es_con_ingles_antes": 2,
+    "name_es_con_ingles_despues": 2,
     "desc_en_con_espanol_antes": 0,
     "desc_en_con_espanol_despues": 0,
     "desc_es_con_ingles_antes": 2,
     "desc_es_con_ingles_despues": 2,
-    "colores_sin_idioma_antes": 0,
+    "colores_sin_idioma_antes": 1,
     "colores_sin_idioma_despues": 0,
-    "campos_corregidos": 3,
-    "corregidos_con_ia": 0,
+    "campos_corregidos": 11,
+    "corregidos_con_ia": 1,
     "sin_respuesta_ia": 0,
-    "rechazados": 6,
-    "no_cambiados_por_repetir_nombre": 0
+    "rechazados": 5,
+    "no_cambiados_por_repetir_nombre": 2
   },
   "detalle": {
     "ejemplos": {
       "name_en": [
         {
-          "id": "shopify-design-womens-short-sleeve-dress-made-in-usa-1",
-          "antes": "Women's Dazmond Short Diamond Dress · Negro",
-          "despues": "Women's Dazmond Short Diamond Dress · Black",
-          "via": "diccionario"
+          "id": "shopify-design-womens-seamless-bramade-in-usa",
+          "antes": "Essential black seamless bra · Negro",
+          "despues": "Essential seamless bra · Negro",
+          "via": "ia"
         }
       ],
       "name_es": [],
@@ -35,13 +35,49 @@
       "desc_es": [],
       "color": [
         {
-          "id": "interestprint-design-lace-trim-thong-9",
+          "id": "interestprint-design-spaghetti-strap-tank-top",
           "antes": "white",
           "despues": "EN White / ES Blanco",
           "via": "diccionario"
         },
         {
-          "id": "interestprint-design-short-sleeve-ruffle-hem-dress",
+          "id": "interestprint-design-mens-long-sleeve-flap-pocket-shirt-8",
+          "antes": "white",
+          "despues": "EN White / ES Blanco",
+          "via": "diccionario"
+        },
+        {
+          "id": "interestprint-design-3-4-sleeve-jumpsuit-3",
+          "antes": "white",
+          "despues": "EN White / ES Blanco",
+          "via": "diccionario"
+        },
+        {
+          "id": "interestprint-design-all-over-print-midi-skirt-10",
+          "antes": "white",
+          "despues": "EN White / ES Blanco",
+          "via": "diccionario"
+        },
+        {
+          "id": "interestprint-design-womens-long-sleeve-top-skirt-set-5",
+          "antes": "white",
+          "despues": "EN White / ES Blanco",
+          "via": "diccionario"
+        },
+        {
+          "id": "interestprint-design-sleeveless-high-low-hem-dress-4",
+          "antes": "white",
+          "despues": "EN White / ES Blanco",
+          "via": "diccionario"
+        },
+        {
+          "id": "interestprint-design-womens-long-sleeve-1-4-zip-quick-dry-shirt",
+          "antes": "white",
+          "despues": "EN White / ES Blanco",
+          "via": "diccionario"
+        },
+        {
+          "id": "interestprint-design-womens-sleeveless-v-neck-belted-dress-6",
           "antes": "white",
           "despues": "EN White / ES Blanco",
           "via": "diccionario"
@@ -49,9 +85,9 @@
       ]
     },
     "rechazados_por_campo": {
-      "name_es": 3,
+      "name_en": 1,
       "desc_es": 2,
-      "name_en": 1
+      "name_es": 2
     }
   },
   "historico": [
@@ -222,11 +258,32 @@
       "rechazados": 6,
       "no_cambiados_por_repetir_nombre": 0,
       "fecha": "2026-12-16"
+    },
+    {
+      "piezas_revisadas": 932,
+      "piezas_con_mezcla_antes": 6,
+      "piezas_con_mezcla_despues": 6,
+      "name_en_con_espanol_antes": 2,
+      "name_en_con_espanol_despues": 2,
+      "name_es_con_ingles_antes": 2,
+      "name_es_con_ingles_despues": 2,
+      "desc_en_con_espanol_antes": 0,
+      "desc_en_con_espanol_despues": 0,
+      "desc_es_con_ingles_antes": 2,
+      "desc_es_con_ingles_despues": 2,
+      "colores_sin_idioma_antes": 1,
+      "colores_sin_idioma_despues": 0,
+      "campos_corregidos": 11,
+      "corregidos_con_ia": 1,
+      "sin_respuesta_ia": 0,
+      "rechazados": 5,
+      "no_cambiados_por_repetir_nombre": 2,
+      "fecha": "2026-12-17"
     }
   ],
   "contadores": {
-    "total_campos_corregidos": 1146,
-    "vueltas": 8
+    "total_campos_corregidos": 1157,
+    "vueltas": 9
   },
   "completo": true
 }
