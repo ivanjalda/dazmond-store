@@ -80,7 +80,8 @@
     "2026-12-16-1",
     "2026-12-16-13",
     "2026-12-16-22",
-    "2026-12-17-13"
+    "2026-12-17-13",
+    "2026-12-17-16"
   ],
   "used": [
     "printful-345759651",
@@ -317,7 +318,10 @@
     "interestprint-design-mens-double-breasted-coat-4",
     "printful-348134135-birch",
     "shopify-zapatillas-de-cana-alta-dazmond-art-negro",
-    "printful-388766136"
+    "printful-388766136",
+    "printful-388854972",
+    "printful-353289556",
+    "printful-359396971-violet"
   ],
   "log": [
     {
@@ -1139,8 +1143,18 @@
       ],
       "instagram_error": "{\"error\":{\"message\":\"Error validating access token: Sessions for the user are not allowed because the user is not a confirmed user.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":464,\"fbtrace_id\":\"AVCNQNbA7gjGCyj_AELZ2QD\"}}",
       "facebook_error": "{\"error\":{\"message\":\"Error validating access token: Sessions for the user are not allowed because the user is not a confirmed user.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":464,\"fbtrace_id\":\"AdxQdt26yPmWdmJ8QlpSLT8\"}}"
+    },
+    {
+      "slot": "2026-12-17-16",
+      "ids": [
+        "printful-388854972",
+        "printful-353289556",
+        "printful-359396971-violet"
+      ],
+      "instagram_error": "{\"error\":{\"message\":\"Error validating access token: Sessions for the user are not allowed because the user is not a confirmed user.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":464,\"fbtrace_id\":\"A14Lc7ez8LX4PB14fi-qpqU\"}}",
+      "facebook_error": "{\"error\":{\"message\":\"Error validating access token: Sessions for the user are not allowed because the user is not a confirmed user.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":464,\"fbtrace_id\":\"A2w63jJSj4cFK46b9eF1K9l\"}}"
     }
   ],
-  "last_ts": 1797513121.0309215,
+  "last_ts": 1797525996.2629898,
   "last_err": "instagram_error: {\"error\":{\"message\":\"Error validating access token: Sessions for the user are not allowed because the user is not a confirmed user.\",\"code\":190,\"type\"; facebook_error: {\"error\":{\"message\":\"Error validating access token: Sessions for the user are not allowed because the user is not a confirmed user.\",\"type\":\"OAuthExce"
 }

@@ -89,17 +89,19 @@
       }
     },
     "2026-12-17": {
-      "firmadas": 1,
+      "firmadas": 4,
       "fallos": 0,
       "con_velo": 0,
       "esquinas": {
-        "tr": 1
+        "tr": 3,
+        "br": 1
       },
       "versiones": {
-        "claro": 1
+        "claro": 3,
+        "oscuro": 1
       }
     }
   },
-  "total_firmadas": 94,
+  "total_firmadas": 97,
   "actualizado": "2026-12-17"
 }

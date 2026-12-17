@@ -1,15 +1,15 @@
 {
   "key": "",
   "owner": "891c8a9d330d7ced174a2a53929b4b26e365eca63e3fd0649e6c10ab07123735",
-  "updated": "2026-12-17 15:03 UTC",
+  "updated": "2026-12-17 16:03 UTC",
   "totals": {
     "catalogo": 2843,
-    "a_la_vista": 906,
-    "disenos_a_la_vista": 579,
-    "ocultos": 1937,
+    "a_la_vista": 905,
+    "disenos_a_la_vista": 578,
+    "ocultos": 1938,
     "ia_revisados": 2759,
     "ia_pendientes": 0,
-    "con_boton_de_pago": 906,
+    "con_boton_de_pago": 905,
     "sin_boton_de_pago": 0,
     "seccion_dudosa": 0,
     "ventas_30_dias": 0,
@@ -17,9 +17,9 @@
     "fotos_de_campana": 0
   },
   "reasons": {
-    "Oculto": 275,
+    "Oculto": 274,
     "Vigilante": 2,
-    "Archivado": 760,
+    "Archivado": 762,
     "Ya no está en el proveedor": 100,
     "No es un producto (venía de Shopify)": 1,
     "Lo quitaste tú (AGOTADO)": 799
@@ -34,8 +34,8 @@
       "ocultos": 952
     },
     "InterestPrint": {
-      "visibles": 70,
-      "ocultos": 387
+      "visibles": 69,
+      "ocultos": 388
     },
     "Printful": {
       "visibles": 579,
@@ -1074,15 +1074,6 @@
       "img": "assets/products/shop/60252b8ddb31f1c305d5.jpg",
       "c": "mujer/vestidos-monos-petos",
       "pr": 24.99,
-      "why": "Oculto"
-    },
-    {
-      "id": "interestprint-design-all-over-print-midi-skirt-13",
-      "n": "Falda Midi Estampada Caution · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/bc28b0ec9c5a44ea22d2.jpg",
-      "c": "mujer/falda",
-      "pr": 23.99,
       "why": "Oculto"
     },
     {
@@ -2775,7 +2766,7 @@
       "img": "https://images-api.printify.com/mockup/6b233f07e306bea5f2055dd7/25459/98502/house-seal-iii-crewneck.jpg?camera_label=front",
       "c": "hombre/chandal-sudaderas",
       "pr": 45.99,
-      "why": "Archivado: revision"
+      "why": "Archivado: calidad"
     },
     {
       "id": "printify-6b23284f3bfb620f7102dacf",
@@ -8266,6 +8257,24 @@
       "c": "mujer/falda",
       "pr": 23.99,
       "why": "Archivado: calidad"
+    },
+    {
+      "id": "interestprint-design-all-over-print-midi-skirt-12",
+      "n": "Falda Midi Estampada Caution · Blanco",
+      "s": "InterestPrint",
+      "img": "assets/products/shop/c41da6a8d023888db7e7.jpg",
+      "c": "mujer/falda",
+      "pr": 23.99,
+      "why": "Archivado: calidad"
+    },
+    {
+      "id": "interestprint-design-all-over-print-midi-skirt-13",
+      "n": "Falda Midi Estampada Caution · Blanco",
+      "s": "InterestPrint",
+      "img": "assets/products/shop/bc28b0ec9c5a44ea22d2.jpg",
+      "c": "mujer/falda",
+      "pr": 23.99,
+      "why": "Archivado: imagen"
     },
     {
       "id": "interestprint-design-all-over-print-midi-skirt-14",
@@ -17617,17 +17626,16 @@
     "CSV leído: telegram.csv",
     "Printify: 254 piezas leídas",
     "Printful: 769 piezas (0 actualizadas ahora)",
-    "⏱ lectura de proveedores: 24 s",
-    "Productos en catálogo: 2843 · a la vista: 908 · archivados: 1660",
+    "⏱ lectura de proveedores: 27 s",
+    "Productos en catálogo: 2843 · a la vista: 907 · archivados: 1662",
     "⏱ catálogo, precios y limpieza: 0 s",
     "Stripe: ventas leídas de 0 productos",
     "Firebase: visitas leídas de 2675 piezas",
-    "⏱ ventas, visitas y cupones: 3 s",
+    "⏱ ventas, visitas y cupones: 5 s",
     "Campaña activa: gala-invierno · 510 ofertas · 24 regalos",
     "⏱ revisión con IA: 0 s",
     "⏱ vigilante: 0 s",
     "⏱ estudio de fotos: 0 s",
-    "Stripe: 1 productos con enlace de pago nuevo en esta hora",
     "⏱ enlaces de pago: 0 s",
     "Cambio actualizado: 1 USD = 0.9336 EUR",
     "Listo."
