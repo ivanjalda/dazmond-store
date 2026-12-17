@@ -1,20 +1,19 @@
 {
  "estado": "aviso",
- "resumen": "5 enlaces internos rotos en (raíz)",
+ "resumen": "4 enlaces internos rotos en (raíz)",
  "acciones": [
   "Corregir o quitar los enlaces que apuntan a páginas que no existen"
  ],
  "muestra": [
-  "404.html -> /p/shopify-design-women-s-long-sleeve-v-neck-ruffle-mini-dress-13/",
   "index.html -> /collections/shirts-women/",
   "index.html -> /collections/shorts-women/",
   "index.html -> /collections/white-polos-men/",
   "index.html -> /collections/gray-polos-men/"
  ],
- "n": 5,
+ "n": 4,
  "segundos": 0.0,
  "rol": "Ingeniería Web",
  "motor": "enlaces_rotos_raiz",
- "fecha": "2026-12-16",
+ "fecha": "2026-12-17",
  "firma": "— Equipo de Motores · DAZMOND & Co., Ingeniería Web"
 }

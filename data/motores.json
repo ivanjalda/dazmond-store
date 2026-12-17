@@ -1,7 +1,7 @@
 {
  "marca": "DAZMOND & Co.",
- "generado": "2026-12-16T17:02:28.945348+00:00",
- "total": 24,
+ "generado": "2026-12-17T08:34:52.118041+00:00",
+ "total": 36,
  "tope": 200,
  "motores": [
   {
@@ -113,6 +113,96 @@
    "creado": "2026-12-16"
   },
   {
+   "id": "enlaces_rotos_find",
+   "rol": "Ingeniería Web",
+   "desc": "Enlaces internos rotos en la sección find",
+   "fuente": "HTML del sitio",
+   "freq": "diaria",
+   "modulo": "m_enlaces_rotos_find",
+   "creado": "2026-12-17"
+  },
+  {
+   "id": "enlaces_rotos_gifts",
+   "rol": "Ingeniería Web",
+   "desc": "Enlaces internos rotos en la sección gifts",
+   "fuente": "HTML del sitio",
+   "freq": "diaria",
+   "modulo": "m_enlaces_rotos_gifts",
+   "creado": "2026-12-17"
+  },
+  {
+   "id": "enlaces_rotos_guia_de_estilo",
+   "rol": "Ingeniería Web",
+   "desc": "Enlaces internos rotos en la sección guia-de-estilo",
+   "fuente": "HTML del sitio",
+   "freq": "diaria",
+   "modulo": "m_enlaces_rotos_guia_de_estilo",
+   "creado": "2026-12-17"
+  },
+  {
+   "id": "enlaces_rotos_journal",
+   "rol": "Ingeniería Web",
+   "desc": "Enlaces internos rotos en la sección journal",
+   "fuente": "HTML del sitio",
+   "freq": "diaria",
+   "modulo": "m_enlaces_rotos_journal",
+   "creado": "2026-12-17"
+  },
+  {
+   "id": "enlaces_rotos_new",
+   "rol": "Ingeniería Web",
+   "desc": "Enlaces internos rotos en la sección new",
+   "fuente": "HTML del sitio",
+   "freq": "diaria",
+   "modulo": "m_enlaces_rotos_new",
+   "creado": "2026-12-17"
+  },
+  {
+   "id": "enlaces_rotos_novedades",
+   "rol": "Ingeniería Web",
+   "desc": "Enlaces internos rotos en la sección novedades",
+   "fuente": "HTML del sitio",
+   "freq": "diaria",
+   "modulo": "m_enlaces_rotos_novedades",
+   "creado": "2026-12-17"
+  },
+  {
+   "id": "enlaces_rotos_p",
+   "rol": "Ingeniería Web",
+   "desc": "Enlaces internos rotos en la sección p",
+   "fuente": "HTML del sitio",
+   "freq": "diaria",
+   "modulo": "m_enlaces_rotos_p",
+   "creado": "2026-12-17"
+  },
+  {
+   "id": "enlaces_rotos_panel",
+   "rol": "Ingeniería Web",
+   "desc": "Enlaces internos rotos en la sección panel",
+   "fuente": "HTML del sitio",
+   "freq": "diaria",
+   "modulo": "m_enlaces_rotos_panel",
+   "creado": "2026-12-17"
+  },
+  {
+   "id": "enlaces_rotos_policies",
+   "rol": "Ingeniería Web",
+   "desc": "Enlaces internos rotos en la sección policies",
+   "fuente": "HTML del sitio",
+   "freq": "diaria",
+   "modulo": "m_enlaces_rotos_policies",
+   "creado": "2026-12-17"
+  },
+  {
+   "id": "enlaces_rotos_preguntas",
+   "rol": "Ingeniería Web",
+   "desc": "Enlaces internos rotos en la sección preguntas",
+   "fuente": "HTML del sitio",
+   "freq": "diaria",
+   "modulo": "m_enlaces_rotos_preguntas",
+   "creado": "2026-12-17"
+  },
+  {
    "id": "enlaces_rotos_raiz",
    "rol": "Ingeniería Web",
    "desc": "Enlaces internos rotos en la sección (raíz)",
@@ -120,6 +210,24 @@
    "freq": "diaria",
    "modulo": "m_enlaces_rotos_raiz",
    "creado": "2026-12-16"
+  },
+  {
+   "id": "enlaces_rotos_regalos",
+   "rol": "Ingeniería Web",
+   "desc": "Enlaces internos rotos en la sección regalos",
+   "fuente": "HTML del sitio",
+   "freq": "diaria",
+   "modulo": "m_enlaces_rotos_regalos",
+   "creado": "2026-12-17"
+  },
+  {
+   "id": "enlaces_rotos_seleccion",
+   "rol": "Ingeniería Web",
+   "desc": "Enlaces internos rotos en la sección seleccion",
+   "fuente": "HTML del sitio",
+   "freq": "diaria",
+   "modulo": "m_enlaces_rotos_seleccion",
+   "creado": "2026-12-17"
   },
   {
    "id": "favicon",
@@ -221,5 +329,5 @@
    "creado": "2026-12-16"
   }
  ],
- "ultima_pasada": "2026-12-16"
+ "ultima_pasada": "2026-12-17"
 }
