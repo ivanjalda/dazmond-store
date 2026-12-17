@@ -20,7 +20,7 @@
     "tasa_clic_a_venta": null,
     "intentos_sin_talla": 0,
     "dias_con_datos": 12,
-    "robots_30d": 916
+    "robots_30d": 935
   },
   "global_hoy": {
     "visitantes": 0,
@@ -59,12 +59,6 @@
       "ventas_30d": 0,
       "tasa_clic": 0.0
     },
-    "decor": {
-      "vistas": 5,
-      "clics_comprar": 0,
-      "ventas_30d": 0,
-      "tasa_clic": 0.0
-    },
     "mujer/bolsos-carteras": {
       "vistas": 10,
       "clics_comprar": 0,
@@ -91,6 +85,12 @@
     },
     "hombre/camiseta": {
       "vistas": 3,
+      "clics_comprar": 0,
+      "ventas_30d": 0,
+      "tasa_clic": 0.0
+    },
+    "decor": {
+      "vistas": 5,
       "clics_comprar": 0,
       "ventas_30d": 0,
       "tasa_clic": 0.0
@@ -153,18 +153,6 @@
       "clics_comprar": 0,
       "ventas_30d": 0,
       "vistas_7d": 0,
-      "clics_7d": 0,
-      "tasa_clic": 0.0,
-      "tasa_compra": null
-    },
-    "printful-350210408": {
-      "nombre": "Zapatilla Slip-On Grace Glide",
-      "seccion": "decor",
-      "vistas": 1,
-      "carritos": 0,
-      "clics_comprar": 0,
-      "ventas_30d": 0,
-      "vistas_7d": 1,
       "clics_7d": 0,
       "tasa_clic": 0.0,
       "tasa_compra": null
@@ -421,6 +409,18 @@
       "tasa_clic": 0.0,
       "tasa_compra": null
     },
+    "printful-350210408": {
+      "nombre": "Zapatilla Slip-On Grace Glide",
+      "seccion": "decor",
+      "vistas": 1,
+      "carritos": 0,
+      "clics_comprar": 0,
+      "ventas_30d": 0,
+      "vistas_7d": 1,
+      "clics_7d": 0,
+      "tasa_clic": 0.0,
+      "tasa_compra": null
+    },
     "printful-387730756": {
       "nombre": "Vestido Midi Estampado DAZ",
       "seccion": "mujer/vestidos-monos-petos",
@@ -447,7 +447,7 @@
     }
   },
   "claves_ambiguas": 201,
-  "actualizado": "2026-12-17 08:17 UTC",
+  "actualizado": "2026-12-17 09:10 UTC",
   "fecha": "2026-12-17",
   "alerta_pago": {
     "ultimo_aviso": "",
@@ -829,7 +829,7 @@
       "pagar": 0,
       "intentos": 0,
       "prod": {},
-      "robots": 67
+      "robots": 86
     }
   ]
 }
