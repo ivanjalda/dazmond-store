@@ -79,7 +79,8 @@
     "2026-12-15-22",
     "2026-12-16-1",
     "2026-12-16-13",
-    "2026-12-16-22"
+    "2026-12-16-22",
+    "2026-12-17-13"
   ],
   "used": [
     "printful-345759651",
@@ -315,7 +316,8 @@
     "printful-350347768-grill",
     "interestprint-design-mens-double-breasted-coat-4",
     "printful-348134135-birch",
-    "shopify-zapatillas-de-cana-alta-dazmond-art-negro"
+    "shopify-zapatillas-de-cana-alta-dazmond-art-negro",
+    "printful-388766136"
   ],
   "log": [
     {
@@ -1129,8 +1131,16 @@
       ],
       "instagram_error": "{\"error\":{\"message\":\"Error validating access token: Sessions for the user are not allowed because the user is not a confirmed user.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":464,\"fbtrace_id\":\"AfS2j0LMAU0N1S-zi546KdQ\"}}",
       "facebook_error": "{\"error\":{\"message\":\"Error validating access token: Sessions for the user are not allowed because the user is not a confirmed user.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":464,\"fbtrace_id\":\"AtRRRHlRkEfqa1qDbR3kyHI\"}}"
+    },
+    {
+      "slot": "2026-12-17-13",
+      "ids": [
+        "printful-388766136"
+      ],
+      "instagram_error": "{\"error\":{\"message\":\"Error validating access token: Sessions for the user are not allowed because the user is not a confirmed user.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":464,\"fbtrace_id\":\"AVCNQNbA7gjGCyj_AELZ2QD\"}}",
+      "facebook_error": "{\"error\":{\"message\":\"Error validating access token: Sessions for the user are not allowed because the user is not a confirmed user.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":464,\"fbtrace_id\":\"AdxQdt26yPmWdmJ8QlpSLT8\"}}"
     }
   ],
-  "last_ts": 1797460376.626513,
+  "last_ts": 1797513121.0309215,
   "last_err": "instagram_error: {\"error\":{\"message\":\"Error validating access token: Sessions for the user are not allowed because the user is not a confirmed user.\",\"code\":190,\"type\"; facebook_error: {\"error\":{\"message\":\"Error validating access token: Sessions for the user are not allowed because the user is not a confirmed user.\",\"type\":\"OAuthExce"
 }

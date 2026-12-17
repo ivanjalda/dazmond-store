@@ -1,11 +1,11 @@
 {
-  "actualizado": "2026-12-17 12:17 UTC",
+  "actualizado": "2026-12-17 13:12 UTC",
   "desde": "20261205",
   "hoy": {
-    "visitantes": 0,
-    "visitantes_nuevos": 0,
-    "sesiones": 0,
-    "paginas": 0,
+    "visitantes": 1,
+    "visitantes_nuevos": 1,
+    "sesiones": 1,
+    "paginas": 1,
     "fichas": 0,
     "carritos": 0,
     "pagar_web": 0,
@@ -13,19 +13,27 @@
     "sesiones_con_ficha": 0,
     "sesiones_con_carrito": 0,
     "sesiones_con_pagar": 0,
-    "procedencia": {},
-    "dispositivo": {},
-    "idioma": {},
-    "zona_horaria": {},
+    "procedencia": {
+      "directo": 1
+    },
+    "dispositivo": {
+      "ordenador": 1
+    },
+    "idioma": {
+      "en": 1
+    },
+    "zona_horaria": {
+      "America/New_York": 1
+    },
     "productos_mas_vistos": [],
     "productos_en_carrito": [],
     "productos_a_pagar": []
   },
   "ultimos_7_dias": {
-    "visitantes": 38,
-    "visitantes_nuevos": 38,
-    "sesiones": 38,
-    "paginas": 42,
+    "visitantes": 39,
+    "visitantes_nuevos": 39,
+    "sesiones": 39,
+    "paginas": 43,
     "fichas": 1,
     "carritos": 0,
     "pagar_web": 0,
@@ -34,19 +42,19 @@
     "sesiones_con_carrito": 0,
     "sesiones_con_pagar": 0,
     "procedencia": {
-      "directo": 31,
+      "directo": 32,
       "facebook": 5,
       "google": 2
     },
     "dispositivo": {
-      "ordenador": 32,
+      "ordenador": 33,
       "movil": 6
     },
     "idioma": {
-      "en": 38
+      "en": 39
     },
     "zona_horaria": {
-      "America/New_York": 27,
+      "America/New_York": 28,
       "America/Los_Angeles": 6,
       "UTC": 5
     },

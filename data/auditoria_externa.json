@@ -1,10 +1,10 @@
 {
   "fecha": "2026-12-17",
   "totales": {
-    "productos_a_la_venta": 904,
-    "articulos_catalogo_en": 5909,
-    "articulos_catalogo_es": 5909,
-    "productos_con_error_grave": 465,
+    "productos_a_la_venta": 893,
+    "articulos_catalogo_en": 5825,
+    "articulos_catalogo_es": 5825,
+    "productos_con_error_grave": 456,
     "excluidos_del_catalogo": 0,
     "tipos_de_error_grave": 2,
     "tipos_de_aviso": 1
@@ -47,8 +47,8 @@
     },
     "precio_distinto": {
       "gravedad": "grave",
-      "articulos": 6172,
-      "productos": 464,
+      "articulos": 6040,
+      "productos": 455,
       "ids": [
         "printful-357300009-black",
         "printful-357300009-white",
@@ -78,9 +78,6 @@
         "printful-388090129-washed-maroon",
         "printful-400730106",
         "printful-337184187-faded-black",
-        "printful-337647274-black",
-        "printful-337647274-dusty-rose",
-        "printful-337647274-white",
         "printful-348134135-camel",
         "printful-348134135-navy",
         "printful-353943023-faded-black",
@@ -99,7 +96,10 @@
         "printful-350906743",
         "printful-350906812",
         "printful-350911800",
-        "printful-350911919"
+        "printful-350911919",
+        "printful-350911993",
+        "printful-350912065",
+        "printful-350912162"
       ],
       "ejemplos": [
         {
@@ -182,5 +182,5 @@
     "problemas": []
   },
   "excluir_feed": [],
-  "nota": "Demasiados productos con error grave a la vez (465): parece un fallo del generador, no se retira nada del catálogo hasta revisarlo."
+  "nota": "Demasiados productos con error grave a la vez (456): parece un fallo del generador, no se retira nada del catálogo hasta revisarlo."
 }

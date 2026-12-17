@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17 12:17 UTC",
+  "actualizado": "2026-12-17 13:12 UTC",
   "resumen": {
     "ok": 4,
     "bloqueado": 3,
@@ -30,29 +30,29 @@
     },
     "catalogo_google": {
       "estado": "ok",
-      "detalle": "Catálogo publicado con 5909 artículos por idioma; Google lee el mismo archivo. La auditoría (2026-12-17) dejó 0 fuera por errores graves.",
+      "detalle": "Catálogo publicado con 5825 artículos por idioma; Google lee el mismo archivo. La auditoría (2026-12-17) dejó 0 fuera por errores graves.",
       "solucion": "",
-      "desde": "2026-12-17T12:17Z",
-      "_huella": "c34d8cc51f9a5f93|69057e9142527e05",
-      "_cambio": "2026-12-17T12:17Z",
+      "desde": "2026-12-17T13:12Z",
+      "_huella": "019acef8e8d8f573|e7c2a457fae49706",
+      "_cambio": "2026-12-17T13:12Z",
       "nombre": "Catálogo de Google",
       "aviso": {}
     },
     "catalogo_bing": {
       "estado": "ok",
-      "detalle": "Catálogo publicado con 5909 artículos por idioma; Bing lee el mismo archivo. La auditoría (2026-12-17) dejó 0 fuera por errores graves.",
+      "detalle": "Catálogo publicado con 5825 artículos por idioma; Bing lee el mismo archivo. La auditoría (2026-12-17) dejó 0 fuera por errores graves.",
       "solucion": "",
-      "desde": "2026-12-17T12:17Z",
-      "_huella": "c34d8cc51f9a5f93|69057e9142527e05",
-      "_cambio": "2026-12-17T12:17Z",
+      "desde": "2026-12-17T13:12Z",
+      "_huella": "019acef8e8d8f573|e7c2a457fae49706",
+      "_cambio": "2026-12-17T13:12Z",
       "nombre": "Catálogo de Bing",
       "aviso": {}
     },
     "indexnow": {
       "estado": "ok",
-      "detalle": "Último aviso correcto el 16/12 (1315 páginas).",
+      "detalle": "Último aviso correcto el 17/12 (1180 páginas).",
       "solucion": "",
-      "desde": "2026-12-16T00:00Z",
+      "desde": "2026-12-17T00:00Z",
       "nombre": "Aviso a buscadores (IndexNow)",
       "aviso": {}
     },
@@ -66,9 +66,9 @@
     },
     "enlaces_pago": {
       "estado": "bloqueado",
-      "detalle": "6 enlaces de pago con problema.",
+      "detalle": "20 enlaces de pago con problema.",
       "solucion": "Arreglar un enlace de pago necesita tu permiso: dime «arregla los enlaces» y te explico cuáles son.",
-      "desde": "2026-12-16T15:59Z",
+      "desde": "2026-12-17T11:41Z",
       "nombre": "Enlaces de pago",
       "aviso": {
         "bloqueo_avisado": true,
