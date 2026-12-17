@@ -1,10 +1,10 @@
 {
   "fecha": "2026-12-17",
   "totales": {
-    "productos_a_la_venta": 913,
-    "articulos_catalogo_en": 5956,
-    "articulos_catalogo_es": 5956,
-    "productos_con_error_grave": 473,
+    "productos_a_la_venta": 907,
+    "articulos_catalogo_en": 5927,
+    "articulos_catalogo_es": 5927,
+    "productos_con_error_grave": 467,
     "excluidos_del_catalogo": 0,
     "tipos_de_error_grave": 2,
     "tipos_de_aviso": 1
@@ -47,8 +47,8 @@
     },
     "precio_distinto": {
       "gravedad": "grave",
-      "articulos": 6256,
-      "productos": 472,
+      "articulos": 6196,
+      "productos": 466,
       "ids": [
         "printful-357300009-black",
         "printful-357300009-white",
@@ -61,15 +61,9 @@
         "printful-353935974-black-heather",
         "printful-351975513-artichoke",
         "printful-351975513-black",
-        "printful-351513427",
-        "printful-351514660",
-        "printful-351528219",
         "printful-351972560",
-        "printful-397235572-white-baby-blue",
         "printful-397235572-white-black",
         "printful-397235572-white-pink",
-        "printful-397235572-white-red",
-        "printful-397235572-white-true-royal",
         "printful-353946987-emerald-triblend",
         "printful-353946987-mustard-triblend",
         "printful-353946987-solid-black-triblend",
@@ -99,7 +93,13 @@
         "printful-382447883",
         "printful-383320103",
         "printful-389620058-black",
-        "printful-389620058-vintage-black"
+        "printful-389620058-vintage-black",
+        "printful-389620058-vintage-white",
+        "printful-389620568-black",
+        "printful-389620568-vintage-black",
+        "printful-389620568-vintage-white",
+        "printful-350906743",
+        "printful-350906812"
       ],
       "ejemplos": [
         {
@@ -182,5 +182,5 @@
     "problemas": []
   },
   "excluir_feed": [],
-  "nota": "Demasiados productos con error grave a la vez (473): parece un fallo del generador, no se retira nada del catálogo hasta revisarlo."
+  "nota": "Demasiados productos con error grave a la vez (467): parece un fallo del generador, no se retira nada del catálogo hasta revisarlo."
 }
