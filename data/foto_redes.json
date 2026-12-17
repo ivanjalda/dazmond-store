@@ -1358,6 +1358,34 @@
       "puntos": 8.6,
       "fecha": "2026-12-17"
     },
+    "https://dazmond.com/assets/products/shop/4d29203e918fd3bd5f77.jpg": {
+      "ok": true,
+      "tipo": "foto_prenda_puesta",
+      "motivo": "Es una fotografía profesional de alta calidad con iluminación experta y texturas reales sobre un modelo.",
+      "puntos": 10.0,
+      "fecha": "2026-12-17"
+    },
+    "https://dazmond.com/assets/products/shop/07dab56546cbd7dfbcdf.jpg": {
+      "ok": true,
+      "tipo": "foto_prenda_puesta",
+      "motivo": "La imagen presenta una iluminación profesional y una composición de alta calidad que parece una fotografía real de moda.",
+      "puntos": 9.0,
+      "fecha": "2026-12-17"
+    },
+    "https://dazmond.com/assets/products/shop/8adc20f87271410d45e4.jpg": {
+      "ok": true,
+      "tipo": "foto_prenda_puesta",
+      "motivo": "La imagen muestra una fotografía profesional de alta calidad con iluminación natural y texturas realistas.",
+      "puntos": 9.0,
+      "fecha": "2026-12-17"
+    },
+    "https://dazmond.com/assets/products/shop/6bfce1b56716836deb8f.jpg": {
+      "ok": true,
+      "tipo": "foto_prenda_puesta",
+      "motivo": "La imagen presenta una composición profesional y realista de una prenda puesta, aunque muestra ligeras inconsistencias típicas de la generac",
+      "puntos": 8.4,
+      "fecha": "2026-12-17"
+    },
     "https://files.cdn.printful.com/files/e96/e96d695d167a022538c4981d9196ccae_preview.png": {
       "ok": true,
       "tipo": "foto_prenda_puesta",
@@ -8178,24 +8206,24 @@
       "puntos": 2.0,
       "fecha": "2026-12-17"
     },
+    "https://files.cdn.printful.com/files/cfe/cfe914da0bac6d8eb4d7276498604219_preview.png": {
+      "ok": false,
+      "tipo": "mockup_digital",
+      "motivo": "Es una plantilla de sudadera digital con un diseño pegado en el pecho sobre fondo blanco liso.",
+      "puntos": 3.4,
+      "fecha": "2026-12-17"
+    },
     "https://files.cdn.printful.com/files/7c1/7c1a9a167b5d02f07f9ebff28ff0dd9c_preview.png": {
       "ok": false,
       "tipo": "mockup_digital",
-      "motivo": "Es una sudadera verde presentada sobre un fondo blanco con un diseño superpuesto claramente generado por plantilla digital.",
-      "puntos": 3.4,
+      "motivo": "Es un mockup digital evidente con una textura de tela artificial y falta de sombras naturales.",
+      "puntos": 2.6,
       "fecha": "2026-12-17"
     },
     "https://files.cdn.printful.com/files/aed/aed44fe5ec2c5ce311f770ba15f70c9d_preview.png": {
       "ok": false,
       "tipo": "mockup_digital",
       "motivo": "Es un mockup digital estándar con una textura de tela artificial y falta de sombras naturales realistas.",
-      "puntos": 2.6,
-      "fecha": "2026-12-17"
-    },
-    "https://files.cdn.printful.com/files/cfe/cfe914da0bac6d8eb4d7276498604219_preview.png": {
-      "ok": false,
-      "tipo": "mockup_digital",
-      "motivo": "Es un mockup digital evidente con una textura de tela artificial y falta de sombras naturales realistas.",
       "puntos": 2.6,
       "fecha": "2026-12-17"
     },
@@ -8378,6 +8406,13 @@
       "ok": false,
       "tipo": "mockup_digital",
       "motivo": "Es un render digital evidente con un diseño aplicado artificialmente sobre una plantilla de maleta.",
+      "puntos": 2.0,
+      "fecha": "2026-12-17"
+    },
+    "https://files.cdn.printful.com/files/7d7/7d7492ab4d3a462d4ef5645fd8a8f01d_preview.png": {
+      "ok": false,
+      "tipo": "mockup_digital",
+      "motivo": "Es un mockup digital evidente con un patrón repetitivo artificial y falta de texturas reales.",
       "puntos": 2.0,
       "fecha": "2026-12-17"
     }
@@ -14356,9 +14391,29 @@
       ],
       "fecha": "2026-12-17"
     },
+    "printful-368696860-team-red": {
+      "estado": "sin_foto",
+      "motivo": "Es una plantilla de sudadera digital con un diseño pegado en el pecho ",
+      "fotos": [
+        "https://files.cdn.printful.com/files/cfe/cfe914da0bac6d8eb4d7276498604219_preview.png"
+      ],
+      "fecha": "2026-12-17"
+    },
+    "shopify-seamless-pattern-black-silhouette-of-a-pirate-in-a-hat-and-with-a-sword-1089988487-jpg-mens-blazer-model-h64": {
+      "estado": "ok",
+      "elegida": "https://dazmond.com/assets/products/shop/4d29203e918fd3bd5f77.jpg",
+      "puntos": 10.0,
+      "fotos": [
+        "https://dazmond.com/assets/products/shop/4d29203e918fd3bd5f77.jpg",
+        "https://dazmond.com/assets/products/shop/07dab56546cbd7dfbcdf.jpg",
+        "https://dazmond.com/assets/products/shop/8adc20f87271410d45e4.jpg",
+        "https://dazmond.com/assets/products/shop/6bfce1b56716836deb8f.jpg"
+      ],
+      "fecha": "2026-12-17"
+    },
     "printful-368696860-forest-green": {
       "estado": "sin_foto",
-      "motivo": "Es una sudadera verde presentada sobre un fondo blanco con un diseño s",
+      "motivo": "Es un mockup digital evidente con una textura de tela artificial y fal",
       "fotos": [
         "https://files.cdn.printful.com/files/7c1/7c1a9a167b5d02f07f9ebff28ff0dd9c_preview.png"
       ],
@@ -14369,14 +14424,6 @@
       "motivo": "Es un mockup digital estándar con una textura de tela artificial y fal",
       "fotos": [
         "https://files.cdn.printful.com/files/aed/aed44fe5ec2c5ce311f770ba15f70c9d_preview.png"
-      ],
-      "fecha": "2026-12-17"
-    },
-    "printful-368696860-team-red": {
-      "estado": "sin_foto",
-      "motivo": "Es un mockup digital evidente con una textura de tela artificial y fal",
-      "fotos": [
-        "https://files.cdn.printful.com/files/cfe/cfe914da0bac6d8eb4d7276498604219_preview.png"
       ],
       "fecha": "2026-12-17"
     },
@@ -14664,20 +14711,20 @@
       "sin_ia": 15
     },
     "2026-12-17": {
-      "miradas": 112,
-      "aprobadas": 5,
-      "rechazadas": 107,
-      "piezas_ok": 5,
+      "miradas": 117,
+      "aprobadas": 9,
+      "rechazadas": 108,
+      "piezas_ok": 6,
       "piezas_sin_foto": 94,
-      "pendientes": 743,
+      "pendientes": 719,
       "sin_ia": 11
     }
   },
   "actualizado": "2026-12-17",
   "resumen": {
-    "aprobadas": 195,
-    "rechazadas": 1002,
-    "piezas_con_foto": 92,
+    "aprobadas": 199,
+    "rechazadas": 1003,
+    "piezas_con_foto": 93,
     "piezas_sin_foto": 608
   }
 }

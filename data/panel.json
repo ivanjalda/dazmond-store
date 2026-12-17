@@ -1,15 +1,15 @@
 {
   "key": "",
   "owner": "891c8a9d330d7ced174a2a53929b4b26e365eca63e3fd0649e6c10ab07123735",
-  "updated": "2026-12-17 18:32 UTC",
+  "updated": "2026-12-17 19:18 UTC",
   "totals": {
     "catalogo": 2843,
-    "a_la_vista": 904,
-    "disenos_a_la_vista": 579,
-    "ocultos": 1939,
+    "a_la_vista": 902,
+    "disenos_a_la_vista": 578,
+    "ocultos": 1941,
     "ia_revisados": 2759,
     "ia_pendientes": 0,
-    "con_boton_de_pago": 904,
+    "con_boton_de_pago": 902,
     "sin_boton_de_pago": 0,
     "seccion_dudosa": 0,
     "ventas_30_dias": 0,
@@ -17,9 +17,9 @@
     "fotos_de_campana": 0
   },
   "reasons": {
-    "Oculto": 273,
+    "Oculto": 269,
     "Vigilante": 2,
-    "Archivado": 764,
+    "Archivado": 770,
     "Ya no está en el proveedor": 100,
     "No es un producto (venía de Shopify)": 1,
     "Lo quitaste tú (AGOTADO)": 799
@@ -30,12 +30,12 @@
       "ocultos": 408
     },
     "Shopify": {
-      "visibles": 171,
-      "ocultos": 954
+      "visibles": 170,
+      "ocultos": 955
     },
     "InterestPrint": {
-      "visibles": 70,
-      "ocultos": 387
+      "visibles": 69,
+      "ocultos": 388
     },
     "Printful": {
       "visibles": 579,
@@ -1077,15 +1077,6 @@
       "why": "Oculto"
     },
     {
-      "id": "interestprint-design-all-over-print-midi-skirt-16",
-      "n": "Falda Midi Estampada Caution · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/b65a3342693499eabaf3.jpg",
-      "c": "mujer/falda",
-      "pr": 23.99,
-      "why": "Oculto"
-    },
-    {
       "id": "interestprint-design-all-over-print-midi-skirt-2",
       "n": "Falda Midi Estampada Caution · Blanco",
       "s": "InterestPrint",
@@ -1371,15 +1362,6 @@
       "img": "https://files.cdn.printful.com/files/dfd/dfd5c84766774a8bebd0e09d528cb721_preview.png",
       "c": "mujer/camisetas-blusas-tops",
       "pr": 32.99,
-      "why": "Oculto"
-    },
-    {
-      "id": "shopify-pattern-pineapple-jpg-womens-all-over-print-hawaiian-shirt-model-t58-2made-in-queens",
-      "n": "Camisa hawaiana calabaza halloween · Amarillo",
-      "s": "Shopify",
-      "img": "assets/products/shop/458d83f5ba389cc5c42e.jpg",
-      "c": "mujer/camisas",
-      "pr": 37.99,
       "why": "Oculto"
     },
     {
@@ -2490,15 +2472,6 @@
       "why": "Oculto"
     },
     {
-      "id": "shopify-mocasines-daz-de-lona-sin-cordones-2",
-      "n": "Mocasines de lona sin cordones · Verde",
-      "s": "Shopify",
-      "img": "assets/products/shop/189b09601e2538acde5e.jpg",
-      "c": "calzado-hombre/zapatillas-hombre",
-      "pr": 177.99,
-      "why": "Oculto"
-    },
-    {
       "id": "shopify-mocasines-daz-de-lona-sin-cordones-3",
       "n": "Mocasines de lona sin cordones · Azul",
       "s": "Shopify",
@@ -2643,15 +2616,6 @@
       "why": "Oculto"
     },
     {
-      "id": "shopify-zapatos-sin-cordones-daz-luxury",
-      "n": "Zapatillas Slip-On DAZ Luxury · Verde Azulado y Blanco",
-      "s": "Shopify",
-      "img": "assets/products/shop/98129a75629205aea980.jpg",
-      "c": "calzado-mujer/zapatillas",
-      "pr": 39.9,
-      "why": "Oculto"
-    },
-    {
       "id": "printify-6b232855d71edbb1440c28cc",
       "n": "Sudadera con Capucha Diamond Seal",
       "s": "Printify",
@@ -2676,7 +2640,7 @@
       "img": "https://images-api.printify.com/mockup/6b233eeb8428d47cae05e2db/32920/98424/diamond-seal-hoodie.jpg?camera_label=front",
       "c": "hombre/chandal-sudaderas",
       "pr": 46.99,
-      "why": "Archivado: calidad"
+      "why": "Archivado: revision"
     },
     {
       "id": "printify-6b233f01e306bea5f2055dd4",
@@ -8277,6 +8241,15 @@
       "why": "Archivado: imagen"
     },
     {
+      "id": "interestprint-design-all-over-print-midi-skirt-15",
+      "n": "Falda Midi Estampada Caution · Blanco",
+      "s": "InterestPrint",
+      "img": "assets/products/shop/9048247e14b66d16dfa1.jpg",
+      "c": "mujer/falda",
+      "pr": 23.99,
+      "why": "Archivado: imagen"
+    },
+    {
       "id": "interestprint-design-all-over-print-midi-skirt-4",
       "n": "Falda Midi Estampada Caution · Blanco",
       "s": "InterestPrint",
@@ -11382,6 +11355,15 @@
       "why": "Archivado: calidad"
     },
     {
+      "id": "shopify-cute-mermaid-underwater-world-jpg-womens-all-over-print-hawaiian-shirt-model-t58-2made-in-queens",
+      "n": "Camisa hawaiana calabaza halloween · Turquoise",
+      "s": "Shopify",
+      "img": "assets/products/shop/be11b088648b5c3dd017.jpg",
+      "c": "mujer/camisas",
+      "pr": 37.99,
+      "why": "Archivado: calidad"
+    },
+    {
       "id": "shopify-estuche-para-pasaporte-de-cuero-sintetico-con-tarjetero-daz-luxury",
       "n": "Estuche para Pasaporte Diamond · Negro",
       "s": "Shopify",
@@ -11548,6 +11530,15 @@
       "n": "Vestido Midi Cinturon Geometrico · Blanco",
       "s": "InterestPrint",
       "img": "assets/products/shop/2358c841fa56282e8fc9.jpg",
+      "c": "mujer/vestidos-monos-petos",
+      "pr": 27.99,
+      "why": "Archivado: calidad"
+    },
+    {
+      "id": "interestprint-design-womens-sleeveless-v-neck-belted-dress-6",
+      "n": "Vestido Midi Cinturon Geometrico · Blanco",
+      "s": "InterestPrint",
+      "img": "assets/products/shop/514e407181d1f9e7edf1.jpg",
       "c": "mujer/vestidos-monos-petos",
       "pr": 27.99,
       "why": "Archivado: calidad"
@@ -12262,6 +12253,15 @@
       "c": "mujer/camisas",
       "pr": 37.99,
       "why": "Archivado: imagen"
+    },
+    {
+      "id": "shopify-vector-doodle-space-seamless-pattern-planets-stars-moon-sun-729832183-jpg-womens-all-over-print-hawaiian-shirt-model-t58-2made-in-queens",
+      "n": "Camisa hawaiana calabaza halloween · Blanco",
+      "s": "Shopify",
+      "img": "assets/products/shop/ad06728e54e1cf3b770f.jpg",
+      "c": "hombre/camisas",
+      "pr": 37.99,
+      "why": "Archivado: calidad"
     },
     {
       "id": "printful-351975513-pine",
@@ -15090,6 +15090,15 @@
       "why": "Archivado: calidad"
     },
     {
+      "id": "shopify-mocasines-daz-de-lona-sin-cordones-2",
+      "n": "Mocasines de lona sin cordones · Verde",
+      "s": "Shopify",
+      "img": "assets/products/shop/189b09601e2538acde5e.jpg",
+      "c": "calzado-hombre/zapatillas-hombre",
+      "pr": 177.99,
+      "why": "Archivado: calidad"
+    },
+    {
       "id": "shopify-mocasines-daz-de-lona-white",
       "n": "Mocasines de lona DAZ Luxury · Blanco",
       "s": "Shopify",
@@ -15205,6 +15214,15 @@
       "c": "calzado-hombre/zapatillas-hombre",
       "pr": 147.99,
       "why": "Archivado: imagen"
+    },
+    {
+      "id": "shopify-zapatos-sin-cordones-daz-luxury",
+      "n": "Zapatillas Slip-On DAZ Luxury · Verde Azulado y Blanco",
+      "s": "Shopify",
+      "img": "assets/products/shop/98129a75629205aea980.jpg",
+      "c": "calzado-mujer/zapatillas",
+      "pr": 39.9,
+      "why": "Archivado: calidad"
     },
     {
       "id": "printify-667f166751b029587d086730",
@@ -17635,12 +17653,12 @@
     "CSV leído: telegram.csv",
     "Printify: 254 piezas leídas",
     "Printful: 769 piezas (0 actualizadas ahora)",
-    "⏱ lectura de proveedores: 26 s",
-    "Productos en catálogo: 2843 · a la vista: 906 · archivados: 1664",
+    "⏱ lectura de proveedores: 28 s",
+    "Productos en catálogo: 2843 · a la vista: 904 · archivados: 1670",
     "⏱ catálogo, precios y limpieza: 0 s",
     "Stripe: ventas leídas de 0 productos",
     "Firebase: visitas leídas de 2675 piezas",
-    "⏱ ventas, visitas y cupones: 7 s",
+    "⏱ ventas, visitas y cupones: 4 s",
     "Campaña activa: gala-invierno · 510 ofertas · 24 regalos",
     "⏱ revisión con IA: 0 s",
     "⏱ vigilante: 0 s",
