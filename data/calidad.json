@@ -959,14 +959,14 @@
       "fecha": "2026-12-17",
       "ok": false,
       "motivo": "La imagen es un render digital plano y no una fotografía de un producto real de lujo."
+    },
+    "printify-6b23286cd71edbb1440c28f4": {
+      "fecha": "2026-12-17",
+      "ok": false,
+      "motivo": "El diseño gráfico carece de la sofisticación y calidad de acabado esperada en una casa de lujo, pareciendo un producto d"
     }
   },
   "log": [
-    {
-      "t": "2026-12-08 23:47",
-      "ok": 0,
-      "no": 0
-    },
     {
       "t": "2026-12-09 00:54",
       "ok": 6,
@@ -1964,6 +1964,11 @@
     },
     {
       "t": "2026-12-17 13:04",
+      "ok": 0,
+      "no": 1
+    },
+    {
+      "t": "2026-12-17 14:04",
       "ok": 0,
       "no": 1
     }

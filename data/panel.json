@@ -1,25 +1,25 @@
 {
   "key": "",
   "owner": "891c8a9d330d7ced174a2a53929b4b26e365eca63e3fd0649e6c10ab07123735",
-  "updated": "2026-12-17 13:03 UTC",
+  "updated": "2026-12-17 14:04 UTC",
   "totals": {
     "catalogo": 2843,
-    "a_la_vista": 910,
-    "disenos_a_la_vista": 580,
-    "ocultos": 1933,
+    "a_la_vista": 907,
+    "disenos_a_la_vista": 579,
+    "ocultos": 1936,
     "ia_revisados": 2759,
     "ia_pendientes": 0,
-    "con_boton_de_pago": 910,
+    "con_boton_de_pago": 907,
     "sin_boton_de_pago": 0,
     "seccion_dudosa": 0,
     "ventas_30_dias": 0,
-    "visitas_30_dias": 3745,
+    "visitas_30_dias": 3746,
     "fotos_de_campana": 0
   },
   "reasons": {
     "Oculto": 275,
     "Vigilante": 2,
-    "Archivado": 756,
+    "Archivado": 759,
     "Ya no está en el proveedor": 100,
     "No es un producto (venía de Shopify)": 1,
     "Lo quitaste tú (AGOTADO)": 799
@@ -38,8 +38,8 @@
       "ocultos": 387
     },
     "Printful": {
-      "visibles": 583,
-      "ocultos": 186
+      "visibles": 580,
+      "ocultos": 189
     }
   },
   "guard": [
@@ -2676,7 +2676,7 @@
       "img": "https://images-api.printify.com/mockup/6b232855d71edbb1440c28cc/32920/98424/diamond-seal-hoodie.jpg?camera_label=front",
       "c": "hombre/chandal-sudaderas",
       "pr": 46.99,
-      "why": "Archivado: revision"
+      "why": "Archivado: calidad"
     },
     {
       "id": "printify-6b232872d71edbb1440c2902",
@@ -12012,6 +12012,33 @@
       "why": "Archivado: imagen"
     },
     {
+      "id": "printful-337647274-black",
+      "n": "Joggers de Ensueño Elite Lounge · Negro",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/c30/c3012d46c33d305ffaa219d786e6e146_preview.png",
+      "c": "hombre/chandal-sudaderas",
+      "pr": 52.99,
+      "why": "Archivado: calidad"
+    },
+    {
+      "id": "printful-337647274-dusty-rose",
+      "n": "Joggers de Ensueño Elite Lounge · Dusty Rose",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/d4a/d4a4dc3c5715c04326a1e1dce4e3d278_preview.png",
+      "c": "mujer/pantalones",
+      "pr": 52.99,
+      "why": "Archivado: calidad"
+    },
+    {
+      "id": "printful-337647274-white",
+      "n": "Joggers de Ensueño Elite Lounge · Blanco",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/d7f/d7ff8986b7e3b3a837776a6893c4e0a5_preview.png",
+      "c": "hombre/chandal-sudaderas",
+      "pr": 52.99,
+      "why": "Archivado: calidad"
+    },
+    {
       "id": "printful-374479157-athletic-heather",
       "n": "Camiseta de Manga Larga Athletic Heather · Athletic Heather",
       "s": "Printful",
@@ -17581,17 +17608,17 @@
     "CSV leído: telegram.csv",
     "Printify: 254 piezas leídas",
     "Printful: 769 piezas (0 actualizadas ahora)",
-    "⏱ lectura de proveedores: 24 s",
-    "Productos en catálogo: 2843 · a la vista: 912 · archivados: 1656",
+    "⏱ lectura de proveedores: 26 s",
+    "Productos en catálogo: 2843 · a la vista: 909 · archivados: 1659",
     "⏱ catálogo, precios y limpieza: 0 s",
     "Stripe: ventas leídas de 0 productos",
     "Firebase: visitas leídas de 2675 piezas",
-    "⏱ ventas, visitas y cupones: 5 s",
-    "Campaña activa: gala-invierno · 514 ofertas · 24 regalos",
+    "⏱ ventas, visitas y cupones: 8 s",
+    "Campaña activa: gala-invierno · 511 ofertas · 24 regalos",
     "⏱ revisión con IA: 0 s",
     "⏱ vigilante: 0 s",
     "⏱ estudio de fotos: 0 s",
-    "Stripe: 2 productos con enlace de pago nuevo en esta hora",
+    "Stripe: 3 productos con enlace de pago nuevo en esta hora",
     "⏱ enlaces de pago: 0 s",
     "Cambio actualizado: 1 USD = 0.9342 EUR",
     "Listo."
