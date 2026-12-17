@@ -939,14 +939,14 @@
       "fecha": "2026-12-17",
       "ok": false,
       "motivo": "El producto presenta un aspecto barato y de baja calidad, no de una marca de lujo"
+    },
+    "printify-6b232872d71edbb1440c2902": {
+      "fecha": "2026-12-17",
+      "ok": false,
+      "motivo": "El diseño es un render digital plano y no una fotografía de un producto físico de lujo."
     }
   },
   "log": [
-    {
-      "t": "2026-12-08 18:47",
-      "ok": 0,
-      "no": 0
-    },
     {
       "t": "2026-12-08 19:48",
       "ok": 0,
@@ -1946,6 +1946,11 @@
       "t": "2026-12-17 07:04",
       "ok": 0,
       "no": 2
+    },
+    {
+      "t": "2026-12-17 08:04",
+      "ok": 0,
+      "no": 1
     }
   ],
   "envios": {},
