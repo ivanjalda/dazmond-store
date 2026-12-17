@@ -1505,42 +1505,42 @@
       "ssl": 66
     },
     {
-      "t": "2026-12-16T18:26",
+      "t": "2026-12-16T19:54",
       "web": true,
       "cat": true,
-      "ms": 144,
+      "ms": 455,
       "lentas": 0,
       "ssl": 66
     },
     {
-      "t": "2026-12-16T21:13",
+      "t": "2026-12-16T22:33",
       "web": true,
       "cat": true,
-      "ms": 143,
+      "ms": 178,
       "lentas": 0,
       "ssl": 66
     },
     {
-      "t": "2026-12-16T23:43",
+      "t": "2026-12-17T01:20",
       "web": true,
       "cat": true,
-      "ms": 105,
-      "lentas": 0,
-      "ssl": 66
-    },
-    {
-      "t": "2026-12-17T02:42",
-      "web": true,
-      "cat": true,
-      "ms": 228,
+      "ms": 106,
       "lentas": 0,
       "ssl": 65
     },
     {
-      "t": "2026-12-17T04:45",
+      "t": "2026-12-17T03:54",
       "web": true,
       "cat": true,
-      "ms": 165,
+      "ms": 123,
+      "lentas": 0,
+      "ssl": 65
+    },
+    {
+      "t": "2026-12-17T05:37",
+      "web": true,
+      "cat": true,
+      "ms": 191,
       "lentas": 0,
       "ssl": 65
     }
@@ -1552,7 +1552,7 @@
     "cat_avisado": false
   },
   "ultima": {
-    "t": "2026-12-17 04:45",
+    "t": "2026-12-17 05:37",
     "web_ok": true,
     "catalogo_ok": true,
     "ssl_dias": 65,
@@ -1562,7 +1562,7 @@
         "n": "portada",
         "ok": true,
         "code": 200,
-        "ms": 45,
+        "ms": 111,
         "motivo": "",
         "lenta": false
       },
@@ -1570,7 +1570,7 @@
         "n": "sitemap",
         "ok": true,
         "code": 200,
-        "ms": 147,
+        "ms": 157,
         "motivo": "",
         "lenta": false
       },
@@ -1578,7 +1578,7 @@
         "n": "tienda",
         "ok": true,
         "code": 200,
-        "ms": 122,
+        "ms": 151,
         "motivo": "",
         "lenta": false
       },
@@ -1586,7 +1586,7 @@
         "n": "ficha",
         "ok": true,
         "code": 200,
-        "ms": 114,
+        "ms": 91,
         "motivo": "",
         "lenta": false
       },
@@ -1594,7 +1594,7 @@
         "n": "catalogo",
         "ok": true,
         "code": 200,
-        "ms": 398,
+        "ms": 445,
         "motivo": "",
         "lenta": false
       }
@@ -1604,6 +1604,6 @@
     "vueltas": 193,
     "disponibilidad_web_pct": 100.0,
     "disponibilidad_catalogo_pct": 100.0,
-    "tiempo_medio_ms": 209
+    "tiempo_medio_ms": 211
   }
 }

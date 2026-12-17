@@ -1,25 +1,25 @@
 {
   "key": "",
   "owner": "891c8a9d330d7ced174a2a53929b4b26e365eca63e3fd0649e6c10ab07123735",
-  "updated": "2026-12-17 04:19 UTC",
+  "updated": "2026-12-17 05:10 UTC",
   "totals": {
     "catalogo": 2843,
-    "a_la_vista": 919,
-    "disenos_a_la_vista": 587,
-    "ocultos": 1924,
+    "a_la_vista": 932,
+    "disenos_a_la_vista": 590,
+    "ocultos": 1911,
     "ia_revisados": 2759,
     "ia_pendientes": 0,
-    "con_boton_de_pago": 919,
+    "con_boton_de_pago": 932,
     "sin_boton_de_pago": 0,
     "seccion_dudosa": 0,
     "ventas_30_dias": 0,
-    "visitas_30_dias": 3685,
+    "visitas_30_dias": 3687,
     "fotos_de_campana": 0
   },
   "reasons": {
-    "Oculto": 287,
+    "Oculto": 288,
     "Vigilante": 2,
-    "Archivado": 735,
+    "Archivado": 721,
     "Ya no está en el proveedor": 100,
     "No es un producto (venía de Shopify)": 1,
     "Lo quitaste tú (AGOTADO)": 799
@@ -30,16 +30,16 @@
       "ocultos": 408
     },
     "Shopify": {
-      "visibles": 177,
-      "ocultos": 948
+      "visibles": 178,
+      "ocultos": 947
     },
     "InterestPrint": {
-      "visibles": 77,
-      "ocultos": 380
+      "visibles": 76,
+      "ocultos": 381
     },
     "Printful": {
-      "visibles": 581,
-      "ocultos": 188
+      "visibles": 594,
+      "ocultos": 175
     }
   },
   "guard": [
@@ -478,6 +478,15 @@
       "n": "Top fluido con fruncidos · Blanco",
       "s": "InterestPrint",
       "img": "assets/products/shop/7bc3f5d4f0d746512328.jpg",
+      "c": "mujer/camisetas-blusas-tops",
+      "pr": 22.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "interestprint-design-spaghetti-strap-tank-top-2",
+      "n": "Top fluido con fruncidos · Blanco",
+      "s": "InterestPrint",
+      "img": "assets/products/shop/2ff3c9d486b5b24772a1.jpg",
       "c": "mujer/camisetas-blusas-tops",
       "pr": 22.99,
       "why": "Oculto"
@@ -2779,12 +2788,12 @@
     },
     {
       "id": "printify-6b232855d71edbb1440c28cc",
-      "n": "Sudadera Diamond Seal",
+      "n": "Sudadera con Capucha Diamond Seal",
       "s": "Printify",
       "img": "https://images-api.printify.com/mockup/6b232855d71edbb1440c28cc/32920/98424/diamond-seal-hoodie.jpg?camera_label=front",
       "c": "hombre/chandal-sudaderas",
       "pr": 46.99,
-      "why": "Archivado: calidad"
+      "why": "Archivado: revision"
     },
     {
       "id": "printify-6b232872d71edbb1440c2902",
@@ -2793,7 +2802,7 @@
       "img": "https://images-api.printify.com/mockup/6b232872d71edbb1440c2902/32920/98424/house-seal-iii-hoodie.jpg?camera_label=front",
       "c": "hombre/chandal-sudaderas",
       "pr": 46.99,
-      "why": "Archivado: calidad"
+      "why": "Archivado: revision"
     },
     {
       "id": "printify-6b233eeb8428d47cae05e2db",
@@ -5656,15 +5665,6 @@
       "c": "mujer/vestidos-monos-petos",
       "pr": 23.99,
       "why": "Lo quitaste tú (AGOTADO)"
-    },
-    {
-      "id": "interestprint-design-spaghetti-strap-tank-top",
-      "n": "Top fluido con fruncidos · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/328497b1390cb11b8a74.jpg",
-      "c": "mujer/camisetas-blusas-tops",
-      "pr": 22.99,
-      "why": "Archivado: imagen"
     },
     {
       "id": "shopify-blusa-suelta-daz-premium-de-manga-corta-con-escote-redondo-para-mujer",
@@ -9132,6 +9132,15 @@
       "why": "Archivado: calidad"
     },
     {
+      "id": "interestprint-design-womens-ruffled-strap-dress-2",
+      "n": "Vestido midi con lunares · Blanco",
+      "s": "InterestPrint",
+      "img": "assets/products/shop/d8b104b378d6a09f8fb2.jpg",
+      "c": "mujer/vestidos-monos-petos",
+      "pr": 25.99,
+      "why": "Archivado: calidad"
+    },
+    {
       "id": "interestprint-design-womens-ruffled-strap-dress-3",
       "n": "Vestido midi con lunares · Blanco",
       "s": "InterestPrint",
@@ -11409,6 +11418,15 @@
       "why": "Archivado: calidad"
     },
     {
+      "id": "shopify-watercolor-hand-drawn-flowers-of-sakura-on-white-background-seamless-393637981-jpg-womens-all-over-print-hawaiian-shirt-model-t58-2made-in-queens",
+      "n": "Camisa Hawaiana Geométrica Rosa DAZ · Blanco y Rosa",
+      "s": "Shopify",
+      "img": "assets/products/shop/985f4b772c00d1129665.jpg",
+      "c": "mujer/camisas",
+      "pr": 37.99,
+      "why": "Archivado: calidad"
+    },
+    {
       "id": "interestprint-design-womens-sleeveless-v-neck-belted-dress",
       "n": "Vestido Midi Cinturon Geometrico · Blanco",
       "s": "InterestPrint",
@@ -11526,15 +11544,6 @@
       "why": "Archivado: calidad"
     },
     {
-      "id": "printful-351513427",
-      "n": "Vestido Silueta Contour Waves",
-      "s": "Printful",
-      "img": "https://files.cdn.printful.com/files/040/040694068d4525790a2e742c3a48f335_preview.png",
-      "c": "mujer/vestidos-monos-petos",
-      "pr": 42.99,
-      "why": "Archivado: calidad"
-    },
-    {
       "id": "printful-351513587",
       "n": "Vestido Ombré Golden Onyx",
       "s": "Printful",
@@ -11557,15 +11566,6 @@
       "n": "Vestido Velocity Pure",
       "s": "Printful",
       "img": "https://files.cdn.printful.com/files/8c2/8c2ccaa245225275602881b4c7863b8e_preview.png",
-      "c": "mujer/vestidos-monos-petos",
-      "pr": 42.99,
-      "why": "Archivado: calidad"
-    },
-    {
-      "id": "printful-351514660",
-      "n": "Vestido Tactical Voltage",
-      "s": "Printful",
-      "img": "https://files.cdn.printful.com/files/459/45926c2690dfc68fdc81ecedfa0a83b3_preview.png",
       "c": "mujer/vestidos-monos-petos",
       "pr": 42.99,
       "why": "Archivado: calidad"
@@ -11604,60 +11604,6 @@
       "img": "https://files.cdn.printful.com/files/56a/56a2e22738c7cd4c04905839b2a333db_preview.png",
       "c": "mujer/vestidos-monos-petos",
       "pr": 42.99,
-      "why": "Archivado: calidad"
-    },
-    {
-      "id": "printful-351528219",
-      "n": "Vestido Starlight Night",
-      "s": "Printful",
-      "img": "https://files.cdn.printful.com/files/b46/b463840ccc2644f8ea44dc473a4366dd_preview.png",
-      "c": "mujer/vestidos-monos-petos",
-      "pr": 42.99,
-      "why": "Archivado: calidad"
-    },
-    {
-      "id": "printful-397235572-white-baby-blue",
-      "n": "Camiseta raglán microcanalé DAZ Luxury · White/Baby Blue",
-      "s": "Printful",
-      "img": "https://files.cdn.printful.com/files/49c/49c52be39661b6c0bd79959e51f0af0e_preview.png",
-      "c": "mujer/camisetas-blusas-tops",
-      "pr": 35.99,
-      "why": "Archivado: calidad"
-    },
-    {
-      "id": "printful-397235572-white-black",
-      "n": "Camiseta raglán microcanalé DAZ Luxury · White/Black",
-      "s": "Printful",
-      "img": "https://files.cdn.printful.com/files/4cf/4cffbb7e990376ab5b0b9460cb3c72c2_preview.png",
-      "c": "mujer/camisetas-blusas-tops",
-      "pr": 35.99,
-      "why": "Archivado: calidad"
-    },
-    {
-      "id": "printful-397235572-white-pink",
-      "n": "Camiseta raglán microcanalé DAZ Luxury · White/Pink",
-      "s": "Printful",
-      "img": "https://files.cdn.printful.com/files/4f8/4f8cd79311056e5aca74fd0c2c347e7f_preview.png",
-      "c": "mujer/camisetas-blusas-tops",
-      "pr": 35.99,
-      "why": "Archivado: calidad"
-    },
-    {
-      "id": "printful-397235572-white-red",
-      "n": "Camiseta raglán microcanalé DAZ Luxury · White/Red",
-      "s": "Printful",
-      "img": "https://files.cdn.printful.com/files/bd9/bd9a893ea74ad266f6b0e7ee023751cb_preview.png",
-      "c": "mujer/camisetas-blusas-tops",
-      "pr": 35.99,
-      "why": "Archivado: calidad"
-    },
-    {
-      "id": "printful-397235572-white-true-royal",
-      "n": "Camiseta raglán microcanalé DAZ Luxury · White /True Royal",
-      "s": "Printful",
-      "img": "https://files.cdn.printful.com/files/d5f/d5f60dac36d5ebc264b51c02101739a8_preview.png",
-      "c": "mujer/camisetas-blusas-tops",
-      "pr": 35.99,
       "why": "Archivado: calidad"
     },
     {
@@ -11787,15 +11733,6 @@
       "why": "Lo quitaste tú (AGOTADO)"
     },
     {
-      "id": "shopify-doodle-rose-flower-cats-jpg-lace-low-cut-backless-cami-pajama-dress-model-d72",
-      "n": "Vestido de pijama con encaje · Blanco",
-      "s": "Shopify",
-      "img": "assets/products/shop/ea31bdded5f487a5fbc2.jpg",
-      "c": "mujer/batas-pijamas",
-      "pr": 28.99,
-      "why": "Archivado: calidad"
-    },
-    {
       "id": "shopify-leopard-pattern-jpg-lace-low-cut-backless-cami-pajama-dress-model-d72",
       "n": "Vestido lencero de pijama con encaje · Leopard Print And Black",
       "s": "Shopify",
@@ -11811,51 +11748,6 @@
       "img": "https://files.cdn.printful.com/files/f7c/f7cecbbaa454d5b61b01dd2f79448257_preview.png",
       "c": "mujer/bolsos-carteras",
       "pr": 41.99,
-      "why": "Archivado: calidad"
-    },
-    {
-      "id": "printful-374546510-blue-triblend",
-      "n": "Camiseta Triblend Gris Athletic · Blue Triblend",
-      "s": "Printful",
-      "img": "https://files.cdn.printful.com/files/31e/31ef0299893c8c92b15d125861afd32a_preview.png",
-      "c": "hombre/camiseta",
-      "pr": 39.99,
-      "why": "Archivado: calidad"
-    },
-    {
-      "id": "printful-374546510-clay-triblend",
-      "n": "Camiseta Triblend Gris Athletic · Clay Triblend",
-      "s": "Printful",
-      "img": "https://files.cdn.printful.com/files/185/185552fa1fc076d47896b294954387e0_preview.png",
-      "c": "hombre/camiseta",
-      "pr": 39.99,
-      "why": "Archivado: calidad"
-    },
-    {
-      "id": "printful-374546510-purple-triblend",
-      "n": "Camiseta Triblend Gris Athletic · Purple Triblend",
-      "s": "Printful",
-      "img": "https://files.cdn.printful.com/files/b17/b17bc3deb9751846e3295b6a94d7c36e_preview.png",
-      "c": "hombre/camiseta",
-      "pr": 39.99,
-      "why": "Archivado: calidad"
-    },
-    {
-      "id": "printful-374546510-red-triblend",
-      "n": "Camiseta Triblend Gris Athletic · Red Triblend",
-      "s": "Printful",
-      "img": "https://files.cdn.printful.com/files/658/658080e17cce1b6035cb74670cdc6296_preview.png",
-      "c": "mujer/camisetas-blusas-tops",
-      "pr": 39.99,
-      "why": "Archivado: calidad"
-    },
-    {
-      "id": "printful-374546510-solid-black-triblend",
-      "n": "Camiseta Triblend Gris Athletic · Solid Black Triblend",
-      "s": "Printful",
-      "img": "https://files.cdn.printful.com/files/7f0/7f0decbf30c52c5c7166413188a971b4_preview.png",
-      "c": "hombre/camiseta",
-      "pr": 39.99,
       "why": "Archivado: calidad"
     },
     {
@@ -12289,15 +12181,6 @@
       "c": "hombre/camiseta",
       "pr": 39.99,
       "why": "Archivado: imagen"
-    },
-    {
-      "id": "shopify-design-womens-seamless-bramade-in-usa",
-      "n": "Sujetador sin costuras esencial negro · Negro",
-      "s": "Shopify",
-      "img": "assets/products/shop/e842cea3b05b0a8e425a.jpg",
-      "c": "mujer/ropa-interior",
-      "pr": 30.99,
-      "why": "Archivado: calidad"
     },
     {
       "id": "printful-337184187-faded-eucalyptus",
@@ -17500,15 +17383,15 @@
     "CSV leído: telegram.csv",
     "Printify: 254 piezas leídas",
     "Printful: 769 piezas (0 actualizadas ahora)",
-    "⏱ lectura de proveedores: 25 s",
-    "Productos en catálogo: 2843 · a la vista: 921 · archivados: 1635",
+    "⏱ lectura de proveedores: 27 s",
+    "Productos en catálogo: 2843 · a la vista: 934 · archivados: 1621",
     "⏱ catálogo, precios y limpieza: 0 s",
     "Stripe: ventas leídas de 0 productos",
     "Firebase: visitas leídas de 2675 piezas",
-    "⏱ ventas, visitas y cupones: 5 s",
-    "Campaña activa: gala-invierno · 511 ofertas · 24 regalos",
+    "⏱ ventas, visitas y cupones: 4 s",
+    "Campaña activa: gala-invierno · 524 ofertas · 24 regalos",
     "⏱ revisión con IA: 0 s",
-    "⏱ vigilante: 5 s",
+    "⏱ vigilante: 4 s",
     "⏱ estudio de fotos: 0 s",
     "⏱ enlaces de pago: 0 s",
     "Cambio actualizado: 1 USD = 0.9342 EUR",
