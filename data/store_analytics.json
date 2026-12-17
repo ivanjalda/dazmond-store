@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T03:08:20Z",
+  "updated": "2026-12-17T04:19:03Z",
   "note": "El motor diario rellena este archivo. Ventas: desde Stripe. Visitas y clics: desde Firebase cuando esté conectado.",
   "products": {
     "printful-demo-001": {
@@ -3830,9 +3830,9 @@
       "revenue_30d": 0.0
     },
     "interestprint-design-spaghetti-strap-tank-top": {
-      "views": 1,
+      "views": 2,
       "clicks": 0,
-      "views_today": 0,
+      "views_today": 1,
       "sales_30d": 0,
       "sales_today": 0,
       "visual_verified": true,
@@ -4307,9 +4307,9 @@
       "revenue_30d": 0.0
     },
     "interestprint-design-washed-drop-shoulder-t-shirt": {
-      "views": 1,
+      "views": 2,
       "clicks": 0,
-      "views_today": 0,
+      "views_today": 1,
       "sales_30d": 0,
       "sales_today": 0,
       "visual_verified": true,
@@ -32620,96 +32620,6 @@
       "visual_verified": false,
       "revenue_30d": 0.0
     },
-    "printify-6b23288a3715fb3e4a0605b0-black": {
-      "views": 0,
-      "clicks": 0,
-      "views_today": 0,
-      "sales_30d": 0,
-      "sales_today": 0,
-      "visual_verified": false,
-      "revenue_30d": 0.0
-    },
-    "printify-6b23288a3715fb3e4a0605b0-oyster": {
-      "views": 0,
-      "clicks": 0,
-      "views_today": 0,
-      "sales_30d": 0,
-      "sales_today": 0,
-      "visual_verified": false,
-      "revenue_30d": 0.0
-    },
-    "printify-6b2328849d57cfdb440b9769": {
-      "views": 0,
-      "clicks": 0,
-      "views_today": 0,
-      "sales_30d": 0,
-      "sales_today": 0,
-      "visual_verified": false,
-      "revenue_30d": 0.0
-    },
-    "printify-6b23287df027c46fb10d8ed9": {
-      "views": 0,
-      "clicks": 0,
-      "views_today": 0,
-      "sales_30d": 0,
-      "sales_today": 0,
-      "visual_verified": false,
-      "revenue_30d": 0.0
-    },
-    "printify-6b232872d71edbb1440c2902": {
-      "views": 0,
-      "clicks": 0,
-      "views_today": 0,
-      "sales_30d": 0,
-      "sales_today": 0,
-      "visual_verified": false,
-      "revenue_30d": 0.0
-    },
-    "printify-6b23286cd71edbb1440c28f4": {
-      "views": 0,
-      "clicks": 0,
-      "views_today": 0,
-      "sales_30d": 0,
-      "sales_today": 0,
-      "visual_verified": false,
-      "revenue_30d": 0.0
-    },
-    "printify-6b2328633bfb620f7102dae9": {
-      "views": 0,
-      "clicks": 0,
-      "views_today": 0,
-      "sales_30d": 0,
-      "sales_today": 0,
-      "visual_verified": false,
-      "revenue_30d": 0.0
-    },
-    "printify-6b23285eae1a70c6dc0f8c97": {
-      "views": 0,
-      "clicks": 0,
-      "views_today": 0,
-      "sales_30d": 0,
-      "sales_today": 0,
-      "visual_verified": false,
-      "revenue_30d": 0.0
-    },
-    "printify-6b232855d71edbb1440c28cc": {
-      "views": 0,
-      "clicks": 0,
-      "views_today": 0,
-      "sales_30d": 0,
-      "sales_today": 0,
-      "visual_verified": false,
-      "revenue_30d": 0.0
-    },
-    "printify-6b23284f3bfb620f7102dacf": {
-      "views": 0,
-      "clicks": 0,
-      "views_today": 0,
-      "sales_30d": 0,
-      "sales_today": 0,
-      "visual_verified": false,
-      "revenue_30d": 0.0
-    },
     "printify-6b233f108d333cdc7c0e6aa2-black": {
       "views": 0,
       "clicks": 0,
@@ -32792,6 +32702,96 @@
       "revenue_30d": 0.0
     },
     "printify-6b233ee6203e9843940d27e6": {
+      "views": 0,
+      "clicks": 0,
+      "views_today": 0,
+      "sales_30d": 0,
+      "sales_today": 0,
+      "visual_verified": false,
+      "revenue_30d": 0.0
+    },
+    "printify-6b23288a3715fb3e4a0605b0-black": {
+      "views": 0,
+      "clicks": 0,
+      "views_today": 0,
+      "sales_30d": 0,
+      "sales_today": 0,
+      "visual_verified": false,
+      "revenue_30d": 0.0
+    },
+    "printify-6b23288a3715fb3e4a0605b0-oyster": {
+      "views": 0,
+      "clicks": 0,
+      "views_today": 0,
+      "sales_30d": 0,
+      "sales_today": 0,
+      "visual_verified": false,
+      "revenue_30d": 0.0
+    },
+    "printify-6b2328849d57cfdb440b9769": {
+      "views": 0,
+      "clicks": 0,
+      "views_today": 0,
+      "sales_30d": 0,
+      "sales_today": 0,
+      "visual_verified": false,
+      "revenue_30d": 0.0
+    },
+    "printify-6b23287df027c46fb10d8ed9": {
+      "views": 0,
+      "clicks": 0,
+      "views_today": 0,
+      "sales_30d": 0,
+      "sales_today": 0,
+      "visual_verified": false,
+      "revenue_30d": 0.0
+    },
+    "printify-6b232872d71edbb1440c2902": {
+      "views": 0,
+      "clicks": 0,
+      "views_today": 0,
+      "sales_30d": 0,
+      "sales_today": 0,
+      "visual_verified": false,
+      "revenue_30d": 0.0
+    },
+    "printify-6b23286cd71edbb1440c28f4": {
+      "views": 0,
+      "clicks": 0,
+      "views_today": 0,
+      "sales_30d": 0,
+      "sales_today": 0,
+      "visual_verified": false,
+      "revenue_30d": 0.0
+    },
+    "printify-6b2328633bfb620f7102dae9": {
+      "views": 0,
+      "clicks": 0,
+      "views_today": 0,
+      "sales_30d": 0,
+      "sales_today": 0,
+      "visual_verified": false,
+      "revenue_30d": 0.0
+    },
+    "printify-6b23285eae1a70c6dc0f8c97": {
+      "views": 0,
+      "clicks": 0,
+      "views_today": 0,
+      "sales_30d": 0,
+      "sales_today": 0,
+      "visual_verified": false,
+      "revenue_30d": 0.0
+    },
+    "printify-6b232855d71edbb1440c28cc": {
+      "views": 0,
+      "clicks": 0,
+      "views_today": 0,
+      "sales_30d": 0,
+      "sales_today": 0,
+      "visual_verified": false,
+      "revenue_30d": 0.0
+    },
+    "printify-6b23284f3bfb620f7102dacf": {
       "views": 0,
       "clicks": 0,
       "views_today": 0,
