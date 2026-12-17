@@ -880,32 +880,12 @@
       "ok": false,
       "motivo": "El material de lona y el estampado tenue parecen de calidad promocional barata, no de lujo."
     },
-    "printify-6b232855d71edbb1440c28cc": {
-      "fecha": "2026-12-17",
-      "ok": false,
-      "motivo": "El diseño es un render digital plano y no una fotografía de un producto físico de lujo."
-    },
-    "printify-6b232872d71edbb1440c2902": {
-      "fecha": "2026-12-17",
-      "ok": false,
-      "motivo": "Aspecto de maqueta genérica de baja calidad que no transmite los estándares de una casa de lujo."
-    },
     "printify-6b2328633bfb620f7102dae9": {
       "fecha": "2026-12-17",
       "ok": false,
       "motivo": "precio 51.99 $ por encima de la banda de EE. UU. para taza/vaso (10–35 $); la foto no se pudo verificar (sin juez de IA "
     },
     "printify-6b2328849d57cfdb440b9769": {
-      "fecha": "2026-12-17",
-      "ok": false,
-      "motivo": "precio 51.99 $ por encima de la banda de EE. UU. para taza/vaso (10–35 $); la foto no se pudo verificar (sin juez de IA "
-    },
-    "printify-6b233ef5ba868dbf240b2b49": {
-      "fecha": "2026-12-17",
-      "ok": false,
-      "motivo": "precio 51.99 $ por encima de la banda de EE. UU. para taza/vaso (10–35 $); la foto no se pudo verificar (sin juez de IA "
-    },
-    "printify-6b233f0b8d333cdc7c0e6aa1": {
       "fecha": "2026-12-17",
       "ok": false,
       "motivo": "precio 51.99 $ por encima de la banda de EE. UU. para taza/vaso (10–35 $); la foto no se pudo verificar (sin juez de IA "
@@ -919,6 +899,16 @@
       "fecha": "2026-12-17",
       "ok": false,
       "motivo": "precio 27.99 $ por debajo de la banda de EE. UU. para bolso/mochila (28–140 $); la foto no se pudo verificar (sin juez d"
+    },
+    "printify-6b233ef5ba868dbf240b2b49": {
+      "fecha": "2026-12-17",
+      "ok": false,
+      "motivo": "precio 51.99 $ por encima de la banda de EE. UU. para taza/vaso (10–35 $); la foto no se pudo verificar (sin juez de IA "
+    },
+    "printify-6b233f0b8d333cdc7c0e6aa1": {
+      "fecha": "2026-12-17",
+      "ok": false,
+      "motivo": "precio 51.99 $ por encima de la banda de EE. UU. para taza/vaso (10–35 $); la foto no se pudo verificar (sin juez de IA "
     },
     "printify-6b233f108d333cdc7c0e6aa2-black": {
       "fecha": "2026-12-17",
@@ -1918,24 +1908,24 @@
       "no": 0
     },
     {
-      "t": "2026-12-16 17:15",
+      "t": "2026-12-16 18:53",
       "ok": 0,
       "no": 0
     },
     {
-      "t": "2026-12-16 20:20",
+      "t": "2026-12-16 21:39",
       "ok": 0,
       "no": 0
     },
     {
-      "t": "2026-12-16 22:58",
+      "t": "2026-12-17 00:35",
       "ok": 0,
-      "no": 0
+      "no": 4
     },
     {
-      "t": "2026-12-17 02:16",
+      "t": "2026-12-17 03:30",
       "ok": 0,
-      "no": 10
+      "no": 4
     }
   ],
   "envios": {},
@@ -1943,19 +1933,24 @@
     "printify-6b08d1dfedc552ae3508a8e1": 1,
     "printify-6b08d1f7c87e8df47b0948ca": 1,
     "printify-6b08d1dcedc552ae3508a8dd-oyster": 1,
-    "printify-6b233eeb8428d47cae05e2db": 1,
+    "printify-6b232855d71edbb1440c28cc": 2,
+    "printify-6b232872d71edbb1440c2902": 2,
+    "printify-6b2328633bfb620f7102dae9": 1,
     "printify-6b2328849d57cfdb440b9769": 1,
-    "printify-6b233ef5ba868dbf240b2b49": 1,
-    "printify-6b233f0b8d333cdc7c0e6aa1": 1,
-    "printify-6b23287df027c46fb10d8ed9": 1,
-    "printify-6b233ef1058d95f51c0ce1cb": 1,
-    "printify-6b233f07e306bea5f2055dd7": 1,
-    "printify-6b23284f3bfb620f7102dacf": 1,
-    "printify-6b23286cd71edbb1440c28f4": 1,
-    "printify-6b233ee6203e9843940d27e6": 1,
-    "printify-6b233efcba868dbf240b2b51": 1,
+    "printify-6b23285eae1a70c6dc0f8c97": 2,
+    "printify-6b23287df027c46fb10d8ed9": 2,
+    "printify-6b23284f3bfb620f7102dacf": 2,
+    "printify-6b23286cd71edbb1440c28f4": 2,
     "printify-6b23288a3715fb3e4a0605b0-black": 1,
     "printify-6b23288a3715fb3e4a0605b0-oyster": 1,
+    "printify-6b233eeb8428d47cae05e2db": 1,
+    "printify-6b233f01e306bea5f2055dd4": 1,
+    "printify-6b233ef5ba868dbf240b2b49": 1,
+    "printify-6b233f0b8d333cdc7c0e6aa1": 1,
+    "printify-6b233ef1058d95f51c0ce1cb": 1,
+    "printify-6b233f07e306bea5f2055dd7": 1,
+    "printify-6b233ee6203e9843940d27e6": 1,
+    "printify-6b233efcba868dbf240b2b51": 1,
     "printify-6b233f108d333cdc7c0e6aa2-black": 1,
     "printify-6b233f108d333cdc7c0e6aa2-oyster": 1
   }
