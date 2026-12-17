@@ -970,11 +970,6 @@
       "ok": false,
       "motivo": "El diseño carece de la sofisticación y los acabados premium esperados en una casa de lujo, pareciendo un producto de imp"
     },
-    "printify-6b233eeb8428d47cae05e2db": {
-      "fecha": "2026-12-17",
-      "ok": false,
-      "motivo": "El diseño parece un render digital básico y no un producto de lujo terminado."
-    },
     "printify-6b233ef1058d95f51c0ce1cb": {
       "fecha": "2026-12-17",
       "ok": false,
@@ -982,11 +977,6 @@
     }
   },
   "log": [
-    {
-      "t": "2026-12-09 02:47",
-      "ok": 0,
-      "no": 0
-    },
     {
       "t": "2026-12-09 03:47",
       "ok": 0,
@@ -1983,9 +1973,14 @@
       "no": 1
     },
     {
-      "t": "2026-12-17 17:11",
+      "t": "2026-12-17 16:04",
       "ok": 0,
-      "no": 2
+      "no": 0
+    },
+    {
+      "t": "2026-12-17 17:56",
+      "ok": 0,
+      "no": 1
     }
   ],
   "envios": {},
