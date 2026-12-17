@@ -1,10 +1,10 @@
 {
   "fecha": "2026-12-17",
   "totales": {
-    "productos_a_la_venta": 928,
-    "articulos_catalogo_en": 6074,
-    "articulos_catalogo_es": 6074,
-    "productos_con_error_grave": 475,
+    "productos_a_la_venta": 914,
+    "articulos_catalogo_en": 5998,
+    "articulos_catalogo_es": 5998,
+    "productos_con_error_grave": 462,
     "excluidos_del_catalogo": 0,
     "tipos_de_error_grave": 2,
     "tipos_de_aviso": 1
@@ -47,8 +47,8 @@
     },
     "precio_distinto": {
       "gravedad": "grave",
-      "articulos": 6278,
-      "productos": 474,
+      "articulos": 6128,
+      "productos": 461,
       "ids": [
         "printful-357300009-black",
         "printful-357300009-white",
@@ -61,27 +61,14 @@
         "printful-353935974-black-heather",
         "printful-351975513-artichoke",
         "printful-351975513-black",
-        "printful-351513427",
-        "printful-351514660",
-        "printful-351528219",
         "printful-351972560",
         "printful-383200891-stone",
-        "printful-397235572-white-baby-blue",
-        "printful-397235572-white-black",
-        "printful-397235572-white-pink",
-        "printful-397235572-white-red",
-        "printful-397235572-white-true-royal",
         "printful-353946987-emerald-triblend",
         "printful-353946987-mustard-triblend",
         "printful-353946987-solid-black-triblend",
         "printful-353946987-solid-white-triblend",
         "printful-357300210-black",
-        "printful-374546510-blue-triblend",
-        "printful-374546510-clay-triblend",
         "printful-374546510-mustard-triblend",
-        "printful-374546510-purple-triblend",
-        "printful-374546510-red-triblend",
-        "printful-374546510-solid-black-triblend",
         "printful-388090129-khaki",
         "printful-388090129-vintage-white",
         "printful-388090129-washed-black",
@@ -99,7 +86,20 @@
         "printful-353943023-faded-khaki",
         "printful-368164279-grey-triblend",
         "printful-382447883",
-        "printful-383320103"
+        "printful-383320103",
+        "printful-389620058-black",
+        "printful-389620058-vintage-black",
+        "printful-389620058-vintage-white",
+        "printful-389620568-black",
+        "printful-389620568-vintage-black",
+        "printful-389620568-vintage-white",
+        "printful-350906743",
+        "printful-350906812",
+        "printful-350911800",
+        "printful-350911919",
+        "printful-350911993",
+        "printful-350912065",
+        "printful-350912162"
       ],
       "ejemplos": [
         {
@@ -201,5 +201,5 @@
     ]
   },
   "excluir_feed": [],
-  "nota": "Demasiados productos con error grave a la vez (475): parece un fallo del generador, no se retira nada del catálogo hasta revisarlo."
+  "nota": "Demasiados productos con error grave a la vez (462): parece un fallo del generador, no se retira nada del catálogo hasta revisarlo."
 }
