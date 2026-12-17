@@ -1,15 +1,15 @@
 {
   "key": "",
   "owner": "891c8a9d330d7ced174a2a53929b4b26e365eca63e3fd0649e6c10ab07123735",
-  "updated": "2026-12-17 11:22 UTC",
+  "updated": "2026-12-17 11:39 UTC",
   "totals": {
     "catalogo": 2843,
-    "a_la_vista": 921,
-    "disenos_a_la_vista": 586,
-    "ocultos": 1922,
+    "a_la_vista": 914,
+    "disenos_a_la_vista": 583,
+    "ocultos": 1929,
     "ia_revisados": 2759,
     "ia_pendientes": 0,
-    "con_boton_de_pago": 921,
+    "con_boton_de_pago": 914,
     "sin_boton_de_pago": 0,
     "seccion_dudosa": 0,
     "ventas_30_dias": 0,
@@ -17,9 +17,9 @@
     "fotos_de_campana": 0
   },
   "reasons": {
-    "Oculto": 278,
+    "Oculto": 276,
     "Vigilante": 2,
-    "Archivado": 742,
+    "Archivado": 751,
     "Ya no está en el proveedor": 100,
     "No es un producto (venía de Shopify)": 1,
     "Lo quitaste tú (AGOTADO)": 799
@@ -30,16 +30,16 @@
       "ocultos": 408
     },
     "Shopify": {
-      "visibles": 175,
-      "ocultos": 950
+      "visibles": 174,
+      "ocultos": 951
     },
     "InterestPrint": {
       "visibles": 71,
       "ocultos": 386
     },
     "Printful": {
-      "visibles": 591,
-      "ocultos": 178
+      "visibles": 585,
+      "ocultos": 184
     }
   },
   "guard": [
@@ -469,15 +469,6 @@
       "n": "Camiseta Ruffle Hem · Blanco",
       "s": "InterestPrint",
       "img": "assets/products/shop/bbf719f53f46ab4fccfe.jpg",
-      "c": "mujer/camisetas-blusas-tops",
-      "pr": 22.99,
-      "why": "Oculto"
-    },
-    {
-      "id": "interestprint-design-spaghetti-strap-tank-top-8",
-      "n": "Camiseta Spaghetti Strap · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/641bfe79a6806c8076e2.jpg",
       "c": "mujer/camisetas-blusas-tops",
       "pr": 22.99,
       "why": "Oculto"
@@ -2199,15 +2190,6 @@
       "img": "assets/products/shop/2e97abc88e80227376b0.jpg",
       "c": "hombre/americana-blazer",
       "pr": 46.99,
-      "why": "Oculto"
-    },
-    {
-      "id": "shopify-ropa-interior-femenina-daz-1",
-      "n": "Braguita Crimson Brushed Glow",
-      "s": "Shopify",
-      "img": "assets/products/shop/9c798f8e1975cb6dba80.jpg",
-      "c": "mujer/ropa-interior",
-      "pr": 31.99,
       "why": "Oculto"
     },
     {
@@ -6337,6 +6319,15 @@
       "n": "Camiseta Spaghetti Strap · Blanco",
       "s": "InterestPrint",
       "img": "assets/products/shop/02e8878e1720d8e7d013.jpg",
+      "c": "mujer/camisetas-blusas-tops",
+      "pr": 22.99,
+      "why": "Archivado: calidad"
+    },
+    {
+      "id": "interestprint-design-spaghetti-strap-tank-top-7",
+      "n": "Camiseta Spaghetti Strap · Blanco",
+      "s": "InterestPrint",
+      "img": "assets/products/shop/0e8de4f9b767771d3c1d.jpg",
       "c": "mujer/camisetas-blusas-tops",
       "pr": 22.99,
       "why": "Archivado: calidad"
@@ -11112,6 +11103,15 @@
       "why": "Lo quitaste tú (AGOTADO)"
     },
     {
+      "id": "shopify-ropa-interior-femenina-daz-art-color",
+      "n": "Ropa Interior Cyber Gradient Halftone",
+      "s": "Shopify",
+      "img": "assets/products/shop/8815d7c7c4ceb5d93eb5.jpg",
+      "c": "mujer/ropa-interior",
+      "pr": 30.99,
+      "why": "Archivado: calidad"
+    },
+    {
       "id": "shopify-tangas-de-mujer-daz-1",
       "n": "Tanga Cosmic Fox",
       "s": "Shopify",
@@ -11598,6 +11598,15 @@
       "why": "Archivado: calidad"
     },
     {
+      "id": "printful-351513427",
+      "n": "Vestido Silueta Contour Waves",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/040/040694068d4525790a2e742c3a48f335_preview.png",
+      "c": "mujer/vestidos-monos-petos",
+      "pr": 42.99,
+      "why": "Archivado: calidad"
+    },
+    {
       "id": "printful-351513587",
       "n": "Vestido Ombré Golden Onyx",
       "s": "Printful",
@@ -11620,6 +11629,15 @@
       "n": "Vestido Velocity Pure",
       "s": "Printful",
       "img": "https://files.cdn.printful.com/files/8c2/8c2ccaa245225275602881b4c7863b8e_preview.png",
+      "c": "mujer/vestidos-monos-petos",
+      "pr": 42.99,
+      "why": "Archivado: calidad"
+    },
+    {
+      "id": "printful-351514660",
+      "n": "Vestido Tactical Voltage",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/459/45926c2690dfc68fdc81ecedfa0a83b3_preview.png",
       "c": "mujer/vestidos-monos-petos",
       "pr": 42.99,
       "why": "Archivado: calidad"
@@ -11661,12 +11679,48 @@
       "why": "Archivado: calidad"
     },
     {
+      "id": "printful-351528219",
+      "n": "Vestido Starlight Night",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/b46/b463840ccc2644f8ea44dc473a4366dd_preview.png",
+      "c": "mujer/vestidos-monos-petos",
+      "pr": 42.99,
+      "why": "Archivado: calidad"
+    },
+    {
       "id": "printful-383200891-stone",
       "n": "Camiseta Oversize de Cuello Alto · Stone",
       "s": "Printful",
       "img": "https://files.cdn.printful.com/files/9fc/9fca03f4eb83acf0f87d9a8528fdf134_preview.png",
       "c": "hombre/camiseta",
       "pr": 38.99,
+      "why": "Archivado: calidad"
+    },
+    {
+      "id": "printful-397235572-white-baby-blue",
+      "n": "Camiseta raglán microcanalé DAZ Luxury · White/Baby Blue",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/49c/49c52be39661b6c0bd79959e51f0af0e_preview.png",
+      "c": "mujer/camisetas-blusas-tops",
+      "pr": 35.99,
+      "why": "Archivado: calidad"
+    },
+    {
+      "id": "printful-397235572-white-red",
+      "n": "Camiseta raglán microcanalé DAZ Luxury · White/Red",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/bd9/bd9a893ea74ad266f6b0e7ee023751cb_preview.png",
+      "c": "mujer/camisetas-blusas-tops",
+      "pr": 35.99,
+      "why": "Archivado: calidad"
+    },
+    {
+      "id": "printful-397235572-white-true-royal",
+      "n": "Camiseta raglán microcanalé DAZ Luxury · White /True Royal",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/d5f/d5f60dac36d5ebc264b51c02101739a8_preview.png",
+      "c": "mujer/camisetas-blusas-tops",
+      "pr": 35.99,
       "why": "Archivado: calidad"
     },
     {
@@ -11794,6 +11848,15 @@
       "c": "hombre/conjuntos",
       "pr": 28.99,
       "why": "Lo quitaste tú (AGOTADO)"
+    },
+    {
+      "id": "shopify-doodle-rose-flower-cats-jpg-lace-low-cut-backless-cami-pajama-dress-model-d72",
+      "n": "Vestido de pijama con encaje · Blanco",
+      "s": "Shopify",
+      "img": "assets/products/shop/ea31bdded5f487a5fbc2.jpg",
+      "c": "mujer/batas-pijamas",
+      "pr": 28.99,
+      "why": "Archivado: calidad"
     },
     {
       "id": "shopify-leopard-pattern-jpg-lace-low-cut-backless-cami-pajama-dress-model-d72",
@@ -17482,18 +17545,18 @@
     "CSV leído: telegram.csv",
     "Printify: 254 piezas leídas",
     "Printful: 769 piezas (0 actualizadas ahora)",
-    "⏱ lectura de proveedores: 26 s",
-    "Productos en catálogo: 2843 · a la vista: 923 · archivados: 1642",
+    "⏱ lectura de proveedores: 20 s",
+    "Productos en catálogo: 2843 · a la vista: 916 · archivados: 1651",
     "⏱ catálogo, precios y limpieza: 0 s",
     "Stripe: ventas leídas de 0 productos",
     "Firebase: visitas leídas de 2675 piezas",
-    "⏱ ventas, visitas y cupones: 3 s",
-    "Campaña activa: gala-invierno · 522 ofertas · 24 regalos",
+    "⏱ ventas, visitas y cupones: 4 s",
+    "Campaña activa: gala-invierno · 516 ofertas · 24 regalos",
     "⏱ revisión con IA: 0 s",
     "⏱ vigilante: 0 s",
     "⏱ estudio de fotos: 0 s",
-    "Stripe: 1 productos con enlace de pago nuevo en esta hora",
-    "⏱ enlaces de pago: 0 s",
+    "Stripe: 6 productos con enlace de pago nuevo en esta hora",
+    "⏱ enlaces de pago: 1 s",
     "Cambio actualizado: 1 USD = 0.9342 EUR",
     "Listo."
   ]

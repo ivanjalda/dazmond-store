@@ -1,19 +1,19 @@
 {
-  "fecha": "2026-12-16",
+  "fecha": "2026-12-17",
   "ultimo": {
-    "textos_revisados": 1191,
+    "textos_revisados": 1177,
     "promesas_graves": 1,
-    "avisos": 427,
-    "corregidos_archivos": 12,
-    "corregidas_fichas": 417
+    "avisos": 421,
+    "corregidos_archivos": 9,
+    "corregidas_fichas": 0
   },
   "detalle": {
     "reglas": {
       "precio_desde": {
         "grave": false,
         "explicacion": "«desde $36» no coincide con la pieza más barata ($20.99)",
-        "frases_distintas": 427,
-        "paginas": 338,
+        "frases_distintas": 421,
+        "paginas": 331,
         "ejemplos": [
           {
             "archivo": "p/printful-388090129-khaki/index.html",
@@ -98,6 +98,14 @@
       "corregidos_archivos": 12,
       "corregidas_fichas": 417,
       "fecha": "2026-12-16"
+    },
+    {
+      "textos_revisados": 1177,
+      "promesas_graves": 1,
+      "avisos": 421,
+      "corregidos_archivos": 9,
+      "corregidas_fichas": 0,
+      "fecha": "2026-12-17"
     }
   ]
 }

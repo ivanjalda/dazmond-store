@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-10",
+  "fecha": "2026-12-17",
   "ultimo": {
     "acciones": 6,
     "al_dia": 0,
@@ -14,14 +14,19 @@
         "accion": "actions/checkout",
         "usa": [
           "v4",
-          "v5"
+          "v5",
+          "v7"
         ],
         "ultima": "v7.0.1",
         "retraso_mayores": 3,
         "archivos": [
           "aprendizaje.yml",
+          "c16-seo-diario.yml",
           "director.yml",
           "equipo-diario.yml",
+          "fabrica-motores.yml",
+          "gate-producto.yml",
+          "interestprint-subida.yml",
           "medico-y-mejora.yml",
           "motor-diario.yml",
           "publicar-web.yml",
@@ -53,7 +58,8 @@
       {
         "accion": "actions/setup-python",
         "usa": [
-          "v5"
+          "v5",
+          "v7"
         ],
         "ultima": "v7.1.0",
         "retraso_mayores": 2,
@@ -61,6 +67,9 @@
           "aprendizaje.yml",
           "director.yml",
           "equipo-diario.yml",
+          "fabrica-motores.yml",
+          "gate-producto.yml",
+          "interestprint-subida.yml",
           "medico-y-mejora.yml",
           "motor-diario.yml",
           "tienda-cada-hora.yml"
@@ -82,7 +91,7 @@
         "usa": [
           "v4"
         ],
-        "ultima": "v5.0.0",
+        "ultima": "v5.0.1",
         "retraso_mayores": 1,
         "archivos": [
           "publicar-web.yml"
@@ -100,6 +109,15 @@
       "sin_dato": 0,
       "fijadas_por_codigo": 0,
       "fecha": "2026-12-10"
+    },
+    {
+      "acciones": 6,
+      "al_dia": 0,
+      "una_version_atras": 3,
+      "mas_de_una_version_atras": 3,
+      "sin_dato": 0,
+      "fijadas_por_codigo": 0,
+      "fecha": "2026-12-17"
     }
   ]
 }

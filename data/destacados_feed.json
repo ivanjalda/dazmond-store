@@ -1,20 +1,20 @@
 {
-  "fecha": "2026-12-16",
+  "fecha": "2026-12-17",
   "ultimo": {
-    "piezas": 919,
-    "piezas_con_destacados_en": 919,
-    "puntos_medios_en": 4.19,
-    "con_composicion_en": 394,
-    "piezas_con_destacados_es": 919,
-    "puntos_medios_es": 4.16,
-    "con_composicion_es": 305,
-    "articulos_en": 6001,
-    "articulos_con_highlight_en": 6001,
+    "piezas": 909,
+    "piezas_con_destacados_en": 909,
+    "puntos_medios_en": 4.2,
+    "con_composicion_en": 395,
+    "piezas_con_destacados_es": 909,
+    "puntos_medios_es": 4.17,
+    "con_composicion_es": 308,
+    "articulos_en": 5940,
+    "articulos_con_highlight_en": 5940,
     "highlights_fuera_de_rango_en": 0,
-    "articulos_es": 6001,
-    "articulos_con_highlight_es": 6001,
+    "articulos_es": 5940,
+    "articulos_con_highlight_es": 5940,
     "highlights_fuera_de_rango_es": 0,
-    "productos_con_error_grave": 476,
+    "productos_con_error_grave": 467,
     "errores_de_destacados": 0,
     "catalogo_valido": true
   },
@@ -55,7 +55,7 @@
     "errores_de_destacados": {},
     "errores_graves_por_tipo": {
       "descripcion_idioma": 1,
-      "precio_distinto": 475
+      "precio_distinto": 466
     }
   },
   "historico": [
@@ -172,10 +172,29 @@
       "errores_de_destacados": 0,
       "catalogo_valido": true,
       "fecha": "2026-12-16"
+    },
+    {
+      "piezas": 909,
+      "piezas_con_destacados_en": 909,
+      "puntos_medios_en": 4.2,
+      "con_composicion_en": 395,
+      "piezas_con_destacados_es": 909,
+      "puntos_medios_es": 4.17,
+      "con_composicion_es": 308,
+      "articulos_en": 5940,
+      "articulos_con_highlight_en": 5940,
+      "highlights_fuera_de_rango_en": 0,
+      "articulos_es": 5940,
+      "articulos_con_highlight_es": 5940,
+      "highlights_fuera_de_rango_es": 0,
+      "productos_con_error_grave": 467,
+      "errores_de_destacados": 0,
+      "catalogo_valido": true,
+      "fecha": "2026-12-17"
     }
   ],
   "contadores": {
-    "vueltas": 9
+    "vueltas": 10
   },
   "completo": true
 }

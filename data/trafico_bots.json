@@ -1,26 +1,26 @@
 {
-  "actualizado": "2026-12-16 15:59 UTC",
+  "actualizado": "2026-12-17 11:41 UTC",
   "ultimos_7_dias": {
-    "sesiones_medidas": 44,
-    "sesiones_personas": 44,
+    "sesiones_medidas": 38,
+    "sesiones_personas": 38,
     "sesiones_robot_probable": 0,
     "pct_robot_probable": 0.0,
-    "robots_declarados_cargas": 747,
+    "robots_declarados_cargas": 923,
     "motivos_declarados": {
-      "agente_conocido": 723,
-      "navegador_automatizado": 24
+      "agente_conocido": 898,
+      "navegador_automatizado": 25
     },
     "zonas_en_rafaga": {}
   },
   "ultimos_30_dias": {
-    "sesiones_medidas": 151,
-    "sesiones_personas": 151,
+    "sesiones_medidas": 156,
+    "sesiones_personas": 156,
     "sesiones_robot_probable": 0,
     "pct_robot_probable": 0.0,
-    "robots_declarados_cargas": 747,
+    "robots_declarados_cargas": 923,
     "motivos_declarados": {
-      "agente_conocido": 723,
-      "navegador_automatizado": 24
+      "agente_conocido": 898,
+      "navegador_automatizado": 25
     },
     "zonas_en_rafaga": {}
   },
@@ -188,19 +188,34 @@
       "fecha": "2026-12-15"
     },
     {
-      "sesiones_bruto": 6,
-      "visitantes_bruto": 6,
-      "paginas_bruto": 6,
+      "sesiones_bruto": 11,
+      "visitantes_bruto": 11,
+      "paginas_bruto": 11,
       "visitas_0s": 0,
       "sospechosos": 0,
       "zonas_en_rafaga": [],
-      "robots_declarados": 219,
+      "robots_declarados": 275,
       "motivos": {
         "navegador_automatizado": 19,
-        "agente_conocido": 200
+        "agente_conocido": 256
       },
-      "robots_total": 219,
+      "robots_total": 275,
       "fecha": "2026-12-16"
+    },
+    {
+      "sesiones_bruto": 0,
+      "visitantes_bruto": 0,
+      "paginas_bruto": 0,
+      "visitas_0s": 0,
+      "sospechosos": 0,
+      "zonas_en_rafaga": [],
+      "robots_declarados": 120,
+      "motivos": {
+        "navegador_automatizado": 1,
+        "agente_conocido": 119
+      },
+      "robots_total": 120,
+      "fecha": "2026-12-17"
     }
   ]
 }

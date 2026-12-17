@@ -1,11 +1,11 @@
 {
   "resumen": {
-    "fecha": "2026-12-16",
-    "a_la_venta": 924,
+    "fecha": "2026-12-17",
+    "a_la_venta": 914,
     "sin_datos_de_coste": 25,
     "en_perdida": 0,
     "margen_bajo": 256,
-    "sanas": 643,
+    "sanas": 633,
     "margen_mediano_pct": 12.1
   },
   "en_perdida": [],
@@ -92,15 +92,6 @@
       "campana": false
     },
     {
-      "id": "shopify-un-diamante-con-fondo-blanco-y-lineas-negras-arte-4-removebg-preview-womens-tank-top-front-printingmade-in-usa",
-      "nombre": "Camiseta Sin Mangas Gráfica",
-      "precio": 23.99,
-      "beneficio": 0.6,
-      "margen_pct": 2.5,
-      "suelo": 26.99,
-      "campana": false
-    },
-    {
       "id": "interestprint-design-washed-drop-shoulder-t-shirt",
       "nombre": "Camiseta Washed Drop · Negro",
       "precio": 22.99,
@@ -146,12 +137,39 @@
       "campana": false
     },
     {
+      "id": "shopify-un-diamante-con-fondo-blanco-y-lineas-negras-arte-4-removebg-preview-womens-tank-top-front-printingmade-in-usa",
+      "nombre": "Camiseta Sin Mangas Gráfica",
+      "precio": 23.99,
+      "beneficio": 0.6,
+      "margen_pct": 2.5,
+      "suelo": 26.99,
+      "campana": false
+    },
+    {
       "id": "shopify-purple-stars-sport-top-high-waisted-bikini-swimsuit-model-s07",
       "nombre": "Bikini Dark Stellar",
       "precio": 23.99,
       "beneficio": 1.05,
       "margen_pct": 4.4,
       "suelo": 25.99,
+      "campana": false
+    },
+    {
+      "id": "interestprint-design-all-over-print-tank-top-bkrev1-2",
+      "nombre": "Camiseta sin mangas Dazmond · Blanco",
+      "precio": 21.99,
+      "beneficio": 0.63,
+      "margen_pct": 2.9,
+      "suelo": 23.99,
+      "campana": false
+    },
+    {
+      "id": "shopify-design-womens-long-sleeve-dress",
+      "nombre": "Vestido de Manga Larga Mármol",
+      "precio": 24.99,
+      "beneficio": 0.76,
+      "margen_pct": 3.0,
+      "suelo": 27.99,
       "campana": false
     },
     {
@@ -182,48 +200,12 @@
       "campana": false
     },
     {
-      "id": "interestprint-design-all-over-print-tank-top-bkrev1-2",
-      "nombre": "Camiseta sin mangas Dazmond · Blanco",
-      "precio": 21.99,
-      "beneficio": 0.63,
-      "margen_pct": 2.9,
-      "suelo": 23.99,
-      "campana": false
-    },
-    {
-      "id": "shopify-design-womens-long-sleeve-dress",
-      "nombre": "Vestido de Manga Larga Mármol",
-      "precio": 24.99,
-      "beneficio": 0.76,
-      "margen_pct": 3.0,
-      "suelo": 27.99,
-      "campana": false
-    },
-    {
       "id": "shopify-gorra-dazmond-luxury-baseball-cap-made-in-usa",
       "nombre": "Gorra de Béisbol DAZMOND",
       "precio": 23.99,
       "beneficio": 1.0,
       "margen_pct": 4.2,
       "suelo": 25.99,
-      "campana": false
-    },
-    {
-      "id": "interestprint-design-short-sleeve-ruffle-hem-dress-2",
-      "nombre": "Vestido con volantes y diamantes · Blanco",
-      "precio": 23.99,
-      "beneficio": 0.9,
-      "margen_pct": 3.8,
-      "suelo": 25.99,
-      "campana": false
-    },
-    {
-      "id": "interestprint-design-womens-square-neck-long-sleeve-bodysuit-2",
-      "nombre": "Body Never Define Me",
-      "precio": 22.99,
-      "beneficio": 0.66,
-      "margen_pct": 2.9,
-      "suelo": 24.99,
       "campana": false
     },
     {
@@ -281,15 +263,6 @@
       "campana": false
     },
     {
-      "id": "interestprint-design-womens-zipper-jacket",
-      "nombre": "Chaqueta con Cremallera All Over · Blanco",
-      "precio": 24.99,
-      "beneficio": 1.1,
-      "margen_pct": 4.4,
-      "suelo": 26.99,
-      "campana": false
-    },
-    {
       "id": "shopify-design-women-long-sleeve-blouse-1",
       "nombre": "Blusa de seda con notas musicales",
       "precio": 23.99,
@@ -317,15 +290,6 @@
       "campana": false
     },
     {
-      "id": "interestprint-design-women-s-ruched-one-piece-swimsuit",
-      "nombre": "Bañador Fruncido de Una Pieza",
-      "precio": 24.99,
-      "beneficio": 1.05,
-      "margen_pct": 4.2,
-      "suelo": 26.99,
-      "campana": false
-    },
-    {
       "id": "shopify-design-womens-drop-shoulder-cardigan",
       "nombre": "Cárdigan Morado Hombros Caídos",
       "precio": 24.99,
@@ -344,12 +308,93 @@
       "campana": false
     },
     {
+      "id": "interestprint-design-short-sleeve-ruffle-hem-dress-2",
+      "nombre": "Vestido con volantes y diamantes · Blanco",
+      "precio": 23.99,
+      "beneficio": 0.9,
+      "margen_pct": 3.8,
+      "suelo": 25.99,
+      "campana": false
+    },
+    {
       "id": "interestprint-design-womens-halter-backless-maxi-dress-with-waist-bow-cutout",
       "nombre": "Vestido Largo Halter Nocturne",
       "precio": 25.99,
       "beneficio": 1.26,
       "margen_pct": 4.8,
       "suelo": 27.99,
+      "campana": false
+    },
+    {
+      "id": "interestprint-design-spaghetti-strap-tank-top-8",
+      "nombre": "Camiseta Spaghetti Strap · Blanco",
+      "precio": 22.99,
+      "beneficio": 0.62,
+      "margen_pct": 2.7,
+      "suelo": 25.99,
+      "campana": false
+    },
+    {
+      "id": "interestprint-design-womens-zipper-jacket",
+      "nombre": "Chaqueta con Cremallera All Over · Blanco",
+      "precio": 24.99,
+      "beneficio": 1.1,
+      "margen_pct": 4.4,
+      "suelo": 26.99,
+      "campana": false
+    },
+    {
+      "id": "shopify-design-women-long-sleeve-blouse-2",
+      "nombre": "Blusa de seda con estampado de estrellas",
+      "precio": 23.99,
+      "beneficio": 0.74,
+      "margen_pct": 3.1,
+      "suelo": 26.99,
+      "campana": false
+    },
+    {
+      "id": "shopify-design-all-over-print-womens-shortall-1",
+      "nombre": "Peto Corto Argyle Heritage",
+      "precio": 25.99,
+      "beneficio": 1.17,
+      "margen_pct": 4.5,
+      "suelo": 27.99,
+      "campana": false
+    },
+    {
+      "id": "shopify-design-all-over-print-womens-shortall-2",
+      "nombre": "Peto Corto Crimson Kiss",
+      "precio": 25.99,
+      "beneficio": 1.17,
+      "margen_pct": 4.5,
+      "suelo": 27.99,
+      "campana": false
+    },
+    {
+      "id": "shopify-design-all-over-print-womens-shortall-3",
+      "nombre": "Peto Corto Amethyst Dot",
+      "precio": 25.99,
+      "beneficio": 1.17,
+      "margen_pct": 4.5,
+      "suelo": 27.99,
+      "campana": false
+    },
+    {
+      "id": "shopify-design-all-over-print-womens-shortall-4",
+      "nombre": "Monos cortos Aura Luxe Elixir",
+      "precio": 25.99,
+      "beneficio": 1.17,
+      "margen_pct": 4.5,
+      "suelo": 27.99,
+      "campana": false
+    },
+    {
+      "id": "interestprint-design-women-s-ruched-one-piece-swimsuit",
+      "nombre": "Bañador Fruncido de Una Pieza",
+      "precio": 24.99,
+      "beneficio": 1.05,
+      "margen_pct": 4.2,
+      "suelo": 26.99,
       "campana": false
     },
     {
@@ -389,53 +434,35 @@
       "campana": false
     },
     {
-      "id": "shopify-design-women-long-sleeve-blouse-2",
-      "nombre": "Blusa de seda con estampado de estrellas",
-      "precio": 23.99,
-      "beneficio": 0.74,
-      "margen_pct": 3.1,
-      "suelo": 26.99,
+      "id": "shopify-design-womens-long-sleeve-dress-1",
+      "nombre": "Vestido Largo Místico",
+      "precio": 24.99,
+      "beneficio": 0.76,
+      "margen_pct": 3.0,
+      "suelo": 27.99,
+      "campana": false
+    },
+    {
+      "id": "interestprint-design-long-sleeve-zip-polo-shirt-rl-2",
+      "nombre": "Polo moderno con logo y cremallera · Blanco",
+      "precio": 24.99,
+      "beneficio": 0.84,
+      "margen_pct": 3.3,
+      "suelo": 27.99,
+      "campana": false
+    },
+    {
+      "id": "interestprint-design-ruffled-plunge-one-piece-swimwear-1",
+      "nombre": "Bañador Ruffled Plunge Blanco · Blanco",
+      "precio": 24.99,
+      "beneficio": 0.84,
+      "margen_pct": 3.3,
+      "suelo": 27.99,
       "campana": false
     },
     {
       "id": "interestprint-design-women-s-double-breasted-blazer-5",
       "nombre": "Blazer cruzado de diseño gráfico · Blanco",
-      "precio": 25.99,
-      "beneficio": 1.17,
-      "margen_pct": 4.5,
-      "suelo": 27.99,
-      "campana": false
-    },
-    {
-      "id": "shopify-design-all-over-print-womens-shortall-1",
-      "nombre": "Peto Corto Argyle Heritage",
-      "precio": 25.99,
-      "beneficio": 1.17,
-      "margen_pct": 4.5,
-      "suelo": 27.99,
-      "campana": false
-    },
-    {
-      "id": "shopify-design-all-over-print-womens-shortall-2",
-      "nombre": "Peto Corto Crimson Kiss",
-      "precio": 25.99,
-      "beneficio": 1.17,
-      "margen_pct": 4.5,
-      "suelo": 27.99,
-      "campana": false
-    },
-    {
-      "id": "shopify-design-all-over-print-womens-shortall-3",
-      "nombre": "Peto Corto Amethyst Dot",
-      "precio": 25.99,
-      "beneficio": 1.17,
-      "margen_pct": 4.5,
-      "suelo": 27.99,
-      "campana": false
-    },
-    {
-      "id": "shopify-design-all-over-print-womens-shortall-4",
-      "nombre": "Monos cortos Aura Luxe Elixir",
       "precio": 25.99,
       "beneficio": 1.17,
       "margen_pct": 4.5,
@@ -497,15 +524,6 @@
       "campana": false
     },
     {
-      "id": "shopify-design-womens-long-sleeve-dress-1",
-      "nombre": "Vestido Largo Místico",
-      "precio": 24.99,
-      "beneficio": 0.76,
-      "margen_pct": 3.0,
-      "suelo": 27.99,
-      "campana": false
-    },
-    {
       "id": "shopify-vaso-de-whisky",
       "nombre": "Vaso de Whisky Spirit's Glow",
       "precio": 24.99,
@@ -515,26 +533,8 @@
       "campana": false
     },
     {
-      "id": "interestprint-design-long-sleeve-zip-polo-shirt-rl-2",
-      "nombre": "Polo moderno con logo y cremallera · Blanco",
-      "precio": 24.99,
-      "beneficio": 0.84,
-      "margen_pct": 3.3,
-      "suelo": 27.99,
-      "campana": false
-    },
-    {
       "id": "interestprint-design-ruffled-plunge-one-piece-swimwear",
       "nombre": "Bañador Ruffled Plunge Blanco · DAZMOND & Co.",
-      "precio": 24.99,
-      "beneficio": 0.84,
-      "margen_pct": 3.3,
-      "suelo": 27.99,
-      "campana": false
-    },
-    {
-      "id": "interestprint-design-ruffled-plunge-one-piece-swimwear-1",
-      "nombre": "Bañador Ruffled Plunge Blanco · Blanco",
       "precio": 24.99,
       "beneficio": 0.84,
       "margen_pct": 3.3,
@@ -561,7 +561,7 @@
     },
     {
       "id": "interestprint-design-criss-cross-back-one-piece-swimsuit",
-      "nombre": "Bañador Blanco Criss Cross Back · DAZMOND & Co.",
+      "nombre": "Bañador entero espalda cruzada · DAZMOND & Co.",
       "precio": 25.99,
       "beneficio": 0.91,
       "margen_pct": 3.5,
@@ -570,38 +570,11 @@
     },
     {
       "id": "interestprint-design-criss-cross-back-one-piece-swimsuit-1",
-      "nombre": "Bañador Criss Cross Back Blanco DAZMOND & Co.",
+      "nombre": "Bañador espalda cruzada",
       "precio": 25.99,
       "beneficio": 0.91,
       "margen_pct": 3.5,
       "suelo": 28.99,
-      "campana": false
-    },
-    {
-      "id": "interestprint-design-criss-cross-back-one-piece-swimsuit-3",
-      "nombre": "Bañador Blanco Criss Cross Back · DAZMOND & Co.",
-      "precio": 25.99,
-      "beneficio": 0.91,
-      "margen_pct": 3.5,
-      "suelo": 28.99,
-      "campana": false
-    },
-    {
-      "id": "interestprint-design-womens-sleeveless-midi-dress-1",
-      "nombre": "Vestido Midi Geométrico Sin Mangas · Blanco",
-      "precio": 25.99,
-      "beneficio": 0.91,
-      "margen_pct": 3.5,
-      "suelo": 28.99,
-      "campana": false
-    },
-    {
-      "id": "interestprint-design-mens-casual-long-sleeve-shirt-2",
-      "nombre": "Camisa con logo insignia · Blanco",
-      "precio": 24.99,
-      "beneficio": 0.67,
-      "margen_pct": 2.7,
-      "suelo": 27.99,
       "campana": false
     },
     {
@@ -614,12 +587,12 @@
       "campana": false
     },
     {
-      "id": "interestprint-10oz-whiskey-glass-ships-from-usa",
-      "nombre": "Vaso de Whisky de Cristal",
-      "precio": 23.99,
-      "beneficio": 0.4,
-      "margen_pct": 1.7,
-      "suelo": 26.99,
+      "id": "interestprint-design-3-4-sleeve-jumpsuit-3",
+      "nombre": "Mono Jumpsuit · Blanco",
+      "precio": 24.99,
+      "beneficio": 0.63,
+      "margen_pct": 2.5,
+      "suelo": 27.99,
       "campana": false
     },
     {
@@ -668,6 +641,69 @@
       "campana": false
     },
     {
+      "id": "interestprint-design-criss-cross-back-one-piece-swimsuit-3",
+      "nombre": "Bañador Blanco Criss Cross Back · DAZMOND & Co.",
+      "precio": 25.99,
+      "beneficio": 0.91,
+      "margen_pct": 3.5,
+      "suelo": 28.99,
+      "campana": false
+    },
+    {
+      "id": "interestprint-design-womens-sleeveless-midi-dress-1",
+      "nombre": "Vestido Midi Geométrico Sin Mangas · Blanco",
+      "precio": 25.99,
+      "beneficio": 0.91,
+      "margen_pct": 3.5,
+      "suelo": 28.99,
+      "campana": false
+    },
+    {
+      "id": "interestprint-design-mens-casual-long-sleeve-shirt-2",
+      "nombre": "Camisa con logo insignia · Blanco",
+      "precio": 24.99,
+      "beneficio": 0.67,
+      "margen_pct": 2.7,
+      "suelo": 27.99,
+      "campana": false
+    },
+    {
+      "id": "interestprint-10oz-whiskey-glass-ships-from-usa",
+      "nombre": "Vaso de Whisky de Cristal",
+      "precio": 23.99,
+      "beneficio": 0.4,
+      "margen_pct": 1.7,
+      "suelo": 26.99,
+      "campana": false
+    },
+    {
+      "id": "interestprint-design-all-over-print-midi-skirt-10",
+      "nombre": "Falda Midi Estampada Caution · Blanco",
+      "precio": 23.99,
+      "beneficio": 0.4,
+      "margen_pct": 1.7,
+      "suelo": 26.99,
+      "campana": false
+    },
+    {
+      "id": "shopify-design-v-neck-three-quarter-sleeve-dress",
+      "nombre": "Vestido Starlight Reverie",
+      "precio": 24.99,
+      "beneficio": 0.42,
+      "margen_pct": 1.7,
+      "suelo": 27.99,
+      "campana": false
+    },
+    {
+      "id": "shopify-design-v-neck-three-quarter-sleeve-dress-1",
+      "nombre": "Vestido V-Neck Optical Matrix",
+      "precio": 24.99,
+      "beneficio": 0.42,
+      "margen_pct": 1.7,
+      "suelo": 27.99,
+      "campana": false
+    },
+    {
       "id": "interestprint-design-bikini-set-2067",
       "nombre": "Bikini de lazo monograma · Blanco",
       "precio": 25.99,
@@ -692,51 +728,6 @@
       "beneficio": 1.16,
       "margen_pct": 4.0,
       "suelo": 31.99,
-      "campana": false
-    },
-    {
-      "id": "shopify-design-v-neck-three-quarter-sleeve-dress",
-      "nombre": "Vestido Starlight Reverie",
-      "precio": 24.99,
-      "beneficio": 0.42,
-      "margen_pct": 1.7,
-      "suelo": 27.99,
-      "campana": false
-    },
-    {
-      "id": "shopify-design-v-neck-three-quarter-sleeve-dress-1",
-      "nombre": "Vestido V-Neck Optical Matrix",
-      "precio": 24.99,
-      "beneficio": 0.42,
-      "margen_pct": 1.7,
-      "suelo": 27.99,
-      "campana": false
-    },
-    {
-      "id": "shopify-copa-de-vino-12-oz",
-      "nombre": "Copa de Vino Vintage Soul",
-      "precio": 28.99,
-      "beneficio": 1.08,
-      "margen_pct": 3.7,
-      "suelo": 31.99,
-      "campana": false
-    },
-    {
-      "id": "interestprint-design-fleece-hooded-cape-for-adults",
-      "nombre": "Capa con Capucha de Felpa · Blanco",
-      "precio": 26.99,
-      "beneficio": 0.76,
-      "margen_pct": 2.8,
-      "suelo": 29.99,
-      "campana": false
-    },
-    {
-      "id": "printful-350465229",
-      "nombre": "Cojín Artful Comfort",
-      "precio": 38.99,
-      "beneficio": 1.06,
-      "margen_pct": 2.7,
-      "suelo": 42.99,
       "campana": false
     },
     {
@@ -776,30 +767,39 @@
       "campana": false
     },
     {
-      "id": "interestprint-design-womens-long-sleeve-1-4-zip-quick-dry-shirt-4",
-      "nombre": "Camisa activa con estampado calaveras · Blanco",
+      "id": "shopify-copa-de-vino-12-oz",
+      "nombre": "Copa de Vino Vintage Soul",
+      "precio": 28.99,
+      "beneficio": 1.08,
+      "margen_pct": 3.7,
+      "suelo": 31.99,
+      "campana": false
+    },
+    {
+      "id": "interestprint-design-fleece-hooded-cape-for-adults",
+      "nombre": "Capa con Capucha de Felpa · Blanco",
+      "precio": 26.99,
+      "beneficio": 0.76,
+      "margen_pct": 2.8,
+      "suelo": 29.99,
+      "campana": false
+    },
+    {
+      "id": "printful-350465229",
+      "nombre": "Cojín Artful Comfort",
+      "precio": 38.99,
+      "beneficio": 1.06,
+      "margen_pct": 2.7,
+      "suelo": 42.99,
+      "campana": false
+    },
+    {
+      "id": "interestprint-design-sleeveless-high-low-hem-dress-3",
+      "nombre": "Vestido asimétrico con monograma · Blanco",
       "precio": 25.99,
-      "beneficio": 0.45,
-      "margen_pct": 1.7,
+      "beneficio": 0.54,
+      "margen_pct": 2.1,
       "suelo": 28.99,
-      "campana": false
-    },
-    {
-      "id": "shopify-braguita-daz",
-      "nombre": "Braguita Emerald Grace",
-      "precio": 29.99,
-      "beneficio": 1.09,
-      "margen_pct": 3.6,
-      "suelo": 32.99,
-      "campana": false
-    },
-    {
-      "id": "shopify-zuecos-de-espuma-daz",
-      "nombre": "Zuecos Cosmic Bliss",
-      "precio": 29.99,
-      "beneficio": 1.09,
-      "margen_pct": 3.6,
-      "suelo": 32.99,
       "campana": false
     },
     {
@@ -857,6 +857,15 @@
       "campana": false
     },
     {
+      "id": "interestprint-design-womens-long-sleeve-1-4-zip-quick-dry-shirt-4",
+      "nombre": "Camisa activa de camuflaje con calaveras · Blanco",
+      "precio": 25.99,
+      "beneficio": 0.45,
+      "margen_pct": 1.7,
+      "suelo": 28.99,
+      "campana": false
+    },
+    {
       "id": "shopify-design-knit-beanie-made-in-usa-negro",
       "nombre": "Gorro de Punto con Logotipo · Negro",
       "precio": 26.99,
@@ -866,21 +875,21 @@
       "campana": false
     },
     {
-      "id": "shopify-short-daz-luxury-para-mujer-1",
-      "nombre": "Shorts Ceñidos Solar Flare",
-      "precio": 35.99,
-      "beneficio": 1.89,
-      "margen_pct": 5.2,
-      "suelo": 38.99,
+      "id": "shopify-braguita-daz",
+      "nombre": "Braguita Emerald Grace",
+      "precio": 29.99,
+      "beneficio": 1.09,
+      "margen_pct": 3.6,
+      "suelo": 32.99,
       "campana": false
     },
     {
-      "id": "shopify-camiseta-daz-de-moda-ligera-para-hombre-negro",
-      "nombre": "Camiseta Stealth 150 · Negro",
-      "precio": 27.99,
-      "beneficio": 0.51,
-      "margen_pct": 1.8,
-      "suelo": 30.99,
+      "id": "shopify-zuecos-de-espuma-daz",
+      "nombre": "Zuecos Cosmic Bliss",
+      "precio": 29.99,
+      "beneficio": 1.09,
+      "margen_pct": 3.6,
+      "suelo": 32.99,
       "campana": false
     },
     {
@@ -898,6 +907,24 @@
       "precio": 27.99,
       "beneficio": 0.65,
       "margen_pct": 2.3,
+      "suelo": 30.99,
+      "campana": false
+    },
+    {
+      "id": "shopify-short-daz-luxury-para-mujer-1",
+      "nombre": "Shorts Ceñidos Solar Flare",
+      "precio": 35.99,
+      "beneficio": 1.89,
+      "margen_pct": 5.2,
+      "suelo": 38.99,
+      "campana": false
+    },
+    {
+      "id": "shopify-camiseta-daz-de-moda-ligera-para-hombre-negro",
+      "nombre": "Camiseta Stealth 150 · Negro",
+      "precio": 27.99,
+      "beneficio": 0.51,
+      "margen_pct": 1.8,
       "suelo": 30.99,
       "campana": false
     },
@@ -920,12 +947,12 @@
       "campana": false
     },
     {
-      "id": "shopify-ropa-interior-femenina-daz-art-color",
-      "nombre": "Ropa Interior Cyber Gradient Halftone",
-      "precio": 30.99,
-      "beneficio": 1.02,
-      "margen_pct": 3.3,
-      "suelo": 33.99,
+      "id": "shopify-cracked-white-grunge-brick-wall-background-jpg-lace-low-cut-backless-cami-pajama-dress-model-d72",
+      "nombre": "Vestido de pijama con encaje · Blanco y Negro",
+      "precio": 28.99,
+      "beneficio": 0.61,
+      "margen_pct": 2.1,
+      "suelo": 31.99,
       "campana": false
     },
     {
@@ -944,6 +971,15 @@
       "beneficio": 1.89,
       "margen_pct": 5.2,
       "suelo": 38.99,
+      "campana": false
+    },
+    {
+      "id": "interestprint-design-mens-hooded-windbreaker-jacket",
+      "nombre": "Chaqueta Cortavientos Monogram Heritage",
+      "precio": 33.99,
+      "beneficio": 1.47,
+      "margen_pct": 4.3,
+      "suelo": 36.99,
       "campana": false
     },
     {
@@ -974,62 +1010,8 @@
       "campana": false
     },
     {
-      "id": "shopify-bolsa-daz-luxury-de-almuerzo-de-poliester",
-      "nombre": "Bolsa de Almuerzo Royal Velvet",
-      "precio": 42.99,
-      "beneficio": 3.05,
-      "margen_pct": 7.1,
-      "suelo": 44.99,
-      "campana": false
-    },
-    {
-      "id": "shopify-cracked-white-grunge-brick-wall-background-jpg-lace-low-cut-backless-cami-pajama-dress-model-d72",
-      "nombre": "Vestido de pijama con encaje · Blanco y Negro",
-      "precio": 28.99,
-      "beneficio": 0.61,
-      "margen_pct": 2.1,
-      "suelo": 31.99,
-      "campana": false
-    },
-    {
-      "id": "shopify-doodle-rose-flower-cats-jpg-lace-low-cut-backless-cami-pajama-dress-model-d72",
-      "nombre": "Vestido de pijama con encaje · Blanco",
-      "precio": 28.99,
-      "beneficio": 0.61,
-      "margen_pct": 2.1,
-      "suelo": 31.99,
-      "campana": false
-    },
-    {
-      "id": "interestprint-design-mens-hooded-windbreaker-jacket",
-      "nombre": "Chaqueta Cortavientos Monogram Heritage",
-      "precio": 33.99,
-      "beneficio": 1.47,
-      "margen_pct": 4.3,
-      "suelo": 36.99,
-      "campana": false
-    },
-    {
-      "id": "printful-350468176-black",
-      "nombre": "Cuaderno Visionary Hardcover · Negro",
-      "precio": 27.99,
-      "beneficio": 1.62,
-      "margen_pct": 5.8,
-      "suelo": 29.99,
-      "campana": false
-    },
-    {
-      "id": "shopify-halloween-pampkin-skull-jpg-womens-all-over-print-hawaiian-shirt-model-t58-2made-in-queens",
-      "nombre": "Camisa hawaiana calabaza halloween · Blanco",
-      "precio": 37.99,
-      "beneficio": 2.19,
-      "margen_pct": 5.8,
-      "suelo": 39.99,
-      "campana": false
-    },
-    {
-      "id": "shopify-illustration-of-pizza-123755812-jpg-womens-all-over-print-hawaiian-shirt-model-t58-2made-in-queens",
-      "nombre": "Camisa Hawaiana Geométrica Rosa DAZ para hombre · Beige Multi",
+      "id": "shopify-cute-mermaid-underwater-world-jpg-womens-all-over-print-hawaiian-shirt-model-t58-2made-in-queens",
+      "nombre": "Camisa hawaiana calabaza halloween · Turquoise",
       "precio": 37.99,
       "beneficio": 2.19,
       "margen_pct": 5.8,
@@ -1046,8 +1028,8 @@
       "campana": false
     },
     {
-      "id": "shopify-watercolor-hand-drawn-flowers-of-sakura-on-white-background-seamless-393637981-jpg-womens-all-over-print-hawaiian-shirt-model-t58-2made-in-queens",
-      "nombre": "Camisa Hawaiana Geométrica Rosa DAZ · Blanco y Rosa",
+      "id": "shopify-watercolor-pineapple-jpg-womens-all-over-print-hawaiian-shirt-model-t58-2made-in-queens",
+      "nombre": "Camisa hawaiana estampado huellas · Multi",
       "precio": 37.99,
       "beneficio": 2.19,
       "margen_pct": 5.8,
@@ -1055,8 +1037,53 @@
       "campana": false
     },
     {
-      "id": "shopify-watercolor-pineapple-jpg-womens-all-over-print-hawaiian-shirt-model-t58-2made-in-queens",
-      "nombre": "Camisa hawaiana estampado huellas · Multi",
+      "id": "interestprint-design-womens-sleeveless-v-neck-belted-dress-6",
+      "nombre": "Vestido Midi Cinturon Geometrico · Blanco",
+      "precio": 27.99,
+      "beneficio": 0.45,
+      "margen_pct": 1.6,
+      "suelo": 30.99,
+      "campana": false
+    },
+    {
+      "id": "shopify-bolsa-daz-luxury-de-almuerzo-de-poliester",
+      "nombre": "Bolsa de Almuerzo Royal Velvet",
+      "precio": 42.99,
+      "beneficio": 3.05,
+      "margen_pct": 7.1,
+      "suelo": 44.99,
+      "campana": false
+    },
+    {
+      "id": "shopify-design-womens-seamless-bramade-in-usa-1",
+      "nombre": "Sujetador sin costuras esencial negro · Negro",
+      "precio": 30.99,
+      "beneficio": 0.81,
+      "margen_pct": 2.6,
+      "suelo": 33.99,
+      "campana": false
+    },
+    {
+      "id": "interestprint-design-mens-all-over-print-jacket",
+      "nombre": "Chaqueta Golden Heritage · Blanco",
+      "precio": 35.99,
+      "beneficio": 1.48,
+      "margen_pct": 4.1,
+      "suelo": 38.99,
+      "campana": false
+    },
+    {
+      "id": "printful-350468176-black",
+      "nombre": "Cuaderno Visionary Hardcover · Negro",
+      "precio": 27.99,
+      "beneficio": 1.62,
+      "margen_pct": 5.8,
+      "suelo": 29.99,
+      "campana": false
+    },
+    {
+      "id": "shopify-vector-doodle-space-seamless-pattern-planets-stars-moon-sun-729832183-jpg-womens-all-over-print-hawaiian-shirt-model-t58-2made-in-queens",
+      "nombre": "Camisa hawaiana calabaza halloween · Blanco",
       "precio": 37.99,
       "beneficio": 2.19,
       "margen_pct": 5.8,
@@ -1136,33 +1163,6 @@
       "campana": false
     },
     {
-      "id": "interestprint-un-diamante-rojo-sobre-un-fondo-negro-arte-lujo-simbolo-dibujo-logo-alma-unico-4-removebg-p-womens-mary-jane-shoes",
-      "nombre": "Zapatos Colección Privada Zapatos",
-      "precio": 33.99,
-      "beneficio": 1.34,
-      "margen_pct": 4.0,
-      "suelo": 36.99,
-      "campana": false
-    },
-    {
-      "id": "shopify-design-womens-seamless-bramade-in-usa",
-      "nombre": "Sujetador sin costuras esencial negro · Negro",
-      "precio": 30.99,
-      "beneficio": 0.81,
-      "margen_pct": 2.6,
-      "suelo": 33.99,
-      "campana": false
-    },
-    {
-      "id": "shopify-design-womens-seamless-bramade-in-usa-1",
-      "nombre": "Sujetador sin costuras esencial negro · Negro",
-      "precio": 30.99,
-      "beneficio": 0.81,
-      "margen_pct": 2.6,
-      "suelo": 33.99,
-      "campana": false
-    },
-    {
       "id": "interestprint-un-logo-de-diamante-en-negro-y-dorado-lujo-arte-simple-removebg-preview-mens-cotton-padded-shoes-model-19291",
       "nombre": "Botas de Nieve Acolchadas · Verde",
       "precio": 48.99,
@@ -1208,12 +1208,12 @@
       "campana": false
     },
     {
-      "id": "interestprint-design-mens-all-over-print-jacket",
-      "nombre": "Chaqueta Golden Heritage · Blanco",
-      "precio": 35.99,
-      "beneficio": 1.48,
-      "margen_pct": 4.1,
-      "suelo": 38.99,
+      "id": "shopify-design-womens-short-sleeve-dress-made-in-usa-1",
+      "nombre": "Vestido de manga corta diamante dorado · Negro",
+      "precio": 32.99,
+      "beneficio": 0.92,
+      "margen_pct": 2.8,
+      "suelo": 35.99,
       "campana": false
     },
     {
@@ -1370,6 +1370,15 @@
       "campana": false
     },
     {
+      "id": "interestprint-design-mens-double-breasted-coat-2",
+      "nombre": "Abrigo Winter Sovereign",
+      "precio": 49.99,
+      "beneficio": 3.53,
+      "margen_pct": 7.1,
+      "suelo": 51.99,
+      "campana": false
+    },
+    {
       "id": "printful-382720873-black",
       "nombre": "Mochila Hustle Negra · Negro",
       "precio": 92.99,
@@ -1406,6 +1415,60 @@
       "campana": false
     },
     {
+      "id": "interestprint-design-all-over-print-mens-blazer-1",
+      "nombre": "Blazer Aura Structure",
+      "precio": 40.99,
+      "beneficio": 2.19,
+      "margen_pct": 5.3,
+      "suelo": 43.99,
+      "campana": false
+    },
+    {
+      "id": "interestprint-design-all-over-print-mens-blazer-2",
+      "nombre": "Americana Noble Aura",
+      "precio": 40.99,
+      "beneficio": 2.19,
+      "margen_pct": 5.3,
+      "suelo": 43.99,
+      "campana": false
+    },
+    {
+      "id": "interestprint-design-all-over-print-mens-blazer-4",
+      "nombre": "Americana Monochrome Aura",
+      "precio": 40.99,
+      "beneficio": 2.19,
+      "margen_pct": 5.3,
+      "suelo": 43.99,
+      "campana": false
+    },
+    {
+      "id": "interestprint-design-all-over-print-mens-blazer-5",
+      "nombre": "Blazer Midnight Contrast",
+      "precio": 40.99,
+      "beneficio": 2.19,
+      "margen_pct": 5.3,
+      "suelo": 43.99,
+      "campana": false
+    },
+    {
+      "id": "interestprint-design-all-over-print-mens-blazer-7",
+      "nombre": "Americana estructurada Pure Distinction",
+      "precio": 40.99,
+      "beneficio": 2.19,
+      "margen_pct": 5.3,
+      "suelo": 43.99,
+      "campana": false
+    },
+    {
+      "id": "interestprint-design-all-over-print-mens-blazer-8",
+      "nombre": "Americana Estructurada de Sastrería",
+      "precio": 40.99,
+      "beneficio": 2.19,
+      "margen_pct": 5.3,
+      "suelo": 43.99,
+      "campana": false
+    },
+    {
       "id": "interestprint-womens-jeans-back-printing-ships-from-usa-1",
       "nombre": "Vaqueros Estructurados de Algodón · Azul",
       "precio": 37.99,
@@ -1421,6 +1484,24 @@
       "beneficio": 1.9,
       "margen_pct": 5.0,
       "suelo": 40.99,
+      "campana": false
+    },
+    {
+      "id": "shopify-falda-daz-art-para-mujer",
+      "nombre": "Falda Skater Botánica Nocturna",
+      "precio": 43.99,
+      "beneficio": 2.72,
+      "margen_pct": 6.2,
+      "suelo": 46.99,
+      "campana": false
+    },
+    {
+      "id": "shopify-falda-daz-premium-art-para-mujer",
+      "nombre": "Falda Skater Botánica Jade y Oro",
+      "precio": 43.99,
+      "beneficio": 2.72,
+      "margen_pct": 6.2,
+      "suelo": 46.99,
       "campana": false
     },
     {
@@ -1552,6 +1633,60 @@
     {
       "id": "shopify-celebratory-background-with-bright-neon-stripes-of-light-for-christmas-design-713731378-jpg-mens-blazer-model-h64",
       "nombre": "Blazer con estampado de corona · Azul",
+      "precio": 46.99,
+      "beneficio": 3.19,
+      "margen_pct": 6.8,
+      "suelo": 48.99,
+      "campana": false
+    },
+    {
+      "id": "shopify-design-womens-swimsuit-set-made-in-usa-azul-profundo",
+      "nombre": "Conjunto de Baño Halter · Azul Profundo",
+      "precio": 43.99,
+      "beneficio": 2.68,
+      "margen_pct": 6.1,
+      "suelo": 46.99,
+      "campana": false
+    },
+    {
+      "id": "shopify-design-womens-swimsuit-set-made-in-usa-negro",
+      "nombre": "Conjunto de Baño Halter · Negro",
+      "precio": 43.99,
+      "beneficio": 2.68,
+      "margen_pct": 6.1,
+      "suelo": 46.99,
+      "campana": false
+    },
+    {
+      "id": "shopify-design-womens-swimsuit-set-made-in-usa-rojo-anaranjado",
+      "nombre": "Conjunto de Baño Halter · Rojo Anaranjado",
+      "precio": 43.99,
+      "beneficio": 2.68,
+      "margen_pct": 6.1,
+      "suelo": 46.99,
+      "campana": false
+    },
+    {
+      "id": "shopify-design-womens-swimsuit-set-made-in-usa-rosa-fuerte",
+      "nombre": "Conjunto de Baño Halter · Rosa Fuerte",
+      "precio": 43.99,
+      "beneficio": 2.68,
+      "margen_pct": 6.1,
+      "suelo": 46.99,
+      "campana": false
+    },
+    {
+      "id": "shopify-design-womens-swimsuit-set-made-in-usa-verde-zhonghu",
+      "nombre": "Conjunto de Baño Halter · Verde Zhonghu",
+      "precio": 43.99,
+      "beneficio": 2.68,
+      "margen_pct": 6.1,
+      "suelo": 46.99,
+      "campana": false
+    },
+    {
+      "id": "shopify-keyboard-background-in-black-and-white-7609915-jpg-mens-blazer-model-h64",
+      "nombre": "Blazer con estampado de corona · Negro y Blanco",
       "precio": 46.99,
       "beneficio": 3.19,
       "margen_pct": 6.8,
@@ -1793,231 +1928,6 @@
       "campana": false
     },
     {
-      "id": "printful-350476996-black",
-      "nombre": "Manta Sherpa Sanctuary · Negro",
-      "precio": 71.99,
-      "beneficio": 5.99,
-      "margen_pct": 8.3,
-      "suelo": 73.99,
-      "campana": false
-    },
-    {
-      "id": "printful-350476996-fireside-brown",
-      "nombre": "Manta Sherpa Sanctuary · Fireside Brown",
-      "precio": 71.99,
-      "beneficio": 5.99,
-      "margen_pct": 8.3,
-      "suelo": 73.99,
-      "campana": false
-    },
-    {
-      "id": "printful-350476996-heather-grey",
-      "nombre": "Manta Sherpa Sanctuary · Heather Grey",
-      "precio": 71.99,
-      "beneficio": 5.99,
-      "margen_pct": 8.3,
-      "suelo": 73.99,
-      "campana": false
-    },
-    {
-      "id": "shopify-design-womens-short-sleeve-dress-made-in-usa",
-      "nombre": "Vestido Corto Diamante DAZMond · Negro",
-      "precio": 32.99,
-      "beneficio": 0.92,
-      "margen_pct": 2.8,
-      "suelo": 35.99,
-      "campana": false
-    },
-    {
-      "id": "shopify-design-womens-short-sleeve-dress-made-in-usa-1",
-      "nombre": "Vestido Corto Diamante DAZMond · Negro",
-      "precio": 32.99,
-      "beneficio": 0.92,
-      "margen_pct": 2.8,
-      "suelo": 35.99,
-      "campana": false
-    },
-    {
-      "id": "interestprint-design-mens-double-breasted-coat-2",
-      "nombre": "Abrigo Winter Sovereign",
-      "precio": 49.99,
-      "beneficio": 3.53,
-      "margen_pct": 7.1,
-      "suelo": 51.99,
-      "campana": false
-    },
-    {
-      "id": "interestprint-design-womens-patch-pocket-fleece-jacket",
-      "nombre": "Chaqueta vellón notas musicales · Blanco",
-      "precio": 39.99,
-      "beneficio": 2.09,
-      "margen_pct": 5.2,
-      "suelo": 42.99,
-      "campana": false
-    },
-    {
-      "id": "interestprint-design-womens-patch-pocket-fleece-jacket-2",
-      "nombre": "Chaqueta vellón estampado corazones · Blanco",
-      "precio": 39.99,
-      "beneficio": 2.09,
-      "margen_pct": 5.2,
-      "suelo": 42.99,
-      "campana": false
-    },
-    {
-      "id": "interestprint-design-womens-stand-collar-fleece-jacket-1",
-      "nombre": "Chaqueta de vellón con cuello alzado · Blanco",
-      "precio": 45.99,
-      "beneficio": 3.12,
-      "margen_pct": 6.8,
-      "suelo": 47.99,
-      "campana": false
-    },
-    {
-      "id": "interestprint-design-all-over-print-mens-blazer-1",
-      "nombre": "Blazer Aura Structure",
-      "precio": 40.99,
-      "beneficio": 2.19,
-      "margen_pct": 5.3,
-      "suelo": 43.99,
-      "campana": false
-    },
-    {
-      "id": "interestprint-design-all-over-print-mens-blazer-13",
-      "nombre": "Blazer estructurado de poliéster · Blanco",
-      "precio": 40.99,
-      "beneficio": 2.19,
-      "margen_pct": 5.3,
-      "suelo": 43.99,
-      "campana": false
-    },
-    {
-      "id": "interestprint-design-all-over-print-mens-blazer-2",
-      "nombre": "Americana Noble Aura",
-      "precio": 40.99,
-      "beneficio": 2.19,
-      "margen_pct": 5.3,
-      "suelo": 43.99,
-      "campana": false
-    },
-    {
-      "id": "interestprint-design-all-over-print-mens-blazer-4",
-      "nombre": "Americana Monochrome Aura",
-      "precio": 40.99,
-      "beneficio": 2.19,
-      "margen_pct": 5.3,
-      "suelo": 43.99,
-      "campana": false
-    },
-    {
-      "id": "interestprint-design-all-over-print-mens-blazer-5",
-      "nombre": "Blazer Midnight Contrast",
-      "precio": 40.99,
-      "beneficio": 2.19,
-      "margen_pct": 5.3,
-      "suelo": 43.99,
-      "campana": false
-    },
-    {
-      "id": "interestprint-design-all-over-print-mens-blazer-7",
-      "nombre": "Americana estructurada Pure Distinction",
-      "precio": 40.99,
-      "beneficio": 2.19,
-      "margen_pct": 5.3,
-      "suelo": 43.99,
-      "campana": false
-    },
-    {
-      "id": "interestprint-design-all-over-print-mens-blazer-8",
-      "nombre": "Americana Estructurada de Sastrería",
-      "precio": 40.99,
-      "beneficio": 2.19,
-      "margen_pct": 5.3,
-      "suelo": 43.99,
-      "campana": false
-    },
-    {
-      "id": "shopify-falda-daz-art-para-mujer",
-      "nombre": "Falda Skater Botánica Nocturna",
-      "precio": 43.99,
-      "beneficio": 2.72,
-      "margen_pct": 6.2,
-      "suelo": 46.99,
-      "campana": false
-    },
-    {
-      "id": "shopify-falda-daz-premium-art-para-mujer",
-      "nombre": "Falda Skater Botánica Jade y Oro",
-      "precio": 43.99,
-      "beneficio": 2.72,
-      "margen_pct": 6.2,
-      "suelo": 46.99,
-      "campana": false
-    },
-    {
-      "id": "shopify-un-logo-de-diamante-en-negro-y-dorado-lujo-arte-simple-removebg-preview-blanket-hoodie-for-men-model-h67",
-      "nombre": "Manta con capucha Diamond",
-      "precio": 59.99,
-      "beneficio": 5.16,
-      "margen_pct": 8.6,
-      "suelo": 61.99,
-      "campana": false
-    },
-    {
-      "id": "shopify-design-womens-swimsuit-set-made-in-usa-azul-profundo",
-      "nombre": "Conjunto de Baño Halter · Azul Profundo",
-      "precio": 43.99,
-      "beneficio": 2.68,
-      "margen_pct": 6.1,
-      "suelo": 46.99,
-      "campana": false
-    },
-    {
-      "id": "shopify-design-womens-swimsuit-set-made-in-usa-negro",
-      "nombre": "Conjunto de Baño Halter · Negro",
-      "precio": 43.99,
-      "beneficio": 2.68,
-      "margen_pct": 6.1,
-      "suelo": 46.99,
-      "campana": false
-    },
-    {
-      "id": "shopify-design-womens-swimsuit-set-made-in-usa-rojo-anaranjado",
-      "nombre": "Conjunto de Baño Halter · Rojo Anaranjado",
-      "precio": 43.99,
-      "beneficio": 2.68,
-      "margen_pct": 6.1,
-      "suelo": 46.99,
-      "campana": false
-    },
-    {
-      "id": "shopify-design-womens-swimsuit-set-made-in-usa-rosa-fuerte",
-      "nombre": "Conjunto de Baño Halter · Rosa Fuerte",
-      "precio": 43.99,
-      "beneficio": 2.68,
-      "margen_pct": 6.1,
-      "suelo": 46.99,
-      "campana": false
-    },
-    {
-      "id": "shopify-design-womens-swimsuit-set-made-in-usa-verde-zhonghu",
-      "nombre": "Conjunto de Baño Halter · Verde Zhonghu",
-      "precio": 43.99,
-      "beneficio": 2.68,
-      "margen_pct": 6.1,
-      "suelo": 46.99,
-      "campana": false
-    },
-    {
-      "id": "shopify-keyboard-background-in-black-and-white-7609915-jpg-mens-blazer-model-h64",
-      "nombre": "Blazer con estampado de corona · Negro y Blanco",
-      "precio": 46.99,
-      "beneficio": 3.19,
-      "margen_pct": 6.8,
-      "suelo": 48.99,
-      "campana": false
-    },
-    {
       "id": "shopify-vintage-seamless-pattern-of-music-stave-notes-141460258-jpg-mens-blazer-model-h64",
       "nombre": "Blazer sastre con motivo de tiburón · Yellow",
       "precio": 46.99,
@@ -2051,6 +1961,42 @@
       "beneficio": 3.19,
       "margen_pct": 6.8,
       "suelo": 48.99,
+      "campana": false
+    },
+    {
+      "id": "printful-350476996-black",
+      "nombre": "Manta Sherpa Sanctuary · Negro",
+      "precio": 71.99,
+      "beneficio": 5.99,
+      "margen_pct": 8.3,
+      "suelo": 73.99,
+      "campana": false
+    },
+    {
+      "id": "printful-350476996-fireside-brown",
+      "nombre": "Manta Sherpa Sanctuary · Fireside Brown",
+      "precio": 71.99,
+      "beneficio": 5.99,
+      "margen_pct": 8.3,
+      "suelo": 73.99,
+      "campana": false
+    },
+    {
+      "id": "printful-350476996-heather-grey",
+      "nombre": "Manta Sherpa Sanctuary · Heather Grey",
+      "precio": 71.99,
+      "beneficio": 5.99,
+      "margen_pct": 8.3,
+      "suelo": 73.99,
+      "campana": false
+    },
+    {
+      "id": "shopify-design-womens-short-sleeve-dress-made-in-usa",
+      "nombre": "Vestido de manga corta diamante rubí · Negro",
+      "precio": 32.99,
+      "beneficio": 0.92,
+      "margen_pct": 2.8,
+      "suelo": 35.99,
       "campana": false
     },
     {
@@ -2096,6 +2042,60 @@
       "beneficio": 3.53,
       "margen_pct": 7.1,
       "suelo": 51.99,
+      "campana": false
+    },
+    {
+      "id": "interestprint-design-womens-patch-pocket-fleece-jacket",
+      "nombre": "Chaqueta vellón notas musicales · Blanco",
+      "precio": 39.99,
+      "beneficio": 2.09,
+      "margen_pct": 5.2,
+      "suelo": 42.99,
+      "campana": false
+    },
+    {
+      "id": "interestprint-design-womens-patch-pocket-fleece-jacket-2",
+      "nombre": "Chaqueta vellón estampado corazones · Blanco",
+      "precio": 39.99,
+      "beneficio": 2.09,
+      "margen_pct": 5.2,
+      "suelo": 42.99,
+      "campana": false
+    },
+    {
+      "id": "interestprint-design-womens-stand-collar-fleece-jacket-1",
+      "nombre": "Chaqueta de vellón con cuello alzado · Blanco",
+      "precio": 45.99,
+      "beneficio": 3.12,
+      "margen_pct": 6.8,
+      "suelo": 47.99,
+      "campana": false
+    },
+    {
+      "id": "interestprint-design-all-over-print-mens-blazer-13",
+      "nombre": "Blazer estructurado de poliéster · Blanco",
+      "precio": 40.99,
+      "beneficio": 2.19,
+      "margen_pct": 5.3,
+      "suelo": 43.99,
+      "campana": false
+    },
+    {
+      "id": "shopify-un-logo-de-diamante-en-negro-y-dorado-lujo-arte-simple-removebg-preview-blanket-hoodie-for-men-model-h67",
+      "nombre": "Manta con capucha Diamond",
+      "precio": 59.99,
+      "beneficio": 5.16,
+      "margen_pct": 8.6,
+      "suelo": 61.99,
+      "campana": false
+    },
+    {
+      "id": "shopify-ropa-interior-femenina-daz-1",
+      "nombre": "Braguita Crimson Brushed Glow",
+      "precio": 31.99,
+      "beneficio": 0.62,
+      "margen_pct": 1.9,
+      "suelo": 35.99,
       "campana": false
     },
     {
@@ -2386,6 +2386,15 @@
       "en_perdida": 0,
       "margen_bajo": 256,
       "sanas": 643,
+      "margen_mediano_pct": 12.1
+    },
+    {
+      "fecha": "2026-12-17",
+      "a_la_venta": 914,
+      "sin_datos_de_coste": 25,
+      "en_perdida": 0,
+      "margen_bajo": 256,
+      "sanas": 633,
       "margen_mediano_pct": 12.1
     }
   ]
