@@ -964,14 +964,14 @@
       "fecha": "2026-12-17",
       "ok": false,
       "motivo": "El diseño gráfico carece de la sofisticación y calidad de acabado esperada en una casa de lujo, pareciendo un producto d"
+    },
+    "printify-6b233f07e306bea5f2055dd7": {
+      "fecha": "2026-12-17",
+      "ok": false,
+      "motivo": "El diseño carece de la sofisticación y los acabados premium esperados en una casa de lujo, pareciendo un producto de imp"
     }
   },
   "log": [
-    {
-      "t": "2026-12-09 00:54",
-      "ok": 6,
-      "no": 6
-    },
     {
       "t": "2026-12-09 01:50",
       "ok": 0,
@@ -1969,6 +1969,11 @@
     },
     {
       "t": "2026-12-17 14:04",
+      "ok": 0,
+      "no": 1
+    },
+    {
+      "t": "2026-12-17 15:04",
       "ok": 0,
       "no": 1
     }
