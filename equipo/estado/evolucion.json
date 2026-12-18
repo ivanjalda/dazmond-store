@@ -1,6 +1,6 @@
 {
  "motor": "evolucion",
- "fecha": "2026-12-17",
+ "fecha": "2026-12-18",
  "firma": "— Maison · equipo de BELLATRIX (DAZMOND)",
  "estado": "ok",
  "resumen": "6 reformas/sustituciones propuestas · 0 motores nuevos propuestos para huecos (nada se aplica solo)",
@@ -58,10 +58,10 @@
   {
    "unidad": "motor-diario.yml",
    "tipo": "workflow",
-   "score": 75,
+   "score": 77,
    "area": "Datos y producto",
-   "punto_flojo": "fiab",
-   "reforma": "Arreglar primero la fiabilidad: revisar el último error, añadir reintentos y degradar con elegancia si falla la fuente.",
+   "punto_flojo": "prod",
+   "reforma": "Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.",
    "sustitutos": [],
    "accion": "PROPUESTA: conservar el actual hasta aprobar; no se apaga ni se borra solo."
   }
@@ -76,7 +76,7 @@
   "Comunidad y soporte": 23,
   "Datos y producto": 46,
   "Calidad y cumplimiento": 25,
-  "Fiabilidad y coste": 73,
+  "Fiabilidad y coste": 76,
   "Analítica y competencia": 22,
   "Retención y recuperación": 9,
   "Mercados e idiomas": 18
