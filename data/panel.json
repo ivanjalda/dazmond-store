@@ -1,15 +1,15 @@
 {
   "key": "",
   "owner": "891c8a9d330d7ced174a2a53929b4b26e365eca63e3fd0649e6c10ab07123735",
-  "updated": "2026-12-17 21:51 UTC",
+  "updated": "2026-12-17 23:22 UTC",
   "totals": {
     "catalogo": 2843,
-    "a_la_vista": 901,
-    "disenos_a_la_vista": 578,
-    "ocultos": 1942,
+    "a_la_vista": 899,
+    "disenos_a_la_vista": 576,
+    "ocultos": 1944,
     "ia_revisados": 2759,
     "ia_pendientes": 0,
-    "con_boton_de_pago": 901,
+    "con_boton_de_pago": 899,
     "sin_boton_de_pago": 0,
     "seccion_dudosa": 0,
     "ventas_30_dias": 0,
@@ -17,9 +17,9 @@
     "fotos_de_campana": 0
   },
   "reasons": {
-    "Oculto": 263,
+    "Oculto": 264,
     "Vigilante": 2,
-    "Archivado": 777,
+    "Archivado": 778,
     "Ya no está en el proveedor": 100,
     "No es un producto (venía de Shopify)": 1,
     "Lo quitaste tú (AGOTADO)": 799
@@ -30,12 +30,12 @@
       "ocultos": 408
     },
     "Shopify": {
-      "visibles": 170,
-      "ocultos": 955
+      "visibles": 166,
+      "ocultos": 959
     },
     "InterestPrint": {
-      "visibles": 69,
-      "ocultos": 388
+      "visibles": 71,
+      "ocultos": 386
     },
     "Printful": {
       "visibles": 578,
@@ -1185,21 +1185,21 @@
       "why": "Oculto"
     },
     {
-      "id": "interestprint-design-fleece-hooded-cape-for-adults-2",
-      "n": "Capa con Capucha de Felpa · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/4b97dd7620cd85e28a11.jpg",
-      "c": "hombre/abrigo-chaqueta-sueter",
-      "pr": 26.99,
-      "why": "Oculto"
-    },
-    {
       "id": "shopify-short-dazmond-luxury-para-hombre-mens-casual-shorts-front-printingmade-in-usa",
       "n": "Pantalón Corto Colección Privada",
       "s": "Shopify",
       "img": "assets/products/shop/9774e7cd66aa51f8f2c4.jpg",
       "c": "hombre/pantalones-cortos",
       "pr": 26.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "shopify-design-womens-seamless-underwearmade-in-usa-2",
+      "n": "Calzoncillo Estilo Bikini Negro",
+      "s": "Shopify",
+      "img": "assets/products/shop/b37f9b48ccb6775aa6d0.jpg",
+      "c": "mujer/ropa-interior",
+      "pr": 28.99,
       "why": "Oculto"
     },
     {
@@ -1335,15 +1335,6 @@
       "img": "https://files.cdn.printful.com/files/dfd/dfd5c84766774a8bebd0e09d528cb721_preview.png",
       "c": "mujer/camisetas-blusas-tops",
       "pr": 32.99,
-      "why": "Oculto"
-    },
-    {
-      "id": "shopify-design-womens-seamless-bramade-in-usa-2",
-      "n": "Sujetador sin costuras negro",
-      "s": "Shopify",
-      "img": "assets/products/shop/fdb8263d444250a51f15.jpg",
-      "c": "mujer/ropa-interior",
-      "pr": 30.99,
       "why": "Oculto"
     },
     {
@@ -1671,15 +1662,6 @@
       "why": "Oculto"
     },
     {
-      "id": "interestprint-un-diamante-con-fondo-blanco-y-lineas-negras-arte-3-removebg-preview-womens-cotton-padded-shoes-model-19291",
-      "n": "Botines Estilizados de Tiro Alto · Oro",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/9fb772588ffe058a5f11.jpg",
-      "c": "calzado-mujer/botas-botines",
-      "pr": 45.99,
-      "why": "Oculto"
-    },
-    {
       "id": "printful-350684556",
       "n": "Calcetines Crew Step into Art",
       "s": "Printful",
@@ -1767,6 +1749,15 @@
       "img": "assets/products/shop/78306ef018d1d7dc62cf.jpg",
       "c": "hombre/americana-blazer",
       "pr": 46.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "shopify-ropa-interior-femenina-daz-4",
+      "n": "Braguita Liquid Gold",
+      "s": "Shopify",
+      "img": "assets/products/shop/fae13213e20adb922ad4.jpg",
+      "c": "mujer/ropa-interior",
+      "pr": 31.99,
       "why": "Oculto"
     },
     {
@@ -2335,6 +2326,24 @@
       "c": "mujer/trajes-bano",
       "pr": 42.99,
       "why": "Vigilante: repetido de shopify-design-swimsuit-set-front-side-printingmade-in-usa-azul-medio-profundo"
+    },
+    {
+      "id": "shopify-botas-de-cuero-sintetico-daz-luxury",
+      "n": "Botas de cuero vegano · Yellow",
+      "s": "Shopify",
+      "img": "assets/products/shop/8d99c504f39cd59c1dcc.jpg",
+      "c": "calzado-hombre/botas-botines-hombre",
+      "pr": 119.0,
+      "why": "Oculto"
+    },
+    {
+      "id": "shopify-botas-de-piel-sintetica-daz-luxury-2",
+      "n": "Bota Estampada Diamantes · Negro",
+      "s": "Shopify",
+      "img": "assets/products/shop/4f16cdf6ebc02fd5a4bc.jpg",
+      "c": "calzado-hombre/botas-botines-hombre",
+      "pr": 119.9,
+      "why": "Oculto"
     },
     {
       "id": "shopify-mocasines-daz-de-lona-black",
@@ -11329,7 +11338,7 @@
     },
     {
       "id": "shopify-cute-mermaid-underwater-world-jpg-womens-all-over-print-hawaiian-shirt-model-t58-2made-in-queens",
-      "n": "Camisa hawaiana calabaza halloween · Turquoise",
+      "n": "Camisa Hawaiana Geométrica Rosa DAZ para hombre · Turquoise",
       "s": "Shopify",
       "img": "assets/products/shop/be11b088648b5c3dd017.jpg",
       "c": "mujer/camisas",
@@ -12148,7 +12157,7 @@
     },
     {
       "id": "shopify-496005076-seamless-halloween-pattern-with-pumpkin-and-owls-on-turquoise-grunge-retro-background-jpg-womens-all-over-print-hawaiian-shirt-model-t58-2made-in-queens",
-      "n": "Camisa hawaiana calabaza halloween · Verde",
+      "n": "Camisa Hawaiana Geométrica Rosa DAZ para hombre · Verde",
       "s": "Shopify",
       "img": "assets/products/shop/82cf22a992c9f76beeea.jpg",
       "c": "mujer/camisas",
@@ -12157,7 +12166,7 @@
     },
     {
       "id": "shopify-african-ethnic-seamless-pattern-abstract-textured-background-with-african-animals-277270553-jpg-womens-all-over-print-hawaiian-shirt-model-t58-2made-in-queens",
-      "n": "Camisa hawaiana calabaza halloween · Multicolor",
+      "n": "Camisa Hawaiana Geométrica Rosa DAZ para hombre · Multicolor",
       "s": "Shopify",
       "img": "assets/products/shop/146f3310bef328cae899.jpg",
       "c": "hombre/camisas",
@@ -12166,7 +12175,7 @@
     },
     {
       "id": "shopify-blue-notes-jpg-womens-all-over-print-hawaiian-shirt-model-t58-2made-in-queens",
-      "n": "Camisa hawaiana calabaza halloween · Blanco",
+      "n": "Camisa Hawaiana Geométrica Rosa DAZ para hombre · Blanco",
       "s": "Shopify",
       "img": "assets/products/shop/88a2877b393219d20e03.jpg",
       "c": "mujer/camisas",
@@ -12193,7 +12202,7 @@
     },
     {
       "id": "shopify-music-notes-abstract-jpg-womens-all-over-print-hawaiian-shirt-model-t58-2made-in-queens",
-      "n": "Camisa hawaiana calabaza halloween · White And Black",
+      "n": "Camisa Hawaiana Geométrica Rosa DAZ para hombre · White And Black",
       "s": "Shopify",
       "img": "assets/products/shop/f5c281e1181239f8f404.jpg",
       "c": "mujer/camisas",
@@ -12202,7 +12211,7 @@
     },
     {
       "id": "shopify-pattern-pineapple-jpg-womens-all-over-print-hawaiian-shirt-model-t58-2made-in-queens",
-      "n": "Camisa hawaiana calabaza halloween · Amarillo",
+      "n": "Camisa Hawaiana Geométrica Rosa DAZ para hombre · Amarillo",
       "s": "Shopify",
       "img": "assets/products/shop/458d83f5ba389cc5c42e.jpg",
       "c": "mujer/camisas",
@@ -12211,7 +12220,7 @@
     },
     {
       "id": "shopify-seamless-pattern-based-on-traditional-asian-elements-paisley-119114329-jpg-womens-all-over-print-hawaiian-shirt-model-t58-2made-in-queens",
-      "n": "Camisa hawaiana calabaza halloween · Multicolor",
+      "n": "Camisa Hawaiana Geométrica Rosa DAZ para hombre · Multicolor",
       "s": "Shopify",
       "img": "assets/products/shop/ae106a1ffb8f71ca7de0.jpg",
       "c": "mujer/camisas",
@@ -12220,7 +12229,7 @@
     },
     {
       "id": "shopify-shutterstock-639812614-jpg-womens-all-over-print-hawaiian-shirt-model-t58-2made-in-queens",
-      "n": "Camisa hawaiana calabaza halloween · Black And White",
+      "n": "Camisa Hawaiana Geométrica Rosa DAZ para hombre · Black And White",
       "s": "Shopify",
       "img": "assets/products/shop/4b570e3d5430834b602f.jpg",
       "c": "mujer/camisas",
@@ -12229,7 +12238,7 @@
     },
     {
       "id": "shopify-summer-travel-invitation-advert-background-with-empty-space-199255865-jpg-womens-all-over-print-hawaiian-shirt-model-t58-2made-in-queens",
-      "n": "Camisa hawaiana calabaza halloween · Multi",
+      "n": "Camisa Hawaiana Geométrica Rosa DAZ para hombre · Multi",
       "s": "Shopify",
       "img": "assets/products/shop/0c3a2dedd8de60d2e46a.jpg",
       "c": "hombre/camisas",
@@ -12238,7 +12247,7 @@
     },
     {
       "id": "shopify-un-diamante-con-fondo-blanco-y-lineas-negras-3-removebg-preview-womens-all-over-print-hawaiian-shirt-model-t58-2made-in-queens",
-      "n": "Camisa hawaiana calabaza halloween · Blanco",
+      "n": "Camisa Hawaiana Geométrica Rosa DAZ para hombre · Blanco",
       "s": "Shopify",
       "img": "assets/products/shop/d46cb21b10f9cd5f361e.jpg",
       "c": "mujer/camisas",
@@ -12247,7 +12256,7 @@
     },
     {
       "id": "shopify-un-logo-de-diamante-en-negro-y-dorado-lujo-arte-simple-complejo-removebg-preview-womens-all-over-print-hawaiian-shirt-model-t58-2made-in-queens",
-      "n": "Camisa hawaiana calabaza halloween · Multicolor",
+      "n": "Camisa Hawaiana Geométrica Rosa DAZ para hombre · Multicolor",
       "s": "Shopify",
       "img": "assets/products/shop/d9cf55dc9b478cbd15f5.jpg",
       "c": "mujer/camisas",
@@ -12256,7 +12265,7 @@
     },
     {
       "id": "shopify-unicorn-colours-galaxy-universe-print-jpg-womens-all-over-print-hawaiian-shirt-model-t58-2made-in-queens",
-      "n": "Camisa hawaiana calabaza halloween · Multicolor",
+      "n": "Camisa Hawaiana Geométrica Rosa DAZ para hombre · Multicolor",
       "s": "Shopify",
       "img": "assets/products/shop/1b9484c488aca6fd9332.jpg",
       "c": "mujer/camisas",
@@ -12265,12 +12274,21 @@
     },
     {
       "id": "shopify-vector-doodle-space-seamless-pattern-planets-stars-moon-sun-729832183-jpg-womens-all-over-print-hawaiian-shirt-model-t58-2made-in-queens",
-      "n": "Camisa hawaiana calabaza halloween · Blanco",
+      "n": "Camisa Hawaiana Geométrica Rosa DAZ para hombre · Blanco",
       "s": "Shopify",
       "img": "assets/products/shop/ad06728e54e1cf3b770f.jpg",
       "c": "hombre/camisas",
       "pr": 37.99,
       "why": "Archivado: calidad"
+    },
+    {
+      "id": "shopify-vintage-seamless-pattern-of-music-stave-notes-141460258-jpg-womens-all-over-print-hawaiian-shirt-model-t58-2made-in-queens",
+      "n": "Camisa Hawaiana Geométrica Rosa DAZ para hombre · Beige",
+      "s": "Shopify",
+      "img": "assets/products/shop/7f3de926248c7367b3ff.jpg",
+      "c": "mujer/camisas",
+      "pr": 37.99,
+      "why": "Archivado: imagen"
     },
     {
       "id": "printful-351975513-pine",
@@ -17662,12 +17680,12 @@
     "CSV leído: telegram.csv",
     "Printify: 254 piezas leídas",
     "Printful: 769 piezas (0 actualizadas ahora)",
-    "⏱ lectura de proveedores: 27 s",
-    "Productos en catálogo: 2843 · a la vista: 903 · archivados: 1677",
+    "⏱ lectura de proveedores: 25 s",
+    "Productos en catálogo: 2843 · a la vista: 901 · archivados: 1678",
     "⏱ catálogo, precios y limpieza: 0 s",
     "Stripe: ventas leídas de 0 productos",
     "Firebase: visitas leídas de 2675 piezas",
-    "⏱ ventas, visitas y cupones: 4 s",
+    "⏱ ventas, visitas y cupones: 3 s",
     "Campaña activa: gala-invierno · 509 ofertas · 24 regalos",
     "⏱ revisión con IA: 0 s",
     "⏱ vigilante: 0 s",
