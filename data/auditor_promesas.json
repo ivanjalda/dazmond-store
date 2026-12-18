@@ -1,34 +1,34 @@
 {
-  "fecha": "2026-12-17",
+  "fecha": "2026-12-18",
   "ultimo": {
-    "textos_revisados": 1177,
+    "textos_revisados": 1145,
     "promesas_graves": 1,
-    "avisos": 421,
-    "corregidos_archivos": 9,
+    "avisos": 406,
+    "corregidos_archivos": 8,
     "corregidas_fichas": 0
   },
   "detalle": {
     "reglas": {
       "precio_desde": {
         "grave": false,
-        "explicacion": "«desde $36» no coincide con la pieza más barata ($20.99)",
-        "frases_distintas": 421,
-        "paginas": 331,
+        "explicacion": "«desde $61» no coincide con la pieza más barata ($20.99)",
+        "frases_distintas": 406,
+        "paginas": 320,
         "ejemplos": [
           {
-            "archivo": "p/printful-388090129-khaki/index.html",
-            "texto": "acked international shipping. From $36.00. Shop now. product DAZMOND &",
-            "clave": "ef14f1c7032c"
+            "archivo": "p/printful-355673037/index.html",
+            "texto": "acked international shipping. From $61.00. Shop now. product DAZMOND &",
+            "clave": "3c55f6c710ab"
           },
           {
-            "archivo": "p/printful-388090129-khaki/index.html",
-            "texto": "acked international shipping. From $36.00. Shop now. en_US es_US https:",
-            "clave": "a6c59030270c"
+            "archivo": "p/printful-355673037/index.html",
+            "texto": "acked international shipping. From $61.00. Shop now. en_US es_US https:",
+            "clave": "73f25a8b4fe4"
           },
           {
-            "archivo": "p/printify-6b06673310baa70da6073058/index.html",
-            "texto": "acked international shipping. From $49.00. Shop now. product DAZMOND &",
-            "clave": "a65b6b6b4310"
+            "archivo": "p/printful-350468176-turquoise/index.html",
+            "texto": "acked international shipping. From $27.99. Shop now. product DAZMOND &",
+            "clave": "4525cbfb8d58"
           }
         ]
       },
@@ -106,6 +106,14 @@
       "corregidos_archivos": 9,
       "corregidas_fichas": 0,
       "fecha": "2026-12-17"
+    },
+    {
+      "textos_revisados": 1145,
+      "promesas_graves": 1,
+      "avisos": 406,
+      "corregidos_archivos": 8,
+      "corregidas_fichas": 0,
+      "fecha": "2026-12-18"
     }
   ]
 }

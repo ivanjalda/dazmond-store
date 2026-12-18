@@ -1,7 +1,7 @@
 {
-  "fecha": "2026-12-17",
+  "fecha": "2026-12-18",
   "ultimo": {
-    "peso_index.html": 22560,
+    "peso_index.html": 23267,
     "peso_assets/app.js": 109012,
     "peso_assets/style.css": 31294,
     "peso_assets/chat.js": 44394,
@@ -9,7 +9,7 @@
   },
   "detalle": {
     "pesos_bytes": {
-      "index.html": 22560,
+      "index.html": 23267,
       "assets/app.js": 109012,
       "assets/style.css": 31294,
       "assets/chat.js": 44394
@@ -17,7 +17,7 @@
     "psi": {},
     "psi_fecha": null,
     "avisos": [
-      "index.html ha crecido 63 % en 30 días (13 → 22 KB)"
+      "index.html ha crecido 69 % en 30 días (13 → 22 KB)"
     ]
   },
   "historico": [
@@ -92,6 +92,14 @@
       "peso_assets/chat.js": 44394,
       "psi_fecha": null,
       "fecha": "2026-12-17"
+    },
+    {
+      "peso_index.html": 23267,
+      "peso_assets/app.js": 109012,
+      "peso_assets/style.css": 31294,
+      "peso_assets/chat.js": 44394,
+      "psi_fecha": null,
+      "fecha": "2026-12-18"
     }
   ]
 }

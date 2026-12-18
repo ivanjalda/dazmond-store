@@ -1,9 +1,9 @@
 {
   "fecha": "2026-12-18",
   "ultimo": {
-    "canales": 102,
-    "piezas_en_canales": 2290,
-    "secciones": 27,
+    "canales": 104,
+    "piezas_en_canales": 2371,
+    "secciones": 29,
     "colecciones": 75
   },
   "detalle": {
@@ -15,6 +15,7 @@
       "shop-mens-t-shirts",
       "shop-mens-shorts",
       "shop-mens-tracksuits-and-sweatshirts",
+      "shop-mens-underwear",
       "shop-mens-swimwear",
       "shop-mens-bags-and-wallets",
       "shop-mens-hats-and-scarves",
@@ -27,6 +28,7 @@
       "shop-womens-lingerie-and-underwear",
       "shop-womens-swimwear",
       "shop-womens-trousers",
+      "shop-womens-shorts",
       "shop-womens-skirts",
       "shop-womens-bags-and-wallets",
       "shop-womens-hats-and-scarves",
@@ -55,7 +57,8 @@
       "collection-dresses-women",
       "collection-jumpsuits-women",
       "collection-bikinis-women",
-      "collection-sandals-women",
+      "collection-hats-men",
+      "collection-pajamas-women",
       "collection-black-hoodies-men",
       "collection-white-hoodies-men",
       "collection-navy-hoodies-men",
@@ -86,7 +89,6 @@
       "collection-black-vacation-outfits",
       "collection-white-vacation-outfits",
       "collection-white-vacation-outfits-men",
-      "collection-black-vacation-outfits-women",
       "collection-black-resort-wear",
       "collection-white-resort-wear",
       "collection-white-resort-wear-women",
@@ -100,6 +102,7 @@
       "collection-black-clothing-men",
       "collection-white-clothing-men",
       "collection-navy-clothing-men",
+      "collection-red-clothing-men",
       "collection-green-clothing-men",
       "collection-blue-clothing-men",
       "collection-gray-clothing-men",
@@ -108,7 +111,6 @@
       "collection-pink-clothing-women",
       "collection-green-clothing-women",
       "collection-blue-clothing-women",
-      "collection-gray-clothing-women",
       "collection-purple-clothing-women"
     ]
   },
@@ -170,9 +172,9 @@
       "fecha": "2026-12-17"
     },
     {
-      "canales": 102,
-      "piezas_en_canales": 2290,
-      "secciones": 27,
+      "canales": 104,
+      "piezas_en_canales": 2371,
+      "secciones": 29,
       "colecciones": 75,
       "fecha": "2026-12-18"
     }
