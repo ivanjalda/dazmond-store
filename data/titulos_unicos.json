@@ -1,99 +1,18 @@
 {
-  "fecha": "2026-12-17",
+  "fecha": "2026-12-18",
   "ultimo": {
-    "piezas_repetidas_antes": 13,
+    "piezas_repetidas_antes": 0,
     "piezas_repetidas_despues": 0,
-    "disenos_renombrados": 11,
-    "piezas_renombradas": 12,
-    "nombres_por_ia": 10,
+    "disenos_renombrados": 0,
+    "piezas_renombradas": 0,
+    "nombres_por_ia": 0,
     "nombres_de_apoyo": 0,
     "nombres_con_numero": 0,
     "pendientes": 0,
-    "nombres_repetidos_antes": 9
+    "nombres_repetidos_antes": 0
   },
   "detalle": {
-    "ejemplos": [
-      {
-        "id": "interestprint-design-criss-cross-back-one-piece-swimsuit",
-        "antes_en": "White Criss Cross Back Swimwear · DAZMOND & Co.",
-        "despues_en": "Criss Cross Back One Piece Swimsuit · DAZMOND & Co.",
-        "antes_es": "Bañador Blanco Criss Cross Back · DAZMOND & Co.",
-        "despues_es": "Bañador entero espalda cruzada · DAZMOND & Co.",
-        "via": "ia"
-      },
-      {
-        "id": "interestprint-design-criss-cross-back-one-piece-swimsuit-1",
-        "antes_en": "White Criss Cross Back Swimwear DAZMOND & Co.",
-        "despues_en": "Criss Cross Back Swimsuit",
-        "antes_es": "Bañador Criss Cross Back Blanco DAZMOND & Co.",
-        "despues_es": "Bañador espalda cruzada",
-        "via": "ia"
-      },
-      {
-        "id": "interestprint-design-sleeveless-high-low-hem-dress-3",
-        "antes_en": "Sleeveless High-Low Hem Dress · White",
-        "despues_en": "Monogram Print High Low Dress · White",
-        "antes_es": "Vestido Asimétrico Sin Mangas · Blanco",
-        "despues_es": "Vestido asimétrico con monograma · Blanco",
-        "via": "ia"
-      },
-      {
-        "id": "interestprint-design-sleeveless-high-low-hem-dress-4",
-        "antes_en": "Sleeveless High-Low Hem Dress · White",
-        "despues_en": "Cracked Glass High Low Dress · White",
-        "antes_es": "Vestido Asimétrico Sin Mangas · Blanco",
-        "despues_es": "Vestido asimétrico efecto cristal · Blanco",
-        "via": "ia"
-      },
-      {
-        "id": "interestprint-design-womens-long-sleeve-1-4-zip-quick-dry-shirt-1",
-        "antes_en": "Skull Print Active Zip Shirt · White",
-        "despues_en": "Minimalist Active Zip Shirt · White",
-        "antes_es": "Camisa activa con estampado calaveras · Blanco",
-        "despues_es": "Camisa activa con cremallera minimalista · Blanco",
-        "via": "ia"
-      },
-      {
-        "id": "interestprint-design-womens-long-sleeve-1-4-zip-quick-dry-shirt-4",
-        "antes_en": "Skull Print Active Zip Shirt · White",
-        "despues_en": "Skull Camouflage Active Shirt · White",
-        "antes_es": "Camisa activa con estampado calaveras · Blanco",
-        "despues_es": "Camisa activa de camuflaje con calaveras · Blanco",
-        "via": "ia"
-      },
-      {
-        "id": "shopify-sombrero-de-pescador-daz-luxury",
-        "antes_en": "Diamond Bucket Hat · Black",
-        "despues_en": "Diamond Motif Bucket Hat · Black",
-        "antes_es": "Sombrero de Pescador Diamond · Negro",
-        "despues_es": "Sombrero de pescador motivo diamante · Negro",
-        "via": "ia"
-      },
-      {
-        "id": "shopify-sombrero-de-pescador-daz-luxury-1",
-        "antes_en": "Diamond Bucket Hat · Black",
-        "despues_en": "Drawcord Diamond Bucket Hat · Black",
-        "antes_es": "Sombrero de Pescador Diamond · Negro",
-        "despues_es": "Sombrero de pescador diamante cordón · Negro",
-        "via": "ia"
-      },
-      {
-        "id": "shopify-design-womens-short-sleeve-dress-made-in-usa",
-        "antes_en": "DAZMond Short Diamond Dress · Black",
-        "despues_en": "Ruby Diamond Short Sleeve Dress · Black",
-        "antes_es": "Vestido Corto Diamante DAZMond · Negro",
-        "despues_es": "Vestido de manga corta diamante rubí · Negro",
-        "via": "ia"
-      },
-      {
-        "id": "shopify-design-womens-short-sleeve-dress-made-in-usa-1",
-        "antes_en": "DAZMond Short Diamond Dress · Negro",
-        "despues_en": "Golden Diamond Short Sleeve Dress · Negro",
-        "antes_es": "Vestido Corto Diamante DAZMond · Negro",
-        "despues_es": "Vestido de manga corta diamante dorado · Negro",
-        "via": "ia"
-      }
-    ]
+    "ejemplos": []
   },
   "historico": [
     {
@@ -203,11 +122,23 @@
       "pendientes": 0,
       "nombres_repetidos_antes": 9,
       "fecha": "2026-12-17"
+    },
+    {
+      "piezas_repetidas_antes": 0,
+      "piezas_repetidas_despues": 0,
+      "disenos_renombrados": 0,
+      "piezas_renombradas": 0,
+      "nombres_por_ia": 0,
+      "nombres_de_apoyo": 0,
+      "nombres_con_numero": 0,
+      "pendientes": 0,
+      "nombres_repetidos_antes": 0,
+      "fecha": "2026-12-18"
     }
   ],
   "contadores": {
     "total_piezas_renombradas": 283,
-    "vueltas": 9
+    "vueltas": 10
   },
   "completo": true
 }

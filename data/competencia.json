@@ -1,119 +1,82 @@
 {
-  "fecha": "2026-12-17",
+  "fecha": "2026-12-18",
   "competidores": [
     {
-      "url": "https://kith.com/",
-      "dominio": "kith.com",
-      "titulo": "Kith – HomepageMenu BarsKith LogoAvatarMagnifying GlassBagKith LogoCloseMagnifying GlassCaretCaretCaretCaretCaretCaretCa",
-      "descripcion": "Apparel, Footwear, Sneakers, Boots, Shoes, Bags, Accessories, Lifestyle, Men's, Women's, Kid's, Ronnie Fieg, Men's Shoes & Footwear, Men's Accessories, Women's Shoes & Footwear, Women's Clothing, Wome",
-      "oferta_primer_bloque": "Kith Women Palette | Active The Tonic Bar by Erewhon at Kith Women Kith Women Palette | Active",
-      "barra_superior": [],
+      "url": "https://fearofgod.com/",
+      "dominio": "fearofgod.com",
+      "titulo": "Fear of God | Official Store",
+      "descripcion": "Fear of God presents The Eternal Order",
+      "oferta_primer_bloque": "Fear of God PLEASE ALLOW 7-10 BUSINESS DAYS FOR U.S. ORDERS TO BE PROCESSED ESSENTIALS Signature Pre Spring 2027 ESSENTIALS Signature Pre Spring 2027",
+      "barra_superior": [
+        "PLEASE ALLOW 7-10 BUSINESS DAYS FOR U.S. ORDERS TO BE PROCESSED"
+      ],
       "llamadas_accion": [
-        "explore kids & baby",
-        "explore mens",
-        "explore womens",
+        "discover",
         "new arrivals",
-        "shop all",
-        "shop all kith home",
-        "shop footwear",
-        "shop kids"
+        "shop"
       ],
       "confianza": {
         "devoluciones": false,
         "envio_gratis": false,
         "pagos": false,
-        "opiniones": true,
+        "opiniones": false,
         "garantia": false
       },
       "guia_tallas": false,
-      "enlaces_menu": 797,
-      "enlaces_totales": 800,
+      "enlaces_menu": 118,
+      "enlaces_totales": 121,
       "datos_estructurados": [
-        "EntryPoint",
-        "ImageObject",
-        "Organization",
-        "Person",
-        "SearchAction",
-        "WebSite"
+        "Organization"
       ],
       "ficha_con_product_offer": false,
       "precio_visible": false,
       "formato_precio": "",
       "idiomas": [
         "en",
-        "en-at",
-        "en-be",
-        "en-bg",
-        "en-ca",
-        "en-ch",
-        "en-cz",
-        "en-de"
-      ],
-      "tipo": "portada"
-    },
-    {
-      "url": "https://www.reiss.com/us/en/",
-      "dominio": "reiss.com",
-      "titulo": "Reiss US - Womenswear, Menswear, & Accessories",
-      "descripcion": "Discover timeless style with Reiss. Shop premium womenswear, menswear and accessories. Download the Reiss app today and enjoy 15% off your first app order. T&Cs apply.",
-      "oferta_primer_bloque": "DRESSES TOPS OVERSHIRTS Cotton-Blend Draped Off-Shoulder Top in Black Single-Breasted Blazer With Gilet Insert Tailored-Fit in Bordeaux Organza Bib-Detail Blouse with Silk in Ivory",
-      "barra_superior": [],
-      "llamadas_accion": [
-        "shop men's",
-        "shop women's",
-        "view all"
-      ],
-      "confianza": {
-        "devoluciones": false,
-        "envio_gratis": false,
-        "pagos": false,
-        "opiniones": true,
-        "garantia": false
-      },
-      "guia_tallas": true,
-      "enlaces_menu": 109,
-      "enlaces_totales": 115,
-      "datos_estructurados": [
-        "Organization"
-      ],
-      "ficha_con_product_offer": false,
-      "precio_visible": true,
-      "formato_precio": "$N",
-      "idiomas": [
-        "en-us"
+        "en-ad",
+        "en-ae",
+        "en-ag",
+        "en-ai",
+        "en-al",
+        "en-am",
+        "en-ao"
       ],
       "tipo": "portada"
     }
   ],
   "saltadas": [
     {
-      "url": "https://www.theory.com/",
-      "motivo": "HTTP Error 403: Forbidden"
+      "url": "https://www.ralphlauren.com/",
+      "motivo": "HTTP Error 307: Forbidden"
+    },
+    {
+      "url": "https://www.gucci.com/us/en/",
+      "motivo": "robots.txt no lo permite o no se pudo comprobar"
     }
   ],
   "comparacion": [
-    "Kith y Reiss nos superan ampliamente en amplitud de navegación, al contar con decenas o cientos de enlaces en menú frente a nuestro único enlace registrado.",
-    "Superamos a Kith en claridad de producto al mostrar precios visibles de entrada y ofrecer guía de tallas y calculadora activa.",
-    "Kith nos supera en marcado técnico con datos estructurados de búsqueda interna e imágenes, aunque nosotros tenemos la ventaja de incluir dirección postal física."
+    "Fear of God comunica sus tiempos de procesamiento claramente en la barra superior, nosotros no.",
+    "Superamos a la competencia al ofrecer una guía de tallas y calculadora integrada que ellos omiten.",
+    "Nuestra estructura de datos es más completa al incluir información de contacto y sitio web frente a su esquema básico."
   ],
   "propuestas": [
     {
-      "mejora": "Desplegar el menú principal con categorías directas para hombre, mujer, calzado y decoración en lugar de un solo enlace genérico",
-      "donde": "menu",
-      "medida": "Aumentar un 15% las páginas vistas por sesión en los primeros 30 días",
-      "motivo": "Nuestras señales solo registran 1 enlace de menú frente a los 797 de Kith y 109 de Reiss"
+      "mejora": "Añadir un mensaje en la barra superior indicando el tiempo de confección de 2-7 días laborables.",
+      "donde": "barra",
+      "medida": "Aumento del 10% en la tasa de conversión al reducir la incertidumbre sobre el tiempo de espera.",
+      "motivo": "La competencia destaca sus tiempos de procesamiento desde el primer impacto visual."
     },
     {
-      "mejora": "Activar el distintivo visual de envío gratis y confección bajo pedido en los bloques de confianza de la portada",
+      "mejora": "Incluir iconos de confianza en el pie de página o bajo el botón de compra especificando 'Envío gratis' y 'Garantía de reposición 30 días'.",
       "donde": "confianza",
-      "medida": "Reducir la tasa de rebote en portada en un 8% en un plazo de 30 días",
-      "motivo": "El análisis de nuestras señales indica envio_gratis en false en los elementos de confianza a pesar de ser un beneficio real del servicio"
+      "medida": "Incremento del 5% en el tiempo de permanencia en la ficha de producto.",
+      "motivo": "Nuestra política de reposición es un valor diferencial fuerte que actualmente no se comunica visualmente."
     },
     {
-      "mejora": "Implementar datos estructurados de caja de búsqueda (SearchAction) e imágenes principales (ImageObject) en la cabecera",
-      "donde": "datos",
-      "medida": "Aumentar un 20% las impresiones en Google Search Console en 60 días",
-      "motivo": "Kith aprovecha SearchAction e ImageObject para destacar en buscadores, mientras DAZMOND solo incluye datos de Organización y Sitio Web"
+      "mejora": "Implementar un selector de países restringido a las zonas de envío permitidas (EE. UU., Canadá, RU, UE) en el menú de navegación.",
+      "donde": "menu",
+      "medida": "Reducción del 15% en la tasa de rebote desde países donde no operamos.",
+      "motivo": "La competencia usa múltiples idiomas/regiones para filtrar tráfico; nosotros debemos filtrar por capacidad logística."
     }
   ],
   "nuestras": {
@@ -371,6 +334,32 @@
       "dominios": [
         "kith.com",
         "reiss.com"
+      ]
+    },
+    {
+      "fecha": "2026-12-18",
+      "propuestas": [
+        {
+          "mejora": "Añadir un mensaje en la barra superior indicando el tiempo de confección de 2-7 días laborables.",
+          "donde": "barra",
+          "medida": "Aumento del 10% en la tasa de conversión al reducir la incertidumbre sobre el tiempo de espera.",
+          "motivo": "La competencia destaca sus tiempos de procesamiento desde el primer impacto visual."
+        },
+        {
+          "mejora": "Incluir iconos de confianza en el pie de página o bajo el botón de compra especificando 'Envío gratis' y 'Garantía de reposición 30 días'.",
+          "donde": "confianza",
+          "medida": "Incremento del 5% en el tiempo de permanencia en la ficha de producto.",
+          "motivo": "Nuestra política de reposición es un valor diferencial fuerte que actualmente no se comunica visualmente."
+        },
+        {
+          "mejora": "Implementar un selector de países restringido a las zonas de envío permitidas (EE. UU., Canadá, RU, UE) en el menú de navegación.",
+          "donde": "menu",
+          "medida": "Reducción del 15% en la tasa de rebote desde países donde no operamos.",
+          "motivo": "La competencia usa múltiples idiomas/regiones para filtrar tráfico; nosotros debemos filtrar por capacidad logística."
+        }
+      ],
+      "dominios": [
+        "fearofgod.com"
       ]
     }
   ]

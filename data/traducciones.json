@@ -1,93 +1,51 @@
 {
-  "fecha": "2026-12-17",
+  "fecha": "2026-12-18",
   "ultimo": {
-    "piezas_revisadas": 932,
-    "piezas_con_mezcla_antes": 6,
-    "piezas_con_mezcla_despues": 6,
-    "name_en_con_espanol_antes": 2,
-    "name_en_con_espanol_despues": 2,
+    "piezas_revisadas": 899,
+    "piezas_con_mezcla_antes": 5,
+    "piezas_con_mezcla_despues": 3,
+    "name_en_con_espanol_antes": 1,
+    "name_en_con_espanol_despues": 0,
     "name_es_con_ingles_antes": 2,
     "name_es_con_ingles_despues": 2,
     "desc_en_con_espanol_antes": 0,
     "desc_en_con_espanol_despues": 0,
     "desc_es_con_ingles_antes": 2,
-    "desc_es_con_ingles_despues": 2,
-    "colores_sin_idioma_antes": 1,
+    "desc_es_con_ingles_despues": 1,
+    "colores_sin_idioma_antes": 0,
     "colores_sin_idioma_despues": 0,
-    "campos_corregidos": 11,
+    "campos_corregidos": 2,
     "corregidos_con_ia": 1,
     "sin_respuesta_ia": 0,
-    "rechazados": 5,
-    "no_cambiados_por_repetir_nombre": 2
+    "rechazados": 4,
+    "no_cambiados_por_repetir_nombre": 0
   },
   "detalle": {
     "ejemplos": {
       "name_en": [
         {
-          "id": "shopify-design-womens-seamless-bramade-in-usa",
-          "antes": "Essential black seamless bra · Negro",
-          "despues": "Essential seamless bra · Negro",
-          "via": "ia"
+          "id": "shopify-design-womens-short-sleeve-dress-made-in-usa-1",
+          "antes": "Golden Diamond Short Sleeve Dress · Negro",
+          "despues": "Golden Diamond Short Sleeve Dress · Black",
+          "via": "diccionario"
         }
       ],
       "name_es": [],
       "desc_en": [],
-      "desc_es": [],
-      "color": [
+      "desc_es": [
         {
-          "id": "interestprint-design-spaghetti-strap-tank-top",
-          "antes": "white",
-          "despues": "EN White / ES Blanco",
-          "via": "diccionario"
-        },
-        {
-          "id": "interestprint-design-mens-long-sleeve-flap-pocket-shirt-8",
-          "antes": "white",
-          "despues": "EN White / ES Blanco",
-          "via": "diccionario"
-        },
-        {
-          "id": "interestprint-design-3-4-sleeve-jumpsuit-3",
-          "antes": "white",
-          "despues": "EN White / ES Blanco",
-          "via": "diccionario"
-        },
-        {
-          "id": "interestprint-design-all-over-print-midi-skirt-10",
-          "antes": "white",
-          "despues": "EN White / ES Blanco",
-          "via": "diccionario"
-        },
-        {
-          "id": "interestprint-design-womens-long-sleeve-top-skirt-set-5",
-          "antes": "white",
-          "despues": "EN White / ES Blanco",
-          "via": "diccionario"
-        },
-        {
-          "id": "interestprint-design-sleeveless-high-low-hem-dress-4",
-          "antes": "white",
-          "despues": "EN White / ES Blanco",
-          "via": "diccionario"
-        },
-        {
-          "id": "interestprint-design-womens-long-sleeve-1-4-zip-quick-dry-shirt",
-          "antes": "white",
-          "despues": "EN White / ES Blanco",
-          "via": "diccionario"
-        },
-        {
-          "id": "interestprint-design-womens-sleeveless-v-neck-belted-dress-6",
-          "antes": "white",
-          "despues": "EN White / ES Blanco",
-          "via": "diccionario"
+          "id": "interestprint-design-womens-hooded-puffer-coat-2",
+          "antes": "Eleve su presencia urbana con este abrigo puffer de corte impecable. Diseñado para ofrecer protección contra los elementos sin comprometer la silueta. Cuenta con una capucha desmontable y cuello alto estructurado. El cierre frontal de cremallera asegura una línea limpia y moderna. Los bolsillos laterales añaden funcionalidad discreta. Una prenda versátil para la temporada de frío. Made to order. Tracked international shipping.",
+          "despues": "Eleve su presencia urbana con este abrigo puffer de corte impecable. Diseñado para ofrecer protección contra los elementos sin comprometer la silueta. Cuenta con una capucha desmontable y cuello alto estructurado. El cierre frontal de cremallera asegura una línea limpia y moderna. Los bolsillos laterales añaden funcionalidad discreta. Una prenda versátil para la temporada de frío. Hecho bajo pedido. Envío internacional con seguimiento.",
+          "via": "ia"
         }
-      ]
+      ],
+      "color": []
     },
     "rechazados_por_campo": {
       "name_en": 1,
-      "desc_es": 2,
-      "name_es": 2
+      "name_es": 2,
+      "desc_es": 1
     }
   },
   "historico": [
@@ -279,11 +237,32 @@
       "rechazados": 5,
       "no_cambiados_por_repetir_nombre": 2,
       "fecha": "2026-12-17"
+    },
+    {
+      "piezas_revisadas": 899,
+      "piezas_con_mezcla_antes": 5,
+      "piezas_con_mezcla_despues": 3,
+      "name_en_con_espanol_antes": 1,
+      "name_en_con_espanol_despues": 0,
+      "name_es_con_ingles_antes": 2,
+      "name_es_con_ingles_despues": 2,
+      "desc_en_con_espanol_antes": 0,
+      "desc_en_con_espanol_despues": 0,
+      "desc_es_con_ingles_antes": 2,
+      "desc_es_con_ingles_despues": 1,
+      "colores_sin_idioma_antes": 0,
+      "colores_sin_idioma_despues": 0,
+      "campos_corregidos": 2,
+      "corregidos_con_ia": 1,
+      "sin_respuesta_ia": 0,
+      "rechazados": 4,
+      "no_cambiados_por_repetir_nombre": 0,
+      "fecha": "2026-12-18"
     }
   ],
   "contadores": {
-    "total_campos_corregidos": 1157,
-    "vueltas": 9
+    "total_campos_corregidos": 1159,
+    "vueltas": 10
   },
   "completo": true
 }
