@@ -1,10 +1,10 @@
 {
-  "actualizado": "2026-12-18 22:18 UTC",
+  "actualizado": "2026-12-18 23:11 UTC",
   "desde": "20261205",
   "hoy": {
-    "visitantes": 6,
-    "visitantes_nuevos": 6,
-    "sesiones": 6,
+    "visitantes": 7,
+    "visitantes_nuevos": 7,
+    "sesiones": 7,
     "paginas": 6,
     "fichas": 0,
     "carritos": 0,
@@ -15,18 +15,21 @@
     "sesiones_con_pagar": 0,
     "procedencia": {
       "directo": 5,
+      "interna": 1,
       "facebook": 1
     },
     "dispositivo": {
-      "movil": 2,
-      "ordenador": 4
+      "ordenador": 5,
+      "movil": 2
     },
     "idioma": {
       "en": 4,
-      "es": 2
+      "es": 2,
+      "nb": 1
     },
     "zona_horaria": {
       "America/New_York": 4,
+      "Europe/Oslo": 1,
       "Europe/Madrid": 1,
       "America/Caracas": 1
     },
@@ -35,9 +38,9 @@
     "productos_a_pagar": []
   },
   "ultimos_7_dias": {
-    "visitantes": 43,
-    "visitantes_nuevos": 43,
-    "sesiones": 43,
+    "visitantes": 44,
+    "visitantes_nuevos": 44,
+    "sesiones": 44,
     "paginas": 46,
     "fichas": 1,
     "carritos": 0,
@@ -49,20 +52,23 @@
     "procedencia": {
       "directo": 35,
       "facebook": 6,
-      "google": 2
+      "google": 2,
+      "interna": 1
     },
     "dispositivo": {
-      "movil": 7,
-      "ordenador": 36
+      "ordenador": 37,
+      "movil": 7
     },
     "idioma": {
       "en": 41,
-      "es": 2
+      "es": 2,
+      "nb": 1
     },
     "zona_horaria": {
       "America/New_York": 32,
       "America/Los_Angeles": 6,
       "UTC": 3,
+      "Europe/Oslo": 1,
       "Europe/Madrid": 1,
       "America/Caracas": 1
     },
