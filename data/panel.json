@@ -1,15 +1,15 @@
 {
   "key": "",
   "owner": "891c8a9d330d7ced174a2a53929b4b26e365eca63e3fd0649e6c10ab07123735",
-  "updated": "2026-12-18 07:51 UTC",
+  "updated": "2026-12-18 09:26 UTC",
   "totals": {
     "catalogo": 2843,
-    "a_la_vista": 899,
-    "disenos_a_la_vista": 576,
-    "ocultos": 1944,
+    "a_la_vista": 900,
+    "disenos_a_la_vista": 577,
+    "ocultos": 1943,
     "ia_revisados": 2759,
     "ia_pendientes": 0,
-    "con_boton_de_pago": 899,
+    "con_boton_de_pago": 900,
     "sin_boton_de_pago": 0,
     "seccion_dudosa": 0,
     "ventas_30_dias": 0,
@@ -19,7 +19,7 @@
   "reasons": {
     "Oculto": 261,
     "Vigilante": 2,
-    "Archivado": 781,
+    "Archivado": 780,
     "Ya no está en el proveedor": 100,
     "No es un producto (venía de Shopify)": 1,
     "Lo quitaste tú (AGOTADO)": 799
@@ -34,8 +34,8 @@
       "ocultos": 956
     },
     "InterestPrint": {
-      "visibles": 68,
-      "ocultos": 389
+      "visibles": 69,
+      "ocultos": 388
     },
     "Printful": {
       "visibles": 578,
@@ -8752,15 +8752,6 @@
       "c": "mujer/conjuntos",
       "pr": 27.99,
       "why": "Lo quitaste tú (AGOTADO)"
-    },
-    {
-      "id": "interestprint-design-all-over-print-midi-skirt-1",
-      "n": "Falda Midi Estampada Caution · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/fc89d18dfcc9c3059674.jpg",
-      "c": "mujer/falda",
-      "pr": 23.99,
-      "why": "Archivado: imagen"
     },
     {
       "id": "interestprint-design-all-over-print-midi-skirt-11",
@@ -17680,12 +17671,12 @@
     "CSV leído: telegram.csv",
     "Printify: 254 piezas leídas",
     "Printful: 769 piezas (0 actualizadas ahora)",
-    "⏱ lectura de proveedores: 26 s",
-    "Productos en catálogo: 2843 · a la vista: 901 · archivados: 1681",
+    "⏱ lectura de proveedores: 38 s",
+    "Productos en catálogo: 2843 · a la vista: 902 · archivados: 1680",
     "⏱ catálogo, precios y limpieza: 0 s",
     "Stripe: ventas leídas de 0 productos",
     "Firebase: visitas leídas de 2675 piezas",
-    "⏱ ventas, visitas y cupones: 4 s",
+    "⏱ ventas, visitas y cupones: 3 s",
     "Campaña activa: gala-invierno · 509 ofertas · 24 regalos",
     "⏱ revisión con IA: 0 s",
     "⏱ vigilante: 0 s",
