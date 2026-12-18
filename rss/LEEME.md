@@ -68,7 +68,7 @@ Este paquete solo prepara los canales. Hasta que tú los conectes en Pinterest, 
 - Men's Navy Hoodies & Sweatshirts (9 piezas): https://dazmond.com/feeds/rss/collection-navy-hoodies-men.xml
 - Men's Gray Hoodies & Sweatshirts (7 piezas): https://dazmond.com/feeds/rss/collection-gray-hoodies-men.xml
 - Men's Black T-Shirts (31 piezas): https://dazmond.com/feeds/rss/collection-black-t-shirts-men.xml
-- Men's White T-Shirts (26 piezas): https://dazmond.com/feeds/rss/collection-white-t-shirts-men.xml
+- Men's White T-Shirts (25 piezas): https://dazmond.com/feeds/rss/collection-white-t-shirts-men.xml
 - Women's Black T-Shirts & Tops (8 piezas): https://dazmond.com/feeds/rss/collection-black-t-shirts-women.xml
 - Women's White T-Shirts & Tops (16 piezas): https://dazmond.com/feeds/rss/collection-white-t-shirts-women.xml
 - Men's White Shirts (27 piezas): https://dazmond.com/feeds/rss/collection-white-shirts-men.xml
