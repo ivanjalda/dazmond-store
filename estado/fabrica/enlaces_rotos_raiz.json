@@ -1,19 +1,23 @@
 {
  "estado": "aviso",
- "resumen": "4 enlaces internos rotos en (raíz)",
+ "resumen": "9 enlaces internos rotos en (raíz)",
  "acciones": [
   "Corregir o quitar los enlaces que apuntan a páginas que no existen"
  ],
  "muestra": [
+  "index.html -> /shop/womens-polo-shirts/",
+  "index.html -> /shop/womens-shorts/",
   "index.html -> /collections/shirts-women/",
   "index.html -> /collections/shorts-women/",
-  "index.html -> /collections/white-polos-men/",
-  "index.html -> /collections/gray-polos-men/"
+  "index.html -> /collections/hats-men/",
+  "index.html -> /collections/sneakers-women/",
+  "index.html -> /collections/pajamas-women/",
+  "index.html -> /collections/white-polos-men/"
  ],
- "n": 4,
+ "n": 9,
  "segundos": 0.0,
  "rol": "Ingeniería Web",
  "motor": "enlaces_rotos_raiz",
- "fecha": "2026-12-17",
+ "fecha": "2026-12-18",
  "firma": "— Equipo de Motores · DAZMOND & Co., Ingeniería Web"
 }

@@ -1,7 +1,7 @@
 {
  "marca": "DAZMOND & Co.",
- "generado": "2026-12-17T08:34:52.118041+00:00",
- "total": 36,
+ "generado": "2026-12-18T08:27:12.480736+00:00",
+ "total": 48,
  "tope": 200,
  "motores": [
   {
@@ -230,6 +230,33 @@
    "creado": "2026-12-17"
   },
   {
+   "id": "enlaces_rotos_shop",
+   "rol": "Ingeniería Web",
+   "desc": "Enlaces internos rotos en la sección shop",
+   "fuente": "HTML del sitio",
+   "freq": "diaria",
+   "modulo": "m_enlaces_rotos_shop",
+   "creado": "2026-12-18"
+  },
+  {
+   "id": "enlaces_rotos_style_guide",
+   "rol": "Ingeniería Web",
+   "desc": "Enlaces internos rotos en la sección style-guide",
+   "fuente": "HTML del sitio",
+   "freq": "diaria",
+   "modulo": "m_enlaces_rotos_style_guide",
+   "creado": "2026-12-18"
+  },
+  {
+   "id": "enlaces_rotos_tienda",
+   "rol": "Ingeniería Web",
+   "desc": "Enlaces internos rotos en la sección tienda",
+   "fuente": "HTML del sitio",
+   "freq": "diaria",
+   "modulo": "m_enlaces_rotos_tienda",
+   "creado": "2026-12-18"
+  },
+  {
    "id": "favicon",
    "rol": "Ingeniería Web",
    "desc": "Favicon declarado en todas las páginas",
@@ -255,6 +282,87 @@
    "freq": "diaria",
    "modulo": "m_fichas_completas",
    "creado": "2026-12-16"
+  },
+  {
+   "id": "img_alt_about",
+   "rol": "Ingeniería Web",
+   "desc": "Imágenes con texto alternativo en la sección about",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_img_alt_about",
+   "creado": "2026-12-18"
+  },
+  {
+   "id": "img_alt_colecciones",
+   "rol": "Ingeniería Web",
+   "desc": "Imágenes con texto alternativo en la sección colecciones",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_img_alt_colecciones",
+   "creado": "2026-12-18"
+  },
+  {
+   "id": "img_alt_collections",
+   "rol": "Ingeniería Web",
+   "desc": "Imágenes con texto alternativo en la sección collections",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_img_alt_collections",
+   "creado": "2026-12-18"
+  },
+  {
+   "id": "img_alt_contact",
+   "rol": "Ingeniería Web",
+   "desc": "Imágenes con texto alternativo en la sección contact",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_img_alt_contact",
+   "creado": "2026-12-18"
+  },
+  {
+   "id": "img_alt_data",
+   "rol": "Ingeniería Web",
+   "desc": "Imágenes con texto alternativo en la sección data",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_img_alt_data",
+   "creado": "2026-12-18"
+  },
+  {
+   "id": "img_alt_editors_picks",
+   "rol": "Ingeniería Web",
+   "desc": "Imágenes con texto alternativo en la sección editors-picks",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_img_alt_editors_picks",
+   "creado": "2026-12-18"
+  },
+  {
+   "id": "img_alt_equipo",
+   "rol": "Ingeniería Web",
+   "desc": "Imágenes con texto alternativo en la sección equipo",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_img_alt_equipo",
+   "creado": "2026-12-18"
+  },
+  {
+   "id": "img_alt_faq",
+   "rol": "Ingeniería Web",
+   "desc": "Imágenes con texto alternativo en la sección faq",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_img_alt_faq",
+   "creado": "2026-12-18"
+  },
+  {
+   "id": "img_alt_raiz",
+   "rol": "Ingeniería Web",
+   "desc": "Imágenes con texto alternativo en la sección (raíz)",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_img_alt_raiz",
+   "creado": "2026-12-18"
   },
   {
    "id": "lang_html",
@@ -329,5 +437,5 @@
    "creado": "2026-12-16"
   }
  ],
- "ultima_pasada": "2026-12-17"
+ "ultima_pasada": "2026-12-18"
 }
