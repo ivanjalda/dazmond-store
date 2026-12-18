@@ -83,7 +83,8 @@
     "2026-12-17-13",
     "2026-12-17-16",
     "2026-12-17-19",
-    "2026-12-18-1"
+    "2026-12-18-1",
+    "2026-12-18-13"
   ],
   "used": [
     "printful-345759651",
@@ -325,7 +326,9 @@
     "printful-353289556",
     "printful-359396971-violet",
     "printful-388766136",
-    "printful-388766136"
+    "printful-388766136",
+    "printful-384503653",
+    "printful-374547366-bubblegum"
   ],
   "log": [
     {
@@ -1174,8 +1177,17 @@
       "reel_error": "{\"error\":{\"message\":\"Error validating access token: Sessions for the user are not allowed because the user is not a confirmed user.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":464,\"fbtrace_id\"",
       "instagram_error": "{\"error\":{\"message\":\"Error validating access token: Sessions for the user are not allowed because the user is not a confirmed user.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":464,\"fbtrace_id\":\"As5Y8DV2X4IH8dkLQPna56C\"}}",
       "facebook_error": "{\"error\":{\"message\":\"Error validating access token: Sessions for the user are not allowed because the user is not a confirmed user.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":464,\"fbtrace_id\":\"A4nYXWeMzPGpTSKAeD1_Bjr\"}}"
+    },
+    {
+      "slot": "2026-12-18-13",
+      "ids": [
+        "printful-384503653",
+        "printful-374547366-bubblegum"
+      ],
+      "instagram_error": "{\"error\":{\"message\":\"Error validating access token: Sessions for the user are not allowed because the user is not a confirmed user.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":464,\"fbtrace_id\":\"A4uC9mRGp3zxC0fquWVYW0x\"}}",
+      "facebook_error": "{\"error\":{\"message\":\"Error validating access token: Sessions for the user are not allowed because the user is not a confirmed user.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":464,\"fbtrace_id\":\"AZhvM0Ls8rMAW6yJY4iXYZb\"}}"
     }
   ],
-  "last_ts": 1797560546.0039296,
-  "last_err": "reel_error: {\"error\":{\"message\":\"Error validating access token: Sessions for the user are not allowed because the user is not a confirmed user.\",\"type\":\"OAuthExce; instagram_error: {\"error\":{\"message\":\"Error validating access token: Sessions for the user are not allowed because the user is not a confirmed user.\",\"code\":190,\"type\"; facebook_error: {\"error\":{\"message\":\"Error validating access token: Sessions for the user are not allowed because the user is not a confirmed user.\",\"type\":\"OAuthExce"
+  "last_ts": 1797599517.0344045,
+  "last_err": "instagram_error: {\"error\":{\"message\":\"Error validating access token: Sessions for the user are not allowed because the user is not a confirmed user.\",\"code\":190,\"type\"; facebook_error: {\"error\":{\"message\":\"Error validating access token: Sessions for the user are not allowed because the user is not a confirmed user.\",\"type\":\"OAuthExce"
 }

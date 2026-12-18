@@ -19,7 +19,7 @@ Este paquete solo prepara los canales. Hasta que tú los conectes en Pinterest, 
 - Men's Suit Jackets & Blazers (8 piezas): https://dazmond.com/feeds/rss/shop-mens-suit-jackets-and-blazers.xml
 - Men's Polo Shirts (10 piezas): https://dazmond.com/feeds/rss/shop-mens-polo-shirts.xml
 - Men's Shirts (29 piezas): https://dazmond.com/feeds/rss/shop-mens-shirts.xml
-- Men's T-Shirts (47 piezas): https://dazmond.com/feeds/rss/shop-mens-t-shirts.xml
+- Men's T-Shirts (46 piezas): https://dazmond.com/feeds/rss/shop-mens-t-shirts.xml
 - Men's Shorts (13 piezas): https://dazmond.com/feeds/rss/shop-mens-shorts.xml
 - Men's Tracksuits & Sweatshirts (49 piezas): https://dazmond.com/feeds/rss/shop-mens-tracksuits-and-sweatshirts.xml
 - Men's Swimwear (14 piezas): https://dazmond.com/feeds/rss/shop-mens-swimwear.xml
@@ -67,7 +67,7 @@ Este paquete solo prepara los canales. Hasta que tú los conectes en Pinterest, 
 - Men's White Hoodies & Sweatshirts (17 piezas): https://dazmond.com/feeds/rss/collection-white-hoodies-men.xml
 - Men's Navy Hoodies & Sweatshirts (9 piezas): https://dazmond.com/feeds/rss/collection-navy-hoodies-men.xml
 - Men's Gray Hoodies & Sweatshirts (7 piezas): https://dazmond.com/feeds/rss/collection-gray-hoodies-men.xml
-- Men's Black T-Shirts (32 piezas): https://dazmond.com/feeds/rss/collection-black-t-shirts-men.xml
+- Men's Black T-Shirts (31 piezas): https://dazmond.com/feeds/rss/collection-black-t-shirts-men.xml
 - Men's White T-Shirts (26 piezas): https://dazmond.com/feeds/rss/collection-white-t-shirts-men.xml
 - Women's Black T-Shirts & Tops (8 piezas): https://dazmond.com/feeds/rss/collection-black-t-shirts-women.xml
 - Women's White T-Shirts & Tops (16 piezas): https://dazmond.com/feeds/rss/collection-white-t-shirts-women.xml
