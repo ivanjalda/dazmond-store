@@ -2,14 +2,14 @@
  "motor": "cupon_simulador",
  "grupo": "ventas",
  "nombre": "Simulador del cupón de bienvenida",
- "fecha": "2026-12-17",
+ "fecha": "2026-12-18",
  "ok": true,
  "seg": 0.0,
  "ventas": true,
- "resumen": "Cupón CIRCULO10 (10 %): 865 de 865 productos quedan bajo las reglas de margen de la propia web y 128 perderían dinero.",
+ "resumen": "Cupón CIRCULO10 (10 %): 853 de 853 productos quedan bajo las reglas de margen de la propia web y 125 perderían dinero.",
  "acciones": [
   "Excluir del cupón hoodies and sweatshirts (99 de 99 piezas bajo el mínimo)",
-  "Excluir del cupón t-shirts (99 de 99 piezas bajo el mínimo)"
+  "Excluir del cupón t-shirts (94 de 94 piezas bajo el mínimo)"
  ],
  "necesita_dueno": [],
  "datos": {
@@ -17,9 +17,9 @@
    {
     "codigo": "CIRCULO10",
     "pct": 10.0,
-    "pierden_dinero": 128,
-    "productos_fuera_de_regla": 865,
-    "con_coste": 865,
+    "pierden_dinero": 125,
+    "productos_fuera_de_regla": 853,
+    "con_coste": 853,
     "peores": [
      [
       "hoodies and sweatshirts",
@@ -28,8 +28,8 @@
      ],
      [
       "t-shirts",
-      99,
-      99
+      94,
+      94
      ],
      [
       "jackets and sweaters",
@@ -58,8 +58,8 @@
      ],
      [
       "shirts",
-      53,
-      53
+      49,
+      49
      ]
     ]
    }

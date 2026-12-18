@@ -7,11 +7,11 @@
 
 | Tablero | Piezas reales | Secciones |
 |---|---|---|
-| Luxury Menswear | 564 | Hoodies And Sweatshirts, T-Shirts, Hats And Scarves |
-| Luxury Womenswear | 439 | Dresses And Jumpsuits, Tops And Blouses, Swimwear |
+| Luxury Menswear | 504 | Hoodies And Sweatshirts, T-Shirts, Hats And Scarves |
+| Luxury Womenswear | 311 | Swimwear, Tops And Blouses, Dresses And Jumpsuits |
 | Gift Ideas for Him | 0 |  |
 | Gift Ideas for Her | 0 |  |
 | Winter Gala Holiday Style | 0 |  |
-| Home & Decor | 60 | Home Decor |
+| Home & Decor | 56 | Home Decor |
 
 — Maison · Salón de Ventas, equipo de BELLATRIX (DAZMOND)

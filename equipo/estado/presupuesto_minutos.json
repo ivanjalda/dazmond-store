@@ -2,35 +2,35 @@
  "motor": "presupuesto_minutos",
  "grupo": "guardia",
  "nombre": "Contador de minutos de Actions",
- "fecha": "2026-12-17",
+ "fecha": "2026-12-18",
  "ok": true,
- "seg": 11.1,
+ "seg": 14.4,
  "ventas": false,
- "resumen": "≈8140 minutos de Actions en 7 días (≈1163 min/día) en 12 flujos activos; el mayor: Tienda cada hora (bot, diseños, productos y pedi (≈7057 min).",
+ "resumen": "≈7887 minutos de Actions en 7 días (≈1127 min/día) en 12 flujos activos; el mayor: Tienda cada hora (bot, diseños, productos y pedi (≈6821 min).",
  "acciones": [
-  "Revisar Tienda cada hora (bot, diseños, productos y pedi: ≈7057 min en 7 días (198 ejecuciones de 35.6 min)"
+  "Revisar Tienda cada hora (bot, diseños, productos y pedi: ≈6821 min en 7 días (201 ejecuciones de 33.9 min)"
  ],
  "necesita_dueno": [],
  "datos": {
-  "total_min_7d": 8140,
+  "total_min_7d": 7887,
   "flujos": [
    [
     "Tienda cada hora (bot, diseños, productos y pedi",
-    198,
-    35.6,
-    7057
+    201,
+    33.9,
+    6821
    ],
    [
     "Médico (mantenimiento cada hora) y mejora diaria",
-    205,
+    209,
     3.8,
-    779
+    799
    ],
    [
     "Motor diario DAZMOND",
-    11,
-    11.0,
-    121
+    10,
+    9.6,
+    96
    ],
    [
     "Filtro de producto DAZMOND (pruebas en seco y li",
@@ -40,21 +40,27 @@
    ],
    [
     "Publicar la web",
-    29,
-    2.0,
-    57
+    18,
+    1.9,
+    35
    ],
    [
     "Capa de aprendizaje (puntúa motores y propone ca",
-    7,
+    8,
     2.4,
-    17
+    19
    ],
    [
     "InterestPrint DAZMOND (30 productos nuevos al dí",
+    4,
+    3.5,
+    14
+   ],
+   [
+    "Fábrica de motores",
     3,
-    3.1,
-    9
+    2.7,
+    8
    ],
    [
     "Equipo Maison (motores diarios)",
@@ -69,15 +75,9 @@
     6
    ],
    [
-    "Fábrica de motores",
-    2,
-    2.4,
-    5
-   ],
-   [
     "C16 SEO diario (IndexNow + mapa del sitio)",
-    2,
-    0.5,
+    3,
+    0.4,
     1
    ],
    [

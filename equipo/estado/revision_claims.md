@@ -1,14 +1,14 @@
 # Revisor de promesas del texto
 
-**21 páginas con alguna promesa a verificar en 2 tipos.**
+**20 páginas con alguna promesa a verificar en 2 tipos.**
 
 ## Acciones
-- Revisar «garantía absoluta» en 13 páginas (ej. p/printful-350911919/index.html)
+- Revisar «garantía absoluta» en 12 páginas (ej. p/printful-350911919/index.html)
 - Revisar «porcentaje absoluto» en 8 páginas (ej. p/printful-353255832/index.html)
 
 | Tipo | Páginas | Ejemplo | Texto |
 |---|---|---|---|
-| garantía absoluta | 13 | p/printful-350911919/index.html | racked international shipping guaranteed through our luxury logistics |
+| garantía absoluta | 12 | p/printful-350911919/index.html | racked international shipping guaranteed through our luxury logistics |
 | porcentaje absoluto | 8 | p/printful-353255832/index.html | is crafted made-to-order from 100% high-density polyester with a |
 
 — Maison · Guardia, equipo de BELLATRIX (DAZMOND)

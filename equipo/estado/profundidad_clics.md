@@ -1,16 +1,16 @@
 # Medidor de profundidad de clics
 
-**1147 de 1363 páginas se alcanzan por enlaces HTML; 35 a más de 3 clics y 216 solo por el mapa del sitio o JavaScript.**
+**966 de 1153 páginas se alcanzan por enlaces HTML; 24 a más de 3 clics y 187 solo por el mapa del sitio o JavaScript.**
 
 ## Acciones
-- Enlazar desde categorías las 216 páginas no alcanzables
+- Enlazar desde categorías las 187 páginas no alcanzables
 
 | Clics | Páginas |
 |---|---|
 | 0 | 1 |
-| 1 | 86 |
-| 2 | 911 |
-| 3 | 114 |
-| 4 | 35 |
+| 1 | 82 |
+| 2 | 752 |
+| 3 | 107 |
+| 4 | 24 |
 
 — Maison · Escaparate (SEO y catálogo), equipo de BELLATRIX (DAZMOND)

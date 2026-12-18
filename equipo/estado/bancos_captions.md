@@ -5,10 +5,10 @@
 ## Acciones
 - Programar los 3 primeros con el aviso de Telegram
 
-- Magenta Constellation Mini Dress. Contemporary luxury is defined through contrast and movement. Made
-- Which one would you wear first? Dark Stellar Bikini is ready when you are. #DAZMOND #LuxuryStyle #Qu
-- Details that make the difference: Conceived to provide deep and relaxing sleep. Meet the Deep Sleep 
-- Save this for later: Midnight Botanical Skater Skirt from DAZMOND. #DAZMOND #LuxuryStyle #QuietLuxur
-- New in: Chromatic Splash Sweatshirt. Redefine the concept of urban elegance with this high-fashion p
+- Dark Stellar Bikini. Redefine summer elegance with this two-piece set. Made to order, free tracked s
+- Which one would you wear first? Deep Sleep Canvas Comforter is ready when you are. #DAZMOND #LuxuryS
+- Details that make the difference: Chiaroscuro sophistication is reinterpreted in this high-fashion s
+- Save this for later: Geometric Linear Silky Blouse from DAZMOND. #DAZMOND #LuxuryStyle #QuietLuxury 
+- New in: Celestial Asymmetry Blouse. Contemporary architecture defines this designer fashion blouse.
 
 — Maison · Salón de Ventas, equipo de BELLATRIX (DAZMOND)
