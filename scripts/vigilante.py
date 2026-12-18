@@ -30,6 +30,8 @@ CHECK_IMAGES_PER_RUN = 80
 MIN_PRICE, MAX_PRICE = 5, 5000
 
 
+MOTIVO_ENLACE = "enlace de pago desactivado"
+
 def log(m):
     print(f"[vigilante] {m}", flush=True)
 
@@ -72,6 +74,20 @@ def main():
             p["hidden"] = True
             fixes.append(f"oculto «{p.get('name_es') or p['id']}»: {why}")
         st["hidden"][p["id"]] = why
+
+    # 0) Enlace de pago desactivado en Stripe (lo detecta enlaces_pago.py, solo lectura): la pieza no se
+    #    puede comprar, así que se oculta hasta que el enlace vuelva a estar activo; entonces vuelve sola.
+    ep = (load_json("enlaces_pago.json", {}) or {}).get("enlaces") or {}
+    for p in products:
+        oferta = p.get("offer") or {}
+        lid = p.get("stripe_offer_link_id") if (oferta.get("payment_link") and p.get("stripe_offer_link_id")) else p.get("stripe_link_id")
+        est = (ep.get(lid) or {}).get("estado") if lid else None
+        if est == "inactivo":
+            hide(p, MOTIVO_ENLACE)
+        elif st["hidden"].get(p["id"]) == MOTIVO_ENLACE and est == "ok":
+            st["hidden"].pop(p["id"], None)
+            p["hidden"] = False
+            fixes.append(f"vuelve a la venta «{p.get('name_es') or p['id']}»: su enlace de pago está activo")
 
     # 1) Vuelve a aplicar lo que ya se ocultó antes (el motor regenera el catálogo cada hora)
     for p in products:
