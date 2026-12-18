@@ -53,7 +53,11 @@ ESTADO = {
 # Motores que no tienen archivo propio fiable: se cuentan, pero no se pueden medir.
 SIN_ESTADO = {"copia_datos", "acciones_versiones", "fotos_remotas", "mirror_shopify_images", "order_router",
               "seguimiento_pedidos", "social_media_factory", "pines_ricos", "enlazado_interno", "destacados_feed",
-              "tendencias"}
+              "tendencias",
+              # solo cambian su archivo cuando pasa algo (un mensaje nuevo, una pieza que migrar): quietos no es parados
+              "telegram_inbox", "printify_migrate"}
+# Frecuencia real cuando el propio motor decide el día (se lanza a diario pero solo trabaja ese día)
+FRECUENCIA_FIJA = {"marketplaces": "semana"}
 
 CLAVES_FECHA = ("ts", "t", "fecha", "date", "updated", "actualizado", "last_ok", "last_ts", "last", "run_at", "ultima", "created")
 CLAVES_LISTA = ("historico", "history", "historial")
@@ -108,7 +112,7 @@ def leer_workflows():
                     clave = f"{carpeta.replace('/', '_')}_{clave}"
                 if clave.startswith("dz_") or clave == "motores_util":
                     continue
-                frec = frecuencia_paso(paso, base)
+                frec = FRECUENCIA_FIJA.get(clave) or frecuencia_paso(paso, base)
                 previo = motores.get(clave)
                 # si un motor sale en varios workflows, vale el más frecuente
                 if previo and HORAS[previo["frecuencia"]] <= HORAS[frec]:
