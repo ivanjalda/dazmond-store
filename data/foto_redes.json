@@ -1449,13 +1449,6 @@
       "puntos": 7.2,
       "fecha": "2026-12-18"
     },
-    "https://files.cdn.printful.com/files/a1b/a1b06270bee75e56cb8d9e85c6c30144_preview.png": {
-      "ok": true,
-      "tipo": "foto_prenda_puesta",
-      "motivo": "Es una fotografía real de una modelo usando una prenda strapless con patrón geométrico sobre un fondo blanco.",
-      "puntos": 7.6,
-      "fecha": "2026-12-18"
-    },
     "https://dazmond.com/assets/products/shop/835ec0421fb73e374a91.jpg": {
       "ok": true,
       "tipo": "foto_prenda_puesta",
@@ -8766,11 +8759,18 @@
       "puntos": 5.6,
       "fecha": "2026-12-18"
     },
+    "https://files.cdn.printful.com/files/a1b/a1b06270bee75e56cb8d9e85c6c30144_preview.png": {
+      "ok": false,
+      "tipo": "mockup_digital",
+      "motivo": "La prenda está claramente superpuesta digitalmente sobre el cuerpo, con bordes recortados artificiales y falta de integración realista con l",
+      "puntos": 2.6,
+      "fecha": "2026-12-18"
+    },
     "https://dazmond.com/assets/products/shop/9a004c7381226721fcca.jpg": {
       "ok": false,
       "tipo": "mockup_digital",
-      "motivo": "Es un mockup digital plano de una chaqueta con diseño impreso sobre fondo blanco.",
-      "puntos": 3.0,
+      "motivo": "Es un render digital plano con un patrón aplicado artificialmente que carece de texturas, pliegues y sombras realistas.",
+      "puntos": 2.0,
       "fecha": "2026-12-18"
     },
     "https://dazmond.com/assets/products/shop/7fa405fe3bed3d19fb52.jpg": {
@@ -8883,6 +8883,69 @@
       "tipo": "render_plano",
       "motivo": "La imagen presenta una estética artificial generada por IA, con texturas y proporciones que carecen de la autenticidad de una fotografía rea",
       "puntos": 4.4,
+      "fecha": "2026-12-18"
+    },
+    "https://files.cdn.printful.com/files/28c/28c46b0300a449c9c16b26081dbfe834_preview.png": {
+      "ok": false,
+      "tipo": "mockup_digital",
+      "motivo": "Es un mockup digital evidente con una textura plana y falta de volumen real en la prenda.",
+      "puntos": 2.0,
+      "fecha": "2026-12-18"
+    },
+    "https://files.cdn.printful.com/files/5fe/5fedf5dbbe25989113bd0edd598e3ffa_preview.png": {
+      "ok": false,
+      "tipo": "mockup_digital",
+      "motivo": "Es un mockup digital evidente donde el diseño ha sido superpuesto artificialmente sobre la camiseta del peluche.",
+      "puntos": 2.6,
+      "fecha": "2026-12-18"
+    },
+    "https://files.cdn.printful.com/files/9c8/9c810753135ed5e9960cb93061813508_preview.png": {
+      "ok": false,
+      "tipo": "mockup_digital",
+      "motivo": "Es un mockup digital estándar con una textura de tie-dye aplicada artificialmente sobre una plantilla de sudadera.",
+      "puntos": 3.4,
+      "fecha": "2026-12-18"
+    },
+    "https://files.cdn.printful.com/files/524/524da366c720ee96662c53e3b2e5ca56_preview.png": {
+      "ok": false,
+      "tipo": "mockup_digital",
+      "motivo": "Es un mockup digital evidente con bordes recortados artificialmente y falta de sombras naturales de estudio.",
+      "puntos": 3.6,
+      "fecha": "2026-12-18"
+    },
+    "https://files.cdn.printful.com/files/9cb/9cbfb927df99ad7926ad8737bf017bc7_preview.png": {
+      "ok": false,
+      "tipo": "mockup_digital",
+      "motivo": "Es un mockup digital evidente con un recorte poco natural y falta de integración realista entre la prenda y la modelo.",
+      "puntos": 3.6,
+      "fecha": "2026-12-18"
+    },
+    "https://files.cdn.printful.com/files/864/8645b1338e9333bcd9acb9baf94acd50_preview.png": {
+      "ok": false,
+      "tipo": "mockup_digital",
+      "motivo": "Es un mockup digital estándar donde la camiseta ha sido superpuesta sobre la modelo, careciendo de la textura y pliegues naturales de una pr",
+      "puntos": 5.6,
+      "fecha": "2026-12-18"
+    },
+    "https://files.cdn.printful.com/files/7a5/7a5e929872d6c935ffe6285472590044_preview.png": {
+      "ok": false,
+      "tipo": "mockup_digital",
+      "motivo": "Es un mockup digital evidente con un recorte mal ejecutado que deja un halo blanco alrededor de la modelo.",
+      "puntos": 3.6,
+      "fecha": "2026-12-18"
+    },
+    "https://files.cdn.printful.com/files/fca/fca080c27997daa9edb439ebbe3c96ef_preview.png": {
+      "ok": false,
+      "tipo": "mockup_digital",
+      "motivo": "Es un mockup digital evidente con un recorte mal ejecutado que deja un halo blanco alrededor de la silueta.",
+      "puntos": 3.6,
+      "fecha": "2026-12-18"
+    },
+    "https://files.cdn.printful.com/files/959/95988754de6a05602c2c67080afa5cf9_preview.png": {
+      "ok": false,
+      "tipo": "mockup_digital",
+      "motivo": "Es un mockup digital evidente donde la camiseta ha sido superpuesta sobre la modelo, creando un borde artificial y falta de integración real",
+      "puntos": 3.6,
       "fecha": "2026-12-18"
     }
   },
@@ -15449,9 +15512,8 @@
       "fecha": "2026-12-18"
     },
     "printful-384445240": {
-      "estado": "ok",
-      "elegida": "https://files.cdn.printful.com/files/a1b/a1b06270bee75e56cb8d9e85c6c30144_preview.png",
-      "puntos": 7.6,
+      "estado": "sin_foto",
+      "motivo": "La prenda está claramente superpuesta digitalmente sobre el cuerpo, co",
       "fotos": [
         "https://files.cdn.printful.com/files/a1b/a1b06270bee75e56cb8d9e85c6c30144_preview.png"
       ],
@@ -15459,7 +15521,7 @@
     },
     "shopify-abstract-art-jpg-mens-blazer-model-h64-11": {
       "estado": "sin_foto",
-      "motivo": "Es un mockup digital plano de una chaqueta con diseño impreso sobre fo; Es un mockup digital evidente con una textura de tela artificial y fal; Es un mockup digital evidente donde el estampado está superpuesto arti; La chaqueta presenta un ",
+      "motivo": "Es un render digital plano con un patrón aplicado artificialmente que ; Es un mockup digital evidente con una textura de tela artificial y fal; Es un mockup digital evidente donde el estampado está superpuesto arti; La chaqueta presenta un ",
       "fotos": [
         "https://dazmond.com/assets/products/shop/9a004c7381226721fcca.jpg",
         "https://dazmond.com/assets/products/shop/7fa405fe3bed3d19fb52.jpg",
@@ -15511,6 +15573,78 @@
         "https://dazmond.com/assets/products/shop/0fb737c1115b5f9d35fc.jpg",
         "https://dazmond.com/assets/products/shop/d3349538c5c34122e4fc.jpg",
         "https://dazmond.com/assets/products/shop/32645cc8b7cab624d555.jpg"
+      ],
+      "fecha": "2026-12-18"
+    },
+    "printful-358054864": {
+      "estado": "sin_foto",
+      "motivo": "Es un mockup digital evidente con una textura plana y falta de volumen",
+      "fotos": [
+        "https://files.cdn.printful.com/files/28c/28c46b0300a449c9c16b26081dbfe834_preview.png"
+      ],
+      "fecha": "2026-12-18"
+    },
+    "printful-366928432": {
+      "estado": "sin_foto",
+      "motivo": "Es un mockup digital evidente donde el diseño ha sido superpuesto arti",
+      "fotos": [
+        "https://files.cdn.printful.com/files/5fe/5fedf5dbbe25989113bd0edd598e3ffa_preview.png"
+      ],
+      "fecha": "2026-12-18"
+    },
+    "printful-368696673-mulled-berry": {
+      "estado": "sin_foto",
+      "motivo": "Es un mockup digital estándar con una textura de tie-dye aplicada arti",
+      "fotos": [
+        "https://files.cdn.printful.com/files/9c8/9c810753135ed5e9960cb93061813508_preview.png"
+      ],
+      "fecha": "2026-12-18"
+    },
+    "printful-368696673-navy": {
+      "estado": "sin_foto",
+      "motivo": "Es un mockup digital evidente con bordes recortados artificialmente y ",
+      "fotos": [
+        "https://files.cdn.printful.com/files/524/524da366c720ee96662c53e3b2e5ca56_preview.png"
+      ],
+      "fecha": "2026-12-18"
+    },
+    "printful-374546151-burgundy": {
+      "estado": "sin_foto",
+      "motivo": "Es un mockup digital evidente con un recorte poco natural y falta de i",
+      "fotos": [
+        "https://files.cdn.printful.com/files/9cb/9cbfb927df99ad7926ad8737bf017bc7_preview.png"
+      ],
+      "fecha": "2026-12-18"
+    },
+    "printful-374546151-desert-dust": {
+      "estado": "sin_foto",
+      "motivo": "Es un mockup digital estándar donde la camiseta ha sido superpuesta so",
+      "fotos": [
+        "https://files.cdn.printful.com/files/864/8645b1338e9333bcd9acb9baf94acd50_preview.png"
+      ],
+      "fecha": "2026-12-18"
+    },
+    "printful-374546151-fraiche-peche": {
+      "estado": "sin_foto",
+      "motivo": "Es un mockup digital evidente con un recorte mal ejecutado que deja un",
+      "fotos": [
+        "https://files.cdn.printful.com/files/7a5/7a5e929872d6c935ffe6285472590044_preview.png"
+      ],
+      "fecha": "2026-12-18"
+    },
+    "printful-374546151-lavender": {
+      "estado": "sin_foto",
+      "motivo": "Es un mockup digital evidente con un recorte mal ejecutado que deja un",
+      "fotos": [
+        "https://files.cdn.printful.com/files/fca/fca080c27997daa9edb439ebbe3c96ef_preview.png"
+      ],
+      "fecha": "2026-12-18"
+    },
+    "printful-374546151-red": {
+      "estado": "sin_foto",
+      "motivo": "Es un mockup digital evidente donde la camiseta ha sido superpuesta so",
+      "fotos": [
+        "https://files.cdn.printful.com/files/959/95988754de6a05602c2c67080afa5cf9_preview.png"
       ],
       "fecha": "2026-12-18"
     }
@@ -15598,20 +15732,20 @@
       "sin_ia": 11
     },
     "2026-12-18": {
-      "miradas": 67,
-      "aprobadas": 12,
-      "rechazadas": 55,
-      "piezas_ok": 11,
-      "piezas_sin_foto": 36,
-      "pendientes": 105,
+      "miradas": 76,
+      "aprobadas": 11,
+      "rechazadas": 65,
+      "piezas_ok": 10,
+      "piezas_sin_foto": 46,
+      "pendientes": 149,
       "sin_ia": 0
     }
   },
   "actualizado": "2026-12-18",
   "resumen": {
-    "aprobadas": 211,
-    "rechazadas": 1058,
-    "piezas_con_foto": 104,
-    "piezas_sin_foto": 644
+    "aprobadas": 210,
+    "rechazadas": 1068,
+    "piezas_con_foto": 103,
+    "piezas_sin_foto": 654
   }
 }
