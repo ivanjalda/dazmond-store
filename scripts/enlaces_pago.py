@@ -113,7 +113,9 @@ def main(productos=None, cache_path=ARCHIVO, pausa=PAUSA):
     cache = st.get("enlaces", {})
 
     pendientes, vigentes = [], set()
-    for p in sorted([p for p in productos if a_la_venta(p)], key=lambda p: prioridad(p, analitica)):
+    # también las piezas que el vigilante ocultó por su enlace: así se sabe cuándo vuelven a poder venderse
+    por_enlace = {k for k, v in (load_json("vigilante.json", {}).get("hidden") or {}).items() if v == "enlace de pago desactivado"}
+    for p in sorted([p for p in productos if a_la_venta(p) or p["id"] in por_enlace], key=lambda p: prioridad(p, analitica)):
         for lid, tipo, esperado in enlaces_de(p):
             vigentes.add(lid)
             c = cache.get(lid) or {}
