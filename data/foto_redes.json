@@ -1427,6 +1427,27 @@
       "motivo": "Fotografía real de una modelo usando el top de baño con estampado tie-dye, con iluminación natural y buena definición.",
       "puntos": 8.6,
       "fecha": "2026-12-18"
+    },
+    "https://files.cdn.printful.com/files/c14/c14c90fea8fe54320e362d0908a631e6_preview.png": {
+      "ok": true,
+      "tipo": "foto_prenda_puesta",
+      "motivo": "Fotografía real de una modelo posando con un bikini de lunares en un estudio con iluminación profesional.",
+      "puntos": 8.6,
+      "fecha": "2026-12-18"
+    },
+    "https://files.cdn.printful.com/files/12e/12ec53456b03ec16f4148206ae18176b_preview.png": {
+      "ok": true,
+      "tipo": "foto_prenda_puesta",
+      "motivo": "Se observa a una modelo vistiendo la prenda de manera realista sobre un fondo blanco.",
+      "puntos": 8.0,
+      "fecha": "2026-12-18"
+    },
+    "https://files.cdn.printful.com/files/79c/79c8351b8a15b8482004b29719e1fa3d_preview.png": {
+      "ok": true,
+      "tipo": "foto_prenda_puesta",
+      "motivo": "Es una fotografía real de una modelo vistiendo la prenda sobre un fondo blanco uniforme.",
+      "puntos": 7.2,
+      "fecha": "2026-12-18"
     }
   },
   "rechazadas": {
@@ -15252,6 +15273,33 @@
         "https://files.cdn.printful.com/files/5f7/5f7ffcfdf6ef7c59a1eadfc013196e66_preview.png"
       ],
       "fecha": "2026-12-18"
+    },
+    "printful-384506401": {
+      "estado": "ok",
+      "elegida": "https://files.cdn.printful.com/files/c14/c14c90fea8fe54320e362d0908a631e6_preview.png",
+      "puntos": 8.6,
+      "fotos": [
+        "https://files.cdn.printful.com/files/c14/c14c90fea8fe54320e362d0908a631e6_preview.png"
+      ],
+      "fecha": "2026-12-18"
+    },
+    "printful-374547366-orchid": {
+      "estado": "ok",
+      "elegida": "https://files.cdn.printful.com/files/12e/12ec53456b03ec16f4148206ae18176b_preview.png",
+      "puntos": 8.0,
+      "fotos": [
+        "https://files.cdn.printful.com/files/12e/12ec53456b03ec16f4148206ae18176b_preview.png"
+      ],
+      "fecha": "2026-12-18"
+    },
+    "printful-384445016": {
+      "estado": "ok",
+      "elegida": "https://files.cdn.printful.com/files/79c/79c8351b8a15b8482004b29719e1fa3d_preview.png",
+      "puntos": 7.2,
+      "fotos": [
+        "https://files.cdn.printful.com/files/79c/79c8351b8a15b8482004b29719e1fa3d_preview.png"
+      ],
+      "fecha": "2026-12-18"
     }
   },
   "dias": {
@@ -15337,10 +15385,10 @@
       "sin_ia": 11
     },
     "2026-12-18": {
-      "miradas": 43,
-      "aprobadas": 5,
+      "miradas": 46,
+      "aprobadas": 8,
       "rechazadas": 38,
-      "piezas_ok": 5,
+      "piezas_ok": 8,
       "piezas_sin_foto": 33,
       "pendientes": 105,
       "sin_ia": 0
@@ -15348,9 +15396,9 @@
   },
   "actualizado": "2026-12-18",
   "resumen": {
-    "aprobadas": 204,
+    "aprobadas": 207,
     "rechazadas": 1041,
-    "piezas_con_foto": 98,
+    "piezas_con_foto": 101,
     "piezas_sin_foto": 641
   }
 }

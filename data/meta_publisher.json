@@ -84,7 +84,8 @@
     "2026-12-17-16",
     "2026-12-17-19",
     "2026-12-18-1",
-    "2026-12-18-13"
+    "2026-12-18-13",
+    "2026-12-18-16"
   ],
   "used": [
     "printful-345759651",
@@ -328,7 +329,10 @@
     "printful-388766136",
     "printful-388766136",
     "printful-384503653",
-    "printful-374547366-bubblegum"
+    "printful-374547366-bubblegum",
+    "printful-384504359",
+    "printful-374547366-hazy-pink",
+    "printful-384444895"
   ],
   "log": [
     {
@@ -1186,8 +1190,18 @@
       ],
       "instagram_error": "{\"error\":{\"message\":\"Error validating access token: Sessions for the user are not allowed because the user is not a confirmed user.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":464,\"fbtrace_id\":\"A4uC9mRGp3zxC0fquWVYW0x\"}}",
       "facebook_error": "{\"error\":{\"message\":\"Error validating access token: Sessions for the user are not allowed because the user is not a confirmed user.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":464,\"fbtrace_id\":\"AZhvM0Ls8rMAW6yJY4iXYZb\"}}"
+    },
+    {
+      "slot": "2026-12-18-16",
+      "ids": [
+        "printful-384504359",
+        "printful-374547366-hazy-pink",
+        "printful-384444895"
+      ],
+      "instagram_error": "{\"error\":{\"message\":\"Error validating access token: Sessions for the user are not allowed because the user is not a confirmed user.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":464,\"fbtrace_id\":\"A2arzixdYM-k6Vw3ZWjQarF\"}}",
+      "facebook_error": "{\"error\":{\"message\":\"Error validating access token: Sessions for the user are not allowed because the user is not a confirmed user.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":464,\"fbtrace_id\":\"AKgIgaYd8FlR1TS5jvU2erS\"}}"
     }
   ],
-  "last_ts": 1797599517.0344045,
+  "last_ts": 1797610411.4687667,
   "last_err": "instagram_error: {\"error\":{\"message\":\"Error validating access token: Sessions for the user are not allowed because the user is not a confirmed user.\",\"code\":190,\"type\"; facebook_error: {\"error\":{\"message\":\"Error validating access token: Sessions for the user are not allowed because the user is not a confirmed user.\",\"type\":\"OAuthExce"
 }
