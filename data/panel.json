@@ -1,15 +1,15 @@
 {
   "key": "",
   "owner": "891c8a9d330d7ced174a2a53929b4b26e365eca63e3fd0649e6c10ab07123735",
-  "updated": "2026-12-18 14:03 UTC",
+  "updated": "2026-12-18 14:45 UTC",
   "totals": {
     "catalogo": 2843,
-    "a_la_vista": 896,
+    "a_la_vista": 895,
     "disenos_a_la_vista": 576,
-    "ocultos": 1947,
+    "ocultos": 1948,
     "ia_revisados": 2759,
     "ia_pendientes": 0,
-    "con_boton_de_pago": 896,
+    "con_boton_de_pago": 895,
     "sin_boton_de_pago": 0,
     "seccion_dudosa": 0,
     "ventas_30_dias": 0,
@@ -19,7 +19,7 @@
   "reasons": {
     "Oculto": 261,
     "Vigilante": 2,
-    "Archivado": 784,
+    "Archivado": 785,
     "Ya no está en el proveedor": 100,
     "No es un producto (venía de Shopify)": 1,
     "Lo quitaste tú (AGOTADO)": 799
@@ -38,8 +38,8 @@
       "ocultos": 389
     },
     "Printful": {
-      "visibles": 575,
-      "ocultos": 194
+      "visibles": 574,
+      "ocultos": 195
     }
   },
   "guard": [
@@ -12138,6 +12138,15 @@
       "why": "Archivado: imagen"
     },
     {
+      "id": "printful-389620568-vintage-white",
+      "n": "Camiseta boxy tipografía daz · Vintage White",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/273/2736110b25c67fdc62e77263773fe22e_preview.png",
+      "c": "hombre/camiseta",
+      "pr": 41.99,
+      "why": "Archivado: calidad"
+    },
+    {
       "id": "shopify-sudadera-daz-bordado-unisex-black",
       "n": "Sudadera Bordada Dazmond · Negro",
       "s": "Shopify",
@@ -17707,13 +17716,13 @@
     "CSV leído: telegram.csv",
     "Printify: 254 piezas leídas",
     "Printful: 769 piezas (0 actualizadas ahora)",
-    "⏱ lectura de proveedores: 22 s",
-    "Productos en catálogo: 2843 · a la vista: 898 · archivados: 1684",
+    "⏱ lectura de proveedores: 26 s",
+    "Productos en catálogo: 2843 · a la vista: 897 · archivados: 1685",
     "⏱ catálogo, precios y limpieza: 0 s",
     "Stripe: ventas leídas de 0 productos",
     "Firebase: visitas leídas de 2675 piezas",
-    "⏱ ventas, visitas y cupones: 3 s",
-    "Campaña activa: gala-invierno · 506 ofertas · 24 regalos",
+    "⏱ ventas, visitas y cupones: 5 s",
+    "Campaña activa: gala-invierno · 505 ofertas · 24 regalos",
     "⏱ revisión con IA: 0 s",
     "⏱ vigilante: 0 s",
     "⏱ estudio de fotos: 0 s",
