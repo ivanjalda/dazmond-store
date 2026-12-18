@@ -1665,26 +1665,34 @@
       "ssl": 65
     },
     {
-      "t": "2026-12-18T00:18",
+      "t": "2026-12-17T22:57",
       "web": true,
       "cat": true,
-      "ms": 157,
+      "ms": 235,
+      "lentas": 0,
+      "ssl": 65
+    },
+    {
+      "t": "2026-12-18T01:19",
+      "web": true,
+      "cat": true,
+      "ms": 246,
       "lentas": 0,
       "ssl": 64
     },
     {
-      "t": "2026-12-18T02:22",
+      "t": "2026-12-18T03:10",
       "web": true,
       "cat": true,
-      "ms": 448,
+      "ms": 98,
       "lentas": 0,
       "ssl": 64
     },
     {
-      "t": "2026-12-18T03:59",
+      "t": "2026-12-18T04:48",
       "web": true,
       "cat": true,
-      "ms": 89,
+      "ms": 107,
       "lentas": 0,
       "ssl": 64
     }
@@ -1696,7 +1704,7 @@
     "cat_avisado": false
   },
   "ultima": {
-    "t": "2026-12-18 03:59",
+    "t": "2026-12-18 04:48",
     "web_ok": true,
     "catalogo_ok": true,
     "ssl_dias": 64,
@@ -1706,7 +1714,7 @@
         "n": "portada",
         "ok": true,
         "code": 200,
-        "ms": 15,
+        "ms": 32,
         "motivo": "",
         "lenta": false
       },
@@ -1714,7 +1722,7 @@
         "n": "sitemap",
         "ok": true,
         "code": 200,
-        "ms": 59,
+        "ms": 100,
         "motivo": "",
         "lenta": false
       },
@@ -1722,7 +1730,7 @@
         "n": "tienda",
         "ok": true,
         "code": 200,
-        "ms": 52,
+        "ms": 47,
         "motivo": "",
         "lenta": false
       },
@@ -1730,7 +1738,7 @@
         "n": "ficha",
         "ok": true,
         "code": 200,
-        "ms": 42,
+        "ms": 60,
         "motivo": "",
         "lenta": false
       },
@@ -1738,16 +1746,16 @@
         "n": "catalogo",
         "ok": true,
         "code": 200,
-        "ms": 280,
+        "ms": 298,
         "motivo": "",
         "lenta": false
       }
     ]
   },
   "resumen_30d": {
-    "vueltas": 211,
+    "vueltas": 212,
     "disponibilidad_web_pct": 100.0,
     "disponibilidad_catalogo_pct": 100.0,
-    "tiempo_medio_ms": 210
+    "tiempo_medio_ms": 209
   }
 }
