@@ -1,7 +1,7 @@
 {
   "key": "",
   "owner": "891c8a9d330d7ced174a2a53929b4b26e365eca63e3fd0649e6c10ab07123735",
-  "updated": "2026-12-18 01:44 UTC",
+  "updated": "2026-12-18 02:47 UTC",
   "totals": {
     "catalogo": 2843,
     "a_la_vista": 899,
@@ -30,12 +30,12 @@
       "ocultos": 408
     },
     "Shopify": {
-      "visibles": 169,
-      "ocultos": 956
+      "visibles": 166,
+      "ocultos": 959
     },
     "InterestPrint": {
-      "visibles": 68,
-      "ocultos": 389
+      "visibles": 71,
+      "ocultos": 386
     },
     "Printful": {
       "visibles": 578,
@@ -1113,15 +1113,6 @@
       "why": "Oculto"
     },
     {
-      "id": "interestprint-design-all-over-print-midi-skirt-1",
-      "n": "Falda Midi Estampada Caution · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/fc89d18dfcc9c3059674.jpg",
-      "c": "mujer/falda",
-      "pr": 23.99,
-      "why": "Oculto"
-    },
-    {
       "id": "interestprint-design-bikini-set-2064",
       "n": "Bikini de lazo monograma · Blanco",
       "s": "InterestPrint",
@@ -1176,21 +1167,21 @@
       "why": "Oculto"
     },
     {
-      "id": "interestprint-design-fleece-hooded-cape-for-adults-2",
-      "n": "Capa con Capucha de Felpa · Blanco",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/4b97dd7620cd85e28a11.jpg",
-      "c": "hombre/abrigo-chaqueta-sueter",
-      "pr": 26.99,
-      "why": "Oculto"
-    },
-    {
       "id": "shopify-short-dazmond-luxury-para-hombre-mens-casual-shorts-front-printingmade-in-usa",
       "n": "Pantalón Corto Colección Privada",
       "s": "Shopify",
       "img": "assets/products/shop/9774e7cd66aa51f8f2c4.jpg",
       "c": "hombre/pantalones-cortos",
       "pr": 26.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "shopify-design-womens-seamless-underwearmade-in-usa-2",
+      "n": "Calzoncillo Estilo Bikini Negro",
+      "s": "Shopify",
+      "img": "assets/products/shop/b37f9b48ccb6775aa6d0.jpg",
+      "c": "mujer/ropa-interior",
+      "pr": 28.99,
       "why": "Oculto"
     },
     {
@@ -1326,15 +1317,6 @@
       "img": "https://files.cdn.printful.com/files/dfd/dfd5c84766774a8bebd0e09d528cb721_preview.png",
       "c": "mujer/camisetas-blusas-tops",
       "pr": 32.99,
-      "why": "Oculto"
-    },
-    {
-      "id": "shopify-design-womens-seamless-bramade-in-usa-2",
-      "n": "Sujetador sin costuras negro",
-      "s": "Shopify",
-      "img": "assets/products/shop/fdb8263d444250a51f15.jpg",
-      "c": "mujer/ropa-interior",
-      "pr": 30.99,
       "why": "Oculto"
     },
     {
@@ -1662,15 +1644,6 @@
       "why": "Oculto"
     },
     {
-      "id": "interestprint-un-diamante-con-fondo-blanco-y-lineas-negras-arte-3-removebg-preview-womens-cotton-padded-shoes-model-19291",
-      "n": "Botines Estilizados de Tiro Alto · Oro",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/9fb772588ffe058a5f11.jpg",
-      "c": "calzado-mujer/botas-botines",
-      "pr": 45.99,
-      "why": "Oculto"
-    },
-    {
       "id": "printful-350684556",
       "n": "Calcetines Crew Step into Art",
       "s": "Printful",
@@ -1758,6 +1731,15 @@
       "img": "assets/products/shop/78306ef018d1d7dc62cf.jpg",
       "c": "hombre/americana-blazer",
       "pr": 46.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "shopify-ropa-interior-femenina-daz-4",
+      "n": "Braguita Liquid Gold",
+      "s": "Shopify",
+      "img": "assets/products/shop/fae13213e20adb922ad4.jpg",
+      "c": "mujer/ropa-interior",
+      "pr": 31.99,
       "why": "Oculto"
     },
     {
@@ -2326,6 +2308,24 @@
       "c": "mujer/trajes-bano",
       "pr": 42.99,
       "why": "Vigilante: repetido de shopify-design-swimsuit-set-front-side-printingmade-in-usa-azul-medio-profundo"
+    },
+    {
+      "id": "shopify-botas-de-cuero-sintetico-daz-luxury",
+      "n": "Botas de cuero vegano · Yellow",
+      "s": "Shopify",
+      "img": "assets/products/shop/8d99c504f39cd59c1dcc.jpg",
+      "c": "calzado-hombre/botas-botines-hombre",
+      "pr": 119.0,
+      "why": "Oculto"
+    },
+    {
+      "id": "shopify-botas-de-piel-sintetica-daz-luxury-2",
+      "n": "Bota Estampada Diamantes · Negro",
+      "s": "Shopify",
+      "img": "assets/products/shop/4f16cdf6ebc02fd5a4bc.jpg",
+      "c": "calzado-hombre/botas-botines-hombre",
+      "pr": 119.9,
+      "why": "Oculto"
     },
     {
       "id": "shopify-mocasines-daz-de-lona-black",
@@ -17679,8 +17679,8 @@
     "CSV leído: shopify_productos.csv",
     "CSV leído: telegram.csv",
     "Printify: 254 piezas leídas",
-    "Printful: 769 piezas (459 actualizadas ahora)",
-    "⏱ lectura de proveedores: 393 s",
+    "Printful: 769 piezas (0 actualizadas ahora)",
+    "⏱ lectura de proveedores: 21 s",
     "Productos en catálogo: 2843 · a la vista: 901 · archivados: 1680",
     "⏱ catálogo, precios y limpieza: 0 s",
     "Stripe: ventas leídas de 0 productos",
@@ -17688,10 +17688,8 @@
     "⏱ ventas, visitas y cupones: 3 s",
     "Campaña activa: gala-invierno · 509 ofertas · 24 regalos",
     "⏱ revisión con IA: 0 s",
-    "⏱ vigilante: 0 s",
-    "Estudio de fotos: Google no permite crear imágenes con esta clave gratuita hoy. Se reintenta mañana.",
-    "Estudio de fotos: 0 fotos de campaña nuevas (de 1 intentos)",
-    "⏱ estudio de fotos: 1 s",
+    "⏱ vigilante: 1 s",
+    "⏱ estudio de fotos: 0 s",
     "⏱ enlaces de pago: 0 s",
     "Cambio actualizado: 1 USD = 0.9336 EUR",
     "Listo."
