@@ -1,19 +1,19 @@
 {
-  "fecha": "2026-12-18",
+  "fecha": "2026-12-19",
   "ultimo": {
-    "fichas": 883,
-    "con_bloque": 881,
+    "fichas": 878,
+    "con_bloque": 876,
     "sin_bloque": 2,
-    "enlaces": 2785,
+    "enlaces": 2771,
     "enlaces_rotos": 0,
     "media_enlaces": 3.16
   },
   "detalle": {
     "fichas_por_numero_de_enlaces": {
-      "1": 52,
-      "2": 133,
-      "3": 317,
-      "4": 379
+      "1": 51,
+      "2": 132,
+      "3": 316,
+      "4": 377
     }
   },
   "historico": [
@@ -88,6 +88,15 @@
       "enlaces_rotos": 0,
       "media_enlaces": 3.16,
       "fecha": "2026-12-18"
+    },
+    {
+      "fichas": 878,
+      "con_bloque": 876,
+      "sin_bloque": 2,
+      "enlaces": 2771,
+      "enlaces_rotos": 0,
+      "media_enlaces": 3.16,
+      "fecha": "2026-12-19"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
-  "fecha": "2026-12-18",
+  "fecha": "2026-12-19",
   "ultimo": {
-    "textos_revisados": 1145,
+    "textos_revisados": 1140,
     "promesas_graves": 1,
     "avisos": 406,
     "corregidos_archivos": 8,
@@ -13,7 +13,7 @@
         "grave": false,
         "explicacion": "«desde $61» no coincide con la pieza más barata ($20.99)",
         "frases_distintas": 406,
-        "paginas": 320,
+        "paginas": 319,
         "ejemplos": [
           {
             "archivo": "p/printful-355673037/index.html",
@@ -114,6 +114,14 @@
       "corregidos_archivos": 8,
       "corregidas_fichas": 0,
       "fecha": "2026-12-18"
+    },
+    {
+      "textos_revisados": 1140,
+      "promesas_graves": 1,
+      "avisos": 406,
+      "corregidos_archivos": 8,
+      "corregidas_fichas": 0,
+      "fecha": "2026-12-19"
     }
   ]
 }

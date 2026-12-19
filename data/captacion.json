@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-18 11:18 UTC",
+  "actualizado": "2026-12-19 11:12 UTC",
   "suscriptores_brevo": {
     "es": {
       "lista": 7,
@@ -12,12 +12,12 @@
     "total": 0
   },
   "ultimos_7_dias": {
-    "visitas_personas": 41,
-    "aviso_visto": 0,
+    "visitas_personas": 44,
+    "aviso_visto": 1,
     "aviso_alta": 0,
     "aviso_cerrado": 0,
     "pct_altas_sobre_visitas": 0.0,
-    "pct_alta_sobre_vistos": null,
+    "pct_alta_sobre_vistos": 0.0,
     "por_origen": {
       "tiempo": {
         "vistos": 0,
@@ -26,10 +26,10 @@
         "pct_alta_sobre_vistos": null
       },
       "scroll": {
-        "vistos": 0,
+        "vistos": 1,
         "altas": 0,
         "cerrados": 0,
-        "pct_alta_sobre_vistos": null
+        "pct_alta_sobre_vistos": 0.0
       },
       "salida": {
         "vistos": 0,
@@ -40,12 +40,12 @@
     }
   },
   "ultimos_30_dias": {
-    "visitas_personas": 164,
-    "aviso_visto": 0,
+    "visitas_personas": 170,
+    "aviso_visto": 1,
     "aviso_alta": 0,
     "aviso_cerrado": 0,
     "pct_altas_sobre_visitas": 0.0,
-    "pct_alta_sobre_vistos": null,
+    "pct_alta_sobre_vistos": 0.0,
     "por_origen": {
       "tiempo": {
         "vistos": 0,
@@ -54,10 +54,10 @@
         "pct_alta_sobre_vistos": null
       },
       "scroll": {
-        "vistos": 0,
+        "vistos": 1,
         "altas": 0,
         "cerrados": 0,
-        "pct_alta_sobre_vistos": null
+        "pct_alta_sobre_vistos": 0.0
       },
       "salida": {
         "vistos": 0,
@@ -241,10 +241,10 @@
       "fecha": "2026-12-17"
     },
     {
-      "sesiones": 4,
-      "visitantes": 4,
-      "paginas": 4,
-      "robots": 2,
+      "sesiones": 7,
+      "visitantes": 7,
+      "paginas": 6,
+      "robots": 7,
       "aviso_visto": 0,
       "origen_visto": {},
       "aviso_alta": 0,
@@ -252,6 +252,21 @@
       "aviso_cerrado": 0,
       "origen_cerrado": {},
       "fecha": "2026-12-18"
+    },
+    {
+      "sesiones": 3,
+      "visitantes": 3,
+      "paginas": 4,
+      "robots": 1,
+      "aviso_visto": 1,
+      "origen_visto": {
+        "scroll": 1
+      },
+      "aviso_alta": 0,
+      "origen_alta": {},
+      "aviso_cerrado": 0,
+      "origen_cerrado": {},
+      "fecha": "2026-12-19"
     }
   ]
 }

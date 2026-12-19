@@ -1,20 +1,20 @@
 {
-  "fecha": "2026-12-18",
+  "fecha": "2026-12-19",
   "ultimo": {
-    "piezas": 883,
-    "piezas_con_destacados_en": 883,
+    "piezas": 878,
+    "piezas_con_destacados_en": 878,
     "puntos_medios_en": 4.2,
-    "con_composicion_en": 386,
-    "piezas_con_destacados_es": 883,
-    "puntos_medios_es": 4.17,
-    "con_composicion_es": 299,
-    "articulos_en": 5752,
-    "articulos_con_highlight_en": 5752,
+    "con_composicion_en": 385,
+    "piezas_con_destacados_es": 878,
+    "puntos_medios_es": 4.18,
+    "con_composicion_es": 298,
+    "articulos_en": 5718,
+    "articulos_con_highlight_en": 5718,
     "highlights_fuera_de_rango_en": 0,
-    "articulos_es": 5752,
-    "articulos_con_highlight_es": 5752,
+    "articulos_es": 5718,
+    "articulos_con_highlight_es": 5718,
     "highlights_fuera_de_rango_es": 0,
-    "productos_con_error_grave": 452,
+    "productos_con_error_grave": 447,
     "errores_de_destacados": 0,
     "catalogo_valido": true
   },
@@ -55,7 +55,7 @@
     "errores_de_destacados": {},
     "errores_graves_por_tipo": {
       "descripcion_idioma": 1,
-      "precio_distinto": 451
+      "precio_distinto": 446
     }
   },
   "historico": [
@@ -210,10 +210,29 @@
       "errores_de_destacados": 0,
       "catalogo_valido": true,
       "fecha": "2026-12-18"
+    },
+    {
+      "piezas": 878,
+      "piezas_con_destacados_en": 878,
+      "puntos_medios_en": 4.2,
+      "con_composicion_en": 385,
+      "piezas_con_destacados_es": 878,
+      "puntos_medios_es": 4.18,
+      "con_composicion_es": 298,
+      "articulos_en": 5718,
+      "articulos_con_highlight_en": 5718,
+      "highlights_fuera_de_rango_en": 0,
+      "articulos_es": 5718,
+      "articulos_con_highlight_es": 5718,
+      "highlights_fuera_de_rango_es": 0,
+      "productos_con_error_grave": 447,
+      "errores_de_destacados": 0,
+      "catalogo_valido": true,
+      "fecha": "2026-12-19"
     }
   ],
   "contadores": {
-    "vueltas": 11
+    "vueltas": 12
   },
   "completo": true
 }
