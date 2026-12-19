@@ -1,15 +1,15 @@
 {
   "key": "",
   "owner": "891c8a9d330d7ced174a2a53929b4b26e365eca63e3fd0649e6c10ab07123735",
-  "updated": "2026-12-19 04:50 UTC",
+  "updated": "2026-12-19 05:37 UTC",
   "totals": {
     "catalogo": 2843,
-    "a_la_vista": 891,
-    "disenos_a_la_vista": 573,
-    "ocultos": 1952,
+    "a_la_vista": 894,
+    "disenos_a_la_vista": 575,
+    "ocultos": 1949,
     "ia_revisados": 2759,
     "ia_pendientes": 0,
-    "con_boton_de_pago": 891,
+    "con_boton_de_pago": 894,
     "sin_boton_de_pago": 0,
     "seccion_dudosa": 0,
     "ventas_30_dias": 0,
@@ -17,7 +17,7 @@
     "fotos_de_campana": 0
   },
   "reasons": {
-    "Oculto": 262,
+    "Oculto": 259,
     "Vigilante": 2,
     "Archivado": 788,
     "Ya no está en el proveedor": 100,
@@ -30,12 +30,12 @@
       "ocultos": 408
     },
     "Shopify": {
-      "visibles": 165,
-      "ocultos": 960
+      "visibles": 169,
+      "ocultos": 956
     },
     "InterestPrint": {
-      "visibles": 69,
-      "ocultos": 388
+      "visibles": 68,
+      "ocultos": 389
     },
     "Printful": {
       "visibles": 573,
@@ -1176,15 +1176,6 @@
       "why": "Oculto"
     },
     {
-      "id": "shopify-design-womens-seamless-underwearmade-in-usa-2",
-      "n": "Calzoncillo Estilo Bikini Negro",
-      "s": "Shopify",
-      "img": "assets/products/shop/b37f9b48ccb6775aa6d0.jpg",
-      "c": "mujer/ropa-interior",
-      "pr": 28.99,
-      "why": "Oculto"
-    },
-    {
       "id": "shopify-design-womens-boxer-briefmade-in-usa-2",
       "n": "Conjunto Deportivo Logo Firma · Negro",
       "s": "Shopify",
@@ -1644,6 +1635,15 @@
       "why": "Oculto"
     },
     {
+      "id": "interestprint-un-diamante-con-fondo-blanco-y-lineas-negras-arte-3-removebg-preview-womens-cotton-padded-shoes-model-19291",
+      "n": "Botines Estilizados de Tiro Alto · Oro",
+      "s": "InterestPrint",
+      "img": "assets/products/shop/9fb772588ffe058a5f11.jpg",
+      "c": "calzado-mujer/botas-botines",
+      "pr": 45.99,
+      "why": "Oculto"
+    },
+    {
       "id": "printful-350684556",
       "n": "Calcetines Crew Step into Art",
       "s": "Printful",
@@ -1731,15 +1731,6 @@
       "img": "assets/products/shop/78306ef018d1d7dc62cf.jpg",
       "c": "hombre/americana-blazer",
       "pr": 46.99,
-      "why": "Oculto"
-    },
-    {
-      "id": "shopify-ropa-interior-femenina-daz-4",
-      "n": "Braguita Liquid Gold",
-      "s": "Shopify",
-      "img": "assets/products/shop/fae13213e20adb922ad4.jpg",
-      "c": "mujer/ropa-interior",
-      "pr": 31.99,
       "why": "Oculto"
     },
     {
@@ -2308,24 +2299,6 @@
       "c": "mujer/trajes-bano",
       "pr": 42.99,
       "why": "Vigilante: repetido de shopify-design-swimsuit-set-front-side-printingmade-in-usa-azul-medio-profundo"
-    },
-    {
-      "id": "shopify-botas-de-cuero-sintetico-daz-luxury",
-      "n": "Botas de cuero vegano · Yellow",
-      "s": "Shopify",
-      "img": "assets/products/shop/8d99c504f39cd59c1dcc.jpg",
-      "c": "calzado-hombre/botas-botines-hombre",
-      "pr": 119.0,
-      "why": "Oculto"
-    },
-    {
-      "id": "shopify-botas-de-piel-sintetica-daz-luxury-2",
-      "n": "Bota Estampada Diamantes · Negro",
-      "s": "Shopify",
-      "img": "assets/products/shop/4f16cdf6ebc02fd5a4bc.jpg",
-      "c": "calzado-hombre/botas-botines-hombre",
-      "pr": 119.9,
-      "why": "Oculto"
     },
     {
       "id": "shopify-mocasines-daz-de-lona-black",
@@ -17752,17 +17725,28 @@
     "CSV leído: telegram.csv",
     "Printify: 254 piezas leídas",
     "Printful: 769 piezas (0 actualizadas ahora)",
-    "⏱ lectura de proveedores: 25 s",
-    "Productos en catálogo: 2843 · a la vista: 893 · archivados: 1688",
+    "⏱ lectura de proveedores: 24 s",
+    "Productos en catálogo: 2843 · a la vista: 896 · archivados: 1688",
     "⏱ catálogo, precios y limpieza: 0 s",
     "Stripe: ventas leídas de 0 productos",
     "Firebase: visitas leídas de 2675 piezas",
-    "⏱ ventas, visitas y cupones: 4 s",
+    "⏱ ventas, visitas y cupones: 3 s",
     "Campaña activa: gala-invierno · 504 ofertas · 24 regalos",
     "⏱ revisión con IA: 0 s",
     "⏱ vigilante: 0 s",
     "⏱ estudio de fotos: 0 s",
-    "⏱ enlaces de pago: 0 s",
+    "Stripe: enlace normal listo para printify-6b06675510baa70da607308a",
+    "Stripe: enlace normal listo para printify-6b0667586db425f6b50b968e",
+    "Stripe: enlace normal listo para printify-6b06675de33616fd220895f7",
+    "Stripe: enlace normal listo para printify-6b06675b94a3ebd30609bfc7",
+    "Stripe: enlace normal listo para printify-6b06676094a3ebd30609bfd4",
+    "Stripe: enlace normal listo para printify-6b066a6062f038c4f00b0043",
+    "Stripe: enlace normal listo para printify-6b066a6258dd70255e0d357f",
+    "Stripe: enlace normal listo para printify-6b066a659a7ef0f8180cf24e",
+    "Stripe: enlace normal listo para printify-6b066a67255f2587670ee3b9",
+    "Stripe: enlace normal listo para printify-6b066a6943cb7ee2d402bad9",
+    "Stripe: 10 productos con enlace de pago nuevo en esta hora",
+    "⏱ enlaces de pago: 8 s",
     "Cambio actualizado: 1 USD = 0.9342 EUR",
     "Listo."
   ]
