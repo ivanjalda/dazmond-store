@@ -482,15 +482,15 @@
       "fit": 2
     },
     "signature-monogram-202611301-pattern__pantalon-hombre-pantalon-mujer-bermuda-hombre.png": {
-      "status": "hecho",
+      "status": "error",
       "products": {},
       "omitidas": {
         "pantalon-mujer": "regla de calidad",
         "pantalon-hombre": "ya hay 2 diseños nuevos de esta prenda esta semana",
         "bermuda-hombre": "ya hay 2 diseños nuevos de esta prenda esta semana"
       },
-      "date": "2026-12-18",
-      "error": "no encuentro 'Men's Joggers (AOP)' en el catálogo de Printify",
+      "date": "2026-12-19",
+      "error": "diseño no válido para imprimir: fondo opaco en las esquinas (caja detrás del dibujo)",
       "fit": 2
     },
     "crest-medallion-202612012-pattern__corbata-bolso-cojin.png": {
@@ -673,7 +673,7 @@
         "bolso": "ya hay 2 diseños nuevos de esta prenda esta semana",
         "cojin": "ya hay 2 diseños nuevos de esta prenda esta semana"
       },
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "fit": 2,
       "error": "diseño no válido para imprimir: fondo opaco en las esquinas (caja detrás del dibujo)"
     },
@@ -702,7 +702,7 @@
         "sudadera-capucha": "ya hay 2 diseños nuevos de esta prenda esta semana",
         "sudadera": "ya hay 2 diseños nuevos de esta prenda esta semana"
       },
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "fit": 2
     },
     "riviera-deco-202612023-pattern__camisa-hombre.png": {
@@ -835,15 +835,16 @@
       }
     },
     "signature-monogram-202612030-pattern__body-mujer-banador-mujer-banador-hombre.png": {
-      "status": "hecho",
+      "status": "error",
       "products": {},
       "omitidas": {
         "banador-hombre": "regla de calidad",
         "body-mujer": "ya hay 2 diseños nuevos de esta prenda esta semana",
         "banador-mujer": "ya hay 2 diseños nuevos de esta prenda esta semana"
       },
-      "date": "2026-12-18",
-      "fit": 2
+      "date": "2026-12-19",
+      "fit": 2,
+      "error": "diseño no válido para imprimir: fondo opaco en las esquinas (caja detrás del dibujo)"
     },
     "born-to-stand-out__camiseta-sudadera-capucha-sudadera.png": {
       "status": "hecho",
@@ -932,26 +933,28 @@
       }
     },
     "riviera-deco-202612041-pattern__pantalon-hombre-pantalon-mujer-bermuda-hombre.png": {
-      "status": "hecho",
+      "status": "error",
       "products": {},
       "omitidas": {
         "pantalon-mujer": "regla de calidad",
         "pantalon-hombre": "ya hay 2 diseños nuevos de esta prenda esta semana",
         "bermuda-hombre": "ya hay 2 diseños nuevos de esta prenda esta semana"
       },
-      "date": "2026-12-18",
-      "fit": 2
+      "date": "2026-12-19",
+      "fit": 2,
+      "error": "diseño no válido para imprimir: fondo opaco en las esquinas (caja detrás del dibujo)"
     },
     "signature-monogram-202612040-pattern__body-mujer-banador-mujer-banador-hombre.png": {
-      "status": "hecho",
+      "status": "error",
       "products": {},
       "omitidas": {
         "banador-hombre": "regla de calidad",
         "body-mujer": "ya hay 2 diseños nuevos de esta prenda esta semana",
         "banador-mujer": "ya hay 2 diseños nuevos de esta prenda esta semana"
       },
-      "date": "2026-12-18",
-      "fit": 2
+      "date": "2026-12-19",
+      "fit": 2,
+      "error": "diseño no válido para imprimir: fondo opaco en las esquinas (caja detrás del dibujo)"
     },
     "baroque-medallion-202612050-pattern__body-mujer-banador-mujer-banador-hombre.png": {
       "status": "hecho",
@@ -1071,7 +1074,7 @@
         "bolso": "ya hay 2 diseños nuevos de esta prenda esta semana",
         "cojin": "ya hay 2 diseños nuevos de esta prenda esta semana"
       },
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "fit": 2,
       "error": "diseño no válido para imprimir: fondo opaco en las esquinas (caja detrás del dibujo)"
     }

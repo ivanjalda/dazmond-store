@@ -1,15 +1,15 @@
 {
   "key": "",
   "owner": "891c8a9d330d7ced174a2a53929b4b26e365eca63e3fd0649e6c10ab07123735",
-  "updated": "2026-12-18 23:36 UTC",
+  "updated": "2026-12-19 00:13 UTC",
   "totals": {
     "catalogo": 2843,
-    "a_la_vista": 894,
-    "disenos_a_la_vista": 575,
-    "ocultos": 1949,
+    "a_la_vista": 891,
+    "disenos_a_la_vista": 573,
+    "ocultos": 1952,
     "ia_revisados": 2759,
     "ia_pendientes": 0,
-    "con_boton_de_pago": 894,
+    "con_boton_de_pago": 891,
     "sin_boton_de_pago": 0,
     "seccion_dudosa": 0,
     "ventas_30_dias": 0,
@@ -17,7 +17,7 @@
     "fotos_de_campana": 0
   },
   "reasons": {
-    "Oculto": 259,
+    "Oculto": 262,
     "Vigilante": 2,
     "Archivado": 788,
     "Ya no está en el proveedor": 100,
@@ -30,12 +30,12 @@
       "ocultos": 408
     },
     "Shopify": {
-      "visibles": 169,
-      "ocultos": 956
+      "visibles": 165,
+      "ocultos": 960
     },
     "InterestPrint": {
-      "visibles": 68,
-      "ocultos": 389
+      "visibles": 69,
+      "ocultos": 388
     },
     "Printful": {
       "visibles": 573,
@@ -43,11 +43,6 @@
     }
   },
   "guard": [
-    {
-      "date": "2026-12-12",
-      "n": 0,
-      "fixes": []
-    },
     {
       "date": "2026-12-13",
       "n": 0,
@@ -77,6 +72,11 @@
     },
     {
       "date": "2026-12-18",
+      "n": 0,
+      "fixes": []
+    },
+    {
+      "date": "2026-12-19",
       "n": 0,
       "fixes": []
     }
@@ -1176,6 +1176,15 @@
       "why": "Oculto"
     },
     {
+      "id": "shopify-design-womens-seamless-underwearmade-in-usa-2",
+      "n": "Calzoncillo Estilo Bikini Negro",
+      "s": "Shopify",
+      "img": "assets/products/shop/b37f9b48ccb6775aa6d0.jpg",
+      "c": "mujer/ropa-interior",
+      "pr": 28.99,
+      "why": "Oculto"
+    },
+    {
       "id": "shopify-design-womens-boxer-briefmade-in-usa-2",
       "n": "Conjunto Deportivo Logo Firma · Negro",
       "s": "Shopify",
@@ -1635,15 +1644,6 @@
       "why": "Oculto"
     },
     {
-      "id": "interestprint-un-diamante-con-fondo-blanco-y-lineas-negras-arte-3-removebg-preview-womens-cotton-padded-shoes-model-19291",
-      "n": "Botines Estilizados de Tiro Alto · Oro",
-      "s": "InterestPrint",
-      "img": "assets/products/shop/9fb772588ffe058a5f11.jpg",
-      "c": "calzado-mujer/botas-botines",
-      "pr": 45.99,
-      "why": "Oculto"
-    },
-    {
       "id": "printful-350684556",
       "n": "Calcetines Crew Step into Art",
       "s": "Printful",
@@ -1731,6 +1731,15 @@
       "img": "assets/products/shop/78306ef018d1d7dc62cf.jpg",
       "c": "hombre/americana-blazer",
       "pr": 46.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "shopify-ropa-interior-femenina-daz-4",
+      "n": "Braguita Liquid Gold",
+      "s": "Shopify",
+      "img": "assets/products/shop/fae13213e20adb922ad4.jpg",
+      "c": "mujer/ropa-interior",
+      "pr": 31.99,
       "why": "Oculto"
     },
     {
@@ -2299,6 +2308,24 @@
       "c": "mujer/trajes-bano",
       "pr": 42.99,
       "why": "Vigilante: repetido de shopify-design-swimsuit-set-front-side-printingmade-in-usa-azul-medio-profundo"
+    },
+    {
+      "id": "shopify-botas-de-cuero-sintetico-daz-luxury",
+      "n": "Botas de cuero vegano · Yellow",
+      "s": "Shopify",
+      "img": "assets/products/shop/8d99c504f39cd59c1dcc.jpg",
+      "c": "calzado-hombre/botas-botines-hombre",
+      "pr": 119.0,
+      "why": "Oculto"
+    },
+    {
+      "id": "shopify-botas-de-piel-sintetica-daz-luxury-2",
+      "n": "Bota Estampada Diamantes · Negro",
+      "s": "Shopify",
+      "img": "assets/products/shop/4f16cdf6ebc02fd5a4bc.jpg",
+      "c": "calzado-hombre/botas-botines-hombre",
+      "pr": 119.9,
+      "why": "Oculto"
     },
     {
       "id": "shopify-mocasines-daz-de-lona-black",
@@ -3093,6 +3120,15 @@
       "why": "Archivado: calidad"
     },
     {
+      "id": "printful-365090873",
+      "n": "Chaqueta Softshell Negra",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/27c/27cf82d77530322eb7389306d9ffcb6f_preview.png",
+      "c": "hombre/abrigo-chaqueta-sueter",
+      "pr": 25.0,
+      "why": "Archivado: calidad"
+    },
+    {
       "id": "printify-6b1b483b995361c548032407",
       "n": "Joggers Sastre Club Stripe",
       "s": "Printify",
@@ -3135,33 +3171,6 @@
       "img": "https://images-api.printify.com/mockup/6b1b48a4d547ab7e5e0b6302/61882/2577/gilded-trellis-202612053-pattern-boxer-briefs.jpg?camera_label=front",
       "c": "hombre/ropa-interior",
       "pr": 41.99,
-      "why": "Archivado: calidad"
-    },
-    {
-      "id": "printify-6b18b3514ec5fb41f309d494",
-      "n": "Corbata de patron celosía",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b18b3514ec5fb41f309d494/63353/99207/grand-lattice-202612042-pattern-necktie.jpg?camera_label=front",
-      "c": "hombre/corbatas",
-      "pr": 31.99,
-      "why": "Archivado: calidad"
-    },
-    {
-      "id": "printful-365090873",
-      "n": "Chaqueta Softshell Negra",
-      "s": "Printful",
-      "img": "https://files.cdn.printful.com/files/27c/27cf82d77530322eb7389306d9ffcb6f_preview.png",
-      "c": "hombre/abrigo-chaqueta-sueter",
-      "pr": 25.0,
-      "why": "Archivado: calidad"
-    },
-    {
-      "id": "printify-6b19f6a17ff30dba3900b6a0",
-      "n": "Camiseta Maison Logo II",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b19f6a17ff30dba3900b6a0/18102/102044/maison-logo-ii-jersey-tee.jpg?camera_label=front-2",
-      "c": "hombre/camiseta",
-      "pr": 37.99,
       "why": "Archivado: calidad"
     },
     {
@@ -3226,6 +3235,24 @@
       "c": "hombre/gorro-bufanda",
       "pr": 25.0,
       "why": "Archivado: imagen"
+    },
+    {
+      "id": "printify-6b18b3514ec5fb41f309d494",
+      "n": "Corbata de patron celosía",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b18b3514ec5fb41f309d494/63353/99207/grand-lattice-202612042-pattern-necktie.jpg?camera_label=front",
+      "c": "hombre/corbatas",
+      "pr": 31.99,
+      "why": "Archivado: calidad"
+    },
+    {
+      "id": "printify-6b19f6a17ff30dba3900b6a0",
+      "n": "Camiseta Maison Logo II",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b19f6a17ff30dba3900b6a0/18102/102044/maison-logo-ii-jersey-tee.jpg?camera_label=front-2",
+      "c": "hombre/camiseta",
+      "pr": 37.99,
+      "why": "Archivado: calidad"
     },
     {
       "id": "printify-6b17538ac195ccefc1026b17",
@@ -3309,6 +3336,33 @@
       "why": "Archivado: calidad"
     },
     {
+      "id": "printify-669f83a05ae27e8ca40cccd2",
+      "n": "Chanclas Estampadas Daz",
+      "s": "Printify",
+      "img": "https://images.printify.com/mockup/669f83a05ae27e8ca40cccd2/72175/15337/chancletas-daz.jpg?camera_label=front",
+      "c": "calzado-hombre/sandalias-chanclas-hombre",
+      "pr": 35.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-669f91e867655a12810d4933",
+      "n": "Chanclas Daz Luxury Black",
+      "s": "Printify",
+      "img": "https://images.printify.com/mockup/669f91e867655a12810d4933/72175/15337/chancletas-daz-luxury.jpg?camera_label=front",
+      "c": "calzado-hombre/sandalias-chanclas-hombre",
+      "pr": 35.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "shopify-es-package-protection",
+      "n": "Pieza Package Protection",
+      "s": "Shopify",
+      "img": "assets/products/shop/d4bb4fd558c1710d6f0d.jpg",
+      "c": "hombre/camiseta",
+      "pr": 16.99,
+      "why": "No es un producto (venía de Shopify)"
+    },
+    {
       "id": "printify-6b1753910b3945659f0eb3be-black",
       "n": "Bolso Tote Medallón Barroco · Negro",
       "s": "Printify",
@@ -3352,33 +3406,6 @@
       "c": "hombre/camisas",
       "pr": 63.99,
       "why": "Archivado: calidad"
-    },
-    {
-      "id": "printify-669f83a05ae27e8ca40cccd2",
-      "n": "Chanclas Estampadas Daz",
-      "s": "Printify",
-      "img": "https://images.printify.com/mockup/669f83a05ae27e8ca40cccd2/72175/15337/chancletas-daz.jpg?camera_label=front",
-      "c": "calzado-hombre/sandalias-chanclas-hombre",
-      "pr": 35.99,
-      "why": "Ya no está en el proveedor"
-    },
-    {
-      "id": "printify-669f91e867655a12810d4933",
-      "n": "Chanclas Daz Luxury Black",
-      "s": "Printify",
-      "img": "https://images.printify.com/mockup/669f91e867655a12810d4933/72175/15337/chancletas-daz-luxury.jpg?camera_label=front",
-      "c": "calzado-hombre/sandalias-chanclas-hombre",
-      "pr": 35.99,
-      "why": "Ya no está en el proveedor"
-    },
-    {
-      "id": "shopify-es-package-protection",
-      "n": "Pieza Package Protection",
-      "s": "Shopify",
-      "img": "assets/products/shop/d4bb4fd558c1710d6f0d.jpg",
-      "c": "hombre/camiseta",
-      "pr": 16.99,
-      "why": "No es un producto (venía de Shopify)"
     },
     {
       "id": "shopify-braguitas-daz-sin-costuras-para-mujer-10",
@@ -17725,16 +17752,18 @@
     "CSV leído: telegram.csv",
     "Printify: 254 piezas leídas",
     "Printful: 769 piezas (0 actualizadas ahora)",
-    "⏱ lectura de proveedores: 26 s",
-    "Productos en catálogo: 2843 · a la vista: 896 · archivados: 1688",
+    "⏱ lectura de proveedores: 24 s",
+    "Productos en catálogo: 2843 · a la vista: 893 · archivados: 1688",
     "⏱ catálogo, precios y limpieza: 0 s",
     "Stripe: ventas leídas de 0 productos",
     "Firebase: visitas leídas de 2675 piezas",
-    "⏱ ventas, visitas y cupones: 6 s",
+    "⏱ ventas, visitas y cupones: 3 s",
     "Campaña activa: gala-invierno · 504 ofertas · 24 regalos",
     "⏱ revisión con IA: 0 s",
-    "⏱ vigilante: 0 s",
-    "⏱ estudio de fotos: 0 s",
+    "⏱ vigilante: 14 s",
+    "Estudio de fotos: Google no permite crear imágenes con esta clave gratuita hoy. Se reintenta mañana.",
+    "Estudio de fotos: 0 fotos de campaña nuevas (de 1 intentos)",
+    "⏱ estudio de fotos: 1 s",
     "⏱ enlaces de pago: 0 s",
     "Cambio actualizado: 1 USD = 0.9342 EUR",
     "Listo."
