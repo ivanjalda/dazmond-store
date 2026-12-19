@@ -1,10 +1,10 @@
 {
   "fecha": "2026-12-19",
   "totales": {
-    "productos_a_la_venta": 878,
-    "articulos_catalogo_en": 5718,
-    "articulos_catalogo_es": 5718,
-    "productos_con_error_grave": 447,
+    "productos_a_la_venta": 872,
+    "articulos_catalogo_en": 5683,
+    "articulos_catalogo_es": 5683,
+    "productos_con_error_grave": 442,
     "excluidos_del_catalogo": 0,
     "tipos_de_error_grave": 2,
     "tipos_de_aviso": 1
@@ -47,8 +47,8 @@
     },
     "precio_distinto": {
       "gravedad": "grave",
-      "articulos": 5934,
-      "productos": 446,
+      "articulos": 5872,
+      "productos": 441,
       "ids": [
         "printful-357300009-black",
         "printful-357300009-white",
@@ -62,15 +62,10 @@
         "printful-351975513-artichoke",
         "printful-351975513-black",
         "printful-351972560",
-        "printful-397235572-white-black",
-        "printful-397235572-white-pink",
         "printful-353946987-emerald-triblend",
         "printful-353946987-mustard-triblend",
         "printful-353946987-solid-black-triblend",
-        "printful-374546510-clay-triblend",
         "printful-374546510-mustard-triblend",
-        "printful-374546510-purple-triblend",
-        "printful-374546510-red-triblend",
         "printful-388090129-khaki",
         "printful-388090129-vintage-white",
         "printful-388090129-washed-black",
@@ -99,7 +94,12 @@
         "printful-344773746",
         "printful-345378939-black",
         "printful-345378939-midnight-navy",
-        "printful-345378939-royal-blue"
+        "printful-345378939-royal-blue",
+        "printful-345378939-white",
+        "printful-345663286-navy",
+        "printful-351226679",
+        "printful-351226806",
+        "printful-351226891"
       ],
       "ejemplos": [
         {
@@ -182,5 +182,5 @@
     "problemas": []
   },
   "excluir_feed": [],
-  "nota": "Demasiados productos con error grave a la vez (447): parece un fallo del generador, no se retira nada del catálogo hasta revisarlo."
+  "nota": "Demasiados productos con error grave a la vez (442): parece un fallo del generador, no se retira nada del catálogo hasta revisarlo."
 }
