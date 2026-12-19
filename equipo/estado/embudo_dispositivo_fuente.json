@@ -2,24 +2,24 @@
  "motor": "embudo_dispositivo_fuente",
  "grupo": "ventas",
  "nombre": "Analista de fugas del embudo",
- "fecha": "2026-12-18",
+ "fecha": "2026-12-19",
  "ok": true,
  "seg": 0.0,
  "ventas": true,
- "resumen": "Embudo 7 días: 41 sesiones → 1 fichas → 0 carritos → 0 pagos; la mayor fuga: ficha→carrito.",
+ "resumen": "Embudo 7 días: 46 sesiones → 2 fichas → 0 carritos → 0 pagos; la mayor fuga: ficha→carrito.",
  "acciones": [
-  "Corregir «ficha→carrito» (0 %, 0 de 1): Ficha: botón de compra sin desplazarse, tallas claras y envío/devolución junto al precio"
+  "Corregir «ficha→carrito» (0 %, 0 de 2): Ficha: botón de compra sin desplazarse, tallas claras y envío/devolución junto al precio"
  ],
  "necesita_dueno": [],
  "datos": {
   "etapas": [
    [
     "sesión",
-    41
+    46
    ],
    [
     "ficha",
-    1
+    2
    ],
    [
     "carrito",
@@ -33,7 +33,7 @@
   "pasos": [
    [
     "sesión→ficha",
-    2.4
+    4.3
    ],
    [
     "ficha→carrito",
@@ -44,7 +44,7 @@
     0
    ]
   ],
-  "movil_pct": 15
+  "movil_pct": 17
  },
  "firma": "— Maison · Salón de Ventas, equipo de BELLATRIX (DAZMOND)"
 }

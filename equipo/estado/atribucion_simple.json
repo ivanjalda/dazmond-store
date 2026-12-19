@@ -2,23 +2,24 @@
  "motor": "atribucion_simple",
  "grupo": "ventas",
  "nombre": "Atribuidor de visitas por canal",
- "fecha": "2026-12-18",
+ "fecha": "2026-12-19",
  "ok": true,
  "seg": 0.0,
  "ventas": true,
- "resumen": "41 visitas en 7 días; canal principal: directo (83 %); 0 % llega con UTM propia.",
+ "resumen": "46 visitas en 7 días; canal principal: directo (78 %); 0 % llega con UTM propia.",
  "acciones": [
   "Etiquetar con UTM los enlaces de «directo»"
  ],
  "necesita_dueno": [],
  "datos": {
   "procedencia": {
-   "directo": 34,
-   "facebook": 5,
+   "directo": 36,
+   "facebook": 6,
+   "interna": 2,
    "google": 2
   },
   "con_utm": 0,
-  "total": 41
+  "total": 46
  },
  "firma": "— Maison · Salón de Ventas, equipo de BELLATRIX (DAZMOND)"
 }

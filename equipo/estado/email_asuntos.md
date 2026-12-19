@@ -1,17 +1,17 @@
 # Redactor de asuntos de correo
 
-**18 asuntos válidos (2 descartados por largo o spam).**
+**16 asuntos válidos (4 descartados por largo o spam).**
 
 ## Acciones
-- Probar A/B: «New: Magenta Constellation Mini Dress» frente a «The Dark Stellar Bikini is back»
+- Probar A/B: «New: Dark Stellar Bikini» frente a «The Deep Sleep Canvas Comforter is back»
 
-- New: Magenta Constellation Mini Dress
-- The Dark Stellar Bikini is back
-- Home Decor worth your time
-- A quiet favorite: Midnight Botanical Skater Skirt
-- Geometric Linear Silk Blouse — just landed
-- Our pick of the week: Celestial Asymmetry Blouse
-- How to wear the Sapphire Kisses & Diamonds Briefs
-- New: Stellar Nexus Asymmetrical Shirt
+- New: Dark Stellar Bikini
+- The Deep Sleep Canvas Comforter is back
+- Dresses And Jumpsuits worth your time
+- A quiet favorite: Geometric Linear Silky Blouse
+- Sapphire Kisses & Diamonds Briefs — just landed
+- New: Marble Long Sleeve Dress
+- The Star Pattern Silky Blouse is back
+- Dresses And Jumpsuits worth your time
 
 — Maison · Salón de Ventas, equipo de BELLATRIX (DAZMOND)

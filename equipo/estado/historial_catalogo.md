@@ -1,6 +1,6 @@
 # Contador del catálogo
 
-**876 productos a la venta (0 nuevos y 14 retirados desde la última vuelta); 31 categorías.**
+**871 productos a la venta (4 nuevos y 9 retirados desde la última vuelta); 31 categorías.**
 
 | Día | Productos |
 |---|---|
@@ -13,5 +13,6 @@
 | 2026-12-16 | 898 |
 | 2026-12-17 | 890 |
 | 2026-12-18 | 876 |
+| 2026-12-19 | 871 |
 
 — Maison · Observatorio, equipo de BELLATRIX (DAZMOND)

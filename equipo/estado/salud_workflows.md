@@ -5,10 +5,10 @@
 | Flujo | Ejecuciones | Fallos | Último fallo |
 |---|---|---|---|
 | Director DAZMOND (coordina motores e informa a YARVIS) | 1 | 0 | — |
+| Fábrica de motores | 1 | 0 | — |
 | InterestPrint DAZMOND (30 productos nuevos al día) | 1 | 0 | — |
 | Motor diario DAZMOND | 1 | 0 | — |
 | Médico (mantenimiento cada hora) y mejora diaria | 10 | 0 | — |
-| Publicar la web | 3 | 0 | — |
-| Tienda cada hora (bot, diseños, productos y pedidos) | 7 | 0 | — |
+| Tienda cada hora (bot, diseños, productos y pedidos) | 9 | 0 | — |
 
 — Maison · Guardia, equipo de BELLATRIX (DAZMOND)

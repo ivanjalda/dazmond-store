@@ -1,6 +1,6 @@
 # Motores de DAZMOND & Co. — equipo «Maison» (BELLATRIX → RIGEL)
 
-Actualizado 2026-12-18. **197 motores reales**: 92 que ya tenía la web + 105 nuevos del equipo. De los nuevos, 64 empujan ventas o captación de clientes.
+Actualizado 2026-12-19. **197 motores reales**: 92 que ya tenía la web + 105 nuevos del equipo. De los nuevos, 64 empujan ventas o captación de clientes.
 
 Un motor es una función real con un resultado medible (un archivo de `data/` o `equipo/estado/`). Nada de pruebas vacías.
 
