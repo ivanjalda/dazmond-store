@@ -88,7 +88,8 @@
     "2026-12-18-16",
     "2026-12-18-19",
     "2026-12-18-22",
-    "2026-12-19-1"
+    "2026-12-19-1",
+    "2026-12-19-13"
   ],
   "used": [
     "printful-345759651",
@@ -342,7 +343,10 @@
     "shopify-abstract-colorful-art-jpg-mens-blazer-model-h64",
     "shopify-balon-de-futbol-daz-luxury",
     "shopify-abstract-rainbow-art-jpg-mens-blazer-model-h64",
-    "printful-374546782-solid-white-blend"
+    "printful-374546782-solid-white-blend",
+    "printful-384453697",
+    "shopify-abstract-seamless-pattern-seamless-pattern-with-triangles-jpg-mens-blazer-model-h64",
+    "shopify-un-logo-de-diamante-en-negro-y-dorado-lujo-arte-simple-removebg-preview-blanket-hoodie-for-men-model-h67"
   ],
   "log": [
     {
@@ -1239,8 +1243,18 @@
       "reel_error": "{\"error\":{\"message\":\"Error validating access token: Sessions for the user are not allowed because the user is not a confirmed user.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":464,\"fbtrace_id\"",
       "instagram_error": "{\"error\":{\"message\":\"Error validating access token: Sessions for the user are not allowed because the user is not a confirmed user.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":464,\"fbtrace_id\":\"ArpPW71FXUdzzT9yK83ohI_\"}}",
       "facebook_error": "{\"error\":{\"message\":\"Error validating access token: Sessions for the user are not allowed because the user is not a confirmed user.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":464,\"fbtrace_id\":\"ASmANxX7mED28sERJ4ojvXT\"}}"
+    },
+    {
+      "slot": "2026-12-19-13",
+      "ids": [
+        "printful-384453697",
+        "shopify-abstract-seamless-pattern-seamless-pattern-with-triangles-jpg-mens-blazer-model-h64",
+        "shopify-un-logo-de-diamante-en-negro-y-dorado-lujo-arte-simple-removebg-preview-blanket-hoodie-for-men-model-h67"
+      ],
+      "instagram_error": "{\"error\":{\"message\":\"Error validating access token: Sessions for the user are not allowed because the user is not a confirmed user.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":464,\"fbtrace_id\":\"A7w1joee3Hu25FEOmEyHmAk\"}}",
+      "facebook_error": "{\"error\":{\"message\":\"Error validating access token: Sessions for the user are not allowed because the user is not a confirmed user.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":464,\"fbtrace_id\":\"ADc8_J3AopuoicLi76TcQAH\"}}"
     }
   ],
-  "last_ts": 1797647779.409139,
-  "last_err": "reel_error: {\"error\":{\"message\":\"Error validating access token: Sessions for the user are not allowed because the user is not a confirmed user.\",\"type\":\"OAuthExce; instagram_error: {\"error\":{\"message\":\"Error validating access token: Sessions for the user are not allowed because the user is not a confirmed user.\",\"code\":190,\"type\"; facebook_error: {\"error\":{\"message\":\"Error validating access token: Sessions for the user are not allowed because the user is not a confirmed user.\",\"type\":\"OAuthExce"
+  "last_ts": 1797685845.3771112,
+  "last_err": "instagram_error: {\"error\":{\"message\":\"Error validating access token: Sessions for the user are not allowed because the user is not a confirmed user.\",\"code\":190,\"type\"; facebook_error: {\"error\":{\"message\":\"Error validating access token: Sessions for the user are not allowed because the user is not a confirmed user.\",\"type\":\"OAuthExce"
 }
