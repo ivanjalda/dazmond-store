@@ -34,7 +34,7 @@ Este paquete solo prepara los canales. Hasta que tú los conectes en Pinterest, 
 - Women's Lingerie & Underwear (14 piezas): https://dazmond.com/feeds/rss/shop-womens-lingerie-and-underwear.xml
 - Women's Swimwear (50 piezas): https://dazmond.com/feeds/rss/shop-womens-swimwear.xml
 - Women's Trousers (27 piezas): https://dazmond.com/feeds/rss/shop-womens-trousers.xml
-- Women's Skirts (8 piezas): https://dazmond.com/feeds/rss/shop-womens-skirts.xml
+- Women's Skirts (7 piezas): https://dazmond.com/feeds/rss/shop-womens-skirts.xml
 - Women's Bags & Wallets (15 piezas): https://dazmond.com/feeds/rss/shop-womens-bags-and-wallets.xml
 - Women's Hats & Scarves (17 piezas): https://dazmond.com/feeds/rss/shop-womens-hats-and-scarves.xml
 - Women's Sneakers (8 piezas): https://dazmond.com/feeds/rss/shop-womens-sneakers.xml
