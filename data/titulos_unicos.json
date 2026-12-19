@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-18",
+  "fecha": "2026-12-19",
   "ultimo": {
     "piezas_repetidas_antes": 0,
     "piezas_repetidas_despues": 0,
@@ -134,11 +134,23 @@
       "pendientes": 0,
       "nombres_repetidos_antes": 0,
       "fecha": "2026-12-18"
+    },
+    {
+      "piezas_repetidas_antes": 0,
+      "piezas_repetidas_despues": 0,
+      "disenos_renombrados": 0,
+      "piezas_renombradas": 0,
+      "nombres_por_ia": 0,
+      "nombres_de_apoyo": 0,
+      "nombres_con_numero": 0,
+      "pendientes": 0,
+      "nombres_repetidos_antes": 0,
+      "fecha": "2026-12-19"
     }
   ],
   "contadores": {
     "total_piezas_renombradas": 283,
-    "vueltas": 10
+    "vueltas": 11
   },
   "completo": true
 }

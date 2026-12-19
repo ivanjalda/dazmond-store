@@ -1,82 +1,87 @@
 {
-  "fecha": "2026-12-18",
+  "fecha": "2026-12-19",
   "competidores": [
     {
-      "url": "https://fearofgod.com/",
-      "dominio": "fearofgod.com",
-      "titulo": "Fear of God | Official Store",
-      "descripcion": "Fear of God presents The Eternal Order",
-      "oferta_primer_bloque": "Fear of God PLEASE ALLOW 7-10 BUSINESS DAYS FOR U.S. ORDERS TO BE PROCESSED ESSENTIALS Signature Pre Spring 2027 ESSENTIALS Signature Pre Spring 2027",
-      "barra_superior": [
-        "PLEASE ALLOW 7-10 BUSINESS DAYS FOR U.S. ORDERS TO BE PROCESSED"
-      ],
+      "url": "https://www.prada.com/us/en.html",
+      "dominio": "prada.com",
+      "titulo": "PRADA United States Official Website and Online Store | PRADA - United States",
+      "descripcion": "undefined",
+      "oferta_primer_bloque": "You are visiting Prada.com from . Would you like to update your localization? Free shipping and returns extended to January 31st, 2027. Free shipping and returns extended to January 31st, 2027.",
+      "barra_superior": [],
       "llamadas_accion": [
         "discover",
+        "discover special items",
+        "men's new arrivals",
         "new arrivals",
-        "shop"
+        "prada explore",
+        "view all",
+        "women's new arrivals"
       ],
       "confianza": {
         "devoluciones": false,
-        "envio_gratis": false,
+        "envio_gratis": true,
         "pagos": false,
         "opiniones": false,
-        "garantia": false
+        "garantia": true
       },
       "guia_tallas": false,
-      "enlaces_menu": 118,
-      "enlaces_totales": 121,
+      "enlaces_menu": 318,
+      "enlaces_totales": 359,
       "datos_estructurados": [
+        "BreadcrumbList",
+        "ContactPoint",
+        "ListItem",
         "Organization"
       ],
       "ficha_con_product_offer": false,
       "precio_visible": false,
       "formato_precio": "",
       "idiomas": [
-        "en",
-        "en-ad",
+        "ar-ae",
+        "ar-kw",
+        "ar-sa",
+        "de-at",
+        "de-ch",
+        "de-de",
         "en-ae",
-        "en-ag",
-        "en-ai",
-        "en-al",
-        "en-am",
-        "en-ao"
+        "en-at"
       ],
       "tipo": "portada"
     }
   ],
   "saltadas": [
     {
-      "url": "https://www.ralphlauren.com/",
-      "motivo": "HTTP Error 307: Forbidden"
+      "url": "https://us.louisvuitton.com/eng-us/homepage",
+      "motivo": "HTTP Error 403: Forbidden"
     },
     {
-      "url": "https://www.gucci.com/us/en/",
-      "motivo": "robots.txt no lo permite o no se pudo comprobar"
+      "url": "https://www.toddsnyder.com/",
+      "motivo": "HTTP Error 403: Forbidden"
     }
   ],
   "comparacion": [
-    "Fear of God comunica sus tiempos de procesamiento claramente en la barra superior, nosotros no.",
-    "Superamos a la competencia al ofrecer una guía de tallas y calculadora integrada que ellos omiten.",
-    "Nuestra estructura de datos es más completa al incluir información de contacto y sitio web frente a su esquema básico."
+    "Prada destaca la política de envíos y devoluciones desde la portada, mientras nosotros omitimos detalles clave de confianza.",
+    "Nuestros datos estructurados son más técnicos y precisos para buscadores que los de la competencia analizada.",
+    "La competencia utiliza llamadas a la acción más variadas y orientadas al descubrimiento que nuestra estructura actual."
   ],
   "propuestas": [
     {
-      "mejora": "Añadir un mensaje en la barra superior indicando el tiempo de confección de 2-7 días laborables.",
-      "donde": "barra",
-      "medida": "Aumento del 10% en la tasa de conversión al reducir la incertidumbre sobre el tiempo de espera.",
-      "motivo": "La competencia destaca sus tiempos de procesamiento desde el primer impacto visual."
-    },
-    {
-      "mejora": "Incluir iconos de confianza en el pie de página o bajo el botón de compra especificando 'Envío gratis' y 'Garantía de reposición 30 días'.",
+      "mejora": "Añadir un bloque de confianza con iconos claros que resuma: 'Bajo pedido 2-7 días', 'Envío internacional con seguimiento' y 'Garantía de reposición 30 días'.",
       "donde": "confianza",
-      "medida": "Incremento del 5% en el tiempo de permanencia en la ficha de producto.",
-      "motivo": "Nuestra política de reposición es un valor diferencial fuerte que actualmente no se comunica visualmente."
+      "medida": "Aumento del 10% en la tasa de clics (CTR) desde la portada hacia las fichas de producto.",
+      "motivo": "Los competidores posicionan sus políticas de servicio en lugares visibles para reducir la incertidumbre del comprador."
     },
     {
-      "mejora": "Implementar un selector de países restringido a las zonas de envío permitidas (EE. UU., Canadá, RU, UE) en el menú de navegación.",
-      "donde": "menu",
-      "medida": "Reducción del 15% en la tasa de rebote desde países donde no operamos.",
-      "motivo": "La competencia usa múltiples idiomas/regiones para filtrar tráfico; nosotros debemos filtrar por capacidad logística."
+      "mejora": "Incluir en la barra superior un mensaje dinámico que indique: 'Envío gratuito incluido en todos los pedidos'.",
+      "donde": "barra",
+      "medida": "Reducción del 5% en la tasa de rebote en la página de inicio.",
+      "motivo": "La gratuidad del envío es un factor decisivo en el sector lujo que actualmente no comunicamos de forma inmediata."
+    },
+    {
+      "mejora": "Implementar el esquema 'Product' en los datos estructurados para mostrar el tiempo de confección (leadTime) y la disponibilidad.",
+      "donde": "datos",
+      "medida": "Incremento de impresiones en resultados de búsqueda con información técnica visible (Rich Snippets).",
+      "motivo": "A diferencia de la competencia, nuestra ventaja competitiva es el modelo 'bajo pedido', el cual debe ser legible por los buscadores."
     }
   ],
   "nuestras": {
@@ -103,6 +108,7 @@
       "guia_tallas": true,
       "enlaces_menu": 1,
       "datos_estructurados": [
+        "OnlineStore",
         "Organization",
         "PostalAddress",
         "WebSite"
@@ -360,6 +366,32 @@
       ],
       "dominios": [
         "fearofgod.com"
+      ]
+    },
+    {
+      "fecha": "2026-12-19",
+      "propuestas": [
+        {
+          "mejora": "Añadir un bloque de confianza con iconos claros que resuma: 'Bajo pedido 2-7 días', 'Envío internacional con seguimiento' y 'Garantía de reposición 30 días'.",
+          "donde": "confianza",
+          "medida": "Aumento del 10% en la tasa de clics (CTR) desde la portada hacia las fichas de producto.",
+          "motivo": "Los competidores posicionan sus políticas de servicio en lugares visibles para reducir la incertidumbre del comprador."
+        },
+        {
+          "mejora": "Incluir en la barra superior un mensaje dinámico que indique: 'Envío gratuito incluido en todos los pedidos'.",
+          "donde": "barra",
+          "medida": "Reducción del 5% en la tasa de rebote en la página de inicio.",
+          "motivo": "La gratuidad del envío es un factor decisivo en el sector lujo que actualmente no comunicamos de forma inmediata."
+        },
+        {
+          "mejora": "Implementar el esquema 'Product' en los datos estructurados para mostrar el tiempo de confección (leadTime) y la disponibilidad.",
+          "donde": "datos",
+          "medida": "Incremento de impresiones en resultados de búsqueda con información técnica visible (Rich Snippets).",
+          "motivo": "A diferencia de la competencia, nuestra ventaja competitiva es el modelo 'bajo pedido', el cual debe ser legible por los buscadores."
+        }
+      ],
+      "dominios": [
+        "prada.com"
       ]
     }
   ]

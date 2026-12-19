@@ -1,41 +1,31 @@
 {
-  "fecha": "2026-12-18",
+  "fecha": "2026-12-19",
   "ultimo": {
-    "piezas_puntuadas": 897,
-    "nota_media_antes": 77.6,
-    "nota_media_despues": 77.6,
+    "piezas_puntuadas": 882,
+    "nota_media_antes": 77.7,
+    "nota_media_despues": 77.7,
     "bajo_umbral_antes": 8,
-    "bajo_umbral_despues": 7,
-    "reescritas": 1,
+    "bajo_umbral_despues": 8,
+    "reescritas": 0,
     "intentos": 8,
     "sin_respuesta_ia": 0,
-    "rechazadas": 7
+    "rechazadas": 8
   },
   "detalle": {
-    "ejemplos": [
-      {
-        "id": "printful-357199592",
-        "nota_antes": 50,
-        "antes_en": "The Pure Reflection case merges absolute clarity with a distinctive graphic design. This essential piece protects your device with millimeter precision while exhibiting a refined profile. Conceived for daily wear, it maintains intact elegance and reflects a modern aesthetic. Available made to order with tracked international shipping.",
-        "despues_en": "The DAZMOND & Co. Pure Reflection transparent phone case combines a rigid polycarbonate back with flexible TPU sides for precise protection. Designed for everyday wear, this unisex accessory features a refined silhouette with a 0.5 mm raised bezel and aligned openings. Each piece is made to order and delivered via tracked international shipping.",
-        "antes_es": "La funda Pure Reflection combina una claridad absoluta con un diseño gráfico distintivo. Esta pieza esencial protege su dispositivo con precisión milimétrica mientras exhibe un perfil refinado. Concebida para el uso diario, mantiene la elegancia intacta y refleja una estética moderna. Disponible bajo demanda con envío internacional.",
-        "despues_es": "La funda transparente Pure Reflection de DAZMOND & Co. combina una parte trasera rígida de policarbonato con laterales flexibles para una protección precisa. Diseñado para el uso diario, este accesorio unisex presenta una silueta depurada con un borde elevado de 0,5 mm y aberturas alineadas. Cada pieza se confecciona a pedido y se envía de forma internacional con seguimiento.",
-        "nota_despues": 77
-      }
-    ],
+    "ejemplos": [],
     "motivos_de_rechazo": {
-      "datos inventados": 6,
+      "datos inventados": 7,
       "no mejora lo bastante": 1
     },
     "fallos_mas_comunes": {
-      "pocas ventajas claras": 615,
-      "1 frases de relleno": 383,
-      "no usa la composición/cuidados que sí existen": 324,
-      "2 frases de relleno": 314,
-      "3 frases de relleno": 152,
-      "sin ajuste/talla": 94,
-      "4 frases de relleno": 58,
-      "muy larga": 50
+      "pocas ventajas claras": 603,
+      "1 frases de relleno": 378,
+      "no usa la composición/cuidados que sí existen": 314,
+      "2 frases de relleno": 306,
+      "3 frases de relleno": 148,
+      "sin ajuste/talla": 93,
+      "4 frases de relleno": 56,
+      "muy larga": 49
     }
   },
   "historico": [
@@ -158,11 +148,23 @@
       "sin_respuesta_ia": 0,
       "rechazadas": 7,
       "fecha": "2026-12-18"
+    },
+    {
+      "piezas_puntuadas": 882,
+      "nota_media_antes": 77.7,
+      "nota_media_despues": 77.7,
+      "bajo_umbral_antes": 8,
+      "bajo_umbral_despues": 8,
+      "reescritas": 0,
+      "intentos": 8,
+      "sin_respuesta_ia": 0,
+      "rechazadas": 8,
+      "fecha": "2026-12-19"
     }
   ],
   "contadores": {
     "total_reescritas": 99,
-    "vueltas": 10
+    "vueltas": 11
   },
   "completo": true
 }
