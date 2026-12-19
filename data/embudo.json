@@ -1,6 +1,6 @@
 {
   "confianza": "pocos_datos",
-  "mensaje": "Pocos datos (87 fichas vistas; hacen falta 100): muestro las cifras pero no saco conclusiones todavía.",
+  "mensaje": "Pocos datos (88 fichas vistas; hacen falta 100): muestro las cifras pero no saco conclusiones todavía.",
   "umbrales": {
     "min_fichas_global": 100,
     "min_vistas_pieza": 30,
@@ -10,9 +10,9 @@
     "min_clics_reforzar": 2
   },
   "global_30d": {
-    "visitantes": 169,
-    "sesiones": 171,
-    "fichas": 87,
+    "visitantes": 170,
+    "sesiones": 172,
+    "fichas": 88,
     "carritos": 0,
     "clics_comprar": 0,
     "ventas_30d": 0,
@@ -20,12 +20,12 @@
     "tasa_clic_a_venta": null,
     "intentos_sin_talla": 0,
     "dias_con_datos": 15,
-    "robots_30d": 979
+    "robots_30d": 980
   },
   "global_hoy": {
-    "visitantes": 4,
-    "sesiones": 4,
-    "fichas": 0,
+    "visitantes": 5,
+    "sesiones": 5,
+    "fichas": 1,
     "carritos": 0,
     "pagar": 0,
     "intentos": 0
@@ -447,7 +447,7 @@
     }
   },
   "claves_ambiguas": 201,
-  "actualizado": "2026-12-19 14:09 UTC",
+  "actualizado": "2026-12-19 15:07 UTC",
   "fecha": "2026-12-19",
   "alerta_pago": {
     "ultimo_aviso": "",
@@ -845,15 +845,21 @@
     },
     {
       "fecha": "2026-12-19",
-      "visitantes": 4,
-      "sesiones": 4,
-      "paginas": 5,
-      "fichas": 0,
+      "visitantes": 5,
+      "sesiones": 5,
+      "paginas": 6,
+      "fichas": 1,
       "carritos": 0,
       "pagar": 0,
       "intentos": 0,
-      "prod": {},
-      "robots": 1
+      "prod": {
+        "shopify-design-womens-asymmetrical-neck-button-up-shirt-2": [
+          1,
+          0,
+          0
+        ]
+      },
+      "robots": 2
     }
   ]
 }
