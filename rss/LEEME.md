@@ -1,6 +1,6 @@
 # Canales RSS para Pinterest (DAZMOND)
 
-Aquí tienes 102 canales listos. Cada uno reúne las piezas de una sección o colección con su foto, título, precio y enlace a la ficha.
+Aquí tienes 101 canales listos. Cada uno reúne las piezas de una sección o colección con su foto, título, precio y enlace a la ficha.
 Se actualizan solos cada vez que la tienda se actualiza.
 
 ## Qué falta (solo tú puedes hacerlo, con tu cuenta de empresa de Pinterest)
@@ -34,7 +34,6 @@ Este paquete solo prepara los canales. Hasta que tú los conectes en Pinterest, 
 - Women's Lingerie & Underwear (14 piezas): https://dazmond.com/feeds/rss/shop-womens-lingerie-and-underwear.xml
 - Women's Swimwear (50 piezas): https://dazmond.com/feeds/rss/shop-womens-swimwear.xml
 - Women's Trousers (27 piezas): https://dazmond.com/feeds/rss/shop-womens-trousers.xml
-- Women's Skirts (7 piezas): https://dazmond.com/feeds/rss/shop-womens-skirts.xml
 - Women's Bags & Wallets (15 piezas): https://dazmond.com/feeds/rss/shop-womens-bags-and-wallets.xml
 - Women's Hats & Scarves (17 piezas): https://dazmond.com/feeds/rss/shop-womens-hats-and-scarves.xml
 - Women's Sneakers (8 piezas): https://dazmond.com/feeds/rss/shop-womens-sneakers.xml
