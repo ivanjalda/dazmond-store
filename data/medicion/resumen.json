@@ -1,40 +1,11 @@
 {
-  "actualizado": "2026-12-19 14:08 UTC",
+  "actualizado": "2026-12-19 15:06 UTC",
   "desde": "20261205",
   "hoy": {
-    "visitantes": 4,
-    "visitantes_nuevos": 4,
-    "sesiones": 4,
-    "paginas": 5,
-    "fichas": 0,
-    "carritos": 0,
-    "pagar_web": 0,
-    "intentos_sin_talla": 0,
-    "sesiones_con_ficha": 0,
-    "sesiones_con_carrito": 0,
-    "sesiones_con_pagar": 0,
-    "procedencia": {
-      "directo": 4
-    },
-    "dispositivo": {
-      "ordenador": 4
-    },
-    "idioma": {
-      "en": 4
-    },
-    "zona_horaria": {
-      "America/New_York": 3,
-      "UTC": 1
-    },
-    "productos_mas_vistos": [],
-    "productos_en_carrito": [],
-    "productos_a_pagar": []
-  },
-  "ultimos_7_dias": {
-    "visitantes": 45,
-    "visitantes_nuevos": 45,
-    "sesiones": 45,
-    "paginas": 48,
+    "visitantes": 5,
+    "visitantes_nuevos": 5,
+    "sesiones": 5,
+    "paginas": 6,
     "fichas": 1,
     "carritos": 0,
     "pagar_web": 0,
@@ -43,29 +14,73 @@
     "sesiones_con_carrito": 0,
     "sesiones_con_pagar": 0,
     "procedencia": {
-      "directo": 36,
-      "facebook": 6,
-      "google": 2,
+      "directo": 4,
       "interna": 1
     },
     "dispositivo": {
-      "ordenador": 38,
-      "movil": 7
+      "movil": 1,
+      "ordenador": 4
+    },
+    "idioma": {
+      "en": 4,
+      "ru": 1
+    },
+    "zona_horaria": {
+      "America/New_York": 3,
+      "UTC": 1,
+      "Asia/Aqtobe": 1
+    },
+    "productos_mas_vistos": [
+      [
+        "Camisa Asimétrica Stellar Nexus",
+        1
+      ]
+    ],
+    "productos_en_carrito": [],
+    "productos_a_pagar": []
+  },
+  "ultimos_7_dias": {
+    "visitantes": 46,
+    "visitantes_nuevos": 46,
+    "sesiones": 46,
+    "paginas": 49,
+    "fichas": 2,
+    "carritos": 0,
+    "pagar_web": 0,
+    "intentos_sin_talla": 0,
+    "sesiones_con_ficha": 2,
+    "sesiones_con_carrito": 0,
+    "sesiones_con_pagar": 0,
+    "procedencia": {
+      "directo": 36,
+      "facebook": 6,
+      "interna": 2,
+      "google": 2
+    },
+    "dispositivo": {
+      "movil": 8,
+      "ordenador": 38
     },
     "idioma": {
       "en": 42,
       "es": 2,
+      "ru": 1,
       "nb": 1
     },
     "zona_horaria": {
       "America/New_York": 32,
       "America/Los_Angeles": 6,
       "UTC": 4,
+      "Asia/Aqtobe": 1,
       "Europe/Madrid": 1,
-      "America/Caracas": 1,
-      "Europe/Oslo": 1
+      "Europe/Oslo": 1,
+      "America/Caracas": 1
     },
     "productos_mas_vistos": [
+      [
+        "Camisa Asimétrica Stellar Nexus",
+        1
+      ],
       [
         "Zapatilla Slip-On Grace Glide",
         1
